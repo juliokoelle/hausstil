@@ -45,7 +45,15 @@ export async function listRepos(): Promise<RepoSummary[]> {
   return out.sort((a, b) => b.updatedAt.localeCompare(a.updatedAt));
 }
 
-export async function loadRepo(host: string): Promise<{ brand: Brand; company: CompanyContext; visuals: VisualsIndex | null; files: string[]; hasScreenshot: boolean; versions: { version: string; createdAt: string }[] } | null> {
+export async function loadRepo(host: string): Promise<{
+  brand: Brand;
+  company: CompanyContext;
+  visuals: VisualsIndex | null;
+  files: string[];
+  hasScreenshot: boolean;
+  versions: { version: string; createdAt: string }[];
+  changes: { version: string; instruction: string; summary: string }[];
+} | null> {
   if (!validHost(host)) return null;
   const dir = repoDir(host);
   try {
@@ -58,10 +66,25 @@ export async function loadRepo(host: string): Promise<{ brand: Brand; company: C
     const store = new BrandStore(path.join(DATA_DIR, "hausstil.sqlite"));
     const versions = store.versions(brand.identity.slug);
     store.close();
-    return { brand, company, visuals, files, hasScreenshot, versions };
+    const changes = parseChanges(await readFile(path.join(dir, "changes.md"), "utf8").catch(() => ""));
+    return { brand, company, visuals, files, hasScreenshot, versions, changes };
   } catch {
     return null;
   }
+}
+
+/** Entries of changes.md: "## v1.7 · date", "- Correction: "...", "- summary". */
+export function parseChanges(md: string): { version: string; instruction: string; summary: string }[] {
+  return md
+    .split(/\n## /)
+    .slice(1)
+    .map((block) => {
+      const version = block.match(/^v(\d+\.\d+)/)?.[1] ?? "";
+      const instruction = block.match(/- Correction: "([^"]*)"/)?.[1] ?? "";
+      const summary = block.split("\n").filter((l) => l.startsWith("- ") && !l.startsWith("- Correction:")).map((l) => l.slice(2)).join(" ");
+      return { version, instruction, summary };
+    })
+    .filter((c) => c.version);
 }
 
 async function walk(dir: string, base = dir): Promise<string[]> {

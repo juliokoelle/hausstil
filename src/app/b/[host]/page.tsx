@@ -6,6 +6,7 @@ import { ThemeToggle } from "@/components/ThemeToggle.tsx";
 import { Pictures } from "@/components/showroom/Pictures.tsx";
 import { RepoBrowser } from "@/components/showroom/RepoBrowser.tsx";
 import { MotionDemo } from "@/components/showroom/MotionDemo.tsx";
+import { CorrectBar } from "@/components/showroom/CorrectBar.tsx";
 
 export const dynamic = "force-dynamic";
 
@@ -29,7 +30,8 @@ export default async function BrandPage({ params }: { params: Promise<{ host: st
   const { brand, company, visuals, files, versions, hasScreenshot } = repo;
   const { style, fontLinks } = brandTheme(brand);
   const t = brand.tokens;
-  const file = (p: string) => `/api/brands/${host}/file?path=${encodeURIComponent(p)}`;
+  // The version in the URL makes every picture reload after a correction.
+  const file = (p: string) => `/api/brands/${host}/file?path=${encodeURIComponent(p)}&v=${brand.version}`;
   const logo = brand.assets.logos[0];
   const logoSrc = logo?.svg ? `data:image/svg+xml;utf8,${encodeURIComponent(logo.svg)}` : logo?.src;
   const pictures = (visuals?.visuals ?? []).filter((v) => !v.error && v.kind !== "mascot");
@@ -71,6 +73,10 @@ export default async function BrandPage({ params }: { params: Promise<{ host: st
               </figure>
             ) : null}
           </section>
+
+          <div className="pb-12">
+            <CorrectBar host={host} version={brand.version} />
+          </div>
 
           <Section n="01" title="Guideline" note={`${t.colors.length} colors · ${brand.rules.length} rules`}>
             <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
@@ -175,7 +181,7 @@ export default async function BrandPage({ params }: { params: Promise<{ host: st
 
           {pictures.length ? (
             <Section n="03" title={`${brand.identity.name}, drawn`} note={`${pictures.length} pictures from the context`}>
-              <Pictures host={host} pictures={pictures} />
+              <Pictures host={host} pictures={pictures} version={brand.version} />
             </Section>
           ) : null}
 
@@ -211,13 +217,17 @@ export default async function BrandPage({ params }: { params: Promise<{ host: st
 
           <Section n="07" title="Versions" note="The brand maintains itself">
             <ul className="flex flex-col text-[14px]">
-              {versions.map((v) => (
-                <li key={v.version} className="flex gap-4 py-3 border-t b-line first:border-t-0">
-                  <span className="mono">v{v.version}</span>
-                  <span className="b-muted num">{new Date(v.createdAt).toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short" })}</span>
-                  {v.version === brand.version ? <span className="ml-auto text-[13px]">current</span> : null}
-                </li>
-              ))}
+              {versions.map((v) => {
+                const change = repo.changes.find((c) => c.version === v.version);
+                return (
+                  <li key={v.version} className="grid grid-cols-[64px_150px_1fr_auto] gap-4 py-3 border-t b-line first:border-t-0">
+                    <span className="mono">v{v.version}</span>
+                    <span className="b-muted num">{new Date(v.createdAt).toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short" })}</span>
+                    <span>{change ? <>Correction &ldquo;{change.instruction}&rdquo;. <span className="b-muted">{change.summary}</span></> : <span className="b-muted">Built from the website</span>}</span>
+                    {v.version === brand.version ? <span className="text-[13px]">current</span> : <span />}
+                  </li>
+                );
+              })}
             </ul>
           </Section>
         </main>

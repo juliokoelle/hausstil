@@ -4,11 +4,11 @@ import { useState } from "react";
 type Pic = { id: string; title: string; kind: string; basedOn: string; checkScore: number | null; file: string };
 
 /** Each F13 picture with its original next to it: the brand is a layer you can switch off. */
-export function Pictures({ host, pictures }: { host: string; pictures: Pic[] }) {
+export function Pictures({ host, pictures, version }: { host: string; pictures: Pic[]; version: string }) {
   const [view, setView] = useState<"brand" | "original">("brand");
   const src = (p: Pic) => {
     const file = view === "brand" ? `brand/${p.file}` : `brand/${p.file.replace(/\/([^/]+)$/, "/raw/$1")}`;
-    return `/api/brands/${host}/file?path=${encodeURIComponent(file)}`;
+    return `/api/brands/${host}/file?path=${encodeURIComponent(file)}&v=${version}`;
   };
   return (
     <div>

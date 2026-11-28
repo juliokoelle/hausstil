@@ -74,7 +74,7 @@ socket.on("interactive", async ({ body, ack }) => {
 /** Mirror one run into a Slack thread, from its first event to the showroom link. */
 async function follow(runId: string, host: string, where: Thread): Promise<void> {
   const state: StatusState = { host, stages: {} };
-  const status = await web.chat.postMessage({ channel: where.channel, thread_ts: where.threadTs, ...statusBlocks(state) } as never);
+  const status = await web.chat.postMessage({ channel: where.channel, thread_ts: where.threadTs, unfurl_links: false, unfurl_media: false, ...statusBlocks(state) } as never);
   let question: Question | null = null;
   let choiceTs: string | undefined;
   let pending: ReturnType<typeof setTimeout> | null = null;
@@ -169,7 +169,7 @@ async function getFile(host: string, path: string): Promise<string> {
 }
 
 async function say(where: Thread, text: string): Promise<void> {
-  await web.chat.postMessage({ channel: where.channel, thread_ts: where.threadTs, text });
+  await web.chat.postMessage({ channel: where.channel, thread_ts: where.threadTs, text, unfurl_links: false });
 }
 
 process.on("SIGINT", async () => {

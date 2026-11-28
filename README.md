@@ -26,6 +26,7 @@ Requirements: Node 25, Google Chrome (used headless to read websites), API keys 
 
 ```bash
 npm install
+cp -n .env.example .env   # -n never overwrites an existing .env
 npm run dev -- -p 3010
 ```
 
