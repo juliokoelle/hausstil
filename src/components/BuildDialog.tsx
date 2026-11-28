@@ -1,7 +1,7 @@
 "use client";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { linkKeyFor } from "./PrivateLink.tsx";
+import { linkKeyFor } from "@/lib/private-link.ts";
 
 type StartAnswer = { id?: string; host?: string; run?: string; showroom?: string; error?: string; exists?: boolean; busy?: boolean };
 
@@ -59,7 +59,7 @@ export function BuildDialog({ url, open, onClose }: { url: string; open: boolean
         <div>
           <h2 id="build-title" className="text-[19px] font-[650] tracking-[-0.01em]">Your private showroom</h2>
           <p className="text-[14px] muted mt-1 leading-[1.5]">
-            inherit builds the brand for <span className="font-[600] text-[var(--ink-1)]">{url}</span> in about five minutes. The showroom is yours: only your link opens it, and only you can change it.
+            inherit builds the brand for <span className="font-[600] text-[var(--ink-1)]">{url}</span> in about eight minutes. The showroom is yours: only your link opens it, and only you can change it.
           </p>
         </div>
         <div className="grid grid-cols-2 gap-3">

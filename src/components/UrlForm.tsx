@@ -34,6 +34,7 @@ export function UrlForm({ admin = false }: { admin?: boolean }) {
   }
 
   return (
+    <>
     <form
       className="flex flex-col gap-3"
       onSubmit={(e) => {
@@ -53,7 +54,6 @@ export function UrlForm({ admin = false }: { admin?: boolean }) {
         </div>
       </div>
       {error ? <p role="alert" style={{ color: "var(--crit)" }} className="text-[14px]">{error}</p> : null}
-      <BuildDialog url={asking ?? ""} open={asking !== null} onClose={() => setAsking(null)} />
       <p className="text-[13px] faint">
         Try{" "}
         {EXAMPLES.map((ex, i) => (
@@ -66,5 +66,8 @@ export function UrlForm({ admin = false }: { admin?: boolean }) {
         ))}
       </p>
     </form>
+    {/* Outside the form above: a form inside a form breaks submitting either. */}
+    <BuildDialog url={asking ?? ""} open={asking !== null} onClose={() => setAsking(null)} />
+    </>
   );
 }

@@ -4,7 +4,8 @@ import { useRouter } from "next/navigation";
 import type { Question, RunEvent, Stage } from "@/lib/pipeline.ts";
 import { TasteCard } from "./TasteCard.tsx";
 import { postJson } from "@/lib/client-api.ts";
-import { PrivateLink, linkKeyFor } from "./PrivateLink.tsx";
+import { PrivateLink } from "./PrivateLink.tsx";
+import { linkKeyFor } from "@/lib/private-link.ts";
 
 type Answered = Extract<RunEvent, { type: "answered" }>;
 

@@ -1,5 +1,6 @@
 import { randomBytes } from "node:crypto";
 import { existsSync } from "node:fs";
+import path from "node:path";
 import { assertPublicUrl } from "@/lib/safe-url.ts";
 import { activeRun, runCookie, startRun } from "@/lib/runs.ts";
 import { hostOf, repoDir } from "@/lib/pipeline.ts";
@@ -54,11 +55,13 @@ export async function POST(request: Request) {
   const person = parsePerson(body);
   if ("error" in person) return Response.json({ error: person.error }, { status: 400 });
 
-  // Public builds never touch an existing brand; a private one is not even named.
+  // Public builds never touch a finished brand; a private one is not even named. A brand without its
+  // brand.json is a build that failed or was cut short (only one runs at a time): it may start again.
   const owner = await readOwner(host);
-  if (owner || existsSync(repoDir(host))) {
+  if (existsSync(path.join(repoDir(host), "brand.json"))) {
     return Response.json({ error: "This company already has a showroom.", exists: true, showroom: owner ? undefined : `/b/${host}` }, { status: 409 });
   }
+  if (owner) await removeOwner(host);
 
   starting = true;
   try {

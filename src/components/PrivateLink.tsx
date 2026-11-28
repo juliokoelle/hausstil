@@ -1,12 +1,6 @@
 "use client";
 import { useState, useSyncExternalStore } from "react";
 
-/** Where this browser keeps the link with the key: by run while the brand builds, by brand afterwards. */
-export const linkKeyFor = {
-  run: (id: string) => `inherit_link_run_${id}`,
-  brand: (host: string) => `inherit_link_${host}`,
-};
-
 const noSubscribe = () => () => {};
 
 // The clipboard API needs https; on plain http the old way still works.

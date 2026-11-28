@@ -20,8 +20,11 @@ import { GuidelineDeep } from "@/components/showroom/GuidelineDeep.tsx";
 import { GuidelineRefresh } from "@/components/showroom/GuidelineRefresh.tsx";
 import { MascotConcept } from "@/components/showroom/MascotConcept.tsx";
 import { Reserved } from "@/components/showroom/Reserved.tsx";
-import { PrivateLink, linkKeyFor } from "@/components/PrivateLink.tsx";
+import { PrivateLink } from "@/components/PrivateLink.tsx";
+import { linkKeyFor } from "@/lib/private-link.ts";
 import { readOwner } from "@/lib/owners.ts";
+import { readComments } from "@/lib/comments.ts";
+import { CommentLayer } from "@/components/showroom/CommentLayer.tsx";
 import { guidelineKey } from "@/lib/guideline.ts";
 import type { GuidelineFile } from "@/lib/guideline.ts";
 import { studioCandidates } from "@/lib/mascot-studio.ts";
@@ -37,7 +40,7 @@ export const dynamic = "force-dynamic";
 
 function Section({ n, title, note, children }: { n: string; title: string; note?: string; children: React.ReactNode }) {
   return (
-    <section className="py-14 border-t b-line" aria-labelledby={`s${n}`}>
+    <section className="py-14 border-t b-line" aria-labelledby={`s${n}`} data-comment-section={title}>
       <div className="flex items-baseline gap-3 mb-8">
         <span className="mono text-[12px] b-muted">{n}</span>
         <h2 id={`s${n}`} className="text-[26px] font-[650] tracking-[-0.02em]">{title}</h2>
@@ -68,6 +71,7 @@ export default async function BrandPage({ params }: { params: Promise<{ host: st
   // The proxy decided who this is: the admin or the owner of a private brand may change it, everyone else looks.
   const canEdit = (await headers()).get("x-inherit-authorized") === "1";
   const owner = await readOwner(host);
+  const comments = canEdit ? await readComments(repoDir(host)) : [];
   const { style, native } = brandTheme(brand);
   const fontLinks = await usableFontLinks(brand);
   const t = brand.tokens;
@@ -125,7 +129,7 @@ export default async function BrandPage({ params }: { params: Promise<{ host: st
 
       <div className="brand" data-native={native} style={style as React.CSSProperties}>
         <main className="mx-auto max-w-[1120px] px-6">
-          <section className="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_520px] gap-12 items-center py-16">
+          <section className="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_520px] gap-12 items-center py-16" data-comment-section="Hero">
             <div className="rise">
               {logoSrc ? (
                 // eslint-disable-next-line @next/next/no-img-element
@@ -334,6 +338,7 @@ export default async function BrandPage({ params }: { params: Promise<{ host: st
             </ul>
           </Section>
         </main>
+        {canEdit ? <CommentLayer host={host} initial={comments} /> : null}
       </div>
     </>
   );
