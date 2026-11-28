@@ -61,6 +61,7 @@
   "Pragmatic"
  ],
  "taste": [],
+ "tastePairs": [],
  "mascot": {
   "name": "Tex",
   "concept": "An interlocking intersection node drawn from the final syllable of Qontext.",
@@ -149,8 +150,256 @@
    "image": "/assets/snapshot/qontext.ai/picture-4.svg"
   }
  ],
- "guideline": null,
- "concept": null,
+ "guideline": {
+  "claim": "The self-maintaining context repository \u2013 a brain for the AI-native company",
+  "claimIsTheirs": true,
+  "idea": "Qontext turns scattered company knowledge into a single, permission-aware Markdown repository so parallel AI agents share governed truth without vendor lock-in.",
+  "values": [
+   {
+    "name": "Governance",
+    "meaning": "Operational records update at agent speed while protected business policies require human approval before merging."
+   },
+   {
+    "name": "Independence",
+    "meaning": "Company context stays portable and separate from model providers, tools, and verticalized AI silos."
+   },
+   {
+    "name": "Precision",
+    "meaning": "Engineering mechanisms replace hype; every visual and verbal element has a measurable job."
+   },
+   {
+    "name": "Calm",
+    "meaning": "Core enterprise infrastructure should feel durable, quiet, and legible rather than theatrical."
+   }
+  ],
+  "register": {
+   "between": [
+    "repository discipline",
+    "editorial calm"
+   ],
+   "explanation": "Takes the versioned rigor and file-path concreteness of a code repository and pairs it with quiet, light, editorial restraint and classical visual poise."
+  },
+  "verdict": "Qontext's restrained 24px Inter scale, two-tone monochrome hero, and real Markdown workspaces framed over painterly landscapes give it genuine European infrastructure authority that stands apart from loud AI SaaS templates. Its main weaknesses are implementation drift\u2014unstyled `#0000ee` links, near-duplicate `#f5f5f5` surfaces, split `50px`/`100px` pill radii, and cramped `14px/16px` body copy. Tightening those tokens and keeping Cobalt Signal (`#412bcf`) disciplined will make the minimalism read as deliberate engineering rather than unfinished defaults.",
+  "colorJobs": [
+   {
+    "hex": "#1f232b",
+    "name": "Obsidian Slate",
+    "job": "Primary interactive fill for main CTA buttons and strong dark UI ink.",
+    "never": [
+     "Never set gray text on Obsidian Slate; always pair with `#ffffff`.",
+     "Never use as a full-page dark-mode background."
+    ]
+   },
+   {
+    "hex": "#fafafa",
+    "name": "Alabaster Canvas",
+    "job": "Default light page background across marketing sections and app chrome.",
+    "never": [
+     "Never introduce near-duplicate neutrals like `#f5f5f5`.",
+     "Never use for text on light backgrounds."
+    ]
+   },
+   {
+    "hex": "#ffffff",
+    "name": "Pure Paper",
+    "job": "Elevated surface for hero canvases, product UI windows, cards, and inverted CTA text.",
+    "never": [
+     "Never nest Pure Paper cards on Pure Paper without a hairline divider or landscape backdrop.",
+     "Never layer translucent glass or blur effects over it."
+    ]
+   },
+   {
+    "hex": "#717680",
+    "name": "Steel Gray",
+    "job": "Default ink for body paragraphs, top-level navigation links, and secondary UI labels.",
+    "never": [
+     "Never use for primary H1 headlines or the Qontext wordmark.",
+     "Never place on `#1f232b` or `#000000` backgrounds."
+    ]
+   },
+   {
+    "hex": "#a4a7ae",
+    "name": "Mist Silver",
+    "job": "Subordinate contrast tone for two-tone headline continuations, secondary metadata, and subtle placeholders.",
+    "never": [
+     "Never use for body paragraphs, navigation items, or essential form labels.",
+     "Never pair directly with `#717680` where hierarchy must read at a glance."
+    ]
+   },
+   {
+    "hex": "#000000",
+    "name": "Ink Black",
+    "job": "Highest-contrast anchor reserved for the Qontext mark, wordmark, and primary H1 lead line.",
+    "never": [
+     "Never use as a CTA button fill; reserve `#1f232b` for buttons.",
+     "Never set long body paragraphs in `#000000`."
+    ]
+   },
+   {
+    "hex": "#412bcf",
+    "name": "Cobalt Signal",
+    "job": "Sparse chromatic accent for highlighted inline links, keyboard focus rings, and critical active text markers.",
+    "never": [
+     "Never exceed 2% of total text or viewport area.",
+     "Never use for button fills, section backgrounds, or decorative graphics.",
+     "Never let browser-default `#0000ee` replace it."
+    ]
+   }
+  ],
+  "ratio": [],
+  "typeLevels": [
+   {
+    "name": "H1",
+    "sizePx": 24,
+    "lineHeight": 1.33,
+    "weight": 500,
+    "use": "Primary hero lead line and page titles; set at `-0.48px` letter-spacing in `#000000` or `#1f232b`."
+   },
+   {
+    "name": "H2",
+    "sizePx": 24,
+    "lineHeight": 1.33,
+    "weight": 400,
+    "use": "Section headings and Mist Silver (`#a4a7ae`) hero continuation lines; set at `-0.48px` letter-spacing."
+   },
+   {
+    "name": "H3",
+    "sizePx": 16,
+    "lineHeight": 1.5,
+    "weight": 400,
+    "use": "Subsection titles, feature headers, and card headings; set at `-0.32px` letter-spacing in `#1f232b`."
+   },
+   {
+    "name": "Body",
+    "sizePx": 16,
+    "lineHeight": 1.5,
+    "weight": 400,
+    "use": "Canonical marketing paragraphs, architectural explanations, and documentation prose in `#717680` at `0px` tracking."
+   },
+   {
+    "name": "Small",
+    "sizePx": 14,
+    "lineHeight": 1.43,
+    "weight": 400,
+    "use": "Navigation links, button labels, file-tree entries, and table cells (raised from cramped 1.14 to `20px` line-height for legibility)."
+   },
+   {
+    "name": "Caption",
+    "sizePx": 12,
+    "lineHeight": 1.33,
+    "weight": 400,
+    "use": "Timestamps, breadcrumbs, compliance footnotes, and compact badge metadata in `#717680` or `#a4a7ae`."
+   }
+  ],
+  "voice": {
+   "character": "A Berlin principal infrastructure engineer writing a clear architecture spec: direct, understated, verifiable, and allergic to hype.",
+   "banned": [
+    "AGI",
+    "magic",
+    "revolutionary",
+    "disruptive",
+    "supercharge",
+    "superintelligence",
+    "silver bullet",
+    "fully autonomous workforce",
+    "zero-touch"
+   ],
+   "examples": [
+    {
+     "situation": "Hero positioning",
+     "line": "As work becomes AI-native, context stops being a documentation problem and turns into core infrastructure."
+    },
+    {
+     "situation": "Product value explanation",
+     "line": "The result: `/customers` changes at agent speed. `/sales-process` changes only after a person agrees."
+    },
+    {
+     "situation": "Protected file merge block",
+     "line": "Change blocked on `soc-2-controls.md`: protected policy files require human approval before merging."
+    },
+    {
+     "situation": "Empty repository state",
+     "line": "No sources connected. Link a repository or create a Markdown file so agents share one verified context layer."
+    },
+    {
+     "situation": "Enterprise security summary",
+     "line": "ISO 27001 certified, GDPR-compliant by design, engineered in Berlin, with EU data residency and optional on-premise deployment."
+    }
+   ]
+  },
+  "not": [
+   "Not a dark-mode, neon-gradient AI startup with glowing neural-network graphics or 3D isometric illustrations.",
+   "Not another verticalized AI CRM or closed tool silo that locks company knowledge inside one vendor.",
+   "Not loud, oversized SaaS billboard typography with exclamation marks and breathless launch copy.",
+   "Not abstract wireframe mockups filled with Lorem Ipsum instead of real Markdown files and operational paths.",
+   "Not a promise of unchecked, zero-touch autonomy that skips human governance on critical business policies."
+  ]
+ },
+ "concept": {
+  "derivation": "Tex takes its name from the tail of Qontext and its soft four-way X body from the single verified junction where parallel AI agents meet shared company knowledge. The clean rectangular notch cut into its upper-right lobe echoes the open break in Qontext's geometric mark, turning the figure into a keyed governance node that belongs exclusively to this repository.",
+  "forms": [
+   {
+    "name": "Glyph",
+    "job": "Mark compact Qontext system attributions, CLI output tags, and favicons without 3D shading.",
+    "size": "16 to 24 px"
+   },
+   {
+    "name": "Avatar",
+    "job": "Identify automated Qontext governance comments, merge-gate checks, and review threads inside workspace UI.",
+    "size": "32 to 48 px"
+   },
+   {
+    "name": "Status",
+    "job": "Anchor empty repository folders, pre-merge approval prompts, and sync checkpoints with a single readable state.",
+    "size": "64 to 96 px"
+   },
+   {
+    "name": "Spotlight",
+    "job": "Provide one calm focal marker on onboarding completion screens, changelog headers, or 404 pages.",
+    "size": "128 to 200 px"
+   }
+  ],
+  "rules": [
+   "Show at most one Tex per viewport or document; never multiply Tex to represent a swarm of agents.",
+   "Never render the 3D form smaller than 32 px or the flat Glyph smaller than 16 px, and keep the upper-right notch legible at every size.",
+   "Never overlap Tex onto body text, Markdown files, folder trees, or inside framed product UI screenshots.",
+   "Tex owns Cobalt Signal (#412bcf) as its sole shell color; never recolor the body to red, green, or amber for status\u2014convey state exclusively through visor strokes and pose.",
+   "Keep Tex off the main marketing hero, pricing tables, and ISO 27001 or GDPR compliance sections where understated Inter typography and real product windows carry authority.",
+   "Never mirror or horizontally flip Tex, and never add props, clothing, glowing halos, or speech bubbles\u2014the upper-right notch is a fixed brand anchor."
+  ],
+  "states": [
+   {
+    "name": "Calm",
+    "when": "The context repository is synchronized and agents are reading current verified files.",
+    "image": "/assets/snapshot/qontext.ai/state-0.webp"
+   },
+   {
+    "name": "Routing",
+    "when": "Active retrieval under one second, index reconciliation, or parallel writes are in progress.",
+    "image": "/assets/snapshot/qontext.ai/state-1.webp"
+   },
+   {
+    "name": "Verified",
+    "when": "A concurrent write clears validation or a human reviewer approves a change to a protected policy file.",
+    "image": "/assets/snapshot/qontext.ai/state-2.webp"
+   },
+   {
+    "name": "Gated",
+    "when": "An agent proposes an edit to a protected folder such as /sales-process or soc-2-controls.md and human sign-off is required.",
+    "image": "/assets/snapshot/qontext.ai/state-3.webp"
+   },
+   {
+    "name": "Alert",
+    "when": "A permission check fails, a source connector drops, or a merge conflict blocks an update.",
+    "image": "/assets/snapshot/qontext.ai/state-4.webp"
+   },
+   {
+    "name": "Quiet",
+    "when": "A newly created folder holds no Markdown files yet or a workspace sits idle.",
+    "image": "/assets/snapshot/qontext.ai/state-5.webp"
+   }
+  ]
+ },
  "counts": {
   "rules": 12,
   "audit": 5,
