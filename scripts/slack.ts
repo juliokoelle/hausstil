@@ -129,12 +129,12 @@ async function follow(runId: string, host: string, where: Thread): Promise<void>
         }
         const files = await Promise.all(
           question.options.filter((o) => o.file).map(async (o) => ({
-            file: await svgToPng(await getFile(host, o.file!)),
+            file: await asPng(host, o.file!),
             filename: `${o.name.toLowerCase()}.png`,
             title: `${o.name}: ${o.concept}`,
           })),
         );
-        if (files.length) await web.filesUploadV2({ channel_id: where.channel, thread_ts: where.threadTs, initial_comment: "Three mascot directions:", file_uploads: files } as never).catch((err) => console.error("upload", err.message));
+        if (files.length) await web.filesUploadV2({ channel_id: where.channel, thread_ts: where.threadTs, initial_comment: "Three characters for the mascot:", file_uploads: files } as never).catch((err) => console.error("upload", err.message));
         const msg = await web.chat.postMessage({ channel: where.channel, thread_ts: where.threadTs, ...choiceBlocks(runId, question) } as never);
         asked.set(question.id, { question, ts: msg.ts });
         break;
@@ -146,7 +146,7 @@ async function follow(runId: string, host: string, where: Thread): Promise<void>
       }
       case "visual":
         if (e.kind === "mascot" && e.file) {
-          const png = await svgToPng(await getFile(host, e.file));
+          const png = await asPng(host, e.file);
           await web.filesUploadV2({ channel_id: where.channel, thread_ts: where.threadTs, file: png, filename: "mascot.png", title: `${e.title}, in the brand` } as never).catch((err) => console.error("upload", err.message));
         }
         break;
@@ -187,6 +187,18 @@ async function* events(runId: string): AsyncGenerator<RunEvent> {
       if (data) yield JSON.parse(data.slice(6)) as RunEvent;
     }
   }
+}
+
+/** Slack shows PNG: rendered characters already are, drawn SVGs are converted. */
+async function asPng(host: string, path: string): Promise<Buffer> {
+  if (!path.endsWith(".svg")) {
+    const url = api("brands", host, "file");
+    url.searchParams.set("path", path);
+    const res = await fetch(url);
+    if (!res.ok) throw new Error(`file ${path}: HTTP ${res.status}`);
+    return Buffer.from(await res.arrayBuffer());
+  }
+  return svgToPng(await getFile(host, path));
 }
 
 async function getFile(host: string, path: string): Promise<string> {

@@ -5,6 +5,7 @@ import type { Brand } from "../brand/schema.ts";
 import type { CompanyContext } from "../context/schema.ts";
 import { generate, parseJson } from "../gemini.ts";
 import type { GeminiResult } from "../gemini.ts";
+import { FORM_RULES } from "./character.ts";
 
 export const MascotOptionSchema = z.object({
   id: z.enum(["a", "b", "c"]),
@@ -51,8 +52,8 @@ const SPEC = `Return one JSON object, nothing else:
       "concept": string (what the mascot is, one sentence),
       "why": string (why it fits THIS company, citing concrete facts from the context, two sentences),
       "personality": string (one sentence, in the brand's voice),
-      "request": string (the full F13 request: one friendly character, full body, waving, simple flat illustration, with its species or object, body shape and one or two distinctive features) }
-  ] (make the three differ in kind: e.g. an animal, an object from the product's world, an abstract character; all original, no existing characters or logos),
+      "request": string (the character's form only, following the character rules) }
+  ] (three ideas; character rules: ${FORM_RULES}),
   "visuals": [ { "id": string (kebab-case), "title": string, "kind": "chart"|"diagram"|"map", "request": string (full F13 request with data), "basedOn": string (which facts) } ] (4 to 6: a 2x2 positioning matrix against named competitors, a map of the headquarters region if known, a timeline of dated milestones if known, a chart of pricing plans if public, a mind map of the messaging pillars, a flowchart of how the product works)
 }
 Skip a visual when the context lacks its facts.`;
@@ -69,19 +70,6 @@ export async function planVisuals(brand: Brand, company: CompanyContext, model =
     if (!parsed.success) throw new Error(`Visual plan invalid: ${parsed.error.issues[0]?.message}`);
   }
   return { plan: parsed.data, call };
-}
-
-/** Rewrite the chosen mascot's request so it follows the person's comment. */
-export async function refineMascot(option: MascotOption, comment: string, model = "gemini-4-hydrogen"): Promise<MascotOption> {
-  const call = await generate({
-    model,
-    system: `You adjust a mascot design for a brand team.\n${F13_RULES}`,
-    json: true,
-    temperature: 0.3,
-    parts: [{ text: `Current mascot:\n${JSON.stringify(option)}\n\nThe person who chose it says: "${comment.slice(0, 500)}"\n\nReturn the same JSON object with "request" (and if needed "concept" and "personality") changed to follow the comment. Keep id, name and everything the comment does not touch.` }],
-  });
-  const parsed = MascotOptionSchema.safeParse(safeJson(call.text));
-  return parsed.success ? { ...parsed.data, id: option.id } : option;
 }
 
 function safeJson(text: string): unknown {

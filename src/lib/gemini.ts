@@ -65,3 +65,27 @@ export function parseJson(text: string): unknown {
   const trimmed = text.trim().replace(/^```(?:json)?\s*/i, "").replace(/\s*```$/, "");
   return JSON.parse(trimmed);
 }
+
+/** One image from a Gemini image model. Parts may include images to edit. */
+export async function generateImage(opts: { model: string; parts: Part[]; timeoutMs?: number }): Promise<{ data: Buffer; mimeType: string; ms: number }> {
+  const key = process.env.GEMINI_API_KEY;
+  if (!key) throw new Error("GEMINI_API_KEY is not set");
+  const started = Date.now();
+  const res = await fetch(`${API}/${opts.model}:generateContent`, {
+    method: "POST",
+    headers: { "x-goog-api-key": key, "Content-Type": "application/json" },
+    body: JSON.stringify({
+      contents: [{ role: "user", parts: opts.parts }],
+      generationConfig: { responseModalities: ["IMAGE"], imageConfig: { aspectRatio: "1:1" } },
+    }),
+    signal: AbortSignal.timeout(opts.timeoutMs ?? 120_000),
+  });
+  const body = (await res.json()) as {
+    error?: { message: string };
+    candidates?: { content?: { parts?: { inlineData?: { mimeType: string; data: string } }[] }; finishReason?: string }[];
+  };
+  if (!res.ok || body.error) throw new Error(`Gemini ${opts.model}: ${body.error?.message ?? `HTTP ${res.status}`}`);
+  const image = body.candidates?.[0]?.content?.parts?.find((p) => p.inlineData)?.inlineData;
+  if (!image) throw new Error(`Gemini ${opts.model}: no image (${body.candidates?.[0]?.finishReason ?? "no candidate"})`);
+  return { data: Buffer.from(image.data, "base64"), mimeType: image.mimeType, ms: Date.now() - started };
+}

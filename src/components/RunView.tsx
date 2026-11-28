@@ -106,7 +106,7 @@ function MascotChoice({ runId, host, question, answered, final }: { runId: strin
           return (
             <div key={o.id} className={`flex flex-col rounded-[var(--r-sm)] border p-3 ${isChosen ? "border-[var(--ink-1)]" : "border-[var(--line-1)]"} ${answered && !isChosen ? "opacity-50" : ""}`}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              {o.file ? <img src={fileUrl(o.file)} alt={o.name} className="w-full aspect-square object-contain bg-white rounded-[var(--r-xs)]" /> : <div className="aspect-square grid place-items-center text-[13px] faint">Could not be drawn</div>}
+              {o.file ? <img src={fileUrl(o.file)} alt={o.name} className={`w-full aspect-square object-contain rounded-[var(--r-xs)] ${o.file.endsWith(".svg") ? "bg-white" : ""}`} /> : <div className="aspect-square grid place-items-center text-[13px] faint">Could not be rendered</div>}
               <p className="font-[650] mt-3">{o.name}</p>
               <p className="text-[13px] mt-1">{o.concept}</p>
               <p className="text-[13px] muted mt-2 flex-1">{o.why}</p>
@@ -130,8 +130,8 @@ function MascotChoice({ runId, host, question, answered, final }: { runId: strin
       {answered && final ? (
         <div className="mt-4 flex items-center gap-4 hair pt-4">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={fileUrl(final)} alt="The mascot in the brand" className="w-24 h-24 object-contain bg-white rounded-[var(--r-xs)]" />
-          <p className="text-[13px] muted">{answered.comment ? "Redrawn with your note and recolored in the brand." : "Recolored in the brand."}</p>
+          <img src={fileUrl(final)} alt="The mascot in the brand" className={`w-24 h-24 object-contain rounded-[var(--r-xs)] ${final.endsWith(".svg") ? "bg-white" : ""}`} />
+          <p className="text-[13px] muted">{answered.comment ? "Refined with your note. More changes in the studio on the brand page." : "Chosen. More ideas and changes in the studio on the brand page."}</p>
         </div>
       ) : null}
     </div>
@@ -146,7 +146,7 @@ const STAGES: { id: Stage; label: string; doing: string }[] = [
   { id: "taste", label: "Calibrate the taste", doing: "Four A/B choices in your brand" },
   { id: "plan", label: "Plan the pictures", doing: "Three mascot ideas and pictures of the company" },
   { id: "choose", label: "Choose the mascot", doing: "You pick one of three, with a note if you like" },
-  { id: "draw", label: "Draw in the brand", doing: "F13 draws, inherit applies the brand" },
+  { id: "draw", label: "Draw in the brand", doing: "F13 draws the pictures, Gemini renders the characters" },
 ];
 
 type State = {

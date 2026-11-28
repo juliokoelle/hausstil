@@ -13,6 +13,8 @@ import { CorrectBar } from "@/components/showroom/CorrectBar.tsx";
 import { Touchpoints } from "@/components/showroom/Touchpoints.tsx";
 import { Inspector } from "@/components/showroom/Inspector.tsx";
 import { TasteFingerprint } from "@/components/showroom/TasteFingerprint.tsx";
+import { MascotStudio } from "@/components/showroom/MascotStudio.tsx";
+import { studioCandidates } from "@/lib/mascot-studio.ts";
 import type { TasteItem } from "@/components/showroom/TasteFingerprint.tsx";
 import { AXES, previewFor } from "@/lib/taste.ts";
 import type { Axis, TasteCopy } from "@/lib/taste.ts";
@@ -63,6 +65,7 @@ export default async function BrandPage({ params }: { params: Promise<{ host: st
   const pictures = (visuals?.visuals ?? []).filter((v) => !v.error && v.kind !== "mascot");
   const mascot = brand.assets.mascot;
   // Each taste choice as the card it was chosen from; brands built before the pairs were kept get rebuilt cards.
+  const candidates = await studioCandidates(repoDir(host), visuals);
   const hero = await readFile(within(repoDir(host), "brand", "touchpoints.json"), "utf8").then((t) => (JSON.parse(t) as TouchpointCopy).hero, () => null);
   const fallbackCopy: TasteCopy = {
     headline: hero?.headline ?? words(brand.identity.oneLine, 5),
@@ -227,7 +230,7 @@ export default async function BrandPage({ params }: { params: Promise<{ host: st
           </Section>
 
           {mascot ? (
-            <Section n="02" title={`Meet ${mascot.name}`} note={visuals?.mascot.chosen === "own" ? "Their own mascot, from the company's files, used as it is" : "Gemini proposes, a person chooses, F13 draws, inherit applies the brand"}>
+            <Section n="02" title={`Meet ${mascot.name}`} note={visuals?.mascot.chosen === "own" ? "Their own mascot, from the company's files, used as it is" : "Rendered in our art direction, chosen and refined by a person"}>
               <div className="grid grid-cols-1 lg:grid-cols-[360px_minmax(0,1fr)] gap-12 items-center">
                 {mascot.images[0] ? (
                   // eslint-disable-next-line @next/next/no-img-element
@@ -241,25 +244,7 @@ export default async function BrandPage({ params }: { params: Promise<{ host: st
                   <p className="b-muted mt-3 text-[13px]">It moves with {brand.identity.name}&apos;s own easing curve, read from the website&apos;s CSS.</p>
                 </div>
               </div>
-              {visuals?.mascot.options?.length ? (
-                <div className="mt-10">
-                  <p className="text-[13px] b-muted mb-3">Chosen from three directions</p>
-                  <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-                    {visuals.mascot.options.map((o) => (
-                      <div key={o.id} className={`b-card p-4 flex gap-4 items-start ${o.id === visuals.mascot.chosen ? "" : "opacity-60"}`}>
-                        {o.file ? (
-                          // eslint-disable-next-line @next/next/no-img-element
-                          <img src={file(o.file)} alt={o.name} className="w-20 h-20 object-contain shrink-0" />
-                        ) : null}
-                        <div className="min-w-0">
-                          <p className="font-[600] text-[14px]">{o.name}{o.id === visuals.mascot.chosen ? <span className="b-muted font-normal"> · chosen</span> : null}</p>
-                          <p className="text-[12px] b-muted mt-1 line-clamp-4">{o.why}</p>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-              ) : null}
+              <MascotStudio host={host} version={brand.version} initial={candidates} current={mascot.images[0]?.path ?? null} />
             </Section>
           ) : null}
 

@@ -9,12 +9,13 @@ import { analyzeBrand } from "./brand/analyze.ts";
 import type { Brand } from "./brand/schema.ts";
 import { analyzeCompany } from "./context/analyze.ts";
 import { renderRepository, renderVisualsIndex } from "./context/render.ts";
-import { describeOwnMascot, planVisuals, refineMascot } from "./visuals/plan.ts";
+import { describeOwnMascot, planVisuals } from "./visuals/plan.ts";
 import type { MascotOption } from "./visuals/plan.ts";
 import { drawOne, drawPictures } from "./visuals/render.ts";
 import { BrandStore } from "./store/db.ts";
 import { applyTaste, planTaste } from "./taste.ts";
 import { touchpointsFor } from "./touchpoints.ts";
+import { refineCandidate, renderIdeas } from "./mascot-studio.ts";
 import { readInside } from "./inside.ts";
 import { hostDir, within } from "./paths.ts";
 import type { Axis, TastePreview } from "./taste.ts";
@@ -218,14 +219,14 @@ export async function runPipeline(rawUrl: string, emit: (e: RunEvent) => void, o
         await copyFile(own.file, within(outDir, `brand/mascot/mascot${ext}`));
         const option = await describeOwnMascot(brand, { name: own.name, mimeType: own.mimeType, data: (await readFile(own.file)).toString("base64") });
         const chosen = { id: "own", name: option.name, concept: option.concept, why: option.why, personality: option.personality, file: `brand/mascot/mascot${ext}`, option };
-        return { chosen, comment: undefined, options: [] as (ChoiceOption & { option: MascotOption })[] };
+        return { chosen, comment: undefined, options: [] as (ChoiceOption & { option: MascotOption; candidateId?: string })[] };
       }
-      const previews = await Promise.all(
-        plan.mascotOptions.map(async (o) => ({ option: o, drawn: await drawOne({ id: `option-${o.id}`, title: o.name, kind: "mascot", request: o.request, basedOn: o.why }, brand) })),
-      );
-      const options: (ChoiceOption & { option: MascotOption })[] = [];
-      for (const p of previews) options.push({ id: p.option.id, name: p.option.name, concept: p.option.concept, why: p.option.why, personality: p.option.personality, file: await save(p.drawn, "brand/mascot/options"), option: p.option });
-      const question: Question = { id: "mascot", kind: "mascot", title: `Which mascot fits ${brand.identity.name}?`, options: options.map(({ option: _o, ...rest }) => rest) };
+      // Three characters rendered in our art direction; every one stays in the mascot studio.
+      const made = await renderIdeas(outDir, brand, plan.mascotOptions.map((o) => ({ name: o.name, concept: o.concept, why: o.why, personality: o.personality, form: o.request })));
+      const options: (ChoiceOption & { option: MascotOption; candidateId?: string })[] = plan.mascotOptions.map((o, i) => ({
+        id: o.id, name: o.name, concept: o.concept, why: o.why, personality: o.personality, file: made[i]?.file ?? null, option: o, candidateId: made[i]?.id,
+      }));
+      const question: Question = { id: "mascot", kind: "mascot", title: `Which mascot fits ${brand.identity.name}?`, options: options.map(({ option: _o, candidateId: _c, ...rest }) => rest) };
       emit({ type: "question", question });
       const answer = (await opts.ask?.(question)) ?? null;
       const pick = options.find((o) => o.id === answer?.optionId && o.file) ?? options.find((o) => o.file) ?? options[0];
@@ -233,18 +234,16 @@ export async function runPipeline(rawUrl: string, emit: (e: RunEvent) => void, o
       return { chosen: pick, comment: answer?.comment?.trim() || undefined, options };
     });
 
-    // The chosen preview becomes the mascot; a comment means one more drawing that follows it.
-    let mascotOption = chosen.option;
+    // The chosen character becomes the mascot; a note refines that same character once more.
+    const mascotOption = chosen.option;
     let mascotFile = chosen.file;
-    if (comment) {
-      mascotOption = await refineMascot(chosen.option, comment);
-      const redrawn = await drawOne({ id: "mascot", title: mascotOption.name, kind: "mascot", request: mascotOption.request, basedOn: mascotOption.why }, brand);
-      mascotFile = (await save(redrawn, "brand/mascot")) ?? chosen.file;
-    } else if (chosen.file && !own) {
-      await mkdir(within(outDir, "brand/mascot/raw"), { recursive: true });
-      await copyFile(within(outDir, chosen.file), within(outDir, "brand/mascot/mascot.svg"));
-      await copyFile(within(outDir, chosen.file.replace(/\/([^/]+)$/, "/raw/$1")), within(outDir, "brand/mascot/raw/mascot.svg"));
-      mascotFile = "brand/mascot/mascot.svg";
+    const candidateId = "candidateId" in chosen ? chosen.candidateId : undefined;
+    if (comment && candidateId) {
+      const refined = await refineCandidate(outDir, brand, candidateId, comment).catch((err: unknown) => {
+        console.error("refine skipped:", err instanceof Error ? err.message : err);
+        return null;
+      });
+      mascotFile = refined?.file ?? chosen.file;
     }
     emit({ type: "visual", id: "mascot", title: mascotOption.name, kind: "mascot", file: mascotFile, checkScore: null });
     await pictures;
@@ -254,7 +253,7 @@ export async function runPipeline(rawUrl: string, emit: (e: RunEvent) => void, o
       ...brand,
       assets: { ...brand.assets, mascot: { name: mascotOption.name, personality: mascotOption.personality, images: mascotFile ? [{ expression: "main", path: mascotFile }] : [] } },
     });
-    const mascotMeta = { name: mascotOption.name, concept: mascotOption.concept, personality: mascotOption.personality, why: mascotOption.why, comment, chosen: chosen.id, options: options.map(({ option: _o, ...rest }) => rest) };
+    const mascotMeta = { name: mascotOption.name, concept: mascotOption.concept, personality: mascotOption.personality, why: mascotOption.why, comment, chosen: chosen.id, options: options.map(({ option: _o, candidateId: _c, ...rest }) => rest) };
     await writeFile(within(outDir, "brand", "visuals.md"), renderVisualsIndex(brand, mascotMeta, index));
     await writeFile(within(outDir, "visuals.json"), JSON.stringify({ mascot: mascotMeta, visuals: index }, null, 2));
   }
