@@ -21,15 +21,23 @@ const bullets = (list: string[], empty = "_None._") => (list.length ? list.map((
 
 export function renderVisualsIndex(
   brand: Brand,
-  mascot: { name: string; concept: string; personality: string } | null,
+  mascot: { name: string; concept: string; personality: string; why?: string; comment?: string; chosen?: string; options?: { id: string; name: string; concept: string; file: string | null }[] } | null,
   visuals: { id: string; title: string; kind: string; request: string; basedOn: string; checkScore: number | null; error?: string; file: string }[],
 ): string {
   const ok = visuals.filter((v) => !v.error);
+  const image = brand.assets.mascot?.images[0]?.path.replace(/^brand\//, "");
+  const mascotPart = mascot
+    ? `## Mascot: ${mascot.name}\n\n${mascot.concept}\n\n${mascot.why ?? ""}\n\n${mascot.personality}\n\n${image ? `![${mascot.name}](${image})\n\n` : ""}${
+        mascot.options?.length
+          ? `Chosen by a person from three options${mascot.comment ? `, with the note: "${mascot.comment}"` : ""}:\n\n${mascot.options.map((o) => `- ${o.id === mascot.chosen ? "**chosen** " : ""}${o.name}: ${o.concept}`).join("\n")}\n\n`
+          : ""
+      }`
+    : "";
   return `# Visuals
 
 _${brand.identity.name} · drawn by F13, recolored and typeset in the brand · brand v${brand.version}_
 
-${mascot ? `## Mascot: ${mascot.name}\n\n${mascot.concept}\n\n${mascot.personality}\n\n${ok.filter((v) => v.kind === "mascot").map((v) => `- [${v.title}](${v.file})`).join("\n")}\n\n` : ""}## Pictures of the company
+${mascotPart}## Pictures of the company
 
 | Picture | Kind | Based on | Brand check |
 |---|---|---|---|

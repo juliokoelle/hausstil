@@ -1,0 +1,227 @@
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { loadRepo } from "@/lib/repo.ts";
+import { brandTheme } from "@/lib/theme.ts";
+import { ThemeToggle } from "@/components/ThemeToggle.tsx";
+import { Pictures } from "@/components/showroom/Pictures.tsx";
+import { RepoBrowser } from "@/components/showroom/RepoBrowser.tsx";
+import { MotionDemo } from "@/components/showroom/MotionDemo.tsx";
+
+export const dynamic = "force-dynamic";
+
+function Section({ n, title, note, children }: { n: string; title: string; note?: string; children: React.ReactNode }) {
+  return (
+    <section className="py-14 border-t b-line" aria-labelledby={`s${n}`}>
+      <div className="flex items-baseline gap-3 mb-8">
+        <span className="mono text-[12px] b-muted">{n}</span>
+        <h2 id={`s${n}`} className="text-[26px] font-[650] tracking-[-0.02em]">{title}</h2>
+        {note ? <span className="ml-auto text-[13px] b-muted">{note}</span> : null}
+      </div>
+      {children}
+    </section>
+  );
+}
+
+export default async function BrandPage({ params }: { params: Promise<{ host: string }> }) {
+  const { host } = await params;
+  const repo = await loadRepo(host);
+  if (!repo) notFound();
+  const { brand, company, visuals, files, versions, hasScreenshot } = repo;
+  const { style, fontLinks } = brandTheme(brand);
+  const t = brand.tokens;
+  const file = (p: string) => `/api/brands/${host}/file?path=${encodeURIComponent(p)}`;
+  const logo = brand.assets.logos[0];
+  const logoSrc = logo?.svg ? `data:image/svg+xml;utf8,${encodeURIComponent(logo.svg)}` : logo?.src;
+  const pictures = (visuals?.visuals ?? []).filter((v) => !v.error && v.kind !== "mascot");
+  const mascot = brand.assets.mascot;
+  const kindLabel = { intentional: "Intentional", drift: "Drift", conflict: "Conflict" } as const;
+
+  return (
+    <>
+      {fontLinks.map((href) => <link key={href} rel="stylesheet" href={href} precedence="default" />)}
+      <header className="bar">
+        <Link href="/" className="wordmark">Hausstil</Link>
+        <span className="faint text-[13px] truncate">{host}</span>
+        <span className="mono text-[12px] faint">v{brand.version}</span>
+        <div className="ml-auto flex items-center gap-3"><ThemeToggle /></div>
+      </header>
+
+      <div className="brand" style={style as React.CSSProperties}>
+        <main className="mx-auto max-w-[1120px] px-6">
+          <section className="grid grid-cols-1 lg:grid-cols-[1fr_520px] gap-12 items-center py-16">
+            <div className="rise">
+              {logoSrc ? (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img src={logoSrc} alt={`${brand.identity.name} logo`} className="h-8 w-auto mb-8" />
+              ) : (
+                <p className="text-[15px] font-[650] mb-8">{brand.identity.name}</p>
+              )}
+              <h1 className="text-[44px] leading-[1.08] font-[600] max-w-[18ch]">{brand.identity.oneLine}</h1>
+              <p className="mt-5 text-[16px] b-muted max-w-[56ch]">{company.overview.whatTheyDo.text}</p>
+              <p className="mt-6 text-[13px] b-muted">
+                For {brand.identity.audience.charAt(0).toLowerCase() + brand.identity.audience.slice(1)} ·{" "}
+                <a className="b-link" href={brand.identity.sourceUrl} target="_blank" rel="noopener noreferrer">{host}</a>
+              </p>
+            </div>
+            {hasScreenshot ? (
+              <figure className="b-card b-frame overflow-hidden rise" style={{ animationDelay: "80ms" }}>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={file("screenshot.png")} alt={`${host} as Hausstil saw it`} className="w-full block" />
+                <figcaption className="px-4 py-3 text-[12px] b-muted border-t b-line">The site as Hausstil read it. This page now wears the brand it found there.</figcaption>
+              </figure>
+            ) : null}
+          </section>
+
+          <Section n="01" title="Guideline" note={`${t.colors.length} colors · ${brand.rules.length} rules`}>
+            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+              {t.colors.map((c) => (
+                <div key={c.hex + c.role} className="b-card overflow-hidden">
+                  <div className="h-24 border-b b-line" style={{ background: c.hex }} />
+                  <div className="p-3">
+                    <div className="font-[600] text-[14px]">{c.name}</div>
+                    <div className="mono text-[12px] b-muted">{c.hex} · {c.role}</div>
+                    <p className="text-[12px] b-muted mt-2 line-clamp-3">{c.usage}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+
+            <div className="grid grid-cols-1 lg:grid-cols-[1fr_340px] gap-8 mt-10">
+              <div className="b-card p-6">
+                <p className="text-[13px] b-muted mb-4">{[...new Set(t.typography.families.map((f) => `${f.name.split(",")[0].replace(/["']/g, "")} (${f.role})`))].join(" · ")}</p>
+                <div className="flex flex-col gap-4">
+                  {t.typography.scale.map((s) => (
+                    <div key={s.name} className="flex items-baseline gap-4 border-t b-line pt-3 first:border-t-0 first:pt-0">
+                      <span className="mono text-[12px] b-muted w-16 shrink-0">{s.name}</span>
+                      <span className="truncate" style={{ fontSize: Math.min(s.sizePx, 56), fontWeight: s.weight, lineHeight: s.lineHeight, letterSpacing: s.letterSpacing, fontFamily: s.name === "body" || s.name === "small" || s.name === "caption" ? "var(--b-font-body)" : "var(--b-font-heading)" }}>
+                        {s.name === "body" || s.name === "small" || s.name === "caption" ? brand.voice.examples[0] ?? brand.identity.oneLine : brand.identity.name}
+                      </span>
+                      <span className="mono text-[12px] b-muted ml-auto shrink-0">{s.sizePx}/{s.weight}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+              <div className="flex flex-col gap-4">
+                <MotionDemo easing={t.motion.easing[0]?.value ?? "ease-out"} ms={t.motion.durationsMs[0]?.ms ?? 200} label={t.motion.easing[0]?.name ?? "Motion"} />
+                <div className="b-card p-4 text-[13px]">
+                  <p className="font-[600]">Motion</p>
+                  <p className="b-muted mt-1">{t.motion.principle}</p>
+                </div>
+                <div className="b-card p-4 text-[13px] flex items-end gap-3">
+                  {[t.radii.smallPx, t.radii.mediumPx, t.radii.largePx].map((r, i) => (
+                    <div key={i} className="flex flex-col items-center gap-1">
+                      <span className="block h-12 w-12 border-2" style={{ borderColor: "var(--b-text)", borderRadius: r }} />
+                      <span className="mono text-[12px] b-muted">{r}px</span>
+                    </div>
+                  ))}
+                  <span className="ml-auto b-muted">Radii</span>
+                </div>
+              </div>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-10">
+              <div>
+                <p className="font-[600]">Voice</p>
+                <p className="b-muted text-[14px] mt-1">{brand.voice.traits.join(", ").toLowerCase()}</p>
+                {brand.voice.examples.slice(0, 2).map((q) => <blockquote key={q} className="mt-4 border-l-2 b-line pl-3 text-[14px]">{q}</blockquote>)}
+              </div>
+              <div>
+                <p className="font-[600]">Do</p>
+                <ul className="mt-2 flex flex-col gap-2 text-[14px] b-muted">{brand.voice.do.map((d) => <li key={d}>{d}</li>)}</ul>
+              </div>
+              <div>
+                <p className="font-[600]">Don&apos;t</p>
+                <ul className="mt-2 flex flex-col gap-2 text-[14px] b-muted">{brand.voice.dont.map((d) => <li key={d}>{d}</li>)}</ul>
+              </div>
+            </div>
+          </Section>
+
+          {mascot ? (
+            <Section n="02" title={`Meet ${mascot.name}`} note="Gemini proposes, a person chooses, F13 draws, Hausstil applies the brand">
+              <div className="grid grid-cols-1 lg:grid-cols-[360px_1fr] gap-12 items-center">
+                {mascot.images[0] ? (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img src={file(mascot.images[0].path)} alt={mascot.name} className="mascot w-full aspect-square object-contain" />
+                ) : null}
+                <div>
+                  <p className="text-[20px] leading-[1.4]">{visuals?.mascot.concept}</p>
+                  {visuals?.mascot.why ? <p className="b-muted mt-3 text-[14px] max-w-[60ch]">{visuals.mascot.why}</p> : null}
+                  <p className="mt-3 text-[14px] max-w-[60ch]">{mascot.personality}</p>
+                  {visuals?.mascot.comment ? <p className="mt-3 text-[13px] b-muted">Redrawn after the note: &ldquo;{visuals.mascot.comment}&rdquo;</p> : null}
+                  <p className="b-muted mt-3 text-[13px]">It moves with {brand.identity.name}&apos;s own easing curve, read from the website&apos;s CSS.</p>
+                </div>
+              </div>
+              {visuals?.mascot.options?.length ? (
+                <div className="mt-10">
+                  <p className="text-[13px] b-muted mb-3">Chosen from three directions</p>
+                  <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    {visuals.mascot.options.map((o) => (
+                      <div key={o.id} className={`b-card p-4 flex gap-4 items-start ${o.id === visuals.mascot.chosen ? "" : "opacity-60"}`}>
+                        {o.file ? (
+                          // eslint-disable-next-line @next/next/no-img-element
+                          <img src={file(o.file)} alt={o.name} className="w-20 h-20 object-contain shrink-0" />
+                        ) : null}
+                        <div className="min-w-0">
+                          <p className="font-[600] text-[14px]">{o.name}{o.id === visuals.mascot.chosen ? <span className="b-muted font-normal"> · chosen</span> : null}</p>
+                          <p className="text-[12px] b-muted mt-1 line-clamp-4">{o.why}</p>
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              ) : null}
+            </Section>
+          ) : null}
+
+          {pictures.length ? (
+            <Section n="03" title={`${brand.identity.name}, drawn`} note={`${pictures.length} pictures from the context`}>
+              <Pictures host={host} pictures={pictures} />
+            </Section>
+          ) : null}
+
+          <Section n="04" title="Audit" note="What is intentional, what drifted">
+            <ul className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              {brand.audit.map((a) => (
+                <li key={a.finding} className="b-card p-5">
+                  <p className="text-[12px] font-[600]" style={{ color: a.kind === "intentional" ? "var(--ok)" : a.kind === "drift" ? "var(--warn)" : "var(--crit)" }}>{kindLabel[a.kind]}</p>
+                  <p className="font-[600] mt-1">{a.finding}</p>
+                  <p className="text-[13px] b-muted mt-2">{a.evidence}</p>
+                  <p className="text-[13px] mt-2">{a.suggestion}</p>
+                </li>
+              ))}
+            </ul>
+          </Section>
+
+          <Section n="05" title="Rules agents follow" note="Every rule is one checkable instruction">
+            <ol className="flex flex-col">
+              {brand.rules.map((r, i) => (
+                <li key={r.id} className="grid grid-cols-[32px_96px_1fr_auto] gap-3 py-3 border-t b-line first:border-t-0 text-[14px]">
+                  <span className="mono text-[12px] b-muted pt-[2px]">{String(i + 1).padStart(2, "0")}</span>
+                  <span className="text-[13px] b-muted">{r.area}</span>
+                  <span>{r.text}</span>
+                  <span className="mono text-[12px] b-muted">{r.source} · {r.confidence.toFixed(2)}</span>
+                </li>
+              ))}
+            </ol>
+          </Section>
+
+          <Section n="06" title="Context repository" note={`${files.length} files, every fact with its source`}>
+            <RepoBrowser host={host} files={files} />
+          </Section>
+
+          <Section n="07" title="Versions" note="The brand maintains itself">
+            <ul className="flex flex-col text-[14px]">
+              {versions.map((v) => (
+                <li key={v.version} className="flex gap-4 py-3 border-t b-line first:border-t-0">
+                  <span className="mono">v{v.version}</span>
+                  <span className="b-muted num">{new Date(v.createdAt).toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short" })}</span>
+                  {v.version === brand.version ? <span className="ml-auto text-[13px]">current</span> : null}
+                </li>
+              ))}
+            </ul>
+          </Section>
+        </main>
+      </div>
+    </>
+  );
+}
