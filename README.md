@@ -1,8 +1,8 @@
-# Hausstil
+# inherit.
 
-Paste your company's URL and within a minute every agent has your brand.
+Every agent. Your identity.
 
-Hausstil reads a website, understands the company and turns its brand into a living system: a guideline with an audit of what is intentional and what is drift, a mascot, and on-brand documents. Any agent can use the brand through an MCP server, a checker tells when an output is off-brand, and corrections become new rules. Tara, our assistant, turns client conversations into on-brand follow-ups, with the conversation processed locally.
+inherit reads a website, understands the company and turns its brand into a living system: a guideline with an audit of what is intentional and what is drift, a mascot, and on-brand documents. Any agent can use the brand through an MCP server, a checker tells when an output is off-brand, and corrections become new rules. Tara, our assistant, turns client conversations into on-brand follow-ups, with the conversation processed locally.
 
 Built at Big Berlin Hack, Berlin, 28 to 29 November 2026, by Julio Koelle and Julien Schömann.
 
@@ -30,7 +30,7 @@ cp -n .env.example .env   # -n never overwrites an existing .env
 npm run dev -- -p 3010
 ```
 
-Open http://localhost:3010, paste a company URL, and choose the mascot when Hausstil asks.
+Open http://localhost:3010, paste a company URL, and choose the mascot when inherit asks.
 
 From the command line, the same pipeline: `node --env-file=.env scripts/context.ts qontext.ai`.
 
@@ -40,7 +40,7 @@ Mention the bot with a company website and it builds the brand in the thread: pr
 
 1. Create a Slack app with Socket Mode on (app-level token with `connections:write`), bot scopes `app_mentions:read`, `chat:write`, `files:write`, the bot event `app_mention`, and Interactivity on.
 2. Put `SLACK_APP_TOKEN` (xapp-...) and `SLACK_BOT_TOKEN` (xoxb-...) in `.env`, invite the bot to a channel.
-3. With the web app running: `npm run slack`, then `@Hausstil qontext.ai`.
+3. With the web app running: `npm run slack`, then `@inherit qontext.ai`.
 
 ## Development
 

@@ -17,15 +17,15 @@ export default async function Home() {
   return (
     <>
       <header className="bar">
-        <span className="wordmark">Hausstil</span>
-        <span className="faint text-[13px]">Brand as software</span>
+        <span className="wordmark">inherit.</span>
+        <span className="faint text-[13px]">Your brand, inherited by every agent</span>
         <div className="ml-auto"><ThemeToggle /></div>
       </header>
       <main className="mx-auto max-w-[880px] px-6 pb-24">
         <section className="pt-20 pb-14 rise">
-          <h1 className="text-[44px] leading-[1.05] font-[650] max-w-[16ch]">Every agent, on brand. From one URL.</h1>
+          <h1 className="text-[44px] leading-[1.05] font-[650] max-w-[16ch]">Every agent. Your identity.</h1>
           <p className="mt-5 text-[17px] muted max-w-[60ch] leading-[1.55]">
-            Hausstil reads a company&apos;s website and what the world writes about it, then builds its brand system and context:
+            Paste your company&apos;s URL. inherit reads the website and what the world writes about it, then builds your brand system and context:
             guideline, audit, voice, mascot and pictures of the company. Agents read it through MCP or a skill file.
           </p>
           <div className="mt-10 max-w-[620px]"><UrlForm /></div>

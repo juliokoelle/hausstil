@@ -42,7 +42,7 @@ export default async function BrandPage({ params }: { params: Promise<{ host: st
     <>
       {fontLinks.map((href) => <link key={href} rel="stylesheet" href={href} precedence="default" />)}
       <header className="bar">
-        <Link href="/" className="wordmark">Hausstil</Link>
+        <Link href="/" className="wordmark">inherit.</Link>
         <span className="faint text-[13px] truncate">{host}</span>
         <span className="mono text-[12px] faint">v{brand.version}</span>
         <div className="ml-auto flex items-center gap-3"><ThemeToggle /></div>
@@ -68,8 +68,8 @@ export default async function BrandPage({ params }: { params: Promise<{ host: st
             {hasScreenshot ? (
               <figure className="b-card b-frame overflow-hidden rise" style={{ animationDelay: "80ms" }}>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={file("screenshot.png")} alt={`${host} as Hausstil saw it`} className="w-full block" />
-                <figcaption className="px-4 py-3 text-[12px] b-muted border-t b-line">The site as Hausstil read it. This page now wears the brand it found there.</figcaption>
+                <img src={file("screenshot.png")} alt={`${host} as inherit saw it`} className="w-full block" />
+                <figcaption className="px-4 py-3 text-[12px] b-muted border-t b-line">The site as inherit read it. This page now wears the brand it found there.</figcaption>
               </figure>
             ) : null}
           </section>
@@ -143,7 +143,7 @@ export default async function BrandPage({ params }: { params: Promise<{ host: st
           </Section>
 
           {mascot ? (
-            <Section n="02" title={`Meet ${mascot.name}`} note="Gemini proposes, a person chooses, F13 draws, Hausstil applies the brand">
+            <Section n="02" title={`Meet ${mascot.name}`} note="Gemini proposes, a person chooses, F13 draws, inherit applies the brand">
               <div className="grid grid-cols-1 lg:grid-cols-[360px_1fr] gap-12 items-center">
                 {mascot.images[0] ? (
                   // eslint-disable-next-line @next/next/no-img-element

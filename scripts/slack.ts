@@ -1,5 +1,5 @@
 // Usage: node --env-file=.env scripts/slack.ts   (with the web app running)
-// Slack bot over Socket Mode: "@Hausstil qontext.ai" builds the brand through the web app's API,
+// Slack bot over Socket Mode: "@inherit qontext.ai" builds the brand through the web app's API,
 // posts progress in the thread, asks for the mascot with buttons, and ends with the showroom link.
 import { SocketModeClient } from "@slack/socket-mode";
 import { WebClient } from "@slack/web-api";
@@ -14,8 +14,8 @@ if (!appToken?.startsWith("xapp-") || !botToken?.startsWith("xoxb-")) {
   console.error("Set SLACK_APP_TOKEN (xapp-...) and SLACK_BOT_TOKEN (xoxb-...) in .env");
   process.exit(1);
 }
-const BASE = process.env.HAUSSTIL_URL ?? "http://localhost:3010";
-const PUBLIC = process.env.HAUSSTIL_PUBLIC_URL ?? BASE;
+const BASE = process.env.INHERIT_URL ?? "http://localhost:3010";
+const PUBLIC = process.env.INHERIT_PUBLIC_URL ?? BASE;
 
 const socket = new SocketModeClient({ appToken });
 const web = new WebClient(botToken);
@@ -30,7 +30,7 @@ socket.on("app_mention", async ({ event, body, ack }) => {
   const where: Thread = { channel: event.channel, threadTs: event.thread_ts ?? event.ts };
   const url = extractUrl(event.text ?? "");
   if (!url) {
-    await say(where, "Send me a company website, for example `@Hausstil qontext.ai`.");
+    await say(where, "Send me a company website, for example `@inherit qontext.ai`.");
     return;
   }
   try {
@@ -179,4 +179,4 @@ process.on("SIGINT", async () => {
 
 await socket.start();
 const me = await web.auth.test();
-console.log(`Hausstil is listening in Slack as @${me.user} (${me.team}). Web app: ${BASE}`);
+console.log(`inherit is listening in Slack as @${me.user} (${me.team}). Web app: ${BASE}`);

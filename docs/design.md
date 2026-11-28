@@ -1,4 +1,4 @@
-# Hausstil: design
+# inherit. (formerly Hausstil): design
 
 Status: approved for the hackathon build, 28 Nov 2026
 Event: Big Berlin Hack, Berlin, 28 to 29 Nov 2026 (submission Sun 14:00)

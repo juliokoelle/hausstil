@@ -75,7 +75,7 @@ const STAGES: { id: Stage; label: string; doing: string }[] = [
   { id: "company", label: "Understand the company", doing: "Products, pricing, customers, positioning" },
   { id: "plan", label: "Plan the pictures", doing: "Three mascot ideas and pictures of the company" },
   { id: "choose", label: "Choose the mascot", doing: "You pick one of three, with a note if you like" },
-  { id: "draw", label: "Draw in the brand", doing: "F13 draws, Hausstil applies the brand" },
+  { id: "draw", label: "Draw in the brand", doing: "F13 draws, inherit applies the brand" },
 ];
 
 type State = {

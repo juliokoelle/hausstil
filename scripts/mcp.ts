@@ -1,6 +1,6 @@
-// Hausstil as an MCP server (stdio). Agents read a company's brand, check their work against it,
+// inherit as an MCP server (stdio). Agents read a company's brand, check their work against it,
 // correct it, or build a new one. Minimal JSON-RPC over stdin/stdout, no framework.
-// Claude Code: claude mcp add hausstil -- node /absolute/path/to/hausstil/scripts/mcp.ts
+// Claude Code: claude mcp add inherit -- node /absolute/path/to/hausstil/scripts/mcp.ts
 import path from "node:path";
 import { existsSync } from "node:fs";
 import { readFile } from "node:fs/promises";
@@ -16,8 +16,8 @@ const { applyCorrection } = await import("../src/lib/brand/correct.ts");
 const { saveBrandChange } = await import("../src/lib/repo-write.ts");
 const { repoDir } = await import("../src/lib/pipeline.ts");
 
-const WEB = process.env.HAUSSTIL_URL ?? "http://localhost:3010";
-const log = (...a: unknown[]) => console.error("[hausstil-mcp]", ...a); // stdout is the protocol
+const WEB = process.env.INHERIT_URL ?? "http://localhost:3010";
+const log = (...a: unknown[]) => console.error("[inherit-mcp]", ...a); // stdout is the protocol
 
 type Tool = { name: string; description: string; inputSchema: object; run: (args: Record<string, unknown>) => Promise<string> };
 
@@ -30,7 +30,7 @@ const host = (args: Record<string, unknown>) => {
 const TOOLS: Tool[] = [
   {
     name: "list_brands",
-    description: "List the companies whose brand Hausstil knows, with version and one-line description.",
+    description: "List the companies whose brand inherit knows, with version and one-line description.",
     inputSchema: { type: "object", properties: {} },
     run: async () => {
       const repos = await listRepos();
@@ -100,7 +100,7 @@ const TOOLS: Tool[] = [
   },
   {
     name: "build_brand",
-    description: "Build the brand and context repository for a company from its website URL. Takes a few minutes; a person chooses the mascot in the web app or in Slack. Needs the Hausstil web app running.",
+    description: "Build the brand and context repository for a company from its website URL. Takes a few minutes; a person chooses the mascot in the web app or in Slack. Needs the inherit web app running.",
     inputSchema: { type: "object", properties: { url: { type: "string", description: "Company website, e.g. qontext.ai" } }, required: ["url"] },
     run: async (args) => {
       const res = await fetch(`${WEB}/api/runs`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ url: String(args.url ?? "") }) });
@@ -132,7 +132,7 @@ rl.on("line", async (line) => {
       return reply({
         protocolVersion: (msg.params?.protocolVersion as string) ?? "2025-06-18",
         capabilities: { tools: {} },
-        serverInfo: { name: "hausstil", version: "0.1.0" },
+        serverInfo: { name: "inherit", version: "0.1.0" },
         instructions: "Before creating anything a company shows to the outside world, call get_brand for its domain and follow it. Before handing work over, call check_output. When a person corrects on-brand work, call correct_brand.",
       });
     case "ping":

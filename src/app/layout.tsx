@@ -3,8 +3,8 @@ import "./globals.css";
 import { themeScript } from "@/components/ThemeToggle.tsx";
 
 export const metadata: Metadata = {
-  title: "Hausstil",
-  description: "Paste a URL, get a living brand system every agent can use.",
+  title: "inherit.",
+  description: "Every agent. Your identity. Paste a URL and every agent inherits your brand.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

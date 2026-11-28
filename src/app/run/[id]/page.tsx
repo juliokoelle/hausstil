@@ -7,7 +7,7 @@ export default async function RunPage({ params }: { params: Promise<{ id: string
   return (
     <>
       <header className="bar">
-        <Link href="/" className="wordmark">Hausstil</Link>
+        <Link href="/" className="wordmark">inherit.</Link>
         <span className="faint text-[13px]">Building a brand</span>
         <div className="ml-auto"><ThemeToggle /></div>
       </header>
