@@ -121,6 +121,268 @@
    "image": "/assets/snapshot/techeurope.io/picture-3.svg"
   }
  ],
+ "guideline": {
+  "claim": "One ecosystem for the people shipping the future of European tech.",
+  "claimIsTheirs": true,
+  "idea": "A terminal-native European builder network uniting full-time engineers, technical founders, and AI companies where working code matters more than pitch theater.",
+  "values": [
+   {
+    "name": "Shipping",
+    "meaning": "Working demos and production AI outrank slide decks, hype, and theoretical talk."
+   },
+   {
+    "name": "Density",
+    "meaning": "Putting high-ambition technical founders and engineers (~70% of the community) in the same room mid-build."
+   },
+   {
+    "name": "European",
+    "meaning": "Building global champions explicitly from European tech hubs rather than copying generic Valley framing."
+   },
+   {
+    "name": "Directness",
+    "meaning": "Zero equity traps, zero corporate buzzwords, and clear statements of what the community is and is not."
+   }
+  ],
+  "register": {
+   "between": [
+    "Hacker News",
+    "Vercel"
+   ],
+   "explanation": "Takes plain-text builder utility and anti-hype credibility from Hacker News, and dark monochrome precision with high-ambition technical polish from Vercel."
+  },
+  "verdict": "The core identity is genuinely distinctive: the Euro-glyph ASCII wordmark, dashed +---+ framing, and disciplined #09090b/#ffffff monochrome canvas signal instant engineering credibility. Current implementation drifts in CSS details\u20144.5% Inter font leakage, an unstyled #000000 sans-serif Subscribe button default, a 48px inherited body line-height, and 10px border-radius fighting the square ASCII boxes. Locking all controls to 0px Kode Mono and enforcing strict restraint on Terminal Green (#22c55e) will make the system bulletproof across sub-brands.",
+  "colorJobs": [
+   {
+    "hex": "#09090b",
+    "name": "Void Canvas",
+    "job": "Primary full-bleed viewport background across all pages and text fill on solid #22c55e primary CTAs.",
+    "never": [
+     "Never swap for a light or white page canvas.",
+     "Never layer drop shadows or gradients over it."
+    ]
+   },
+   {
+    "hex": "#111114",
+    "name": "Terminal Surface",
+    "job": "Subtle recessed backdrop framing the hero Euro-glyph ASCII wordmark block and isolated code-style panels.",
+    "never": [
+     "Never use as the primary full-viewport page background.",
+     "Never pair with rounded corners or glass blur."
+    ]
+   },
+   {
+    "hex": "#ffffff",
+    "name": "Terminal White",
+    "job": "Primary text, headings, underlined interactive links, ASCII box borders, EU stars, and flat monochrome partner logos.",
+    "never": [
+     "Never use as a full-page or card background.",
+     "Never place #ffffff text on solid #22c55e CTA fills."
+    ]
+   },
+   {
+    "hex": "#b6b6b7",
+    "name": "Muted Ash",
+    "job": "Active/current navigation state (composite of #ffffffb3 on #09090b) and secondary metadata labels.",
+    "never": [
+     "Never underline active navigation items set in #b6b6b7.",
+     "Never use for primary body paragraphs or primary action links."
+    ]
+   },
+   {
+    "hex": "#27272a",
+    "name": "Shadow Slate",
+    "job": "Low-contrast ambient ASCII European city skylines in outer margins and subtle non-interactive structural dividers.",
+    "never": [
+     "Never use for readable body copy, navigation, or form labels.",
+     "Never use as a primary frame border where #ffffff dashed ASCII rules belong."
+    ]
+   },
+   {
+    "hex": "#22c55e",
+    "name": "Terminal Green",
+    "job": "Sparing high-priority accent reserved exclusively for primary call-to-action buttons and key action links.",
+    "never": [
+     "Never apply to headings, body copy, ASCII skylines, or decorative borders.",
+     "Never pair #22c55e fills with #ffffff text; always use #09090b text on solid #22c55e."
+    ]
+   }
+  ],
+  "ratio": [
+   {
+    "label": "Void Canvas (#09090b)",
+    "percent": 78
+   },
+   {
+    "label": "Terminal Surface (#111114)",
+    "percent": 5
+   },
+   {
+    "label": "Shadow Slate (#27272a)",
+    "percent": 7
+   },
+   {
+    "label": "Terminal White (#ffffff)",
+    "percent": 7
+   },
+   {
+    "label": "Muted Ash (#b6b6b7)",
+    "percent": 2
+   },
+   {
+    "label": "Terminal Green (#22c55e)",
+    "percent": 1
+   }
+  ],
+  "typeLevels": [
+   {
+    "name": "Section Label (H2)",
+    "sizePx": 16,
+    "lineHeight": 1.4,
+    "weight": 400,
+    "use": "Larger secondary headers and emphasized standalone labels."
+   },
+   {
+    "name": "Primary Heading (H1)",
+    "sizePx": 14,
+    "lineHeight": 1,
+    "weight": 400,
+    "use": "Page titles and lead hero declarations within the flat terminal scale."
+   },
+   {
+    "name": "Body & Controls",
+    "sizePx": 14,
+    "lineHeight": 1.5,
+    "weight": 400,
+    "use": "Paragraphs, navigation links, inline dashed section titles, email inputs, and Subscribe/action buttons."
+   },
+   {
+    "name": "Small Meta",
+    "sizePx": 10,
+    "lineHeight": 1.4,
+    "weight": 400,
+    "use": "Micro metadata, timestamps, legal notes, and compact event specs."
+   },
+   {
+    "name": "ASCII Caption",
+    "sizePx": 8,
+    "lineHeight": 1,
+    "weight": 400,
+    "use": "Dense ASCII art blocks including the Euro-glyph wordmark, EU star arc, and city skyline silhouettes."
+   }
+  ],
+  "voice": {
+   "character": "A direct European engineer who shows up early with spare adapters, speaks in concrete numbers, and cares about working demos over hype.",
+   "banned": [
+    "accelerator",
+    "cohort-based",
+    "pitch days",
+    "part-time",
+    "indie hacking",
+    "thought leadership",
+    "synergy",
+    "turnkey",
+    "disruptive"
+   ],
+   "examples": [
+    {
+     "situation": "Homepage hero",
+     "line": "One ecosystem for the people shipping the future of European tech."
+    },
+    {
+     "situation": "Partner value proposition",
+     "line": "You meet builders mid-build, not mid-interview."
+    },
+    {
+     "situation": "The Sandbox positioning",
+     "line": "We're not an accelerator. No equity, no program, no pitch days, no fixed cohort. Just a space where the right people show up and build."
+    },
+    {
+     "situation": "Empty events state",
+     "line": "No upcoming events listed yet. Leave your email above for the next Berlin, Paris, or London build."
+    },
+    {
+     "situation": "Input validation error",
+     "line": "Enter a valid email address to receive upcoming hackathon dates and role drops."
+    },
+    {
+     "situation": "Newsletter confirmation",
+     "line": "Subscribed. Expect concrete event dates, curated engineering roles, and European build updates."
+    }
+   ]
+  },
+  "not": [
+   "Not a startup accelerator\u2014no equity takes, fixed cohorts, structured curricula, or demo-day pitch theater.",
+   "Not a glossy AI SaaS landing page\u2014no purple gradients, glassmorphic cards, 3D blobs, or pill-shaped floating buttons.",
+   "Not corporate conference filler\u2014no 'thought leadership' panels, buzzword keynotes, or sponsor fluff.",
+   "Not a part-time hobbyist club\u2014built strictly for full-time, high-ambition technical founders and engineers shipping production systems.",
+   "Not a generic Silicon Valley copycat\u2014explicitly anchored in Europe's 38-country ecosystem, city hubs, and Euro-glyph visual vernacular."
+  ]
+ },
+ "concept": {
+  "derivation": "Bram is built directly from the European Type C Europlug\u2014the shared hardware standard across the 38 countries where {Tech: Europe} builders ship\u2014flipped upright so its two cylindrical prongs read as attentive ears. Named like the dependable engineer who shows up early to Berlin hackathons with spare adapters, the character embodies the ecosystem's utility-first ethos: quiet infrastructure that keeps working demos alive rather than chasing hype.",
+  "forms": [
+   {
+    "name": "ASCII",
+    "job": "Signs plain-text newsletter footers, CLI prompts, and terminal status blocks without breaking the monospace character grid.",
+    "size": "3 to 5 lines tall at 8 to 14 px Kode Mono"
+   },
+   {
+    "name": "Avatar",
+    "job": "Identifies Bram as the utility bot in community Discord channels, Slack workspaces, Wi-Fi check-in portals, and browser favicons.",
+    "size": "16 to 48 px"
+   },
+   {
+    "name": "Render",
+    "job": "Anchors quiet product states\u2014empty job searches, RSVP confirmations, and 404 pages\u2014with the signature translucent green 3D shell.",
+    "size": "96 to 240 px"
+   },
+   {
+    "name": "Hardware",
+    "job": "Marks physical builder gear as die-cut laptop decals, event badge icons, and cable-tie tags at hackathons and The Sandbox.",
+    "size": "30 to 80 mm physical"
+   }
+  ],
+  "rules": [
+   "Maximum one Bram per viewport; never tile, mirror, or place multiple instances on the same screen.",
+   "Never display the 3D Render below 64 px; at 48 px and under switch strictly to the flat two-color Avatar or monospace ASCII form so the visor eyes stay crisp.",
+   "Never overlap Bram onto body copy, dashed ASCII box borders, or monochrome partner logo rows; isolate it inside its own framed cell or generous #09090b space.",
+   "Bram owns Terminal Green (#22c55e) outside primary CTAs; never recolor the shell for holidays, sponsor tiers, or sub-brand themes.",
+   "Render Bram exclusively on Void Canvas (#09090b) or Terminal Surface (#111114); never place the translucent glowing housing on white or light backgrounds.",
+   "Keep Bram off the main hero ASCII wordmark, legal footers, and sponsor deck tables\u2014Bram shows up for builders mid-workflow, not for corporate pitches."
+  ],
+  "states": [
+   {
+    "name": "Ready",
+    "when": "Default presence on welcome prompts, confirmation cards, or idle community bot messages.",
+    "image": "/assets/snapshot/techeurope.io/state-0.webp"
+   },
+   {
+    "name": "Listening",
+    "when": "A builder focuses a search bar, opens a hackathon submission form, or pings the community bot.",
+    "image": "/assets/snapshot/techeurope.io/state-1.webp"
+   },
+   {
+    "name": "Debugging",
+    "when": "A demo URL is validating, a job board query is filtering, or a registration check is running.",
+    "image": "/assets/snapshot/techeurope.io/state-2.webp"
+   },
+   {
+    "name": "Shipped",
+    "when": "A hackathon build submits before deadline, a newsletter signup confirms, or a Sandbox application lands.",
+    "image": "/assets/snapshot/techeurope.io/state-3.webp"
+   },
+   {
+    "name": "Stalled",
+    "when": "A route hits 404, a form submission fails validation, or a network request times out.",
+    "image": "/assets/snapshot/techeurope.io/state-4.webp"
+   },
+   {
+    "name": "Offline",
+    "when": "Event capacity closes, registration windows end, or a residency page sits between seasons.",
+    "image": "/assets/snapshot/techeurope.io/state-5.webp"
+   }
+  ]
+ },
  "counts": {
   "rules": 11,
   "audit": 5,

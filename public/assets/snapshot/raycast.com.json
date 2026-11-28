@@ -131,6 +131,287 @@
    "image": "/assets/snapshot/raycast.com/picture-4.svg"
   }
  ],
+ "guideline": {
+  "claim": "Your shortcut to everything.",
+  "claimIsTheirs": true,
+  "idea": "Eliminate desktop friction by turning every daily tool, script, and AI workflow into an instant, keyboard-first command.",
+  "values": [
+   {
+    "name": "Fast",
+    "meaning": "Software should respond at the speed of a keystroke so you never break flow or reach for the trackpad."
+   },
+   {
+    "name": "Simple",
+    "meaning": "Complexity lives under the hood; the interface stays calm, focused, and legible at a glance."
+   },
+   {
+    "name": "Delightful",
+    "meaning": "Small tactile details\u2014from mechanical keycap shadows to crisp hairline borders\u2014make daily work feel crafted."
+   },
+   {
+    "name": "Extensible",
+    "meaning": "Power users and engineering teams treat their launcher as a programmable workbench, not a closed box."
+   }
+  ],
+  "register": {
+   "between": [
+    "Apple",
+    "Linear"
+   ],
+   "explanation": "Takes tactile hardware ergonomics and native OS craft from Apple, paired with Linear's obsidian dark-mode discipline and developer-first speed."
+  },
+  "verdict": "The visual signature is immediately recognizable: grainy diagonal #ff6363 light streaks on pure #07080a, an inverted #e6e6e6 keycap CTA, and unified 200\u2013400ms mechanical motion give Raycast unmistakable shelf presence. However, production CSS has drifted across near-duplicate dark backgrounds, off-token reds, mixed monospace stacks, stray 10\u201311px corner radii, and an inverted h2/h3 heading scale. Tightening every surface, radius, and type level back to the core tokens turns a strong homepage into an airtight system.",
+  "colorJobs": [
+   {
+    "hex": "#07080a",
+    "name": "Obsidian Base",
+    "job": "Default full-bleed page background providing deep dark-mode contrast across every viewport.",
+    "never": [
+     "Never substitute near-black off-palette grays for page canvases.",
+     "Never use as body text ink on inverted buttons; use #2f3031 instead."
+    ]
+   },
+   {
+    "hex": "#1b1c1e",
+    "name": "Carbon Frame",
+    "job": "Elevated dark container fill and crisp 1px outer ring shadow framing UI panels, cards, and keycaps.",
+    "never": [
+     "Never use as the primary page background.",
+     "Never stack heavy blurred drop shadows behind #1b1c1e panels."
+    ]
+   },
+   {
+    "hex": "#ff6363",
+    "name": "Raycast Red",
+    "job": "Signature brand accent reserved for the logo mark, diagonal hero light beams, keyboard focus borders, and emphasized links.",
+    "never": [
+     "Never flood large UI panels or primary download buttons with flat #ff6363 fills.",
+     "Never set multi-sentence body paragraphs in #ff6363.",
+     "Never drift to alternate coral or crimson red hex values."
+    ]
+   },
+   {
+    "hex": "#e6e6e6",
+    "name": "Keycap Silver",
+    "job": "High-contrast inverted surface reserved exclusively for primary Download CTA buttons on dark backgrounds.",
+    "never": [
+     "Never use as a full-page or section background.",
+     "Never pair with #ffffff or #9c9c9d text; always pair with #2f3031."
+    ]
+   },
+   {
+    "hex": "#ffffff",
+    "name": "Pure White",
+    "job": "Primary foreground ink for headlines, the Raycast wordmark, and active command list items on dark surfaces.",
+    "never": [
+     "Never use as a page canvas or solid button fill.",
+     "Never place on #e6e6e6 buttons."
+    ]
+   },
+   {
+    "hex": "#9c9c9d",
+    "name": "Slate Silver",
+    "job": "Secondary foreground ink for navigation links, supporting descriptions, and GeistMono technical metadata.",
+    "never": [
+     "Never use for primary display headlines or active command rows.",
+     "Never place on #e6e6e6 surfaces where contrast fails."
+    ]
+   },
+   {
+    "hex": "#2f3031",
+    "name": "Graphite Ink",
+    "job": "Primary button label ink on #e6e6e6 CTAs and subtle structural borders dividing dark containers.",
+    "never": [
+     "Never use as body text on #07080a or #1b1c1e backgrounds.",
+     "Never use for interactive focus rings; reserve focus states for #ff6363."
+    ]
+   }
+  ],
+  "ratio": [
+   {
+    "label": "Obsidian Base (#07080a)",
+    "percent": 62
+   },
+   {
+    "label": "Carbon Frame (#1b1c1e) and Graphite Ink (#2f3031)",
+    "percent": 18
+   },
+   {
+    "label": "Pure White (#ffffff) and Slate Silver (#9c9c9d)",
+    "percent": 10
+   },
+   {
+    "label": "Raycast Red (#ff6363)",
+    "percent": 7
+   },
+   {
+    "label": "Keycap Silver (#e6e6e6)",
+    "percent": 3
+   }
+  ],
+  "typeLevels": [
+   {
+    "name": "Hero H1",
+    "sizePx": 64,
+    "lineHeight": 1.1,
+    "weight": 600,
+    "use": "Centered hero headlines limited to 3\u20136 words in #ffffff."
+   },
+   {
+    "name": "Section H2",
+    "sizePx": 32,
+    "lineHeight": 1.2,
+    "weight": 600,
+    "use": "Major section titles establishing strict descending hierarchy above H3."
+   },
+   {
+    "name": "Feature H3",
+    "sizePx": 24,
+    "lineHeight": 1.25,
+    "weight": 500,
+    "use": "Feature block headings and primary card titles with 0.2px tracking."
+   },
+   {
+    "name": "Subhead H4",
+    "sizePx": 20,
+    "lineHeight": 1.25,
+    "weight": 500,
+    "use": "Secondary card headers, list group labels, and modal headings with 0.2px tracking."
+   },
+   {
+    "name": "Body",
+    "sizePx": 18,
+    "lineHeight": 1.5,
+    "weight": 400,
+    "use": "Hero lead paragraphs (max two lines) and editorial product descriptions."
+   },
+   {
+    "name": "UI / Nav",
+    "sizePx": 14,
+    "lineHeight": 1.4,
+    "weight": 500,
+    "use": "Floating header links in #9c9c9d and primary #e6e6e6 CTA labels in #2f3031."
+   },
+   {
+    "name": "Mono Caption",
+    "sizePx": 13,
+    "lineHeight": 1.4,
+    "weight": 400,
+    "use": "GeistMono OS requirements, Homebrew install links, and shortcut hints in #9c9c9d."
+   }
+  ],
+  "voice": {
+   "character": "A sharp, craft-obsessed senior engineer showing a teammate their favorite keyboard setup\u2014direct, generous, and grounded in real workflows without ever pitching.",
+   "banned": [
+    "synergy",
+    "digital transformation",
+    "disruptive",
+    "enterprise-grade",
+    "turnkey",
+    "best-in-class",
+    "paradigm shift",
+    "revolutionary"
+   ],
+   "examples": [
+    {
+     "situation": "Hero subhead",
+     "line": "A collection of powerful productivity tools all within an extendable launcher. Fast, ergonomic and reliable."
+    },
+    {
+     "situation": "Newsletter signup",
+     "line": "Get product updates and news in your inbox. No spam."
+    },
+    {
+     "situation": "Design philosophy",
+     "line": "Here at Raycast, we have three design principles: fast, simple, and delightful."
+    },
+    {
+     "situation": "Engineering culture",
+     "line": "We see code as a means to an end. What matters to us is the product, not the stack."
+    },
+    {
+     "situation": "Error message",
+     "line": "Extension failed to load. Check your API token in Preferences or press \u2318R to retry."
+    },
+    {
+     "situation": "Empty state",
+     "line": "No snippets yet. Press \u2318N to turn a phrase you type ten times a day into a shortcut."
+    }
+   ]
+  },
+  "not": [
+   "Not a bright light-mode corporate SaaS site filled with pastel cards and smiling office stock photos.",
+   "Not purple-and-cyan AI hype with sparkles, floating orbs, and vague promises about transforming the future of work.",
+   "Not a playful, bouncy consumer app with springy overshoot animations or cute mascot banter in core navigation.",
+   "Not a flat red-button marketing template\u2014#ff6363 is precision light and focus, never a blunt sales banner.",
+   "Not an enterprise buzzword deck that hides system requirements, CLI tools, or how the software actually runs."
+  ]
+ },
+ "concept": {
+  "derivation": "Kip is born from the physical keycap at the heart of a keyboard-first launcher, sculpted with the concave dish of a sculpted switch and lit from within by the same translucent Raycast Red glow as the shard mark and hero light streaks. Named for the crisp snap of a keystroke, Kip turns Raycast's tactile hardware craft and dark-mode obsidian command bar into a single quiet companion built for speed rather than chatter.",
+  "forms": [
+   {
+    "name": "Glyph",
+    "job": "Act as an unmistakable inline micro-mark for AI Agent attribution, CLI tool output, and system status badges.",
+    "size": "16 to 24 px"
+   },
+   {
+    "name": "Avatar",
+    "job": "Serve as the compact conversational anchor inside Quick AI, AI Chat threads, and changelog callouts.",
+    "size": "32 to 48 px"
+   },
+   {
+    "name": "Spot",
+    "job": "Bring quiet warmth and craft to empty states, first-run shortcut onboarding, and completed workflow moments.",
+    "size": "64 to 128 px"
+   },
+   {
+    "name": "Hero",
+    "job": "Anchor flagship product launches, major Raycast release pages, and 404 recovery screens with full backlit 3D lighting.",
+    "size": "160 to 320 px"
+   }
+  ],
+  "rules": [
+   "Show at most one Kip per screen or viewport; never duplicate Kip into crowds, grids, or decorative wallpaper patterns.",
+   "Respect strict minimum sizes: 16 px for the flat Glyph form and 64 px for the lit 3D Spot render so the twin cursor eyes stay legible.",
+   "Never place Kip behind, overlapping, or competing with typography, command lists, or inverted #e6e6e6 primary CTAs, maintaining at least 24 px of clear dark margin around the silhouette.",
+   "Kip exclusively owns translucent Raycast Red (#ff6363), Obsidian Base (#07080a), and Pure White (#ffffff); never recolor the shell for third-party extensions, seasonal themes, or dark-mode alternatives.",
+   "Keep Kip completely out of Root Search results, preference tables, billing screens, enterprise security documentation, and raw error stack traces where speed and clarity take priority.",
+   "Never dress Kip in clothing, holiday hats, props, or speech bubbles; Kip is a precision hardware object whose posture communicates without chatter."
+  ],
+  "states": [
+   {
+    "name": "Primed",
+    "when": "Default idle presence when Raycast is ready for a shortcut or awaiting a prompt.",
+    "image": "/assets/snapshot/raycast.com/state-0.webp"
+   },
+   {
+    "name": "Executing",
+    "when": "A command, script, or AI extension action is actively running in real time.",
+    "image": "/assets/snapshot/raycast.com/state-1.webp"
+   },
+   {
+    "name": "Done",
+    "when": "A multi-step workflow, onboarding milestone, or installation completes cleanly.",
+    "image": "/assets/snapshot/raycast.com/state-2.webp"
+   },
+   {
+    "name": "Thinking",
+    "when": "Quick AI or an AI Agent is reasoning across extensions and local project files.",
+    "image": "/assets/snapshot/raycast.com/state-3.webp"
+   },
+   {
+    "name": "Blocked",
+    "when": "A script fails, an API connection drops, or a required permission stops execution.",
+    "image": "/assets/snapshot/raycast.com/state-4.webp"
+   },
+   {
+    "name": "Idle",
+    "when": "An empty state or sandbox view remains untouched for an extended pause.",
+    "image": "/assets/snapshot/raycast.com/state-5.webp"
+   }
+  ]
+ },
  "counts": {
   "rules": 15,
   "audit": 5,

@@ -149,6 +149,8 @@
    "image": "/assets/snapshot/qontext.ai/picture-4.svg"
   }
  ],
+ "guideline": null,
+ "concept": null,
  "counts": {
   "rules": 12,
   "audit": 5,

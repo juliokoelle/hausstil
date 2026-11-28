@@ -355,6 +355,63 @@
     </div>
   </section>
 
+  <!-- Brand guideline -->
+  <section class="sec page" id="guideline" aria-labelledby="guideline-title" data-needs="guideline" hidden>
+    <header class="sec-head">
+      <div class="kicker"><i></i>Brand guideline</div>
+      <h2 id="guideline-title">A guideline at agency depth. <span class="quiet">Written for people, checkable by agents.</span></h2>
+      <p>Gemini 4 Neon reads the brand, the company context, the website and the logo. Every color gets exactly one job, every rule can be checked by an agent, and the guideline lands in the repository as <code>brand/guideline.md</code>.</p>
+    </header>
+    <div class="gl-bar"><div class="bswitch" role="tablist" aria-label="Company" data-switch="gl"></div><a class="gl-open" data-gl-link href="#">Open the full guideline <span aria-hidden="true">→</span></a></div>
+    <div class="gl-grid">
+      <div class="panel gl-claim rv">
+        <div class="gl-claim-main">
+          <span class="tag" data-g="claimtag"></span>
+          <blockquote class="gl-quote" data-g="claim"></blockquote>
+          <p class="gl-idea" data-g="idea"></p>
+        </div>
+        <div class="gl-reg">
+          <div class="gl-reg-ab" data-g="register"></div>
+          <p data-g="regtext"></p>
+        </div>
+      </div>
+      <div class="panel gl-values rv"><h3>Values</h3><div class="val-grid" data-g="values"></div></div>
+      <div class="panel gl-verdict rv"><h3>Verdict</h3><p data-g="verdict"></p></div>
+      <div class="panel gl-colors rv">
+        <div class="panel-row"><h3>Every color has one job</h3><span class="host">Ratio of the page, by area</span></div>
+        <div class="ratio" data-g="ratio" role="img"></div>
+        <div class="ratio-legend" data-g="ratio-legend"></div>
+        <div class="job-grid" data-g="jobs"></div>
+      </div>
+      <div class="panel gl-type rv"><h3>Type levels</h3><div class="type-table" data-g="type" role="table" aria-label="Type levels"></div></div>
+      <div class="panel gl-voice rv">
+        <h3>Voice</h3>
+        <blockquote class="voice-char" data-g="vchar"></blockquote>
+        <div class="voice-lines" data-g="vlines"></div>
+        <div class="banned"><span class="banned-label">Never</span><span data-g="banned"></span></div>
+      </div>
+      <div class="panel gl-not rv"><h3>Not us</h3><ul class="not-list" data-g="not"></ul></div>
+    </div>
+  </section>
+
+  <!-- Mascot concept -->
+  <section class="sec page" id="concept" aria-labelledby="concept-title" data-needs="concept" hidden>
+    <header class="sec-head">
+      <div class="kicker"><i></i>Mascot concept</div>
+      <h2 id="concept-title">A mascot with a job. <span class="quiet">Six states, one character.</span></h2>
+      <p>Next to the guideline, inherit writes the mascot concept: where the character comes from, which forms it takes at which size, the rules for using it, and six states, each drawn by Gemini from the same character.</p>
+    </header>
+    <div class="gl-bar"><div class="bswitch" role="tablist" aria-label="Company" data-switch="concept"></div></div>
+    <div class="panel cc rv">
+      <div class="cc-top">
+        <div class="cc-deriv"><h3 data-c="title">Derivation</h3><p data-c="derivation"></p></div>
+        <div class="cc-forms"><h3>Forms</h3><div class="form-list" data-c="forms"></div></div>
+      </div>
+      <div class="state-row" data-c="states"></div>
+      <div class="cc-rules"><h3>Rules</h3><ol class="rule-list" data-c="rules"></ol></div>
+    </div>
+  </section>
+
   <!-- Characters -->
   <section class="sec page" id="characters" aria-labelledby="characters-title">
     <header class="sec-head">

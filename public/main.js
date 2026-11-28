@@ -385,6 +385,70 @@
     if (d && img && d.mascot) img.src = url(d, d.mascot.image);
   }
 
+
+  /* ---------- Guideline and mascot concept ---------- */
+  // text from the model may carry `code` in backticks: show it as mono, never as raw backticks
+  const rich = (t) => { const f = document.createDocumentFragment(); String(t || '').split('`').forEach((part, i) => { if (part) f.append(i % 2 ? h('code', {}, part) : part); }); return f; };
+  const fillIn = (attr) => (key, ...nodes) => { const el = document.querySelector(`[${attr}="${key}"]`); if (!el) return null; el.textContent = ''; nodes.flat().forEach((n) => n != null && el.append(n)); return el; };
+  const fillG = fillIn('data-g');
+  const fillC = fillIn('data-c');
+
+  function renderGuideline(host) {
+    const d = BR[host], g = d.guideline || {};
+    const link = document.querySelector('[data-gl-link]');
+    if (link) link.href = `${APP}${d.url || `/b/${host}`}`;
+    fillG('claimtag', g.claimIsTheirs ? 'Their own line' : 'Written by inherit');
+    fillG('claim', rich(g.claim));
+    fillG('idea', rich(g.idea));
+    const [A, B] = (g.register && g.register.between) || [];
+    fillG('register', A ? [h('span', {}, 'Between'), A, h('span', {}, 'and'), B || ''] : []);
+    fillG('regtext', rich(g.register && g.register.explanation));
+    fillG('values', (g.values || []).slice(0, 4).map((v) => h('div', { class: 'val' }, h('b', {}, v.name), h('p', {}, rich(v.meaning)))));
+    fillG('verdict', rich(g.verdict));
+    const jobs = g.colorJobs || [];
+    const clean = (label) => String(label).split(' (')[0].trim();
+    const hexFor = (label) => {
+      const first = clean(label).split(' & ')[0].trim().toLowerCase();
+      const hit = jobs.find((x) => x.name.toLowerCase() === first);
+      if (hit) return hit.hex;
+      const m = String(label).match(/#[0-9a-f]{6}/i);
+      return m ? m[0] : '#8b8b93';
+    };
+    const ratio = g.ratio || [];
+    const bar = fillG('ratio', ratio.map((r) => h('i', { style: `width:${r.percent}%;background:${hexFor(r.label)}`, title: `${clean(r.label)} ${r.percent}%` })));
+    if (bar) bar.setAttribute('aria-label', ratio.map((r) => `${clean(r.label)} ${r.percent}%`).join(', '));
+    fillG('ratio-legend', ratio.map((r) => h('span', {}, h('i', { style: `background:${hexFor(r.label)}` }), clean(r.label), ' ', h('b', {}, `${r.percent}%`))));
+    fillG('jobs', jobs.slice(0, 8).map((x) => h('div', { class: 'job' },
+      h('i', { style: `background:${x.hex}` }),
+      h('div', {}, h('div', { class: 'job-head' }, h('b', {}, x.name), h('code', {}, x.hex)),
+        h('p', {}, rich(x.job)),
+        x.never && x.never[0] ? h('p', { class: 'never' }, h('em', {}, 'Never'), rich(String(x.never[0]).replace(/^never\s+/i, ''))) : null))));
+    const font = d.fonts && d.fonts[0] ? `"${d.fonts[0]}", var(--font-sans)` : 'var(--font-sans)';
+    const shortUse = (u) => String(u || '').split(/ at -?\d/)[0].replace(/\.$/, '');
+    fillG('type', (g.typeLevels || []).map((t) => h('div', { class: 'trow', role: 'row' },
+      h('span', { class: 'spec', 'aria-hidden': 'true', style: `font-size:${Math.min(t.sizePx, 40)}px;font-weight:${t.weight};font-family:${font}` }, 'Aa'),
+      h('div', { class: 'tmeta', role: 'cell' }, h('b', {}, t.name), h('span', {}, rich(shortUse(t.use)))),
+      h('span', { class: 'tnum', role: 'cell' }, `${t.sizePx} px · ${t.lineHeight} · ${t.weight}`))));
+    const v = g.voice || {};
+    fillG('vchar', rich(v.character));
+    fillG('vlines', (v.examples || []).slice(0, 3).map((e) => h('div', { class: 'vline' }, h('small', {}, e.situation), h('p', {}, rich(e.line)))));
+    fillG('banned', (v.banned || []).slice(0, 8).map((b) => h('span', { class: 'tag' }, b)));
+    fillG('not', (g.not || []).slice(0, 6).map((n) => h('li', {}, rich(n))));
+  }
+
+  function renderConcept(host) {
+    const d = BR[host], c = d.concept || {};
+    const who = (d.mascot && d.mascot.name) || d.name;
+    fillC('title', `Where ${who} comes from`);
+    fillC('derivation', rich(c.derivation));
+    fillC('forms', (c.forms || []).slice(0, 4).map((f) => h('div', { class: 'form' }, h('b', {}, f.name), h('span', { class: 'fsize' }, f.size), h('p', {}, rich(f.job)))));
+    const row = fillC('states', (c.states || []).slice(0, 6).map((st) => h('figure', { class: 'state' },
+      h('div', { class: 'state-stage' }, h('img', { src: url(d, st.image), alt: `${who}, ${st.name}`, loading: 'lazy' })),
+      h('figcaption', { class: 'state-meta' }, h('b', {}, st.name), h('p', {}, rich(st.when))))));
+    if (row) row.style.setProperty('--sbg', bgOf(d));
+    fillC('rules', (c.rules || []).slice(0, 3).map((r) => h('li', {}, rich(r))));
+  }
+
   /* ---------- Load and render ---------- */
   Promise.all(HOSTS.map((host) => loadBrand(host).then((d) => { BR[host] = d; }).catch(() => {}))).then(() => {
     const got = HOSTS.filter((x) => BR[x]);
@@ -402,6 +466,12 @@
     makeSwitch('taste', got.filter((x) => (BR[x].taste || []).length), 'starnotch.app', renderTaste);
     makeSwitch('chars', got.filter((x) => (BR[x].characters || []).length), 'qontext.ai', renderChars);
     makeSwitch('pics', got.filter((x) => (BR[x].pictures || []).length), 'qontext.ai', renderPics);
+    const glHosts = got.filter((x) => BR[x].guideline && BR[x].guideline.claim);
+    const ccHosts = got.filter((x) => BR[x].concept && (BR[x].concept.states || []).length);
+    document.getElementById('guideline').hidden = !glHosts.length;
+    document.getElementById('concept').hidden = !ccHosts.length;
+    makeSwitch('gl', glHosts, 'starnotch.app', renderGuideline);
+    makeSwitch('concept', ccHosts, 'starnotch.app', renderConcept);
     if (current !== 'inherit') setLegend(current);
   });
 })();
