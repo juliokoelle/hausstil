@@ -36,6 +36,8 @@ flowchart LR
 
 Everything a person decides can be done on the web page or in Slack. Both reach the same run.
 
+7. **Guideline and mascot concept.** Gemini 4 Neon writes the full guideline at the depth of an agency guideline: a brand core (claim, values, register between two known brands, an honest verdict), one job per color with its light and dark variant and what it must never do, the color ratio on a screen, type levels with numbers, radii per part, motion curves with their use, the voice with address, rules, banned words and example lines, and what the brand is not. For the chosen mascot it writes a concept (where it comes from, anatomy, forms with one job each, six states, rules of use, motion, scenes), and Gemini 3 Pro Image draws each state from the same character. Both land in the repository as `brand/guideline.md` and `brand/mascot-concept.md`, and are rewritten when the brand changes.
+
 ## What keeps it alive
 
 - **Corrections in plain words.** "Warmer", "never use pure black", "a green accent for calls to action, sparingly." Each becomes a rule and a new version; colors, pictures and touchpoints follow at once.

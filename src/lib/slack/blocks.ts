@@ -10,6 +10,7 @@ export const STAGE_LABELS: Record<Stage, string> = {
   plan: "Plan the pictures",
   choose: "Choose the mascot",
   draw: "Draw in the brand",
+  guide: "Write the guideline",
 };
 
 export type StatusState = {

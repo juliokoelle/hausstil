@@ -15,6 +15,11 @@ import { Inspector } from "@/components/showroom/Inspector.tsx";
 import { TasteFingerprint } from "@/components/showroom/TasteFingerprint.tsx";
 import { MascotStudio } from "@/components/showroom/MascotStudio.tsx";
 import { RestoreVersion } from "@/components/showroom/RestoreVersion.tsx";
+import { GuidelineDeep } from "@/components/showroom/GuidelineDeep.tsx";
+import { GuidelineRefresh } from "@/components/showroom/GuidelineRefresh.tsx";
+import { MascotConcept } from "@/components/showroom/MascotConcept.tsx";
+import { guidelineKey } from "@/lib/guideline.ts";
+import type { GuidelineFile } from "@/lib/guideline.ts";
 import { studioCandidates } from "@/lib/mascot-studio.ts";
 import type { TasteItem } from "@/components/showroom/TasteFingerprint.tsx";
 import { AXES, previewFor } from "@/lib/taste.ts";
@@ -67,6 +72,8 @@ export default async function BrandPage({ params }: { params: Promise<{ host: st
   const mascot = brand.assets.mascot;
   // Each taste choice as the card it was chosen from; brands built before the pairs were kept get rebuilt cards.
   const candidates = await studioCandidates(repoDir(host), visuals);
+  const guide = await readFile(within(repoDir(host), "brand", "guideline.json"), "utf8").then((x) => JSON.parse(x) as GuidelineFile, () => null);
+  const guideStale = !guide || guide.key !== guidelineKey(brand);
   const hero = await readFile(within(repoDir(host), "brand", "touchpoints.json"), "utf8").then((t) => (JSON.parse(t) as TouchpointCopy).hero, () => null);
   const fallbackCopy: TasteCopy = {
     headline: hero?.headline ?? words(brand.identity.oneLine, 5),
@@ -228,6 +235,8 @@ export default async function BrandPage({ params }: { params: Promise<{ host: st
             </div>
 
             {tasteItems.length ? <TasteFingerprint items={tasteItems} /> : null}
+            {guide ? <GuidelineDeep brand={brand} g={guide.guideline} /> : null}
+            {guideStale ? <GuidelineRefresh host={host} version={brand.version} missing={!guide} /> : null}
           </Section>
 
           {mascot ? (
@@ -245,6 +254,7 @@ export default async function BrandPage({ params }: { params: Promise<{ host: st
                   <p className="b-muted mt-3 text-[13px]">It moves with {brand.identity.name}&apos;s own easing curve, read from the website&apos;s CSS.</p>
                 </div>
               </div>
+              {guide?.concept ? <MascotConcept name={mascot.name} c={guide.concept} states={guide.states} file={file} /> : null}
               <MascotStudio host={host} version={brand.version} initial={candidates} current={mascot.images[0]?.path ?? null} />
             </Section>
           ) : null}

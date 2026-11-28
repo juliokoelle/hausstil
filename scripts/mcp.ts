@@ -51,11 +51,13 @@ const TOOLS: Tool[] = [
       const repo = await loadRepo(h);
       if (!repo) throw new Error(`No brand for ${h} yet. Use build_brand.`);
       const t = repo.brand.tokens;
-      const tokens = { colors: t.colors, typography: t.typography, spacing: t.spacing, radii: t.radii, motion: t.motion };
+      const tokens = { colors: t.colors, typography: t.typography, spacing: t.spacing, radii: t.radii, motion: t.motion, gradients: t.gradients, material: t.material };
       return [
         await read("skills/on-brand/SKILL.md"),
+        await read("brand/guideline.md"),
         await read("brand/voice.md"),
         await read("brand/rules.md"),
+        await read("brand/mascot-concept.md"),
         `## Tokens (v${repo.brand.version})\n\n\`\`\`json\n${JSON.stringify(tokens, null, 2)}\n\`\`\``,
         `Showroom: ${WEB}/b/${h}`,
       ].filter(Boolean).join("\n\n");

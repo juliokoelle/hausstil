@@ -92,6 +92,30 @@ export async function keyBackground(image: Buffer, mimeType: string): Promise<Bu
   }
 }
 
+/** Put an image with transparency onto a solid background, so a model sees it as it will be shown. */
+export async function flattenOnto(image: Buffer, mimeType: string, background: string): Promise<Buffer> {
+  const page = await (await getBrowser()).newPage();
+  try {
+    const src = `data:${mimeType};base64,${image.toString("base64")}`;
+    const png = await page.evaluate(async ({ source, bg }: { source: string; bg: string }) => {
+      const img = new Image();
+      img.src = source;
+      await img.decode();
+      const canvas = document.createElement("canvas");
+      canvas.width = img.naturalWidth;
+      canvas.height = img.naturalHeight;
+      const ctx = canvas.getContext("2d")!;
+      ctx.fillStyle = bg;
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+      ctx.drawImage(img, 0, 0);
+      return canvas.toDataURL("image/png");
+    }, { source: src, bg: background });
+    return Buffer.from(png.split(",")[1], "base64");
+  } finally {
+    await page.close();
+  }
+}
+
 export async function closePngRenderer(): Promise<void> {
   if (browser) await (await browser).close();
   browser = null;

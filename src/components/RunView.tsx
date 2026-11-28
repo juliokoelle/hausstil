@@ -144,6 +144,7 @@ const STAGES: { id: Stage; label: string; doing: string }[] = [
   { id: "plan", label: "Plan the pictures", doing: "Three mascot ideas and pictures of the company" },
   { id: "choose", label: "Choose the mascot", doing: "You pick one of three, with a note if you like" },
   { id: "draw", label: "Draw in the brand", doing: "F13 draws the pictures, Gemini renders the characters" },
+  { id: "guide", label: "Write the guideline", doing: "Brand core, color jobs, type, voice, mascot concept and states" },
 ];
 
 type State = {

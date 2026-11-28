@@ -14,6 +14,7 @@ import { drawOne, drawPictures } from "./visuals/render.ts";
 import { BrandStore } from "./store/db.ts";
 import { applyTaste, planTaste } from "./taste.ts";
 import { touchpointsFor } from "./touchpoints.ts";
+import { writeGuideline } from "./guideline.ts";
 import { planIdeas, refineCandidate, renderIdeas } from "./mascot-studio.ts";
 import type { Idea } from "./mascot-studio.ts";
 import { svgToPng } from "./svg-png.ts";
@@ -21,7 +22,7 @@ import { readInside } from "./inside.ts";
 import { hostDir, within } from "./paths.ts";
 import type { Axis, TastePreview } from "./taste.ts";
 
-export type Stage = "look" | "read" | "brand" | "company" | "taste" | "plan" | "choose" | "draw";
+export type Stage = "look" | "read" | "brand" | "company" | "taste" | "plan" | "choose" | "draw" | "guide";
 
 export type ChoiceOption = { id: string; name: string; concept: string; why: string; personality: string; file: string | null; preview?: TastePreview };
 type StudioOption = ChoiceOption & { candidateId?: string };
@@ -267,6 +268,10 @@ export async function runPipeline(rawUrl: string, emit: (e: RunEvent) => void, o
   }
   store.close();
   await writeFile(within(outDir, "brand.json"), JSON.stringify(brand, null, 2));
+  // The full guideline and the mascot concept come last: they read everything above, the chosen mascot included.
+  await timed("guide", () => writeGuideline(outDir, brand, companyResult.context)).catch((err: unknown) => {
+    console.error("guideline skipped:", err instanceof Error ? err.message : err);
+  });
   await touchpoints;
   emit({ type: "done", host, version: brand.version, ms: Date.now() - t0 });
   return brand;
