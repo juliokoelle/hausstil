@@ -2,6 +2,9 @@ import { loadRepo } from "@/lib/repo.ts";
 import { repoDir } from "@/lib/pipeline.ts";
 import { studioCandidates } from "@/lib/mascot-studio.ts";
 import { isSafeGradient } from "@/lib/brand/schema.ts";
+import { readFile } from "node:fs/promises";
+import { within } from "@/lib/paths.ts";
+import type { GuidelineFile } from "@/lib/guideline.ts";
 
 export const runtime = "nodejs";
 
@@ -23,6 +26,7 @@ export async function GET(request: Request, { params }: { params: Promise<{ host
     return !o || o.kind === "site" ? "From the site" : o.kind === "inside" ? "From their files" : o.kind === "taste" ? `Taste: ${o.label}` : `Correction v${o.version}`;
   };
   const candidates = (await studioCandidates(repoDir(host), visuals)).filter((c) => c.file && c.round > 0);
+  const guide = await readFile(within(repoDir(host), "brand", "guideline.json"), "utf8").then((x) => JSON.parse(x) as GuidelineFile, () => null);
   return Response.json(
     {
       host,
@@ -39,6 +43,29 @@ export async function GET(request: Request, { params }: { params: Promise<{ host
       mascot: brand.assets.mascot ? { name: brand.assets.mascot.name, concept: visuals?.mascot.concept ?? "", image: brand.assets.mascot.images[0] ? file(brand.assets.mascot.images[0].path) : null } : null,
       characters: candidates.map((c) => ({ name: c.name, image: file(c.file!), note: c.note ?? null, refinedFrom: c.from ?? null })),
       pictures: (visuals?.visuals ?? []).filter((v) => !v.error).map((v) => ({ title: v.title, kind: v.kind, image: file(`brand/${v.file}`) })),
+      guideline: guide
+        ? {
+            claim: guide.guideline.core.claim,
+            claimIsTheirs: guide.guideline.core.claimIsTheirs,
+            idea: guide.guideline.core.idea,
+            values: guide.guideline.core.values.map((v) => ({ name: v.name, meaning: v.meaning })),
+            register: guide.guideline.core.register,
+            verdict: guide.guideline.core.verdict,
+            colorJobs: guide.guideline.color.roles.map((c) => ({ hex: c.hex, name: c.name, job: c.job, never: c.never })),
+            ratio: guide.guideline.color.ratio,
+            typeLevels: guide.guideline.type.levels,
+            voice: { character: guide.guideline.voice.character, banned: guide.guideline.voice.banned, examples: guide.guideline.voice.examples },
+            not: guide.guideline.not,
+          }
+        : null,
+      concept: guide?.concept
+        ? {
+            derivation: guide.concept.derivation,
+            forms: guide.concept.forms,
+            rules: guide.concept.rules,
+            states: guide.concept.states.map((st) => ({ name: st.name, when: st.when, image: guide.states.find((x) => x.name === st.name)?.file ? file(guide.states.find((x) => x.name === st.name)!.file) : null })),
+          }
+        : null,
       counts: {
         rules: brand.rules.length,
         audit: brand.audit.length,
