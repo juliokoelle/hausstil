@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hausstil site · three directions</title>
+<style>
+  :root {
+    --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", system-ui, sans-serif;
+    --canvas: #0c0c0e; --surface-1: #161719; --line-1: #24262a;
+    --ink-1: #f5f5f6; --ink-2: #a2a2aa; --ink-3: #67676f; --body: #dcdce1;
+    --r: 14px; --r-sm: 10px;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--canvas); color: var(--body); font-family: var(--font-sans); }
+  main { padding: 20px 20px 28px; }
+  .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .col { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+  .head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+  .head b { color: var(--ink-1); font-weight: 600; font-size: 15px; }
+  .head p { margin: 2px 0 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: 13px; color: var(--ink-2); }
+  .head a { color: var(--ink-1); font-size: 13px; text-decoration: none; white-space: nowrap; min-height: 44px; display: inline-flex; align-items: center; }
+  .head a:focus-visible, .frame:focus-visible { outline: 2px solid var(--ink-1); outline-offset: 2px; border-radius: 6px; }
+  .frame { position: relative; overflow: hidden; border-radius: var(--r-sm); border: 1px solid var(--line-1); background: var(--surface-1); }
+  .frame iframe { position: absolute; top: 0; left: 0; width: 1440px; border: 0; transform-origin: 0 0; pointer-events: none; }
+  .frame a.cover { position: absolute; inset: 0; }
+  @media (max-width: 900px) { .grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main>
+  <div class="grid">
+    <section class="col" data-v="a">
+      <div class="head"><div><b>A · Aura</b><p>Dark · own warm-cool aura · card grid</p></div><a href="/variants/a/" target="_blank">Open full →</a></div>
+      <div class="frame"><iframe src="/variants/a/" title="Variant A" loading="eager" tabindex="-1"></iframe><a class="cover" href="/variants/a/" target="_blank" aria-label="Open variant A"></a></div>
+    </section>
+    <section class="col" data-v="b">
+      <div class="head"><div><b>B · Daylight</b><p>Light · product lives in the gradient · rail</p></div><a href="/variants/b/" target="_blank">Open full →</a></div>
+      <div class="frame"><iframe src="/variants/b/" title="Variant B" loading="eager" tabindex="-1"></iframe><a class="cover" href="/variants/b/" target="_blank" aria-label="Open variant B"></a></div>
+    </section>
+    <section class="col" data-v="c">
+      <div class="head"><div><b>C · Spectrum</b><p>Dark · recolors with each brand · bento</p></div><a href="/variants/c/" target="_blank">Open full →</a></div>
+      <div class="frame"><iframe src="/variants/c/" title="Variant C" loading="eager" tabindex="-1"></iframe><a class="cover" href="/variants/c/" target="_blank" aria-label="Open variant C"></a></div>
+    </section>
+  </div>
+</main>
+<script>
+  // Render each variant at 1440 px wide and scale it down to the column, showing hero plus first section.
+  const H = 1800;
+  const fit = () => document.querySelectorAll('.frame').forEach((f) => {
+    const s = f.clientWidth / 1440;
+    const ifr = f.querySelector('iframe');
+    ifr.style.height = H + 'px';
+    ifr.style.transform = `scale(${s})`;
+    f.style.height = Math.round(H * s) + 'px';
+  });
+  new ResizeObserver(fit).observe(document.body);
+  fit();
+</script>
+</body>
+</html>
