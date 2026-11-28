@@ -1,0 +1,340 @@
+{
+  "identity": {
+    "slug": "qontext",
+    "name": "Qontext",
+    "oneLine": "Self-maintaining context repository that keeps company knowledge structured and governed for AI agents.",
+    "audience": "Engineering leaders, AI engineers, and CTOs at AI-native startups and enterprises scaling multi-agent workflows across support, sales, and operations.",
+    "sourceUrl": "http://qontext.ai/",
+    "extends": null
+  },
+  "tokens": {
+    "colors": [
+      {
+        "hex": "#1f232b",
+        "name": "Obsidian Slate",
+        "role": "primary",
+        "usage": "Primary CTA button fills, strong UI ink, and dark headings (36.7% of measured text)."
+      },
+      {
+        "hex": "#fafafa",
+        "name": "Alabaster Canvas",
+        "role": "background",
+        "usage": "Dominant light neutral page background canvas across sections (66.3% of background area)."
+      },
+      {
+        "hex": "#ffffff",
+        "name": "Pure Paper",
+        "role": "surface",
+        "usage": "Hero backdrop, elevated product UI windows, content cards, and inverted label text on dark CTAs (29.3% of background area)."
+      },
+      {
+        "hex": "#717680",
+        "name": "Steel Gray",
+        "role": "secondary",
+        "usage": "Primary navigation links, body paragraphs, and secondary labels (52.1% of measured text)."
+      },
+      {
+        "hex": "#a4a7ae",
+        "name": "Mist Silver",
+        "role": "muted",
+        "usage": "Muted hero sub-headlines, secondary metadata, and subtle UI placeholders (2.4% of measured text)."
+      },
+      {
+        "hex": "#000000",
+        "name": "Ink Black",
+        "role": "text",
+        "usage": "Brand mark, wordmark, and highest-contrast primary hero headline (7.1% of measured text)."
+      },
+      {
+        "hex": "#412bcf",
+        "name": "Cobalt Signal",
+        "role": "accent",
+        "usage": "Sparingly applied chromatic text accent for highlighted links or labels (1.1% of measured text)."
+      }
+    ],
+    "typography": {
+      "families": [
+        {
+          "name": "Inter",
+          "role": "heading",
+          "fallback": "\"Inter Placeholder\", sans-serif"
+        },
+        {
+          "name": "Inter",
+          "role": "body",
+          "fallback": "\"Inter Placeholder\", sans-serif"
+        }
+      ],
+      "scale": [
+        {
+          "name": "h1",
+          "sizePx": 24,
+          "weight": 500,
+          "lineHeight": 1.33,
+          "letterSpacing": "-0.48px"
+        },
+        {
+          "name": "h2",
+          "sizePx": 24,
+          "weight": 400,
+          "lineHeight": 1.33,
+          "letterSpacing": "-0.48px"
+        },
+        {
+          "name": "h3",
+          "sizePx": 16,
+          "weight": 400,
+          "lineHeight": 1.5,
+          "letterSpacing": "-0.32px"
+        },
+        {
+          "name": "body",
+          "sizePx": 16,
+          "weight": 400,
+          "lineHeight": 1.5,
+          "letterSpacing": "0px"
+        },
+        {
+          "name": "small",
+          "sizePx": 14,
+          "weight": 400,
+          "lineHeight": 1.14,
+          "letterSpacing": "0px"
+        },
+        {
+          "name": "caption",
+          "sizePx": 12,
+          "weight": 400,
+          "lineHeight": 1.33,
+          "letterSpacing": "0px"
+        }
+      ]
+    },
+    "spacing": {
+      "basePx": 4,
+      "scale": [
+        4,
+        8,
+        12,
+        16,
+        24,
+        32,
+        48,
+        64,
+        96
+      ]
+    },
+    "radii": {
+      "smallPx": 5,
+      "mediumPx": 8,
+      "largePx": 32,
+      "pill": true
+    },
+    "motion": {
+      "easing": [
+        {
+          "name": "default",
+          "value": "ease-out"
+        }
+      ],
+      "durationsMs": [
+        {
+          "name": "fast",
+          "ms": 140
+        }
+      ],
+      "principle": "Interactions settle crisply and immediately with a 140ms ease-out deceleration that feels engineered, quiet, and distraction-free."
+    }
+  },
+  "assets": {
+    "logos": [
+      {
+        "kind": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 95.904 20.014\" overflow=\"visible\"><g><g><g><defs><linearGradient id=\"idshwvt44kvW_3g540315840\" x1=\"0.3520058069081652\" x2=\"0.6479941930918348\" y1=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"rgb(41,40,43)\" stop-opacity=\"1\"></stop><stop offset=\"1\" stop-color=\"rgb(0,0,0)\" stop-opacity=\"1\"></stop></linearGradient></defs><path d=\"M 6.843 1.31 C 8.589 -0.437 11.42 -0.437 13.167 1.31 L 18.7 6.844 C 20.446 8.591 20.446 11.423 18.7 13.169 L 17.949 13.921 L 17.947 13.915 C 16.522 14.965 14.401 13.973 14.399 12.103 L 14.399 11.957 L 14.394 11.959 C 14.407 11.849 14.413 11.739 14.413 11.628 L 14.413 8.442 C 14.413 6.898 13.162 5.646 11.618 5.646 L 8.432 5.646 C 6.889 5.646 5.638 6.898 5.638 8.442 L 5.638 11.628 C 5.638 13.172 6.889 14.424 8.432 14.424 L 11.618 14.424 C 11.674 14.424 11.73 14.422 11.785 14.419 C 11.785 14.42 11.784 14.422 11.784 14.424 L 12.047 14.424 C 14.012 14.424 15.009 16.767 13.684 18.183 L 13.687 18.184 L 13.167 18.704 C 11.42 20.451 8.589 20.451 6.843 18.704 L 1.31 13.169 C -0.437 11.423 -0.437 8.591 1.31 6.844 L 6.843 1.31 Z\" fill=\"url(#idshwvt44kvW_3g540315840)\"></path></g></g><path d=\"M 39.305 17.895 L 37.896 16.546 C 37.306 16.976 36.642 17.311 35.904 17.552 C 35.18 17.794 34.402 17.915 33.57 17.915 C 32.564 17.915 31.632 17.74 30.773 17.391 C 29.915 17.029 29.163 16.526 28.52 15.882 C 27.889 15.238 27.393 14.473 27.031 13.588 C 26.682 12.689 26.507 11.702 26.507 10.629 C 26.507 9.542 26.682 8.556 27.031 7.67 C 27.393 6.771 27.889 6 28.52 5.356 C 29.163 4.712 29.915 4.216 30.773 3.867 C 31.632 3.518 32.564 3.343 33.57 3.343 C 34.59 3.343 35.529 3.518 36.387 3.867 C 37.246 4.202 37.99 4.692 38.621 5.336 C 39.265 5.98 39.761 6.751 40.11 7.65 C 40.472 8.536 40.653 9.529 40.653 10.629 C 40.653 11.528 40.532 12.36 40.291 13.125 C 40.049 13.889 39.701 14.567 39.245 15.157 L 40.653 16.486 Z M 28.701 10.629 C 28.701 11.743 28.915 12.702 29.345 13.507 C 29.774 14.312 30.357 14.929 31.095 15.359 C 31.833 15.788 32.658 16.003 33.57 16.003 C 34.147 16.003 34.677 15.936 35.16 15.801 C 35.656 15.654 36.099 15.439 36.488 15.157 L 34.295 13.064 L 35.663 11.655 L 37.756 13.708 C 37.984 13.306 38.158 12.85 38.279 12.34 C 38.399 11.83 38.46 11.26 38.46 10.629 C 38.46 9.489 38.245 8.516 37.816 7.711 C 37.387 6.906 36.803 6.295 36.065 5.879 C 35.328 5.463 34.496 5.255 33.57 5.255 C 32.658 5.255 31.833 5.47 31.095 5.899 C 30.357 6.315 29.774 6.926 29.345 7.731 C 28.915 8.536 28.701 9.502 28.701 10.629 Z M 46.929 17.915 C 45.963 17.915 45.091 17.707 44.313 17.291 C 43.548 16.861 42.938 16.251 42.482 15.459 C 42.039 14.668 41.818 13.735 41.818 12.662 C 41.818 11.588 42.046 10.663 42.502 9.884 C 42.972 9.106 43.595 8.509 44.373 8.093 C 45.165 7.664 46.043 7.449 47.009 7.449 C 47.975 7.449 48.847 7.657 49.625 8.073 C 50.403 8.489 51.027 9.086 51.496 9.864 C 51.966 10.642 52.201 11.575 52.201 12.662 C 52.201 13.682 51.973 14.587 51.517 15.379 C 51.074 16.17 50.457 16.794 49.665 17.251 C 48.874 17.693 47.962 17.915 46.929 17.915 Z M 46.949 16.063 C 47.539 16.063 48.062 15.915 48.518 15.62 C 48.988 15.325 49.357 14.923 49.625 14.413 C 49.893 13.889 50.028 13.299 50.028 12.642 C 50.028 11.971 49.893 11.387 49.625 10.891 C 49.37 10.381 49.015 9.992 48.559 9.723 C 48.103 9.442 47.573 9.301 46.969 9.301 C 46.339 9.301 45.795 9.448 45.339 9.744 C 44.897 10.039 44.555 10.441 44.313 10.951 C 44.085 11.448 43.971 12.018 43.971 12.662 C 43.971 13.4 44.105 14.024 44.373 14.533 C 44.655 15.043 45.024 15.426 45.48 15.681 C 45.936 15.936 46.426 16.063 46.949 16.063 Z M 53.504 17.673 L 53.504 7.691 L 55.557 7.691 L 55.597 9.16 C 55.932 8.61 56.395 8.187 56.985 7.892 C 57.589 7.597 58.226 7.449 58.897 7.449 C 60.064 7.449 61.01 7.818 61.734 8.556 C 62.459 9.281 62.821 10.367 62.821 11.816 L 62.821 17.673 L 60.688 17.673 L 60.688 12.078 C 60.688 11.179 60.487 10.488 60.084 10.005 C 59.682 9.509 59.078 9.26 58.273 9.26 C 57.482 9.26 56.844 9.536 56.362 10.086 C 55.879 10.622 55.637 11.367 55.637 12.32 L 55.637 17.673 Z M 68.281 17.673 C 67.288 17.673 66.524 17.432 65.987 16.949 C 65.451 16.466 65.182 15.674 65.182 14.574 L 65.182 9.482 L 63.673 9.482 L 63.673 7.691 L 65.182 7.691 L 65.182 5.275 L 67.315 5.275 L 67.315 7.691 L 69.851 7.691 L 69.851 9.482 L 67.315 9.482 L 67.315 14.574 C 67.315 15.083 67.429 15.426 67.657 15.6 C 67.885 15.775 68.241 15.862 68.724 15.862 L 69.851 15.862 L 69.851 17.673 L 68.281 17.673 Z M 75.534 17.915 C 74.555 17.915 73.689 17.693 72.938 17.251 C 72.187 16.808 71.597 16.191 71.167 15.399 C 70.751 14.607 70.544 13.702 70.544 12.682 C 70.544 11.622 70.751 10.703 71.167 9.925 C 71.583 9.146 72.167 8.543 72.918 8.113 C 73.683 7.67 74.561 7.449 75.554 7.449 C 76.52 7.449 77.365 7.664 78.089 8.093 C 78.814 8.509 79.377 9.079 79.779 9.804 C 80.195 10.528 80.403 11.354 80.403 12.279 C 80.403 12.467 80.397 12.628 80.383 12.762 C 80.383 12.897 80.37 13.058 80.343 13.245 L 72.676 13.245 C 72.717 13.809 72.858 14.312 73.099 14.755 C 73.34 15.184 73.669 15.526 74.085 15.781 C 74.501 16.023 74.977 16.144 75.514 16.144 C 76.091 16.144 76.58 16.016 76.983 15.761 C 77.398 15.493 77.707 15.117 77.908 14.634 L 80.122 14.634 C 79.947 15.238 79.652 15.788 79.236 16.285 C 78.834 16.781 78.324 17.177 77.707 17.472 C 77.09 17.767 76.365 17.915 75.534 17.915 Z M 72.697 11.736 L 78.23 11.736 C 78.203 10.958 77.928 10.347 77.405 9.904 C 76.882 9.448 76.245 9.22 75.494 9.22 C 74.823 9.22 74.212 9.428 73.662 9.844 C 73.112 10.26 72.79 10.891 72.697 11.736 Z M 80.125 17.673 L 83.505 12.662 L 80.105 7.691 L 82.459 7.691 L 84.894 11.293 L 87.228 7.691 L 89.502 7.691 L 86.121 12.662 L 89.522 17.673 L 87.188 17.673 L 84.733 14.051 L 82.399 17.673 Z M 94.334 17.673 C 93.342 17.673 92.577 17.432 92.04 16.949 C 91.504 16.466 91.235 15.674 91.235 14.574 L 91.235 9.482 L 89.726 9.482 L 89.726 7.691 L 91.235 7.691 L 91.235 5.275 L 93.368 5.275 L 93.368 7.691 L 95.904 7.691 L 95.904 9.482 L 93.368 9.482 L 93.368 14.574 C 93.368 15.083 93.483 15.426 93.71 15.6 C 93.939 15.775 94.294 15.862 94.777 15.862 L 95.904 15.862 L 95.904 17.673 L 94.334 17.673 Z\" fill=\"rgb(0,0,0)\"></path></g></svg>",
+        "onBackground": "light"
+      }
+    ],
+    "mascot": {
+      "name": "Bram",
+      "personality": "Pragmatic, direct, and quietly reliable, valuing durable structure over flash.",
+      "images": [
+        {
+          "expression": "main",
+          "path": "brand/mascot/mascot.svg"
+        }
+      ]
+    },
+    "imagery": [
+      "Frame crisp, light-mode product UI screenshots over desaturated, classical painterly landscape backdrops (misty mountains and water in muted blue-gray and earthy tones) inside softly rounded containers.",
+      "Populate UI mockups with authentic operational artifacts—such as structured folder trees and real Markdown files like `pricing-and-packaging.md` and `soc-2-controls.md`—never abstract wireframes or placeholder text.",
+      "Elevate primary product frames with deep, soft ambient drop shadows (`rgba(0, 0, 0, 0.3) 0px 18px 55px 0px`) against flat monochrome page backgrounds.",
+      "Avoid neon gradients, dark-mode sci-fi tropes, glowing neural networks, or decorative 3D illustrations; keep customer and partner logos flat and restrained."
+    ]
+  },
+  "voice": {
+    "traits": [
+      "Technical",
+      "Direct",
+      "Architectural",
+      "Understated",
+      "Pragmatic"
+    ],
+    "do": [
+      "Position context as core enterprise infrastructure rather than a chatbot feature or AI wrapper.",
+      "Ground claims in concrete engineering mechanisms and artifacts—concurrency controls, Markdown repositories, folder paths, `<1s` retrieval, and ISO 27001 certification.",
+      "Use concise, declarative sentences that contrast failure modes (fragmented silos, unchecked policy edits) with Qontext's governed solution.",
+      "Emphasize vendor independence, permission-aware governance, and human review on critical company context."
+    ],
+    "dont": [
+      "Do not use hyperbolic AI marketing clichés such as 'revolutionary,' 'magic,' 'supercharge,' or exclamation-heavy copy.",
+      "Do not describe Qontext as another verticalized AI silo; explicitly distinguish it as an independent, shared context layer.",
+      "Do not rely on vague abstractions when a concrete file path, workflow, or operational consequence explains the point faster.",
+      "Do not treat security, GDPR compliance, or access control as afterthoughts—state them plainly as core product architecture."
+    ],
+    "examples": [
+      "As work becomes AI-native, context stops being a documentation problem and turns into core infrastructure.",
+      "Code has tests that catch a bad change after the merge. Company context has no such tests, so a wrong fact spreads quietly to every agent that reads it.",
+      "The result: `/customers` changes at agent speed. `/sales-process` changes only after a person agrees.",
+      "Qontext structures, curates, and governs what a company knows in one self-maintaining context repository, agent-first and permission-aware, ready for every AI agent to use."
+    ]
+  },
+  "rules": [
+    {
+      "id": "r1",
+      "area": "color",
+      "text": "Keep layouts predominantly light and monochrome by using `#fafafa` for the page canvas and `#ffffff` for hero and card surfaces, reserving `#1f232b` for primary CTA buttons.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r2",
+      "area": "color",
+      "text": "Pair `#000000` or `#1f232b` primary headlines directly with `#a4a7ae` secondary sub-headlines (as in the two-line hero statement) and `#717680` for body and navigation text.",
+      "source": "extracted",
+      "confidence": 0.92,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r3",
+      "area": "color",
+      "text": "Restrict chromatic accent usage to `#412bcf` at under 2% of total text area, and explicitly style all anchor elements so browser-default `#0000ee` never appears.",
+      "source": "extracted",
+      "confidence": 0.86,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r4",
+      "area": "typography",
+      "text": "Use `Inter` exclusively across every heading, paragraph, navigation item, and UI label; never introduce display serifs or secondary sans-serif families.",
+      "source": "extracted",
+      "confidence": 0.98,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r5",
+      "area": "typography",
+      "text": "Keep marketing headlines restrained at `24px` (`line-height: 32px`, `letter-spacing: -0.48px`), differentiating `h1` (`font-weight: 500`) from `h2` (`font-weight: 400`), and set `h3` to `16px` (`line-height: 24px`, `letter-spacing: -0.32px`).",
+      "source": "extracted",
+      "confidence": 0.93,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r6",
+      "area": "layout",
+      "text": "Left-align hero headlines and the primary CTA above a centered, wide product showcase container, separated by generous vertical whitespace of `48px` to `96px`.",
+      "source": "extracted",
+      "confidence": 0.89,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r7",
+      "area": "layout",
+      "text": "Apply `8px` border radius as the default corner geometry for buttons, cards, and UI panels, reserving pill rounding (`100px`) strictly for compact tags or status badges.",
+      "source": "extracted",
+      "confidence": 0.91,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r8",
+      "area": "general",
+      "text": "Render primary `#1f232b` CTA buttons with `#ffffff` text and the measured tactile bevel shadow (`rgba(255, 255, 255, 0.15) 0px 1.8px 1px 0px inset, rgba(0, 0, 0, 0.25) 0px -2px 1px 0.5px inset, rgba(65, 70, 81, 0.1) 0px 1px 2px 0px`).",
+      "source": "extracted",
+      "confidence": 0.92,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r9",
+      "area": "motion",
+      "text": "Use a `140ms` (`0.14s`) `ease-out` timing curve for hover, focus, and dropdown transitions; avoid spring physics or slow ornamental entrance animations.",
+      "source": "extracted",
+      "confidence": 0.88,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r10",
+      "area": "imagery",
+      "text": "Showcase the product as crisp, light-mode workspace windows cast with `rgba(0, 0, 0, 0.3) 0px 18px 55px 0px` over muted painterly landscape backdrops.",
+      "source": "extracted",
+      "confidence": 0.91,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r11",
+      "area": "logo",
+      "text": "Place the `#000000` geometric Qontext icon and wordmark top-left on `#ffffff` or `#fafafa` light headers with ample clear space and no surrounding container.",
+      "source": "extracted",
+      "confidence": 0.94,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r12",
+      "area": "voice",
+      "text": "Write in calm, engineering-grade English backed by concrete operational specifics (Markdown files, folder governance, `<1s` retrieval, GDPR/ISO 27001) and zero AI buzzwords.",
+      "source": "extracted",
+      "confidence": 0.94,
+      "sinceVersion": "1.0"
+    }
+  ],
+  "examples": [],
+  "audit": [
+    {
+      "kind": "drift",
+      "area": "color",
+      "finding": "Near-duplicate neutral `#f5f5f5` drifts from the dominant `#fafafa` canvas.",
+      "evidence": "Measured light neutral cluster groups `#fafafa` (0.663), `#ffffff` (0.299), and `#f5f5f5` (0.042) within a minimal perceptual distance.",
+      "suggestion": "Consolidate `#f5f5f5` surfaces into `#fafafa` and separate nested UI regions with `#ffffff` contrast or subtle neutral hairlines."
+    },
+    {
+      "kind": "drift",
+      "area": "color",
+      "finding": "Unstyled browser-default link blue (`#0000ee`) leaks into measured anchor styles.",
+      "evidence": "Five measured `<a>` elements report `color: #0000ee` with `decoration: none`, conflicting with the monochrome `#1f232b`/`#717680` and `#412bcf` text palette.",
+      "suggestion": "Set explicit link and visited colors globally using `#1f232b`, `#717680`, or `#412bcf` so browser defaults never surface."
+    },
+    {
+      "kind": "drift",
+      "area": "layout",
+      "finding": "Border radii contain duplicate pill tokens and low-frequency corner outliers.",
+      "evidence": "Measured radii include `8px` (0.717), `100px` (0.124), `50px` (0.124), `5px` (0.028), and `32px` (0.007).",
+      "suggestion": "Merge `50px` and `100px` into one pill token (`9999px` or `100px`) and normalize `5px` outliers to `8px`."
+    },
+    {
+      "kind": "conflict",
+      "area": "typography",
+      "finding": "Base body line-height is tightly compressed and `h1`/`h2` share identical sizing.",
+      "evidence": "Measured `body` is `14px` with `16px` line-height (1.14 ratio) while `16px` accounts for 80% of all text; both `h1` (weight 500) and `h2` (weight 400) measure `24px`/`32px` at `-0.48px` letter-spacing.",
+      "suggestion": "Set the canonical body style to `16px`/`24px` (1.5 ratio), raise `14px` UI copy line-height to `20px`, and ensure `h1` and `h2` remain clearly distinguished by weight and spacing."
+    },
+    {
+      "kind": "intentional",
+      "area": "typography",
+      "finding": "Restrained single-family `Inter` typography with `-0.02em` heading tracking establishes a calm, technical editorial identity.",
+      "evidence": "`Inter` holds 1.0 family weight across the site with consistent negative tracking (`-0.48px` on 24px headings, `-0.32px` on 16px `h3`) and no oversized display headlines.",
+      "suggestion": "Preserve the compact 24px editorial scale and crisp tracking as a signature brand differentiator against loud, oversized SaaS hero typography."
+    }
+  ],
+  "version": "1.8",
+  "parentVersion": "1.7",
+  "createdAt": "2026-11-28T17:41:40.456Z"
+}

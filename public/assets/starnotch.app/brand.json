@@ -1,0 +1,374 @@
+{
+  "identity": {
+    "slug": "starnotch",
+    "name": "Starnotch",
+    "oneLine": "Calm MacBook notch control strip for coding agents, approvals, and local notes.",
+    "audience": "macOS developers and power users running local AI coding agents like Claude Code and Codex",
+    "sourceUrl": "https://starnotch.app/",
+    "extends": null
+  },
+  "tokens": {
+    "colors": [
+      {
+        "hex": "#07080c",
+        "name": "Deep Void",
+        "role": "background",
+        "usage": "Primary page canvas (--bg) and browser theme color"
+      },
+      {
+        "hex": "#0f1118",
+        "name": "Night Surface",
+        "role": "surface",
+        "usage": "Elevated feature tiles, notch preview containers, and cards (--surface-1)"
+      },
+      {
+        "hex": "#dcdce1",
+        "name": "Lunar Ink",
+        "role": "text",
+        "usage": "Primary readable body copy and feature text (--ink-body, 60.4% text weight)"
+      },
+      {
+        "hex": "#9a9eab",
+        "name": "Muted Slate",
+        "role": "muted",
+        "usage": "Secondary descriptions, metadata labels, and subdued links (--ink-2)"
+      },
+      {
+        "hex": "#4c8dff",
+        "name": "Electric Star",
+        "role": "accent",
+        "usage": "Primary interactive highlight and active selection fills (--accent)"
+      },
+      {
+        "hex": "#86b2ff",
+        "name": "Celestial Blue",
+        "role": "secondary",
+        "usage": "Text links and inline accent callouts (--accent-ink)"
+      },
+      {
+        "hex": "#4cc38a",
+        "name": "Signal Green",
+        "role": "success",
+        "usage": "Completed builds, active confirmations, and healthy state indicators (--ok)"
+      },
+      {
+        "hex": "#f0645a",
+        "name": "Critical Coral",
+        "role": "danger",
+        "usage": "Critical alerts, overdue items, and form validation errors (--crit, --wl-err)"
+      }
+    ],
+    "typography": {
+      "families": [
+        {
+          "name": "-apple-system, \"system-ui\", \"SF Pro Text\", \"SF Pro Display\", \"Helvetica Neue\", system-ui, sans-serif",
+          "role": "heading",
+          "fallback": "system-ui, sans-serif"
+        },
+        {
+          "name": "-apple-system, \"system-ui\", \"SF Pro Text\", \"SF Pro Display\", \"Helvetica Neue\", system-ui, sans-serif",
+          "role": "body",
+          "fallback": "system-ui, sans-serif"
+        },
+        {
+          "name": "\"SF Mono\", ui-monospace, Menlo, monospace",
+          "role": "mono",
+          "fallback": "ui-monospace, Menlo, monospace"
+        }
+      ],
+      "scale": [
+        {
+          "name": "display",
+          "sizePx": 64,
+          "weight": 500,
+          "lineHeight": 1.05,
+          "letterSpacing": "-1.92px"
+        },
+        {
+          "name": "h1",
+          "sizePx": 56,
+          "weight": 500,
+          "lineHeight": 1.04,
+          "letterSpacing": "-1.904px"
+        },
+        {
+          "name": "h2",
+          "sizePx": 40,
+          "weight": 500,
+          "lineHeight": 1.1,
+          "letterSpacing": "-1.04px"
+        },
+        {
+          "name": "h3",
+          "sizePx": 20,
+          "weight": 500,
+          "lineHeight": 1.3,
+          "letterSpacing": "-0.24px"
+        },
+        {
+          "name": "body",
+          "sizePx": 16,
+          "weight": 400,
+          "lineHeight": 1.5,
+          "letterSpacing": "0px"
+        },
+        {
+          "name": "small",
+          "sizePx": 14,
+          "weight": 400,
+          "lineHeight": 1.45,
+          "letterSpacing": "0px"
+        },
+        {
+          "name": "caption",
+          "sizePx": 12,
+          "weight": 400,
+          "lineHeight": 1.35,
+          "letterSpacing": "0px"
+        }
+      ]
+    },
+    "spacing": {
+      "basePx": 4,
+      "scale": [
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        32,
+        44,
+        52
+      ]
+    },
+    "radii": {
+      "smallPx": 7,
+      "mediumPx": 10,
+      "largePx": 14,
+      "pill": true
+    },
+    "motion": {
+      "easing": [
+        {
+          "name": "ease-out",
+          "value": "cubic-bezier(0.22, 1, 0.36, 1)"
+        },
+        {
+          "name": "ease-in-out",
+          "value": "cubic-bezier(0.65, 0, 0.35, 1)"
+        },
+        {
+          "name": "spring",
+          "value": "cubic-bezier(0.34, 1.4, 0.5, 1)"
+        }
+      ],
+      "durationsMs": [
+        {
+          "name": "press",
+          "ms": 120
+        },
+        {
+          "name": "fast",
+          "ms": 160
+        },
+        {
+          "name": "ui",
+          "ms": 190
+        },
+        {
+          "name": "enter",
+          "ms": 280
+        }
+      ],
+      "principle": "Fast, crisp deceleration curves between 120ms and 280ms keep notch transitions calm, with restrained spring bounce reserved for character reactions."
+    }
+  },
+  "assets": {
+    "logos": [
+      {
+        "kind": "img",
+        "src": "https://starnotch.app/assets/astra/nova/happy@xl.webp",
+        "onBackground": "dark"
+      }
+    ],
+    "mascot": null,
+    "imagery": [
+      "Deep nocturnal backgrounds textured with a subtle fine dot grid, pinpoint stars, and soft radial nebula blooms in violet, blue, magenta, and muted emerald.",
+      "Mascot artwork centers on Tara and companion characters as luminous, soft-edged 3D stars with dark faces and expressive pill-shaped eyes.",
+      "Product demonstrations render interactive macOS notch islands using hairline translucent borders and compact status pills rather than heavy screenshots."
+    ]
+  },
+  "voice": {
+    "traits": [
+      "calm",
+      "concise",
+      "transparent",
+      "technical",
+      "warm"
+    ],
+    "do": [
+      "State exact macOS capabilities, shortcuts (such as ^⌥K), and supported agent names plainly.",
+      "Highlight local-first storage, zero telemetry, and explicit permission triggers upfront.",
+      "Keep headlines and feature bullets short, scannable, and grounded in concrete developer workflows.",
+      "Give Tara gentle, understated warmth as a helpful companion without exaggerated marketing claims."
+    ],
+    "dont": [
+      "Avoid hyperbolic AI hype, buzzwords, or exclamation-heavy promotional copy.",
+      "Never obscure file locations, privacy boundaries, or what stays off by default.",
+      "Do not write dense multi-sentence paragraphs where a single clear line suffices."
+    ],
+    "examples": [
+      "Know the moment an agent needs you.",
+      "A calm control strip in your MacBook's notch for Claude Code, Codex and four more coding agents.",
+      "No account, no telemetry",
+      "Every other tool is off until you switch it on, in the setup, in Settings or with Turn on in All tools."
+    ]
+  },
+  "rules": [
+    {
+      "id": "r1",
+      "area": "color",
+      "text": "Use #07080c (--bg) for primary page backgrounds and #0f1118 (--surface-1) for elevated cards, avoiding ad-hoc black variants.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r2",
+      "area": "color",
+      "text": "Set primary body copy in #dcdce1 (--ink-body) and secondary metadata in #9a9eab (--ink-2) to preserve high-contrast legibility on dark surfaces.",
+      "source": "extracted",
+      "confidence": 0.92,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r3",
+      "area": "color",
+      "text": "Reserve #f0645a (--crit) strictly for critical alerts and errors, and do not introduce amber tones inside notch status chips.",
+      "source": "extracted",
+      "confidence": 0.9,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r4",
+      "area": "color",
+      "text": "Outline dark cards and UI tiles with 1px hairline borders using rgba(222, 228, 255, 0.075) or rgba(222, 228, 255, 0.12) rather than opaque gray strokes.",
+      "source": "extracted",
+      "confidence": 0.92,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r5",
+      "area": "typography",
+      "text": "Use the native Apple system font stack (-apple-system, SF Pro Text, SF Pro Display) for all UI and marketing copy, pairing SF Mono exclusively with shortcuts, commands, and code snippets.",
+      "source": "extracted",
+      "confidence": 0.98,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r6",
+      "area": "typography",
+      "text": "Apply weight 500 with tight negative tracking to headings: -1.904px on 56px h1, -1.04px on 40px h2, and -0.24px on 20px h3.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r7",
+      "area": "layout",
+      "text": "Constrain primary content containers to a 1120px max width (--wrap) with 24px gutters (--gut) and at least 44px touch/click targets (--hit).",
+      "source": "extracted",
+      "confidence": 0.94,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r8",
+      "area": "layout",
+      "text": "Standardize component border radii on 7px (--r-xs) for chips, 10px (--r-sm) for secondary buttons, 14px (--r) for cards, and 999px pills for primary CTAs.",
+      "source": "extracted",
+      "confidence": 0.88,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r9",
+      "area": "motion",
+      "text": "Animate UI state transitions using cubic-bezier(0.22, 1, 0.36, 1) at 120ms for presses, 190ms for standard UI, and 280ms for entrances.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r10",
+      "area": "logo",
+      "text": "Always display the glowing Starnotch mascot and light wordmark over dark cosmic backgrounds (#07080c or darker); never place them on light backgrounds.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r11",
+      "area": "imagery",
+      "text": "Layer subtle radial ambient glows and faint dot-grid textures behind hero compositions while keeping text areas unobstructed and high-contrast.",
+      "source": "extracted",
+      "confidence": 0.9,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r12",
+      "area": "voice",
+      "text": "Write microcopy in calm, direct sentences that state keyboard shortcuts, local file paths, and opt-in permissions explicitly.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    }
+  ],
+  "examples": [],
+  "audit": [
+    {
+      "kind": "drift",
+      "area": "color",
+      "finding": "Multiple un-tokenized near-black backgrounds compete with the defined dark surface palette.",
+      "evidence": "Color cluster 2 measures #05060c (0.362), #060607 (0.164), and #000000 (0.053) alongside CSS tokens --bg (#07080c, 0.021), --bg-2 (#0b0c12, 0.012), and --surface-1 (#0f1118, 0.103).",
+      "suggestion": "Consolidate all dark canvas and card fills onto --bg (#07080c), --bg-2 (#0b0c12), and --surface-1 (#0f1118)."
+    },
+    {
+      "kind": "drift",
+      "area": "color",
+      "finding": "Near-white text inks fragment across subtle opacity steps and off-palette grays.",
+      "evidence": "Cluster 1 pairs #dcdce1 (0.604) and #f1f2f6 (0.118), while measured text also includes #fffffff0 (0.084), #ffffff (0.011), and #ffffffeb (0.006).",
+      "suggestion": "Standardize body copy on #dcdce1 (--ink-body) and replace ad-hoc translucent white hex values with a single high-emphasis ink token."
+    },
+    {
+      "kind": "conflict",
+      "area": "color",
+      "finding": "An amber waiting token remains in CSS variables despite an explicit product decision to remove amber.",
+      "evidence": "cssVariables defines --wait: #e9a23b, while the What's New changelog states: \"No more amber in the notch. What waits for you shows in Tara's colour... and only a critical state is red.\"",
+      "suggestion": "Remove --wait (#e9a23b) from the active token set so agents do not reintroduce deprecated amber alerts."
+    },
+    {
+      "kind": "drift",
+      "area": "layout",
+      "finding": "Fractional corner radii in interactive mockup chips deviate from the defined radius scale.",
+      "evidence": "Measured radii and buttons include 4.23335px, 5.37px, 6.1576px, 4.475px, and 7.16px alongside tokenized --r-xs (7px), --r-sm (10px), and --r (14px).",
+      "suggestion": "Snap non-scaled UI elements to 7px, 10px, and 14px, and apply fractional scaling only via CSS transform on miniature notch previews."
+    },
+    {
+      "kind": "intentional",
+      "area": "typography",
+      "finding": "Tight negative heading tracking paired with native macOS system fonts creates an unmistakably native desktop feel.",
+      "evidence": "h1 (56px, -1.904px tracking) and h2 (40px, -1.04px tracking) use -apple-system (0.978 weight) with SF Mono (0.022 weight) reserved for code and shortcuts.",
+      "suggestion": "Preserve this exact font pairing and negative tracking ratio across all new marketing headers and UI sections."
+    },
+    {
+      "kind": "drift",
+      "area": "typography",
+      "finding": "Un-tokenized intermediate and miniature font sizes appear in measured text distributions.",
+      "evidence": "Measured fontSizes include 14.5px (0.214), 15px (0.155), 12.6px (0.018), and miniature 7.697px–8.95px sizes outside cssVariables (--fs-xs: 14px, --fs-base: 16px, --fs-md: 18px).",
+      "suggestion": "Align standard web copy strictly to 12px, 14px, 16px, and 18px tokens, isolating sub-10px typography to scaled device mockups."
+    }
+  ],
+  "version": "1.2",
+  "parentVersion": "1.1",
+  "createdAt": "2026-11-28T16:33:43.003Z"
+}

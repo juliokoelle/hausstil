@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { ThemeToggle } from "@/components/ThemeToggle.tsx";
 import { AccessForm } from "@/components/AccessForm.tsx";
 
@@ -9,7 +8,7 @@ export default async function AccessPage({ searchParams }: { searchParams: Promi
   return (
     <>
       <header className="bar">
-        <Link href="/" className="wordmark">inherit.</Link>
+        <a href="/" className="wordmark">inherit.</a>
         <div className="ml-auto"><ThemeToggle /></div>
       </header>
       <main className="mx-auto max-w-[440px] px-6 py-24">

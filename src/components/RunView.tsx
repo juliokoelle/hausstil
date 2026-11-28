@@ -244,7 +244,7 @@ export function RunView({ id, startedAt }: { id: string; startedAt?: number }) {
           <div role="alert" className="mt-6 card p-4">
             <p className="font-[600]" style={{ color: "var(--crit)" }}>Something went wrong</p>
             <p className="text-[13px] muted mt-1">{state.error}</p>
-            <a className="btn btn-ghost mt-3" href="/">Try again</a>
+            <a className="btn btn-ghost mt-3" href="/start">Try again</a>
           </div>
         ) : null}
         {state.done ? (

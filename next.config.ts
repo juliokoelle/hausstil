@@ -4,6 +4,10 @@ const nextConfig: NextConfig = {
   // Runs only on the user's machine; these stay server-side and unbundled.
   serverExternalPackages: ["playwright-core"],
   poweredByHeader: false,
+  // The one-pager in public/ is the front page; the app's own start page is /start.
+  async rewrites() {
+    return { beforeFiles: [{ source: "/", destination: "/index.html" }], afterFiles: [], fallback: [] };
+  },
   async headers() {
     return [
       {

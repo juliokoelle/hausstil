@@ -99,7 +99,7 @@ export default async function BrandPage({ params }: { params: Promise<{ host: st
     <>
       {fontLinks.map((href) => <link key={href} rel="stylesheet" href={href} precedence="default" />)}
       <header className="bar">
-        <Link href="/" className="wordmark">inherit.</Link>
+        <a href="/" className="wordmark">inherit.</a>
         <span className="faint text-[13px] truncate">{host}</span>
         <span className="mono text-[12px] faint">v{brand.version}</span>
         <div className="ml-auto flex items-center gap-3"><ThemeToggle /></div>
