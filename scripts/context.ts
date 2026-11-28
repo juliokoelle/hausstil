@@ -14,8 +14,9 @@ import { BrandStore } from "../src/lib/store/db.ts";
 
 const args = process.argv.slice(2);
 const option = (name: string, fallback: string) => args.find((a) => a.startsWith(`--${name}=`))?.split("=")[1] ?? fallback;
-const BRAND_MODEL = option("brand-model", "gemini-4-hydrogen");
-const CONTEXT_MODEL = option("context-model", "gemini-4-hydrogen");
+// Quality first: Neon gave the most precise rules and the deepest company context in our comparison.
+const BRAND_MODEL = option("brand-model", "gemini-4-neon");
+const CONTEXT_MODEL = option("context-model", "gemini-4-neon");
 const fresh = args.includes("--fresh");
 const rawUrl = args.find((a) => !a.startsWith("--"));
 if (!rawUrl) {
