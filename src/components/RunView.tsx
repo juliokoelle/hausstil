@@ -53,7 +53,7 @@ function MascotChoice({ runId, host, question, answered, final }: { runId: strin
       {!answered ? (
         <div className="field mt-4">
           <label htmlFor="mascot-note">Note for the drawing (optional)</label>
-          <input id="mascot-note" className="input text-[15px] min-h-[44px]" placeholder="e.g. rounder, no padlock, more playful" value={comment} onChange={(e) => setComment(e.target.value)} maxLength={300} />
+          <input id="mascot-note" className="input text-[15px] min-h-[44px]" placeholder="Shape, details or color, e.g. rounder, no padlock, green screen" value={comment} onChange={(e) => setComment(e.target.value)} maxLength={300} />
         </div>
       ) : null}
       {error ? <p role="alert" className="text-[13px] mt-2" style={{ color: "var(--crit)" }}>{error}</p> : null}

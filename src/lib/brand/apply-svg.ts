@@ -72,6 +72,13 @@ export function applyBrandToSvg(input: string, brand: Brand, kind: SvgKind): Rec
       else if (l >= 0.72) mapping[c] = tint(0.65);
       else mapping[c] = chromaticSeen++ === 0 ? hueColor : (secondaryChromatic ?? hueColor);
     }
+  } else if (target.s < 0.25) {
+    // A brand without a chromatic color (black, white, greys): the mascot keeps its own colors,
+    // only the darkest outlines take the brand ink. Otherwise a requested color would be washed out.
+    for (const c of colors) {
+      const rgb = parseColor(c);
+      if (rgb && rgbToHsl(rgb).l < 0.12) mapping[c] = text;
+    }
   } else {
     // Find the dominant hue family by how often its colors appear.
     const counts = new Map<number, number>();

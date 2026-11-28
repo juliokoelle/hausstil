@@ -15,7 +15,7 @@ if (!host) {
 const repo = path.join("data", "context", host);
 const brand = BrandSchema.parse(JSON.parse(await readFile(path.join(repo, "brand.json"), "utf8")));
 
-for (const [dir, kind] of [["brand/visuals", "chart"], ["brand/mascot", "illustration"]] as const) {
+for (const [dir, kind] of [["brand/visuals", "chart"], ["brand/mascot", "illustration"], ["brand/mascot/options", "illustration"]] as const) {
   const rawDir = path.join(repo, dir, "raw");
   const files = (await readdir(rawDir).catch(() => [])).filter((f) => f.endsWith(".svg"));
   for (const file of files) {

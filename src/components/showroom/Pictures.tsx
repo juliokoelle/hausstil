@@ -23,7 +23,7 @@ export function Pictures({ host, pictures }: { host: string; pictures: Pic[] }) 
         {pictures.map((p) => (
           <figure key={p.id} className="b-card overflow-hidden">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={src(p)} alt={p.title} className="w-full aspect-[4/3] object-contain bg-white" loading="lazy" />
+            <img src={src(p)} alt={p.title} className="w-full aspect-[4/3] object-contain" style={{ background: view === "brand" ? "var(--b-bg)" : "#ffffff" }} loading="lazy" />
             <figcaption className="px-4 py-3 border-t b-line">
               <div className="flex items-baseline gap-2">
                 <span className="font-[600] text-[14px]">{p.title}</span>

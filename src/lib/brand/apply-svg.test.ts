@@ -30,6 +30,17 @@ test("maps: light water becomes a light brand tint, alpha and named colors survi
   assert.deepEqual(checkDeterministic(sampleBrand, stylesFromMarkup(svg)).findings.filter((f) => f.severity === "error"), []);
 });
 
+test("a brand without a chromatic color leaves the mascot's own colors alone", () => {
+  const mono = structuredClone(sampleBrand);
+  mono.tokens.colors = [
+    { hex: "#09090b", name: "Void", role: "background", usage: "" },
+    { hex: "#ffffff", name: "White", role: "text", usage: "" },
+  ];
+  const { mapping } = applyBrandToSvg(`<svg><path fill="#2fbf4a"/><path fill="#050505"/></svg>`, mono, "illustration");
+  assert.equal(mapping["#2fbf4a"], undefined, "the green stays");
+  assert.equal(mapping["#050505"], "#ffffff", "outlines take the brand ink");
+});
+
 test("an illustration keeps its shading but moves to the brand hue", () => {
   const fox = `<svg><path fill="#d85d02"/><path fill="#73340a"/><path fill="#f6e6d0"/><path fill="#d95d01"/><path fill="#111111"/></svg>`;
   const { mapping } = applyBrandToSvg(fox, sampleBrand, "illustration");
