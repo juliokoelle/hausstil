@@ -110,6 +110,9 @@ export function MascotStudio({ host, version, initial, current }: { host: string
             Three new ideas
           </button>
         </div>
+        {pick?.file && pick.file !== now ? (
+          <p className="text-[13px] b-muted">The six expressions above belong to the mascot in use. Use {pick.name} as the mascot and the guideline draws {pick.name}&apos;s six, with the concept rewritten around it.</p>
+        ) : null}
         {error ? <p role="alert" className="text-[13px]" style={{ color: "var(--crit)" }}>{error}</p> : null}
       </div>
     </div>
