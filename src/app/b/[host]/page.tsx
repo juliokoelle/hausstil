@@ -7,6 +7,8 @@ import { Pictures } from "@/components/showroom/Pictures.tsx";
 import { RepoBrowser } from "@/components/showroom/RepoBrowser.tsx";
 import { MotionDemo } from "@/components/showroom/MotionDemo.tsx";
 import { CorrectBar } from "@/components/showroom/CorrectBar.tsx";
+import { Touchpoints } from "@/components/showroom/Touchpoints.tsx";
+import { Inspector } from "@/components/showroom/Inspector.tsx";
 
 export const dynamic = "force-dynamic";
 
@@ -140,6 +142,23 @@ export default async function BrandPage({ params }: { params: Promise<{ host: st
                 <ul className="mt-2 flex flex-col gap-2 text-[14px] b-muted">{brand.voice.dont.map((d) => <li key={d}>{d}</li>)}</ul>
               </div>
             </div>
+
+            {brand.taste.length ? (
+              <div className="mt-10 b-card p-5">
+                <div className="flex items-baseline gap-3">
+                  <p className="font-[600]">Taste</p>
+                  <p className="ml-auto text-[13px] b-muted">Chosen by a person, four A/B pairs, each a rule</p>
+                </div>
+                <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-4">
+                  {brand.taste.map((tc) => (
+                    <div key={tc.axis} className="border-t b-line pt-3">
+                      <p className="text-[12px] b-muted">{tc.axis}</p>
+                      <p className="text-[17px] font-[600] mt-1">{tc.label}</p>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            ) : null}
           </Section>
 
           {mascot ? (
@@ -185,7 +204,15 @@ export default async function BrandPage({ params }: { params: Promise<{ host: st
             </Section>
           ) : null}
 
-          <Section n="04" title="Audit" note="What is intentional, what drifted">
+          <Section n="04" title="Touchpoints" note="Layout from the tokens, copy in the voice, checked">
+            <Touchpoints host={host} version={brand.version} name={brand.identity.name} logoSrc={logoSrc} mascotSrc={mascot?.images[0] ? file(mascot.images[0].path) : undefined} taste={brand.taste} />
+          </Section>
+
+          <Section n="05" title="Inspector" note="Any agent's draft, checked and fixed on-brand">
+            <Inspector host={host} name={brand.identity.name} fontLinks={fontLinks} />
+          </Section>
+
+          <Section n="06" title="Audit" note="What is intentional, what drifted">
             <ul className="grid grid-cols-1 md:grid-cols-2 gap-4">
               {brand.audit.map((a) => (
                 <li key={a.finding} className="b-card p-5">
@@ -198,7 +225,7 @@ export default async function BrandPage({ params }: { params: Promise<{ host: st
             </ul>
           </Section>
 
-          <Section n="05" title="Rules agents follow" note="Every rule is one checkable instruction">
+          <Section n="07" title="Rules agents follow" note="Every rule is one checkable instruction">
             <ol className="flex flex-col">
               {brand.rules.map((r, i) => (
                 <li key={r.id} className="grid grid-cols-[32px_96px_1fr_auto] gap-3 py-3 border-t b-line first:border-t-0 text-[14px]">
@@ -211,11 +238,11 @@ export default async function BrandPage({ params }: { params: Promise<{ host: st
             </ol>
           </Section>
 
-          <Section n="06" title="Context repository" note={`${files.length} files, every fact with its source`}>
+          <Section n="08" title="Context repository" note={`${files.length} files, every fact with its source`}>
             <RepoBrowser host={host} files={files} />
           </Section>
 
-          <Section n="07" title="Versions" note="The brand maintains itself">
+          <Section n="09" title="Versions" note="The brand maintains itself">
             <ul className="flex flex-col text-[14px]">
               {versions.map((v) => {
                 const change = repo.changes.find((c) => c.version === v.version);

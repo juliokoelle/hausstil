@@ -12,6 +12,7 @@ if (existsSync(path.join(root, ".env"))) process.loadEnvFile(path.join(root, ".e
 
 const { listRepos, loadRepo, validHost } = await import("../src/lib/repo.ts");
 const { checkOutput } = await import("../src/lib/check/judge.ts");
+const { inspect } = await import("../src/lib/check/fix.ts");
 const { applyCorrection } = await import("../src/lib/brand/correct.ts");
 const { saveBrandChange } = await import("../src/lib/repo-write.ts");
 const { repoDir } = await import("../src/lib/pipeline.ts");
@@ -79,6 +80,32 @@ const TOOLS: Tool[] = [
     },
   },
   {
+    name: "fix_output",
+    description: "Check work against a company's brand and get it back rewritten on-brand, with the check run again on the result. Returns the fixed text or markup, what changed, and both verdicts. Use when check_output says fix.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        host: { type: "string", description: "Company domain" },
+        markup: { type: "string", description: "HTML, CSS or SVG of the work" },
+        text: { type: "string", description: "Copy of the work, if any" },
+      },
+      required: ["host"],
+    },
+    run: async (args) => {
+      const repo = await loadRepo(host(args));
+      if (!repo) throw new Error("No brand for this host yet.");
+      const r = await inspect(repo.brand, { markup: args.markup as string | undefined, text: args.text as string | undefined }, { fix: true });
+      if (!r.fixed) return `Already on-brand. ${r.before.summary}`;
+      return [
+        `Before: ${r.before.summary}`,
+        `After: ${r.after?.summary ?? ""}`,
+        `Changes:\n${r.changes.map((c) => `- ${c}`).join("\n")}`,
+        r.fixed.text ? `Fixed text:\n${r.fixed.text}` : "",
+        r.fixed.markup ? `Fixed markup:\n${r.fixed.markup}` : "",
+      ].filter(Boolean).join("\n\n");
+    },
+  },
+  {
     name: "correct_brand",
     description: "Correct the brand in plain words, e.g. 'warmer neutrals' or 'never use pure black'. The correction becomes a rule, the brand gets a new version, and every picture is re-colored. Use when a person corrects your on-brand work.",
     inputSchema: {
@@ -133,7 +160,7 @@ rl.on("line", async (line) => {
         protocolVersion: (msg.params?.protocolVersion as string) ?? "2025-06-18",
         capabilities: { tools: {} },
         serverInfo: { name: "inherit", version: "0.1.0" },
-        instructions: "Before creating anything a company shows to the outside world, call get_brand for its domain and follow it. Before handing work over, call check_output. When a person corrects on-brand work, call correct_brand.",
+        instructions: "Before creating anything a company shows to the outside world, call get_brand for its domain and follow it. Before handing work over, call check_output; if it says fix, call fix_output. When a person corrects on-brand work, call correct_brand.",
       });
     case "ping":
       return reply({});

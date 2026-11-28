@@ -46,3 +46,31 @@ test("generic font families are allowed", () => {
   const { findings } = checkDeterministic(sampleBrand, { colors: [], fonts: ["sans-serif", "-apple-system"], textPairs: [] });
   assert.deepEqual(findings, []);
 });
+
+test("the fix snaps off-palette colors to the nearest brand color and keeps palette colors", async () => {
+  const { snapColors } = await import("./fix.ts");
+  const out = snapColors(sampleBrand, `<div style="background:#ff00aa;color:#1b1a17"><a style="background:#00ff00">Go</a></div>`);
+  assert.doesNotMatch(out, /#ff00aa|#00ff00/i);
+  assert.match(out, /color:#1b1a17/);
+  assert.equal(checkDeterministic(sampleBrand, stylesFromMarkup(out)).findings.filter((f) => f.area === "color" && f.severity === "error").length, 0);
+});
+
+test("the fix removes anything that could run", async () => {
+  const { stripActive } = await import("./fix.ts");
+  const out = stripActive(`<p onclick="alert(1)">Hi</p><script>alert(2)</script><a href="javascript:alert(3)">x</a><iframe src="https://x.test"></iframe>`);
+  assert.doesNotMatch(out, /onclick|<script|javascript:|<iframe/i);
+  assert.match(out, /<p>Hi<\/p>/);
+});
+
+test("the fix gives brand fonts their fallback", async () => {
+  const { withFallbacks } = await import("./fix.ts");
+  assert.equal(withFallbacks(sampleBrand, `<p style="font-family:'Inter';color:#1b1a17">x</p>`), `<p style="font-family:'Inter', system-ui, sans-serif;color:#1b1a17">x</p>`);
+  assert.equal(withFallbacks(sampleBrand, `<p style="font-family:Fraunces, serif">x</p>`), `<p style="font-family:Fraunces, serif">x</p>`);
+});
+
+test("text on a brand color is picked by contrast", async () => {
+  const { readableOn } = await import("../theme.ts");
+  assert.equal(readableOn("#ff6363"), "#111111");
+  assert.equal(readableOn("#1f232b"), "#ffffff");
+  assert.equal(readableOn("#412bcf"), "#ffffff");
+});

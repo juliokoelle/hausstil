@@ -16,7 +16,7 @@ export function brandTheme(brand: Brand): { style: Record<string, string>; fontL
   let muted = pick("muted", "secondary") ?? text;
   if (contrastRatio(parseColor(muted)!, parseColor(bg)!) < 3) muted = text;
   const action = pick("primary", "accent") ?? text;
-  const onAction = relativeLuminance(parseColor(action)!) > 0.45 ? "#111111" : "#ffffff";
+  const onAction = readableOn(action);
 
   const families = brand.tokens.typography.families;
   const family = (role: string) => families.find((f) => f.role === role) ?? families[0];
@@ -50,4 +50,11 @@ export function brandTheme(brand: Brand): { style: Record<string, string>; fontL
     },
     fontLinks,
   };
+}
+
+/** White or near-black, whichever reads better on the color (WCAG contrast, not a guess from lightness). */
+export function readableOn(hex: string): string {
+  const c = parseColor(hex);
+  if (!c) return "#ffffff";
+  return contrastRatio(parseColor("#ffffff")!, c) >= contrastRatio(parseColor("#111111")!, c) ? "#ffffff" : "#111111";
 }

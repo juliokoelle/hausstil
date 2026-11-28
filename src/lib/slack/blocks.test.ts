@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { choiceBlocks, extractUrl, statusBlocks } from "./blocks.ts";
+import { choiceBlocks, extractUrl, statusBlocks, tasteBlocks } from "./blocks.ts";
 
 test("extracts the company URL from a Slack mention", () => {
   assert.equal(extractUrl("<@U123> <https://qontext.ai|qontext.ai>"), "https://qontext.ai");
@@ -20,6 +20,7 @@ test("status shows done, running and waiting stages", () => {
 test("each mascot option gets a button carrying the run and option", () => {
   const { blocks } = choiceBlocks("run-1", {
     id: "mascot",
+    kind: "mascot",
     title: "Which mascot fits Qontext?",
     options: [
       { id: "a", name: "Otto", concept: "A marmot", why: "Alpine calm", personality: "", file: "x.svg" },
@@ -28,4 +29,20 @@ test("each mascot option gets a button carrying the run and option", () => {
   });
   const buttons = (blocks as { accessory?: { value: string } }[]).filter((b) => b.accessory).map((b) => JSON.parse(b.accessory!.value));
   assert.deepEqual(buttons, [{ runId: "run-1", questionId: "mascot", optionId: "a", name: "Otto" }]);
+});
+
+test("taste options answer with one tap and show the step", () => {
+  const { blocks } = tasteBlocks("run-2", {
+    id: "taste-tone",
+    kind: "taste",
+    title: "Which voice feels more like you?",
+    step: { index: 1, total: 4 },
+    options: [
+      { id: "a", name: "Calm", concept: "Context for every agent", why: "Plain and understated", personality: "", file: null },
+      { id: "b", name: "Bold", concept: "Your agents, finally informed", why: "Loud and confident", personality: "", file: null },
+    ],
+  });
+  assert.match(JSON.stringify(blocks[0]), /1 of 4/);
+  const buttons = (blocks as { accessory?: { action_id: string; value: string } }[]).filter((b) => b.accessory).map((b) => [b.accessory!.action_id, JSON.parse(b.accessory!.value).optionId]);
+  assert.deepEqual(buttons, [["taste_a", "a"], ["taste_b", "b"]]);
 });

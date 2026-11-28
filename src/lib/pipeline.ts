@@ -13,11 +13,14 @@ import { planVisuals, refineMascot } from "./visuals/plan.ts";
 import type { MascotOption } from "./visuals/plan.ts";
 import { drawOne, drawPictures } from "./visuals/render.ts";
 import { BrandStore } from "./store/db.ts";
+import { applyTaste, planTaste } from "./taste.ts";
+import { touchpointsFor } from "./touchpoints.ts";
+import type { Axis, TastePreview } from "./taste.ts";
 
-export type Stage = "look" | "read" | "brand" | "company" | "plan" | "choose" | "draw";
+export type Stage = "look" | "read" | "brand" | "company" | "taste" | "plan" | "choose" | "draw";
 
-export type ChoiceOption = { id: string; name: string; concept: string; why: string; personality: string; file: string | null };
-export type Question = { id: "mascot"; title: string; options: ChoiceOption[] };
+export type ChoiceOption = { id: string; name: string; concept: string; why: string; personality: string; file: string | null; preview?: TastePreview };
+export type Question = { id: string; kind: "mascot" | "taste"; title: string; options: ChoiceOption[]; step?: { index: number; total: number } };
 export type Answer = { optionId: string; comment?: string };
 
 export type RunEvent =
@@ -137,6 +140,43 @@ export async function runPipeline(rawUrl: string, emit: (e: RunEvent) => void, o
   }
   await writeFile(path.join(outDir, "company.json"), JSON.stringify(companyResult.context, null, 2));
 
+  // 4b. Teach it the taste: four A/B pairs in the brand; every choice becomes a rule
+  // before anything is drawn, so the first pictures already follow it.
+  if (opts.ask) {
+    const tasted = await timed("taste", async () => {
+      // Taste is a bonus: if the model fails, the run goes on without it.
+      const pairs = await planTaste(brand, companyResult.context).catch((err: unknown) => {
+        console.error("taste skipped:", err instanceof Error ? err.message : err);
+        return [];
+      });
+      const picks: { axis: Axis; optionId: string | null }[] = [];
+      for (const [i, pair] of pairs.entries()) {
+        const question: Question = {
+          id: `taste-${pair.axis}`,
+          kind: "taste",
+          title: pair.ask,
+          step: { index: i + 1, total: pairs.length },
+          options: pair.options.map((o) => ({ id: o.id, name: o.label, concept: o.preview.headline, why: o.description, personality: "", file: null, preview: o.preview })),
+        };
+        emit({ type: "question", question });
+        const answer = await opts.ask!(question);
+        emit({ type: "answered", questionId: question.id, optionId: answer?.optionId ?? "", auto: !answer });
+        picks.push({ axis: pair.axis, optionId: answer?.optionId ?? null });
+      }
+      return applyTaste(brand, pairs, picks, brand.version);
+    });
+    if (tasted.taste.length) {
+      brand = store.saveNewVersion(tasted);
+      const tastedFiles = renderRepository(brand, companyResult.context, { url, generatedAt: new Date().toISOString(), pages, outside });
+      for (const [file, content] of Object.entries(tastedFiles)) await writeFile(path.join(outDir, file), content);
+    }
+  }
+
+  // 4c. Touchpoints are written while the pictures draw; the showroom shows them at once.
+  const touchpoints = touchpointsFor(outDir, brand, companyResult.context).catch((err: unknown) => {
+    console.error("touchpoints skipped:", err instanceof Error ? err.message : err);
+  });
+
   // 5. Make the company visible.
   if (opts.visuals !== false) {
     const { plan } = await timed("plan", () => planVisuals(brand, companyResult.context, contextModel));
@@ -168,7 +208,7 @@ export async function runPipeline(rawUrl: string, emit: (e: RunEvent) => void, o
       );
       const options: (ChoiceOption & { option: MascotOption })[] = [];
       for (const p of previews) options.push({ id: p.option.id, name: p.option.name, concept: p.option.concept, why: p.option.why, personality: p.option.personality, file: await save(p.drawn, "brand/mascot/options"), option: p.option });
-      const question: Question = { id: "mascot", title: `Which mascot fits ${brand.identity.name}?`, options: options.map(({ option: _o, ...rest }) => rest) };
+      const question: Question = { id: "mascot", kind: "mascot", title: `Which mascot fits ${brand.identity.name}?`, options: options.map(({ option: _o, ...rest }) => rest) };
       emit({ type: "question", question });
       const answer = (await opts.ask?.(question)) ?? null;
       const pick = options.find((o) => o.id === answer?.optionId && o.file) ?? options.find((o) => o.file) ?? options[0];
@@ -203,6 +243,7 @@ export async function runPipeline(rawUrl: string, emit: (e: RunEvent) => void, o
   }
   store.close();
   await writeFile(path.join(outDir, "brand.json"), JSON.stringify(brand, null, 2));
+  await touchpoints;
   emit({ type: "done", host, version: brand.version, ms: Date.now() - t0 });
   return brand;
 }

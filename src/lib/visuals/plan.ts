@@ -58,7 +58,7 @@ const SPEC = `Return one JSON object, nothing else:
 Skip a visual when the context lacks its facts.`;
 
 export async function planVisuals(brand: Brand, company: CompanyContext, model = "gemini-4-neon"): Promise<{ plan: VisualPlan; call: GeminiResult }> {
-  const context = { name: brand.identity.name, oneLine: brand.identity.oneLine, voice: brand.voice.traits, imagery: brand.assets.imagery, company };
+  const context = { name: brand.identity.name, oneLine: brand.identity.oneLine, voice: brand.voice.traits, imagery: brand.assets.imagery, taste: brand.taste, chosenRules: brand.rules.filter((r) => r.source !== "extracted").map((r) => r.text), company };
   const parts = [{ text: `## Context\n${JSON.stringify(context)}\n\n${SPEC}` }];
   let call = await generate({ model, system: SYSTEM, parts, json: true, temperature: 0.7 });
   let parsed = VisualPlanSchema.safeParse(safeJson(call.text));

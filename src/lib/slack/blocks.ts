@@ -6,6 +6,7 @@ export const STAGE_LABELS: Record<Stage, string> = {
   read: "Read inside and outside",
   brand: "Understand the brand",
   company: "Understand the company",
+  taste: "Calibrate the taste",
   plan: "Plan the pictures",
   choose: "Choose the mascot",
   draw: "Draw in the brand",
@@ -61,9 +62,24 @@ export function choiceBlocks(runId: string, q: Question): { text: string; blocks
   return { text: q.title, blocks };
 }
 
+/** Taste questions are answered with one tap, no form. */
+export function tasteBlocks(runId: string, q: Question): { text: string; blocks: unknown[] } {
+  const step = q.step ? `  _${q.step.index} of ${q.step.total}_` : "";
+  const blocks: unknown[] = [{ type: "section", text: { type: "mrkdwn", text: `*${q.title}*${step}\nTap one. Every choice becomes a rule the agents follow.` } }];
+  for (const o of q.options) {
+    const value: ChoiceValue = { runId, questionId: q.id, optionId: o.id, name: o.name };
+    blocks.push({
+      type: "section",
+      text: { type: "mrkdwn", text: `*${o.name}*: ${o.why}\n> ${o.preview?.headline ?? o.concept}`.slice(0, 2900) },
+      accessory: { type: "button", action_id: `taste_${o.id}`, text: { type: "plain_text", text: o.name.slice(0, 75) }, value: JSON.stringify(value) },
+    });
+  }
+  return { text: q.title, blocks };
+}
+
 export function chosenBlocks(q: Question, optionId: string, comment: string | undefined, auto: boolean): { text: string; blocks: unknown[] } {
   const chosen = q.options.find((o) => o.id === optionId);
-  const text = `${auto ? "Picked automatically" : "Chosen"}: ${chosen?.name ?? optionId}${comment ? `, with the note "${comment}"` : ""}`;
+  const text = `${auto ? "Picked automatically" : "Chosen"}: ${chosen?.name ?? (optionId || "skipped")}${comment ? `, with the note "${comment}"` : ""}`;
   return {
     text,
     blocks: [

@@ -47,6 +47,7 @@ export const sampleBrand: Brand = {
   ],
   examples: [],
   audit: [],
+  taste: [],
   version: "1.0",
   parentVersion: null,
   createdAt: "2026-11-28T15:00:00.000Z",

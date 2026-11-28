@@ -106,3 +106,10 @@ h1, h2, h3 { text-wrap: balance; letter-spacing: -0.02em; }
   .rise, .mascot, .skeleton { animation: none; }
   .btn, .brand .b-btn { transition: none; }
 }
+
+/* A taste option is the card itself: the whole surface is the button. */
+.taste-option { display: block; font: inherit; color: inherit; background: transparent; border: 0; padding: 0; cursor: pointer; transition: transform 160ms var(--ease); }
+.taste-option:active { transform: scale(.97); }
+.taste-option:focus-visible { outline: 2px solid var(--ink-1); outline-offset: 4px; border-radius: var(--r-sm); }
+@media (hover: hover) { .taste-option:hover > div { box-shadow: 0 0 0 2px var(--ink-1); } }
+.taste-option[disabled] { cursor: wait; }

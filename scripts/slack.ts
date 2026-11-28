@@ -3,7 +3,7 @@
 // posts progress in the thread, asks for the mascot with buttons, and ends with the showroom link.
 import { SocketModeClient } from "@slack/socket-mode";
 import { WebClient } from "@slack/web-api";
-import { choiceBlocks, chosenBlocks, extractUrl, noteModal, statusBlocks } from "../src/lib/slack/blocks.ts";
+import { choiceBlocks, chosenBlocks, extractUrl, noteModal, statusBlocks, tasteBlocks } from "../src/lib/slack/blocks.ts";
 import type { ChoiceValue, StatusState } from "../src/lib/slack/blocks.ts";
 import type { Question, RunEvent } from "../src/lib/pipeline.ts";
 import { closePngRenderer, svgToPng } from "../src/lib/svg-png.ts";
@@ -49,6 +49,16 @@ socket.on("interactive", async ({ body, ack }) => {
   if (body.type === "block_actions") {
     await ack();
     const action = body.actions?.[0];
+    // A taste button answers right away.
+    if (action?.action_id?.startsWith("taste_")) {
+      const value = JSON.parse(action.value) as ChoiceValue;
+      await fetch(`${BASE}/api/runs/${value.runId}/answer`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ questionId: value.questionId, optionId: value.optionId }),
+      }).catch(() => {});
+      return;
+    }
     if (!action?.action_id?.startsWith("choose_")) return;
     const value = JSON.parse(action.value) as ChoiceValue;
     const threadTs = body.message?.thread_ts ?? body.message?.ts;
@@ -75,8 +85,7 @@ socket.on("interactive", async ({ body, ack }) => {
 async function follow(runId: string, host: string, where: Thread): Promise<void> {
   const state: StatusState = { host, stages: {} };
   const status = await web.chat.postMessage({ channel: where.channel, thread_ts: where.threadTs, unfurl_links: false, unfurl_media: false, ...statusBlocks(state) } as never);
-  let question: Question | null = null;
-  let choiceTs: string | undefined;
+  const asked = new Map<string, { question: Question; ts?: string }>();
   let pending: ReturnType<typeof setTimeout> | null = null;
   const refresh = () => {
     if (pending) return;
@@ -101,7 +110,12 @@ async function follow(runId: string, host: string, where: Thread): Promise<void>
         refresh();
         break;
       case "question": {
-        question = e.question;
+        const question = e.question;
+        if (question.kind === "taste") {
+          const msg = await web.chat.postMessage({ channel: where.channel, thread_ts: where.threadTs, ...tasteBlocks(runId, question) } as never);
+          asked.set(question.id, { question, ts: msg.ts });
+          break;
+        }
         const files = await Promise.all(
           question.options.filter((o) => o.file).map(async (o) => ({
             file: await svgToPng(await getFile(host, o.file!)),
@@ -111,12 +125,14 @@ async function follow(runId: string, host: string, where: Thread): Promise<void>
         );
         if (files.length) await web.filesUploadV2({ channel_id: where.channel, thread_ts: where.threadTs, initial_comment: "Three mascot directions:", file_uploads: files } as never).catch((err) => console.error("upload", err.message));
         const msg = await web.chat.postMessage({ channel: where.channel, thread_ts: where.threadTs, ...choiceBlocks(runId, question) } as never);
-        choiceTs = msg.ts;
+        asked.set(question.id, { question, ts: msg.ts });
         break;
       }
-      case "answered":
-        if (question && choiceTs) await web.chat.update({ channel: where.channel, ts: choiceTs, ...chosenBlocks(question, e.optionId, e.comment, e.auto) } as never).catch(() => {});
+      case "answered": {
+        const q = asked.get(e.questionId);
+        if (q?.ts) await web.chat.update({ channel: where.channel, ts: q.ts, ...chosenBlocks(q.question, e.optionId, e.comment, e.auto) } as never).catch(() => {});
         break;
+      }
       case "visual":
         if (e.kind === "mascot" && e.file) {
           const png = await svgToPng(await getFile(host, e.file));

@@ -2,9 +2,83 @@
 import { useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import type { Question, RunEvent, Stage } from "@/lib/pipeline.ts";
+import { TasteCard } from "./TasteCard.tsx";
+
+type Answered = Extract<RunEvent, { type: "answered" }>;
+
+async function sendAnswer(runId: string, questionId: string, optionId: string, comment?: string): Promise<string | null> {
+  const res = await fetch(`/api/runs/${runId}/answer`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ questionId, optionId, comment }),
+  });
+  return res.ok ? null : (((await res.json()) as { error?: string }).error ?? "Could not send the choice.");
+}
+
+/** Four A/B choices in the brand. Pointing is enough; every choice becomes a rule. */
+function TasteChoice({ runId, asked, answers, done }: { runId: string; asked: Question[]; answers: Record<string, Answered>; done: boolean }) {
+  const [sending, setSending] = useState<string | null>(null);
+  const [error, setError] = useState<string | null>(null);
+  const current = asked.find((q) => !answers[q.id]);
+
+  async function choose(q: Question, optionId: string) {
+    setSending(`${q.id}:${optionId}`);
+    setError(null);
+    const failed = await sendAnswer(runId, q.id, optionId);
+    if (failed) setError(failed);
+    setSending(null);
+  }
+
+  const picks = asked.map((q) => {
+    const a = answers[q.id];
+    const o = q.options.find((x) => x.id === a?.optionId);
+    return { id: q.id, label: o?.name ?? (a ? "skipped" : null) };
+  });
+
+  return (
+    <div className="card p-5 rise">
+      <div className="flex flex-wrap items-baseline gap-3">
+        <h2 className="text-[17px] font-[650]">{current && !done ? current.title : "Your taste"}</h2>
+        <span className="ml-auto text-[13px] muted">
+          {current && !done && current.step ? <span className="num">{current.step.index} of {current.step.total} · </span> : null}
+          Every choice becomes a rule
+        </span>
+      </div>
+      {current && !done ? (
+        <div key={current.id} className="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4 rise">
+          {current.options.map((o) => (
+            <button
+              key={o.id}
+              type="button"
+              className="taste-option text-left"
+              disabled={sending !== null}
+              onClick={() => void choose(current, o.id)}
+              aria-label={`Choose ${o.name}: ${o.why}`}
+            >
+              {o.preview ? <TasteCard p={o.preview} label={o.name} /> : null}
+              <span className="flex items-center gap-2 mt-3">
+                <span className="font-[650]">{o.name}</span>
+                {sending === `${current.id}:${o.id}` ? <span className="spinner" aria-hidden /> : null}
+              </span>
+              <span className="block text-[13px] muted mt-1">{o.why}</span>
+            </button>
+          ))}
+        </div>
+      ) : null}
+      {picks.some((p) => p.label) ? (
+        <p className="mt-4 text-[13px] muted">
+          {picks.filter((p) => p.label).map((p, i) => (
+            <span key={p.id}>{i ? " · " : ""}<span className={p.label === "skipped" ? "faint" : "font-[600] text-[var(--ink-1)]"}>{p.label}</span></span>
+          ))}
+        </p>
+      ) : null}
+      {error ? <p role="alert" className="text-[13px] mt-2" style={{ color: "var(--crit)" }}>{error}</p> : null}
+    </div>
+  );
+}
 
 /** The person stays in the loop: three directions with reasons, one choice, an optional note. */
-function MascotChoice({ runId, host, question, answered, final }: { runId: string; host: string; question: Question; answered?: Extract<RunEvent, { type: "answered" }>; final: string | null }) {
+function MascotChoice({ runId, host, question, answered, final }: { runId: string; host: string; question: Question; answered?: Answered; final: string | null }) {
   const [comment, setComment] = useState("");
   const [sending, setSending] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
@@ -13,13 +87,9 @@ function MascotChoice({ runId, host, question, answered, final }: { runId: strin
   async function choose(optionId: string) {
     setSending(optionId);
     setError(null);
-    const res = await fetch(`/api/runs/${runId}/answer`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ questionId: question.id, optionId, comment: comment.trim() || undefined }),
-    });
-    if (!res.ok) {
-      setError(((await res.json()) as { error?: string }).error ?? "Could not send the choice.");
+    const failed = await sendAnswer(runId, question.id, optionId, comment.trim() || undefined);
+    if (failed) {
+      setError(failed);
       setSending(null);
     }
   }
@@ -73,6 +143,7 @@ const STAGES: { id: Stage; label: string; doing: string }[] = [
   { id: "read", label: "Read inside and outside", doing: "Own pages, press, competitors, reviews" },
   { id: "brand", label: "Understand the brand", doing: "Colors, type, motion, voice, rules, audit" },
   { id: "company", label: "Understand the company", doing: "Products, pricing, customers, positioning" },
+  { id: "taste", label: "Calibrate the taste", doing: "Four A/B choices in your brand" },
   { id: "plan", label: "Plan the pictures", doing: "Three mascot ideas and pictures of the company" },
   { id: "choose", label: "Choose the mascot", doing: "You pick one of three, with a note if you like" },
   { id: "draw", label: "Draw in the brand", doing: "F13 draws, inherit applies the brand" },
@@ -86,7 +157,9 @@ type State = {
   company?: Extract<RunEvent, { type: "company" }>;
   plan?: Extract<RunEvent, { type: "plan" }>;
   question?: Extract<RunEvent, { type: "question" }>;
-  answered?: Extract<RunEvent, { type: "answered" }>;
+  answered?: Answered;
+  tasteAsked: Question[];
+  tasteAnswers: Record<string, Answered>;
   visuals: Extract<RunEvent, { type: "visual" }>[];
   done?: Extract<RunEvent, { type: "done" }>;
   error?: string;
@@ -95,6 +168,8 @@ type State = {
 const initial = (): State => ({
   status: Object.fromEntries(STAGES.map((s) => [s.id, { state: "waiting" }])) as State["status"],
   visuals: [],
+  tasteAsked: [],
+  tasteAnswers: {},
 });
 
 function reduce(s: State, e: RunEvent): State {
@@ -105,15 +180,20 @@ function reduce(s: State, e: RunEvent): State {
       return { ...s, visuals: [...s.visuals, e] };
     case "error":
       return { ...s, error: e.message };
+    case "question":
+      return e.question.kind === "taste" ? { ...s, tasteAsked: [...s.tasteAsked.filter((q) => q.id !== e.question.id), e.question] } : { ...s, question: e };
+    case "answered":
+      return e.questionId.startsWith("taste-") ? { ...s, tasteAnswers: { ...s.tasteAnswers, [e.questionId]: e } } : { ...s, answered: e };
     default:
       return { ...s, [e.type]: e };
   }
 }
 
-export function RunView({ id }: { id: string }) {
+export function RunView({ id, startedAt }: { id: string; startedAt?: number }) {
   const router = useRouter();
   const [state, setState] = useState<State>(initial);
-  const [started] = useState(() => Date.now());
+  // The run's own start, so a reload keeps counting from where it was.
+  const [started] = useState(() => startedAt ?? Date.now());
   const [now, setNow] = useState(() => Date.now());
 
   useEffect(() => {
@@ -144,7 +224,7 @@ export function RunView({ id }: { id: string }) {
   return (
     <div className="grid grid-cols-1 lg:grid-cols-[300px_1fr] gap-10">
       <aside>
-        <p className="mono text-[12px] faint num">{elapsed}s</p>
+        <p className="mono text-[12px] faint num" suppressHydrationWarning>{elapsed}s</p>
         <h1 className="text-[22px] font-[650] mt-1">{state.brand?.name ?? host ?? "Starting"}</h1>
         <ol className="mt-6 flex flex-col">
           {STAGES.map((s, i) => {
@@ -224,6 +304,10 @@ export function RunView({ id }: { id: string }) {
               {state.company.products} products · {state.company.customers} named customers · {state.company.competitors} competitors · {state.company.openQuestions} open questions
             </p>
           </div>
+        ) : null}
+
+        {state.tasteAsked.length ? (
+          <TasteChoice runId={id} asked={state.tasteAsked} answers={state.tasteAnswers} done={state.status.taste.state === "done"} />
         ) : null}
 
         {state.plan && !state.question ? (
