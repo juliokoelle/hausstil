@@ -356,3 +356,46 @@ html { scroll-padding-top: 80px; }
 .panel-row .bswitch, .gl-bar .bswitch { min-width: 0; }
 @media (max-width: 1080px) { .taste-pairs { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 640px) { .tp-two { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px; } .tc { padding: 12px !important; } .tc-sub { display: none; } }
+
+/* Julio 29 Nov: nothing may be cut off, and the wide page from his laptop at every window size */
+.page { width: min(1600px, 100% - 64px); }
+@media (max-width: 640px) { .page { width: min(1600px, 100% - 32px); } }
+
+/* taste cards grow with their text; both cards of a pair stay equally tall */
+.tp-two { grid-template-rows: auto auto auto; align-items: stretch; }
+.tp-side { display: grid; grid-row: span 3; grid-template-rows: subgrid; gap: 6px; align-content: start; }
+.tc { aspect-ratio: auto; min-height: 190px; height: 100%; overflow: visible; }
+.tc > * { flex-shrink: 0; }
+.tc-head, .tc-sub { display: block; -webkit-line-clamp: unset; overflow: visible; }
+.tp-card { height: auto; min-height: 148px; }
+.tp-card .tp-art { overflow: visible; }
+@media (max-width: 640px) { .tc-sub { display: block; } .tc { min-height: 150px; } }
+
+/* walkthrough: room to grow instead of cutting */
+.tour-body { height: auto; min-height: 352px; overflow: visible; }
+.tb-vis { height: auto; overflow: visible; }
+@media (max-width: 640px) { .tour-body { height: auto; min-height: 0; overflow: visible; } }
+/* no clipped text: type specimen, figure notes */
+.trow .spec { overflow: visible; line-height: 1.15; }
+.big-meta { height: auto; min-height: 96px; overflow: visible; }
+.big-meta span { display: block; -webkit-line-clamp: unset; overflow: visible; }
+.char-grid--fixed .ch-meta { height: auto; min-height: 84px; overflow: visible; }
+.char-grid--fixed .ch-meta small { display: block; -webkit-line-clamp: unset; overflow: visible; }
+
+/* Julio 29 Nov: figures sit on a stage that follows light and dark, with a soft gradient in the brand's accent */
+:root { --stage-base: #f1f1f5; --stage-top: #fbfbfd; --stage-glow: 30%; }
+:root[data-theme="dark"] { --stage-base: #0e0e13; --stage-top: #17171d; --stage-glow: 44%; }
+.bcard .bc-stage, .big-stage, .state-stage, .ch-stage, .tb-figs img, .sl-figs img, .big-states button {
+  background:
+    radial-gradient(72% 68% at 50% 62%, color-mix(in srgb, var(--bacc, #6a3cf5) var(--stage-glow), transparent), transparent 74%),
+    linear-gradient(180deg, var(--stage-top), var(--stage-base));
+}
+.big-states button[aria-pressed="true"] { box-shadow: inset 0 0 0 2px var(--acc); }
+
+/* figure tiles: the stage keeps its corners, the label is never cut */
+.char-grid--fixed .ch { overflow: visible; }
+.char-grid--fixed .ch-stage { flex: none; border-radius: var(--r-sm) var(--r-sm) 0 0; overflow: hidden; }
+.big-states { height: auto; min-height: 82px; grid-template-columns: repeat(6, minmax(0, 64px)); }
+.sl-head { flex-wrap: wrap; row-gap: 2px; }
+.sl-head span { white-space: normal; overflow: visible; }
+.tp-cap { justify-content: flex-start; flex-wrap: wrap; gap: 6px 8px; min-width: 0; }

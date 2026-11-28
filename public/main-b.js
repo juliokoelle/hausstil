@@ -64,7 +64,43 @@
   }
   const logoEl = (d, cls) => (d && d.logo ? h('img', { src: url(d, d.logo), alt: `${d.name} logo`, class: cls, loading: 'lazy' }) : null);
   const bgOf = (d) => { const c = (d && d.colors || []).find((x) => x.role === 'background'); return c ? c.hex : '#ffffff'; };
-  const tileFor = (el, d) => { if (!el || !d) return; const bg = bgOf(d); el.style.setProperty('--lbg', bg); el.style.setProperty('--lfg', inkOn(bg)); };
+  const toneCache = new Map();
+  function logoTone(img) {
+    // average brightness of the logo's visible pixels; null when the image cannot be read
+    try {
+      const c = document.createElement('canvas'); c.width = 32; c.height = 32;
+      const x = c.getContext('2d', { willReadFrequently: true });
+      x.drawImage(img, 0, 0, 32, 32);
+      const px = x.getImageData(0, 0, 32, 32).data;
+      let sum = 0, n = 0, opaque = 0;
+      for (let i = 0; i < px.length; i += 4) {
+        const a = px[i + 3] / 255;
+        if (a > 0.5) { opaque++; sum += (0.2126 * px[i] + 0.7152 * px[i + 1] + 0.0722 * px[i + 2]) / 255; n++; }
+      }
+      if (!n) return 'empty';
+      if (opaque / 1024 > 0.92) return 'own';   // the logo brings its own background
+      return sum / n > 0.62 ? 'light' : 'dark';
+    } catch (e) { return 'unreadable'; }   // a logo from another domain
+  }
+  const tileFor = (el, d) => {
+    if (!el || !d) return;
+    const setBg = (bg) => { el.style.setProperty('--lbg', bg); el.style.setProperty('--lfg', inkOn(bg)); };
+    const img = el.querySelector('img');
+    if (!img) { setBg('#ffffff'); return; }
+    const apply = (tries = 0) => {
+      const key = img.currentSrc || img.src;
+      let tone = toneCache.get(key);
+      if (tone === undefined) {
+        tone = logoTone(img);
+        // an SVG can come back empty on its first draw: try again shortly
+        if (tone === 'empty' && tries < 4) { setTimeout(() => apply(tries + 1), 80 * (tries + 1)); return; }
+        toneCache.set(key, tone);
+      }
+      setBg(tone === 'light' ? '#16161a' : tone === 'dark' || tone === 'own' ? '#ffffff' : bgOf(d));
+    };
+    setBg('#ffffff');
+    if (img.complete && img.naturalWidth) apply(); else img.addEventListener('load', () => apply(), { once: true });
+  };
   const accentOf = (d) => {
     const c = (d.colors || []);
     const pick = c.find((x) => x.role === 'accent' && !/^#(f|e)/i.test(x.hex)) || c.find((x) => x.role === 'primary') || c.find((x) => x.role === 'accent') || c[0];
@@ -600,7 +636,7 @@
     const row = fillC('states', (c.states || []).slice(0, 6).map((st) => h('figure', { class: 'state' },
       h('div', { class: 'state-stage' }, h('img', { src: url(d, st.image), alt: `${who}, ${st.name}`, loading: 'lazy' })),
       h('figcaption', { class: 'state-meta' }, h('b', {}, st.name), h('p', {}, rich(st.when))))));
-    if (row) row.style.setProperty('--sbg', bgOf(d));
+    if (row) { row.style.setProperty('--sbg', bgOf(d)); row.style.setProperty('--bacc', accentOf(d)); }
     fillC('rules', (c.rules || []).slice(0, 3).map((r) => h('li', {}, rich(r))));
   }
 
@@ -658,6 +694,7 @@
     tourBar.style.width = `${((tourStep + 1) / STEP_NAMES.length) * 100}%`;
     tourBody.textContent = '';
     tourBody.style.setProperty('--sbg', bgOf(d));
+    tourBody.style.setProperty('--bacc', accentOf(d));
     tourBody.append(h('div', { class: 'tb' }, tourContent(d, tourStep)));
   }
   const stopTour = () => { clearInterval(tourTimer); tourTimer = null; };
@@ -751,7 +788,7 @@
     const figs = (d.characters || []).slice(-3);
     const list = figs.length ? figs.map((c) => ({ n: c.name, s: url(d, c.image) })) : (d.mascot ? [{ n: d.mascot.name, s: url(d, d.mascot.image) }] : []);
     if (list.length) {
-      msg.lastChild.append(h('div', { class: 'sl-text', style: 'margin-top:10px' }, 'Pick a mascot:'), h('div', { class: 'sl-figs', style: `--sbg:${bgOf(d)}` }, list.map((f) => h('figure', {}, h('img', { src: f.s, alt: f.n }), h('span', {}, f.n)))));
+      msg.lastChild.append(h('div', { class: 'sl-text', style: 'margin-top:10px' }, 'Pick a mascot:'), h('div', { class: 'sl-figs', style: `--sbg:${bgOf(d)};--bacc:${accentOf(d)}` }, list.map((f) => h('figure', {}, h('img', { src: f.s, alt: f.n }), h('span', {}, f.n)))));
       slScroll();
       await wait(800);
     }
