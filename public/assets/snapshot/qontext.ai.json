@@ -102,6 +102,24 @@
    "image": "/assets/snapshot/qontext.ai/char-5.webp",
    "note": "happy eyes as two white arcs, like a smile",
    "refinedFrom": "r2-2"
+  },
+  {
+   "name": "Quin",
+   "image": "/assets/snapshot/qontext.ai/char-6.webp",
+   "note": null,
+   "refinedFrom": null
+  },
+  {
+   "name": "Tove",
+   "image": "/assets/snapshot/qontext.ai/char-7.webp",
+   "note": null,
+   "refinedFrom": null
+  },
+  {
+   "name": "Orin",
+   "image": "/assets/snapshot/qontext.ai/char-8.webp",
+   "note": null,
+   "refinedFrom": null
   }
  ],
  "pictures": [
