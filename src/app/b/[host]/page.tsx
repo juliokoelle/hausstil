@@ -14,6 +14,7 @@ import { Touchpoints } from "@/components/showroom/Touchpoints.tsx";
 import { Inspector } from "@/components/showroom/Inspector.tsx";
 import { TasteFingerprint } from "@/components/showroom/TasteFingerprint.tsx";
 import { MascotStudio } from "@/components/showroom/MascotStudio.tsx";
+import { RestoreVersion } from "@/components/showroom/RestoreVersion.tsx";
 import { studioCandidates } from "@/lib/mascot-studio.ts";
 import type { TasteItem } from "@/components/showroom/TasteFingerprint.tsx";
 import { AXES, previewFor } from "@/lib/taste.ts";
@@ -300,8 +301,8 @@ export default async function BrandPage({ params }: { params: Promise<{ host: st
                   <li key={v.version} className="grid grid-cols-[56px_minmax(0,1fr)_auto] md:grid-cols-[64px_150px_minmax(0,1fr)_auto] gap-4 py-3 border-t b-line first:border-t-0">
                     <span className="mono">v{v.version}</span>
                     <span className="b-muted num hidden md:block">{new Date(v.createdAt).toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short" })}</span>
-                    <span>{change ? <>Correction &ldquo;{change.instruction}&rdquo;. <span className="b-muted">{change.summary}</span></> : <span className="b-muted">Built from the website</span>}</span>
-                    {v.version === brand.version ? <span className="text-[13px]">current</span> : <span />}
+                    <span>{change ? <>&ldquo;{change.instruction}&rdquo;. <span className="b-muted">{change.summary}</span></> : <span className="b-muted">Built from the website</span>}</span>
+                    {v.version === brand.version ? <span className="text-[13px]">current</span> : <RestoreVersion host={host} version={v.version} />}
                   </li>
                 );
               })}
