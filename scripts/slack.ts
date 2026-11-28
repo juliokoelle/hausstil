@@ -3,7 +3,7 @@
 // posts progress in the thread, asks for the mascot with buttons, and ends with the showroom link.
 import { SocketModeClient } from "@slack/socket-mode";
 import { WebClient } from "@slack/web-api";
-import { choiceBlocks, chosenBlocks, extractUrl, noteModal, statusBlocks, tasteBlocks } from "../src/lib/slack/blocks.ts";
+import { choiceBlocks, chosenBlocks, extractUrl, noteModal, parseChoice, statusBlocks, tasteBlocks } from "../src/lib/slack/blocks.ts";
 import type { ChoiceValue, StatusState } from "../src/lib/slack/blocks.ts";
 import type { Question, RunEvent } from "../src/lib/pipeline.ts";
 import { closePngRenderer, svgToPng } from "../src/lib/svg-png.ts";
@@ -51,7 +51,8 @@ socket.on("interactive", async ({ body, ack }) => {
     const action = body.actions?.[0];
     // A taste button answers right away.
     if (action?.action_id?.startsWith("taste_")) {
-      const value = JSON.parse(action.value) as ChoiceValue;
+      const value = parseChoice(action.value);
+      if (!value) return;
       await fetch(`${BASE}/api/runs/${value.runId}/answer`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
@@ -60,7 +61,8 @@ socket.on("interactive", async ({ body, ack }) => {
       return;
     }
     if (!action?.action_id?.startsWith("choose_")) return;
-    const value = JSON.parse(action.value) as ChoiceValue;
+    const value = parseChoice(action.value);
+    if (!value) return;
     const threadTs = body.message?.thread_ts ?? body.message?.ts;
     await web.views.open({ trigger_id: body.trigger_id, view: noteModal({ ...value, channel: body.channel.id, threadTs }) as never });
     return;
@@ -68,14 +70,17 @@ socket.on("interactive", async ({ body, ack }) => {
   // The form was sent: answer the run.
   if (body.type === "view_submission" && body.view?.callback_id === "mascot_note") {
     await ack();
-    const meta = JSON.parse(body.view.private_metadata) as ChoiceValue & { channel: string; threadTs: string };
+    const meta = parseChoice(body.view.private_metadata ?? "");
+    const extra = JSON.parse(body.view.private_metadata ?? "{}") as { channel?: unknown; threadTs?: unknown };
+    if (!meta || typeof extra.channel !== "string" || typeof extra.threadTs !== "string") return;
+    const where = { channel: extra.channel, threadTs: extra.threadTs };
     const note = body.view.state?.values?.note?.value?.value as string | null | undefined;
     const res = await fetch(`${BASE}/api/runs/${meta.runId}/answer`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ questionId: meta.questionId, optionId: meta.optionId, comment: note ?? undefined }),
     });
-    if (!res.ok) await say({ channel: meta.channel, threadTs: meta.threadTs }, "That choice did not go through, the mascot was already chosen.");
+    if (!res.ok) await say(where, "That choice did not go through, the mascot was already chosen.");
     return;
   }
   await ack();

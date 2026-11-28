@@ -46,6 +46,19 @@ export function statusBlocks(s: StatusState): { text: string; blocks: unknown[] 
 
 export type ChoiceValue = { runId: string; questionId: string; optionId: string; name: string };
 
+/** Button values come back from Slack: accept only the shape we sent, nothing that reshapes a URL. */
+export function parseChoice(raw: string): ChoiceValue | null {
+  try {
+    const v = JSON.parse(raw) as Partial<ChoiceValue>;
+    if (typeof v.runId !== "string" || !/^[0-9a-f-]{36}$/.test(v.runId)) return null;
+    if (typeof v.questionId !== "string" || !/^(mascot|taste-[a-z]+)$/.test(v.questionId)) return null;
+    if (typeof v.optionId !== "string" || !/^[a-z0-9-]{1,40}$/i.test(v.optionId)) return null;
+    return { runId: v.runId, questionId: v.questionId, optionId: v.optionId, name: String(v.name ?? "").slice(0, 60) };
+  } catch {
+    return null;
+  }
+}
+
 export function choiceBlocks(runId: string, q: Question): { text: string; blocks: unknown[] } {
   const blocks: unknown[] = [{ type: "section", text: { type: "mrkdwn", text: `*${q.title}*\nThree directions, each with a reason. Choose one; you can add a note for the drawing. The pictures keep drawing while you decide.` } }];
   for (const o of q.options) {

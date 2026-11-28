@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { choiceBlocks, extractUrl, statusBlocks, tasteBlocks } from "./blocks.ts";
+import { choiceBlocks, extractUrl, parseChoice, statusBlocks, tasteBlocks } from "./blocks.ts";
 
 test("extracts the company URL from a Slack mention", () => {
   assert.equal(extractUrl("<@U123> <https://qontext.ai|qontext.ai>"), "https://qontext.ai");
@@ -45,4 +45,12 @@ test("taste options answer with one tap and show the step", () => {
   assert.match(JSON.stringify(blocks[0]), /1 of 4/);
   const buttons = (blocks as { accessory?: { action_id: string; value: string } }[]).filter((b) => b.accessory).map((b) => [b.accessory!.action_id, JSON.parse(b.accessory!.value).optionId]);
   assert.deepEqual(buttons, [["taste_a", "a"], ["taste_b", "b"]]);
+});
+
+test("only button values of the shape we sent are accepted", () => {
+  const ok = { runId: "98603299-2f96-476b-b96e-d9736933d6f5", questionId: "taste-tone", optionId: "a", name: "Calm" };
+  assert.deepEqual(parseChoice(JSON.stringify(ok)), ok);
+  assert.equal(parseChoice(JSON.stringify({ ...ok, runId: "../../api/runs" })), null);
+  assert.equal(parseChoice(JSON.stringify({ ...ok, questionId: "x?y=1" })), null);
+  assert.equal(parseChoice("not json"), null);
 });

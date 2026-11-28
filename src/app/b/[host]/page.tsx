@@ -52,7 +52,7 @@ export default async function BrandPage({ params }: { params: Promise<{ host: st
 
       <div className="brand" style={style as React.CSSProperties}>
         <main className="mx-auto max-w-[1120px] px-6">
-          <section className="grid grid-cols-1 lg:grid-cols-[1fr_520px] gap-12 items-center py-16">
+          <section className="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_520px] gap-12 items-center py-16">
             <div className="rise">
               {logoSrc ? (
                 // eslint-disable-next-line @next/next/no-img-element
@@ -94,14 +94,14 @@ export default async function BrandPage({ params }: { params: Promise<{ host: st
               ))}
             </div>
 
-            <div className="grid grid-cols-1 lg:grid-cols-[1fr_340px] gap-8 mt-10">
-              <div className="b-card p-6">
+            <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_340px] gap-8 mt-10">
+              <div className="b-card p-6 min-w-0">
                 <p className="text-[13px] b-muted mb-4">{[...new Set(t.typography.families.map((f) => `${f.name.split(",")[0].replace(/["']/g, "")} (${f.role})`))].join(" · ")}</p>
                 <div className="flex flex-col gap-4">
                   {t.typography.scale.map((s) => (
                     <div key={s.name} className="flex items-baseline gap-4 border-t b-line pt-3 first:border-t-0 first:pt-0">
                       <span className="mono text-[12px] b-muted w-16 shrink-0">{s.name}</span>
-                      <span className="truncate" style={{ fontSize: Math.min(s.sizePx, 56), fontWeight: s.weight, lineHeight: s.lineHeight, letterSpacing: s.letterSpacing, fontFamily: s.name === "body" || s.name === "small" || s.name === "caption" ? "var(--b-font-body)" : "var(--b-font-heading)" }}>
+                      <span className="truncate min-w-0" style={{ fontSize: Math.min(s.sizePx, 56), fontWeight: s.weight, lineHeight: s.lineHeight, letterSpacing: s.letterSpacing, fontFamily: s.name === "body" || s.name === "small" || s.name === "caption" ? "var(--b-font-body)" : "var(--b-font-heading)" }}>
                         {s.name === "body" || s.name === "small" || s.name === "caption" ? brand.voice.examples[0] ?? brand.identity.oneLine : brand.identity.name}
                       </span>
                       <span className="mono text-[12px] b-muted ml-auto shrink-0">{s.sizePx}/{s.weight}</span>
@@ -163,7 +163,7 @@ export default async function BrandPage({ params }: { params: Promise<{ host: st
 
           {mascot ? (
             <Section n="02" title={`Meet ${mascot.name}`} note="Gemini proposes, a person chooses, F13 draws, inherit applies the brand">
-              <div className="grid grid-cols-1 lg:grid-cols-[360px_1fr] gap-12 items-center">
+              <div className="grid grid-cols-1 lg:grid-cols-[360px_minmax(0,1fr)] gap-12 items-center">
                 {mascot.images[0] ? (
                   // eslint-disable-next-line @next/next/no-img-element
                   <img src={file(mascot.images[0].path)} alt={mascot.name} className="mascot w-full aspect-square object-contain" />
@@ -228,7 +228,7 @@ export default async function BrandPage({ params }: { params: Promise<{ host: st
           <Section n="07" title="Rules agents follow" note="Every rule is one checkable instruction">
             <ol className="flex flex-col">
               {brand.rules.map((r, i) => (
-                <li key={r.id} className="grid grid-cols-[32px_96px_1fr_auto] gap-3 py-3 border-t b-line first:border-t-0 text-[14px]">
+                <li key={r.id} className="grid grid-cols-[32px_96px_minmax(0,1fr)_auto] gap-3 py-3 border-t b-line first:border-t-0 text-[14px]">
                   <span className="mono text-[12px] b-muted pt-[2px]">{String(i + 1).padStart(2, "0")}</span>
                   <span className="text-[13px] b-muted">{r.area}</span>
                   <span>{r.text}</span>
@@ -247,9 +247,9 @@ export default async function BrandPage({ params }: { params: Promise<{ host: st
               {versions.map((v) => {
                 const change = repo.changes.find((c) => c.version === v.version);
                 return (
-                  <li key={v.version} className="grid grid-cols-[64px_150px_1fr_auto] gap-4 py-3 border-t b-line first:border-t-0">
+                  <li key={v.version} className="grid grid-cols-[56px_minmax(0,1fr)_auto] md:grid-cols-[64px_150px_minmax(0,1fr)_auto] gap-4 py-3 border-t b-line first:border-t-0">
                     <span className="mono">v{v.version}</span>
-                    <span className="b-muted num">{new Date(v.createdAt).toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short" })}</span>
+                    <span className="b-muted num hidden md:block">{new Date(v.createdAt).toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short" })}</span>
                     <span>{change ? <>Correction &ldquo;{change.instruction}&rdquo;. <span className="b-muted">{change.summary}</span></> : <span className="b-muted">Built from the website</span>}</span>
                     {v.version === brand.version ? <span className="text-[13px]">current</span> : <span />}
                   </li>
