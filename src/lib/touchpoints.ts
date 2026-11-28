@@ -8,6 +8,7 @@ import type { Brand } from "./brand/schema.ts";
 import type { CompanyContext } from "./context/schema.ts";
 import { generate, parseJson } from "./gemini.ts";
 import { checkOutput } from "./check/judge.ts";
+import { within } from "./paths.ts";
 
 const CopySchema = z.object({
   hero: z.object({ eyebrow: z.string(), headline: z.string(), sub: z.string(), cta: z.string() }),
@@ -69,14 +70,14 @@ const inFlight = new Map<string, Promise<Touchpoints>>();
 
 /** Stored touchpoints, rewritten when the voice, rules or taste changed since. */
 export async function touchpointsFor(dir: string, brand: Brand, company: CompanyContext): Promise<Touchpoints> {
-  const stored = await readFile(path.join(dir, FILE), "utf8").then((s) => JSON.parse(s) as Touchpoints).catch(() => null);
+  const stored = await readFile(within(dir, FILE), "utf8").then((s) => JSON.parse(s) as Touchpoints).catch(() => null);
   if (stored && stored.key === copyKey(brand)) return stored;
   const running = inFlight.get(dir);
   if (running) return running;
   const job = writeTouchpoints(brand, company)
     .then(async (t) => {
-      await mkdir(path.join(dir, "brand"), { recursive: true });
-      await writeFile(path.join(dir, FILE), JSON.stringify(t, null, 2));
+      await mkdir(within(dir, "brand"), { recursive: true });
+      await writeFile(within(dir, FILE), JSON.stringify(t, null, 2));
       return t;
     })
     .finally(() => inFlight.delete(dir));

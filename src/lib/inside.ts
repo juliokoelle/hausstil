@@ -3,6 +3,7 @@
 // which is often older than the brand. Nothing outside that folder is read.
 import { readdir, readFile, stat } from "node:fs/promises";
 import path from "node:path";
+import { hostDir, validHost, within } from "./paths.ts";
 
 export type Inside = {
   docs: { name: string; text: string }[];
@@ -17,10 +18,10 @@ const MAX_TEXT = 80_000;
 const MAX_IMAGES = 6;
 const MAX_IMAGE_BYTES = 4 * 1024 * 1024;
 
-export const insideDir = (host: string) => path.join(process.cwd(), "data", "inside", host);
+export const insideDir = (host: string) => hostDir(path.join(process.cwd(), "data", "inside"), host);
 
 export async function readInside(host: string): Promise<Inside | null> {
-  if (!/^[a-z0-9.-]+$/.test(host)) return null;
+  if (!validHost(host)) return null;
   const root = insideDir(host);
   const files = await walk(root, 2).catch(() => []);
   if (!files.length) return null;
@@ -29,7 +30,7 @@ export async function readInside(host: string): Promise<Inside | null> {
   let total = 0;
   for (const rel of files.sort()) {
     const ext = path.extname(rel).toLowerCase();
-    const full = path.join(root, rel);
+    const full = within(root, rel);
     if (TEXT.has(ext) && total < MAX_TEXT) {
       const text = (await readFile(full, "utf8")).slice(0, MAX_DOC);
       total += text.length;
@@ -54,7 +55,7 @@ async function walk(dir: string, depth: number, prefix = ""): Promise<string[]> 
   for (const entry of await readdir(dir, { withFileTypes: true })) {
     if (entry.name.startsWith(".")) continue;
     const rel = path.join(prefix, entry.name);
-    if (entry.isDirectory() && depth > 0) out.push(...(await walk(path.join(dir, entry.name), depth - 1, rel)));
+    if (entry.isDirectory() && depth > 0) out.push(...(await walk(within(dir, entry.name), depth - 1, rel)));
     else if (entry.isFile()) out.push(rel);
   }
   return out;

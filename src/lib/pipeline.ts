@@ -16,6 +16,7 @@ import { BrandStore } from "./store/db.ts";
 import { applyTaste, planTaste } from "./taste.ts";
 import { touchpointsFor } from "./touchpoints.ts";
 import { readInside } from "./inside.ts";
+import { hostDir, within } from "./paths.ts";
 import type { Axis, TastePreview } from "./taste.ts";
 
 export type Stage = "look" | "read" | "brand" | "company" | "taste" | "plan" | "choose" | "draw";
@@ -47,7 +48,7 @@ export type PipelineOptions = {
 };
 
 export const DATA_DIR = path.join(process.cwd(), "data");
-export const repoDir = (host: string) => path.join(DATA_DIR, "context", host);
+export const repoDir = (host: string) => hostDir(path.join(DATA_DIR, "context"), host);
 export const hostOf = (url: string) => new URL(normalizeUrl(url)).hostname.replace(/^www\./, "");
 
 const exists = (p: string) => access(p).then(() => true, () => false);
@@ -57,7 +58,7 @@ export async function runPipeline(rawUrl: string, emit: (e: RunEvent) => void, o
   const contextModel = opts.contextModel ?? "gemini-4-neon";
   const url = normalizeUrl(rawUrl);
   const host = hostOf(url);
-  const cacheDir = path.join(DATA_DIR, "captures", host);
+  const cacheDir = hostDir(path.join(DATA_DIR, "captures"), host);
   const t0 = Date.now();
   const timed = async <T>(stage: Stage, fn: () => Promise<T>): Promise<T> => {
     const t = Date.now();
@@ -69,25 +70,25 @@ export async function runPipeline(rawUrl: string, emit: (e: RunEvent) => void, o
 
   // 1. Look at the site.
   const { signals, screenshot, fullPage } = await timed("look", async () => {
-    if (!opts.fresh && (await exists(path.join(cacheDir, "signals.json")))) {
+    if (!opts.fresh && (await exists(within(cacheDir, "signals.json")))) {
       return {
-        signals: JSON.parse(await readFile(path.join(cacheDir, "signals.json"), "utf8")).signals as PageSignals,
-        screenshot: await readFile(path.join(cacheDir, "viewport.png")),
-        fullPage: await readFile(path.join(cacheDir, "full.png")),
+        signals: JSON.parse(await readFile(within(cacheDir, "signals.json"), "utf8")).signals as PageSignals,
+        screenshot: await readFile(within(cacheDir, "viewport.png")),
+        fullPage: await readFile(within(cacheDir, "full.png")),
       };
     }
     const c = await capture(url);
     await mkdir(cacheDir, { recursive: true });
-    await writeFile(path.join(cacheDir, "viewport.png"), c.screenshot);
-    await writeFile(path.join(cacheDir, "full.png"), c.fullPage);
-    await writeFile(path.join(cacheDir, "signals.json"), JSON.stringify({ ...c, screenshot: undefined, fullPage: undefined }, null, 2));
+    await writeFile(within(cacheDir, "viewport.png"), c.screenshot);
+    await writeFile(within(cacheDir, "full.png"), c.fullPage);
+    await writeFile(within(cacheDir, "signals.json"), JSON.stringify({ ...c, screenshot: undefined, fullPage: undefined }, null, 2));
     return c;
   });
   // Start a clean repository and show the screenshot right away.
   const outDir = repoDir(host);
   await rm(outDir, { recursive: true, force: true });
   await mkdir(outDir, { recursive: true });
-  await copyFile(path.join(cacheDir, "viewport.png"), path.join(outDir, "screenshot.png"));
+  await copyFile(within(cacheDir, "viewport.png"), within(outDir, "screenshot.png"));
   emit({
     type: "look",
     host,
@@ -98,7 +99,7 @@ export async function runPipeline(rawUrl: string, emit: (e: RunEvent) => void, o
 
   // 2. Read the company's own pages and the outside view.
   const { pages, outside } = await timed("read", async () => {
-    const cache = path.join(cacheDir, "sources.json");
+    const cache = within(cacheDir, "sources.json");
     if (!opts.fresh && (await exists(cache))) return JSON.parse(await readFile(cache, "utf8")) as { pages: Page[]; outside: Mention[] };
     const name = signals.title.split(/\s[|·–—:-]\s|[|·–—]/)[0].trim() || host;
     const [pages, outside] = await Promise.all([crawlSite(url), searchOutside(name, host)]);
@@ -108,7 +109,7 @@ export async function runPipeline(rawUrl: string, emit: (e: RunEvent) => void, o
   });
   // The company's own files, if a person put them in data/inside/<host>/. They win over the website.
   const inside = await readInside(host);
-  if (inside) await writeFile(path.join(outDir, "inside.md"), `# Internal sources\n\nThe company's own files. Where they disagree with the website, they win.\n\n${[...inside.docs.map((d) => d.name), ...inside.images.map((i) => i.name)].map((n) => `- inside:${n}`).join("\n")}\n`);
+  if (inside) await writeFile(within(outDir, "inside.md"), `# Internal sources\n\nThe company's own files. Where they disagree with the website, they win.\n\n${[...inside.docs.map((d) => d.name), ...inside.images.map((i) => i.name)].map((n) => `- inside:${n}`).join("\n")}\n`);
   emit({ type: "read", pages: pages.map((p) => p.url), outside: outside.map((o) => ({ title: o.title, url: o.url })), inside: inside ? [...inside.docs.map((d) => d.name), ...inside.images.map((i) => i.name)] : undefined });
 
   // 3. Understand the brand and the company in parallel.
@@ -139,10 +140,10 @@ export async function runPipeline(rawUrl: string, emit: (e: RunEvent) => void, o
   let brand = store.saveNewVersion(brandResult.brand);
   const files = renderRepository(brand, companyResult.context, { url, generatedAt: new Date().toISOString(), pages, outside });
   for (const [file, content] of Object.entries(files)) {
-    await mkdir(path.dirname(path.join(outDir, file)), { recursive: true });
-    await writeFile(path.join(outDir, file), content);
+    await mkdir(path.dirname(within(outDir, file)), { recursive: true });
+    await writeFile(within(outDir, file), content);
   }
-  await writeFile(path.join(outDir, "company.json"), JSON.stringify(companyResult.context, null, 2));
+  await writeFile(within(outDir, "company.json"), JSON.stringify(companyResult.context, null, 2));
 
   // 4b. Teach it the taste: four A/B pairs in the brand; every choice becomes a rule
   // before anything is drawn, so the first pictures already follow it.
@@ -172,9 +173,9 @@ export async function runPipeline(rawUrl: string, emit: (e: RunEvent) => void, o
     if (tasted.brand.taste.length) {
       brand = store.saveNewVersion(tasted.brand);
       // The pairs stay in the repository, so the showroom can show what each choice looked like.
-      await writeFile(path.join(outDir, "brand", "taste.json"), JSON.stringify({ pairs: tasted.pairs, picks: tasted.picks }, null, 2));
+      await writeFile(within(outDir, "brand", "taste.json"), JSON.stringify({ pairs: tasted.pairs, picks: tasted.picks }, null, 2));
       const tastedFiles = renderRepository(brand, companyResult.context, { url, generatedAt: new Date().toISOString(), pages, outside });
-      for (const [file, content] of Object.entries(tastedFiles)) await writeFile(path.join(outDir, file), content);
+      for (const [file, content] of Object.entries(tastedFiles)) await writeFile(within(outDir, file), content);
     }
   }
 
@@ -191,9 +192,9 @@ export async function runPipeline(rawUrl: string, emit: (e: RunEvent) => void, o
     const save = async (v: Awaited<ReturnType<typeof drawOne>>, dir: string) => {
       const file = `${dir}/${v.id}.svg`;
       if (!v.error) {
-        await mkdir(path.join(outDir, dir, "raw"), { recursive: true });
-        await writeFile(path.join(outDir, file), v.branded);
-        await writeFile(path.join(outDir, dir, "raw", `${v.id}.svg`), v.raw);
+        await mkdir(within(outDir, dir, "raw"), { recursive: true });
+        await writeFile(within(outDir, file), v.branded);
+        await writeFile(within(outDir, dir, "raw", `${v.id}.svg`), v.raw);
       }
       return v.error ? null : file;
     };
@@ -213,8 +214,8 @@ export async function runPipeline(rawUrl: string, emit: (e: RunEvent) => void, o
     const { chosen, comment, options } = await timed("choose", async () => {
       if (own) {
         const ext = path.extname(own.file).toLowerCase();
-        await mkdir(path.join(outDir, "brand/mascot"), { recursive: true });
-        await copyFile(own.file, path.join(outDir, `brand/mascot/mascot${ext}`));
+        await mkdir(within(outDir, "brand/mascot"), { recursive: true });
+        await copyFile(own.file, within(outDir, `brand/mascot/mascot${ext}`));
         const option = await describeOwnMascot(brand, { name: own.name, mimeType: own.mimeType, data: (await readFile(own.file)).toString("base64") });
         const chosen = { id: "own", name: option.name, concept: option.concept, why: option.why, personality: option.personality, file: `brand/mascot/mascot${ext}`, option };
         return { chosen, comment: undefined, options: [] as (ChoiceOption & { option: MascotOption })[] };
@@ -240,9 +241,9 @@ export async function runPipeline(rawUrl: string, emit: (e: RunEvent) => void, o
       const redrawn = await drawOne({ id: "mascot", title: mascotOption.name, kind: "mascot", request: mascotOption.request, basedOn: mascotOption.why }, brand);
       mascotFile = (await save(redrawn, "brand/mascot")) ?? chosen.file;
     } else if (chosen.file && !own) {
-      await mkdir(path.join(outDir, "brand/mascot/raw"), { recursive: true });
-      await copyFile(path.join(outDir, chosen.file), path.join(outDir, "brand/mascot/mascot.svg"));
-      await copyFile(path.join(outDir, chosen.file.replace(/\/([^/]+)$/, "/raw/$1")), path.join(outDir, "brand/mascot/raw/mascot.svg"));
+      await mkdir(within(outDir, "brand/mascot/raw"), { recursive: true });
+      await copyFile(within(outDir, chosen.file), within(outDir, "brand/mascot/mascot.svg"));
+      await copyFile(within(outDir, chosen.file.replace(/\/([^/]+)$/, "/raw/$1")), within(outDir, "brand/mascot/raw/mascot.svg"));
       mascotFile = "brand/mascot/mascot.svg";
     }
     emit({ type: "visual", id: "mascot", title: mascotOption.name, kind: "mascot", file: mascotFile, checkScore: null });
@@ -254,11 +255,11 @@ export async function runPipeline(rawUrl: string, emit: (e: RunEvent) => void, o
       assets: { ...brand.assets, mascot: { name: mascotOption.name, personality: mascotOption.personality, images: mascotFile ? [{ expression: "main", path: mascotFile }] : [] } },
     });
     const mascotMeta = { name: mascotOption.name, concept: mascotOption.concept, personality: mascotOption.personality, why: mascotOption.why, comment, chosen: chosen.id, options: options.map(({ option: _o, ...rest }) => rest) };
-    await writeFile(path.join(outDir, "brand", "visuals.md"), renderVisualsIndex(brand, mascotMeta, index));
-    await writeFile(path.join(outDir, "visuals.json"), JSON.stringify({ mascot: mascotMeta, visuals: index }, null, 2));
+    await writeFile(within(outDir, "brand", "visuals.md"), renderVisualsIndex(brand, mascotMeta, index));
+    await writeFile(within(outDir, "visuals.json"), JSON.stringify({ mascot: mascotMeta, visuals: index }, null, 2));
   }
   store.close();
-  await writeFile(path.join(outDir, "brand.json"), JSON.stringify(brand, null, 2));
+  await writeFile(within(outDir, "brand.json"), JSON.stringify(brand, null, 2));
   await touchpoints;
   emit({ type: "done", host, version: brand.version, ms: Date.now() - t0 });
   return brand;

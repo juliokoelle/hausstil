@@ -7,6 +7,7 @@ import { CompanyContextSchema } from "./context/schema.ts";
 import type { CompanyContext } from "./context/schema.ts";
 import { DATA_DIR, repoDir } from "./pipeline.ts";
 import { originsFor } from "./provenance.ts";
+import { validHost, within } from "./paths.ts";
 import type { Origins } from "./provenance.ts";
 import type { TastePair } from "./taste.ts";
 import { BrandStore } from "./store/db.ts";
@@ -26,11 +27,8 @@ export type VisualsIndex = {
 
 export type RepoSummary = { host: string; name: string; oneLine: string; version: string; colors: string[]; updatedAt: string };
 
-const HOST_RE = /^[a-z0-9.-]+$/;
 
-export function validHost(host: string): boolean {
-  return HOST_RE.test(host) && !host.includes("..");
-}
+export { validHost };
 
 export async function listRepos(): Promise<RepoSummary[]> {
   const root = path.join(DATA_DIR, "context");
@@ -38,7 +36,7 @@ export async function listRepos(): Promise<RepoSummary[]> {
   const out: RepoSummary[] = [];
   for (const host of hosts.filter(validHost)) {
     try {
-      const file = path.join(root, host, "brand.json");
+      const file = within(root, host, "brand.json");
       const brand = BrandSchema.parse(JSON.parse(await readFile(file, "utf8")));
       out.push({ host, name: brand.identity.name, oneLine: brand.identity.oneLine, version: brand.version, colors: brand.tokens.colors.map((c) => c.hex), updatedAt: (await stat(file)).mtime.toISOString() });
     } catch {
@@ -62,9 +60,9 @@ export async function loadRepo(host: string): Promise<{
   if (!validHost(host)) return null;
   const dir = repoDir(host);
   try {
-    const brand = BrandSchema.parse(JSON.parse(await readFile(path.join(dir, "brand.json"), "utf8")));
-    const company = CompanyContextSchema.parse(JSON.parse(await readFile(path.join(dir, "company.json"), "utf8")));
-    const visuals = await readFile(path.join(dir, "visuals.json"), "utf8").then((t) => JSON.parse(t) as VisualsIndex, () => null);
+    const brand = BrandSchema.parse(JSON.parse(await readFile(within(dir, "brand.json"), "utf8")));
+    const company = CompanyContextSchema.parse(JSON.parse(await readFile(within(dir, "company.json"), "utf8")));
+    const visuals = await readFile(within(dir, "visuals.json"), "utf8").then((t) => JSON.parse(t) as VisualsIndex, () => null);
     const all = await walk(dir);
     const files = all.filter((f) => f.endsWith(".md")).sort();
     const hasScreenshot = all.includes("screenshot.png");
@@ -72,9 +70,9 @@ export async function loadRepo(host: string): Promise<{
     const versions = store.versions(brand.identity.slug);
     const history = [...versions].reverse().map((v) => store.get(brand.identity.slug, v.version)).filter((b): b is Brand => b !== null);
     store.close();
-    const changes = parseChanges(await readFile(path.join(dir, "changes.md"), "utf8").catch(() => ""));
+    const changes = parseChanges(await readFile(within(dir, "changes.md"), "utf8").catch(() => ""));
     const origins = originsFor(brand, history, changes);
-    const tastePairs = await readFile(path.join(dir, "brand", "taste.json"), "utf8").then((t) => (JSON.parse(t) as { pairs: TastePair[] }).pairs, () => null);
+    const tastePairs = await readFile(within(dir, "brand", "taste.json"), "utf8").then((t) => (JSON.parse(t) as { pairs: TastePair[] }).pairs, () => null);
     return { brand, company, visuals, files, hasScreenshot, versions, changes, origins, tastePairs };
   } catch {
     return null;
@@ -99,7 +97,7 @@ async function walk(dir: string, base = dir): Promise<string[]> {
   const entries = await readdir(dir, { withFileTypes: true });
   const out: string[] = [];
   for (const e of entries) {
-    const full = path.join(dir, e.name);
+    const full = within(dir, e.name);
     if (e.isDirectory()) out.push(...(await walk(full, base)));
     else out.push(path.relative(base, full));
   }

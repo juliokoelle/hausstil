@@ -16,6 +16,7 @@ const { inspect } = await import("../src/lib/check/fix.ts");
 const { applyCorrection } = await import("../src/lib/brand/correct.ts");
 const { saveBrandChange } = await import("../src/lib/repo-write.ts");
 const { repoDir } = await import("../src/lib/pipeline.ts");
+const { within } = await import("../src/lib/paths.ts");
 
 const WEB = process.env.INHERIT_URL ?? "http://localhost:3010";
 const log = (...a: unknown[]) => console.error("[inherit-mcp]", ...a); // stdout is the protocol
@@ -46,7 +47,7 @@ const TOOLS: Tool[] = [
     run: async (args) => {
       const h = host(args);
       const dir = repoDir(h);
-      const read = (f: string) => readFile(path.join(dir, f), "utf8").catch(() => "");
+      const read = (f: string) => readFile(within(dir, f), "utf8").catch(() => "");
       const repo = await loadRepo(h);
       if (!repo) throw new Error(`No brand for ${h} yet. Use build_brand.`);
       const t = repo.brand.tokens;

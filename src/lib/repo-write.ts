@@ -8,6 +8,7 @@ import { CompanyContextSchema } from "./context/schema.ts";
 import { renderRepository } from "./context/render.ts";
 import type { Mention, Page } from "./extract/tavily.ts";
 import { DATA_DIR, repoDir } from "./pipeline.ts";
+import { hostDir, within } from "./paths.ts";
 import { BrandStore } from "./store/db.ts";
 
 export async function saveBrandChange(host: string, changed: Brand, note: { instruction: string; summary: string }): Promise<Brand> {
@@ -17,18 +18,18 @@ export async function saveBrandChange(host: string, changed: Brand, note: { inst
   store.close();
 
   // Markdown repository, with the same sources as before.
-  const company = CompanyContextSchema.parse(JSON.parse(await readFile(path.join(dir, "company.json"), "utf8")));
-  const sources = await readFile(path.join(DATA_DIR, "captures", host, "sources.json"), "utf8")
+  const company = CompanyContextSchema.parse(JSON.parse(await readFile(within(dir, "company.json"), "utf8")));
+  const sources = await readFile(within(hostDir(path.join(DATA_DIR, "captures"), host), "sources.json"), "utf8")
     .then((t) => JSON.parse(t) as { pages: Page[]; outside: Mention[] })
     .catch(() => ({ pages: [] as Page[], outside: [] as Mention[] }));
   const files = renderRepository(brand, company, { url: brand.identity.sourceUrl, generatedAt: new Date().toISOString(), ...sources });
-  for (const [file, content] of Object.entries(files)) await writeFile(path.join(dir, file), content);
+  for (const [file, content] of Object.entries(files)) await writeFile(within(dir, file), content);
 
   // Every picture follows the brand.
   await rebrandPictures(dir, brand);
 
-  await writeFile(path.join(dir, "brand.json"), JSON.stringify(brand, null, 2));
-  const log = path.join(dir, "changes.md");
+  await writeFile(within(dir, "brand.json"), JSON.stringify(brand, null, 2));
+  const log = within(dir, "changes.md");
   const exists = await access(log).then(() => true, () => false);
   if (!exists) await writeFile(log, `# Changes\n\nEvery correction becomes a rule and a new version.\n`);
   await appendFile(log, `\n## v${brand.version} · ${new Date().toLocaleString("sv-SE", { timeZone: "Europe/Berlin" }).slice(0, 16)}\n\n- Correction: "${note.instruction}"\n- ${note.summary}\n`);
@@ -38,11 +39,11 @@ export async function saveBrandChange(host: string, changed: Brand, note: { inst
 export async function rebrandPictures(dir: string, brand: Brand): Promise<number> {
   let count = 0;
   for (const [sub, kind] of [["brand/visuals", "chart"], ["brand/mascot", "illustration"], ["brand/mascot/options", "illustration"]] as const) {
-    const raw = path.join(dir, sub, "raw");
+    const raw = within(dir, sub, "raw");
     const files = (await readdir(raw).catch(() => [] as string[])).filter((f) => f.endsWith(".svg"));
     for (const f of files) {
-      const { svg } = applyBrandToSvg(await readFile(path.join(raw, f), "utf8"), brand, kind);
-      await writeFile(path.join(dir, sub, f), svg);
+      const { svg } = applyBrandToSvg(await readFile(within(raw, f), "utf8"), brand, kind);
+      await writeFile(within(dir, sub, f), svg);
       count++;
     }
   }

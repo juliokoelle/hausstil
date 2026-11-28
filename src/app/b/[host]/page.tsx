@@ -1,5 +1,4 @@
 import { readFile } from "node:fs/promises";
-import path from "node:path";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { loadRepo } from "@/lib/repo.ts";
@@ -20,6 +19,7 @@ import type { Axis, TasteCopy } from "@/lib/taste.ts";
 import type { Origin } from "@/lib/provenance.ts";
 import type { Touchpoints as TouchpointCopy } from "@/lib/touchpoints.ts";
 import { repoDir } from "@/lib/pipeline.ts";
+import { within } from "@/lib/paths.ts";
 
 export const dynamic = "force-dynamic";
 
@@ -63,7 +63,7 @@ export default async function BrandPage({ params }: { params: Promise<{ host: st
   const pictures = (visuals?.visuals ?? []).filter((v) => !v.error && v.kind !== "mascot");
   const mascot = brand.assets.mascot;
   // Each taste choice as the card it was chosen from; brands built before the pairs were kept get rebuilt cards.
-  const hero = await readFile(path.join(repoDir(host), "brand", "touchpoints.json"), "utf8").then((t) => (JSON.parse(t) as TouchpointCopy).hero, () => null);
+  const hero = await readFile(within(repoDir(host), "brand", "touchpoints.json"), "utf8").then((t) => (JSON.parse(t) as TouchpointCopy).hero, () => null);
   const fallbackCopy: TasteCopy = {
     headline: hero?.headline ?? words(brand.identity.oneLine, 5),
     sub: hero?.sub ?? words(brand.identity.oneLine, 14),

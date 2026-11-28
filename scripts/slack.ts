@@ -14,7 +14,13 @@ if (!appToken?.startsWith("xapp-") || !botToken?.startsWith("xoxb-")) {
   console.error("Set SLACK_APP_TOKEN (xapp-...) and SLACK_BOT_TOKEN (xoxb-...) in .env");
   process.exit(1);
 }
-const BASE = process.env.INHERIT_URL ?? "http://localhost:3010";
+const BASE = new URL(process.env.INHERIT_URL ?? "http://localhost:3010").origin;
+
+/** Every request goes to the inherit app itself; ids and hosts are checked before they become part of a URL. */
+function api(...segments: string[]): URL {
+  for (const s of segments) if (!/^[a-z0-9][a-z0-9.-]{0,252}$/i.test(s) || s.includes("..")) throw new Error("Unexpected value in an API path");
+  return new URL(`/api/${segments.join("/")}`, BASE);
+}
 const PUBLIC = process.env.INHERIT_PUBLIC_URL ?? BASE;
 
 const socket = new SocketModeClient({ appToken });
@@ -34,7 +40,7 @@ socket.on("app_mention", async ({ event, body, ack }) => {
     return;
   }
   try {
-    const res = await fetch(`${BASE}/api/runs`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ url }) });
+    const res = await fetch(api("runs"), { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ url }) });
     const run = (await res.json()) as { id?: string; host?: string; error?: string };
     if (res.status === 409) return void (await say(where, "I am building another brand right now. Try again in a few minutes."));
     if (!res.ok || !run.id || !run.host) return void (await say(where, `I could not start: ${run.error ?? res.status}`));
@@ -53,7 +59,7 @@ socket.on("interactive", async ({ body, ack }) => {
     if (action?.action_id?.startsWith("taste_")) {
       const value = parseChoice(action.value);
       if (!value) return;
-      await fetch(`${BASE}/api/runs/${value.runId}/answer`, {
+      await fetch(api("runs", value.runId, "answer"), {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ questionId: value.questionId, optionId: value.optionId }),
@@ -75,7 +81,7 @@ socket.on("interactive", async ({ body, ack }) => {
     if (!meta || typeof extra.channel !== "string" || typeof extra.threadTs !== "string") return;
     const where = { channel: extra.channel, threadTs: extra.threadTs };
     const note = body.view.state?.values?.note?.value?.value as string | null | undefined;
-    const res = await fetch(`${BASE}/api/runs/${meta.runId}/answer`, {
+    const res = await fetch(api("runs", meta.runId, "answer"), {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ questionId: meta.questionId, optionId: meta.optionId, comment: note ?? undefined }),
@@ -167,7 +173,7 @@ async function follow(runId: string, host: string, where: Thread): Promise<void>
 }
 
 async function* events(runId: string): AsyncGenerator<RunEvent> {
-  const res = await fetch(`${BASE}/api/runs/${runId}/events`);
+  const res = await fetch(api("runs", runId, "events"));
   if (!res.ok || !res.body) throw new Error(`event stream: HTTP ${res.status}`);
   const decoder = new TextDecoder();
   let buffer = "";
@@ -184,7 +190,9 @@ async function* events(runId: string): AsyncGenerator<RunEvent> {
 }
 
 async function getFile(host: string, path: string): Promise<string> {
-  const res = await fetch(`${BASE}/api/brands/${host}/file?path=${encodeURIComponent(path)}`);
+  const url = api("brands", host, "file");
+  url.searchParams.set("path", path);
+  const res = await fetch(url);
   if (!res.ok) throw new Error(`file ${path}: HTTP ${res.status}`);
   return res.text();
 }
