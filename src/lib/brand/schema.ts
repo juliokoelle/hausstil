@@ -20,7 +20,7 @@ export const BrandSchema = z.object({
     extends: z.string().nullable().default(null),
   }),
   tokens: z.object({
-    colors: z.array(z.object({ hex, name: z.string(), role: ColorRole, usage: z.string() })).min(1),
+    colors: z.array(z.object({ hex, name: z.string(), role: ColorRole, usage: z.string(), source: z.enum(["site", "inside"]).optional() })).min(1),
     typography: z.object({
       families: z.array(z.object({
         name: z.string(),
@@ -37,6 +37,9 @@ export const BrandSchema = z.object({
     }),
     spacing: z.object({ basePx: z.number().positive(), scale: z.array(z.number().nonnegative()) }),
     radii: z.object({ smallPx: z.number().nonnegative(), mediumPx: z.number().nonnegative(), largePx: z.number().nonnegative(), pill: z.boolean() }),
+    // The signature beyond flat color: gradients (CSS, colors only) and the material they sit in.
+    gradients: z.array(z.object({ name: z.string(), css: z.string(), usage: z.string() })).default([]),
+    material: z.object({ glass: z.boolean(), grain: z.boolean() }).default({ glass: false, grain: false }),
     motion: z.object({
       easing: z.array(z.object({ name: z.string(), value: z.string() })),
       durationsMs: z.array(z.object({ name: z.string(), ms: z.number().nonnegative() })),
@@ -91,4 +94,10 @@ export type Brand = z.infer<typeof BrandSchema>;
 export function bumpVersion(version: string): string {
   const [major, minor] = version.split(".").map(Number);
   return `${major}.${minor + 1}`;
+}
+
+/** A gradient is rendered as a CSS value, so only gradient functions with colors and stops pass. */
+export function isSafeGradient(css: string): boolean {
+  if (css.length > 600 || /url\(|expression|[;{}<>\\]|@/i.test(css)) return false;
+  return /^\s*(repeating-)?(linear|radial|conic)-gradient\(/i.test(css);
 }

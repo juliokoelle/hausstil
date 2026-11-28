@@ -3,6 +3,7 @@ import { CompanyContextSchema } from "./schema.ts";
 import type { CompanyContext } from "./schema.ts";
 import type { Mention, Page } from "../extract/tavily.ts";
 import { generate, parseJson } from "../gemini.ts";
+import type { Inside } from "../inside.ts";
 import type { GeminiResult } from "../gemini.ts";
 
 export const DEFAULT_CONTEXT_MODEL = "gemini-4-neon";
@@ -28,11 +29,13 @@ const OUTPUT_SPEC = `Return one JSON object, nothing else. A Fact is { "text": s
 export type CompanyResult = { context: CompanyContext; calls: GeminiResult[]; dropped: number };
 
 export async function analyzeCompany(
-  input: { url: string; pages: Page[]; outside: Mention[] },
+  input: { url: string; pages: Page[]; outside: Mention[]; inside?: Inside | null },
   model = DEFAULT_CONTEXT_MODEL,
 ): Promise<CompanyResult> {
-  const allowed = new Set([...input.pages.map((p) => p.url), ...input.outside.map((m) => m.url)]);
+  const insideDocs = (input.inside?.docs ?? []).map((d) => ({ url: `inside:${d.name}`, text: d.text }));
+  const allowed = new Set([...input.pages.map((p) => p.url), ...input.outside.map((m) => m.url), ...insideDocs.map((d) => d.url)]);
   const sources = [
+    ...insideDocs.map((d) => `### SOURCE ${d.url} (the company's own internal file)\n${d.text}`),
     ...input.pages.map((p) => `### SOURCE ${p.url} (company website)\n${p.text}`),
     ...input.outside.map((m) => `### SOURCE ${m.url} (outside: ${m.title})\n${m.snippet}`),
   ].join("\n\n").slice(0, 120_000);

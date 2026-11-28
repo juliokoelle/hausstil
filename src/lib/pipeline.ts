@@ -9,12 +9,13 @@ import { analyzeBrand } from "./brand/analyze.ts";
 import type { Brand } from "./brand/schema.ts";
 import { analyzeCompany } from "./context/analyze.ts";
 import { renderRepository, renderVisualsIndex } from "./context/render.ts";
-import { planVisuals, refineMascot } from "./visuals/plan.ts";
+import { describeOwnMascot, planVisuals, refineMascot } from "./visuals/plan.ts";
 import type { MascotOption } from "./visuals/plan.ts";
 import { drawOne, drawPictures } from "./visuals/render.ts";
 import { BrandStore } from "./store/db.ts";
 import { applyTaste, planTaste } from "./taste.ts";
 import { touchpointsFor } from "./touchpoints.ts";
+import { readInside } from "./inside.ts";
 import type { Axis, TastePreview } from "./taste.ts";
 
 export type Stage = "look" | "read" | "brand" | "company" | "taste" | "plan" | "choose" | "draw";
@@ -26,7 +27,7 @@ export type Answer = { optionId: string; comment?: string };
 export type RunEvent =
   | { type: "stage"; stage: Stage; status: "start" | "done"; ms?: number }
   | { type: "look"; host: string; title: string; colors: string[]; fonts: string[] }
-  | { type: "read"; pages: string[]; outside: { title: string; url: string }[] }
+  | { type: "read"; pages: string[]; outside: { title: string; url: string }[]; inside?: string[] }
   | { type: "brand"; name: string; oneLine: string; colors: { hex: string; name: string; role: string }[]; fonts: string[]; traits: string[]; rules: number; audit: number }
   | { type: "company"; whatTheyDo: string; products: number; competitors: number; customers: number; openQuestions: number }
   | { type: "plan"; mascots: string[]; pictures: string[] }
@@ -105,11 +106,14 @@ export async function runPipeline(rawUrl: string, emit: (e: RunEvent) => void, o
     await writeFile(cache, JSON.stringify({ pages, outside }, null, 2));
     return { pages, outside };
   });
-  emit({ type: "read", pages: pages.map((p) => p.url), outside: outside.map((o) => ({ title: o.title, url: o.url })) });
+  // The company's own files, if a person put them in data/inside/<host>/. They win over the website.
+  const inside = await readInside(host);
+  if (inside) await writeFile(path.join(outDir, "inside.md"), `# Internal sources\n\nThe company's own files. Where they disagree with the website, they win.\n\n${[...inside.docs.map((d) => d.name), ...inside.images.map((i) => i.name)].map((n) => `- inside:${n}`).join("\n")}\n`);
+  emit({ type: "read", pages: pages.map((p) => p.url), outside: outside.map((o) => ({ title: o.title, url: o.url })), inside: inside ? [...inside.docs.map((d) => d.name), ...inside.images.map((i) => i.name)] : undefined });
 
   // 3. Understand the brand and the company in parallel.
   const [brandResult, companyResult] = await Promise.all([
-    timed("brand", () => analyzeBrand({ url, signals, screenshot, fullPage, pages, mentions: outside }, brandModel)).then((r) => {
+    timed("brand", () => analyzeBrand({ url, signals, screenshot, fullPage, pages, mentions: outside, inside }, brandModel)).then((r) => {
       const b = r.brand;
       emit({
         type: "brand",
@@ -123,7 +127,7 @@ export async function runPipeline(rawUrl: string, emit: (e: RunEvent) => void, o
       });
       return r;
     }),
-    timed("company", () => analyzeCompany({ url, pages, outside }, contextModel)).then((r) => {
+    timed("company", () => analyzeCompany({ url, pages, outside, inside }, contextModel)).then((r) => {
       const c = r.context;
       emit({ type: "company", whatTheyDo: c.overview.whatTheyDo.text, products: c.products.length, competitors: c.positioning.competitors.length, customers: c.customers.named.length, openQuestions: c.openQuestions.length });
       return r;
@@ -182,7 +186,7 @@ export async function runPipeline(rawUrl: string, emit: (e: RunEvent) => void, o
   // 5. Make the company visible.
   if (opts.visuals !== false) {
     const { plan } = await timed("plan", () => planVisuals(brand, companyResult.context, contextModel));
-    emit({ type: "plan", mascots: plan.mascotOptions.map((m) => m.name), pictures: plan.visuals.map((v) => v.title) });
+    emit({ type: "plan", mascots: inside?.mascot ? [] : plan.mascotOptions.map((m) => m.name), pictures: plan.visuals.map((v) => v.title) });
     const index: Parameters<typeof renderVisualsIndex>[2] = [];
     const save = async (v: Awaited<ReturnType<typeof drawOne>>, dir: string) => {
       const file = `${dir}/${v.id}.svg`;
@@ -203,8 +207,18 @@ export async function runPipeline(rawUrl: string, emit: (e: RunEvent) => void, o
       emit({ type: "visual", id: v.id, title: v.title, kind: v.kind, file, checkScore: v.checkScore, error: v.error });
     });
 
+    // The company's own mascot, if its files have one: used as it is, nobody has to choose.
+    const own = inside?.mascot;
     // Three mascot directions, drawn as previews, for a person to choose from.
     const { chosen, comment, options } = await timed("choose", async () => {
+      if (own) {
+        const ext = path.extname(own.file).toLowerCase();
+        await mkdir(path.join(outDir, "brand/mascot"), { recursive: true });
+        await copyFile(own.file, path.join(outDir, `brand/mascot/mascot${ext}`));
+        const option = await describeOwnMascot(brand, { name: own.name, mimeType: own.mimeType, data: (await readFile(own.file)).toString("base64") });
+        const chosen = { id: "own", name: option.name, concept: option.concept, why: option.why, personality: option.personality, file: `brand/mascot/mascot${ext}`, option };
+        return { chosen, comment: undefined, options: [] as (ChoiceOption & { option: MascotOption })[] };
+      }
       const previews = await Promise.all(
         plan.mascotOptions.map(async (o) => ({ option: o, drawn: await drawOne({ id: `option-${o.id}`, title: o.name, kind: "mascot", request: o.request, basedOn: o.why }, brand) })),
       );
@@ -225,7 +239,7 @@ export async function runPipeline(rawUrl: string, emit: (e: RunEvent) => void, o
       mascotOption = await refineMascot(chosen.option, comment);
       const redrawn = await drawOne({ id: "mascot", title: mascotOption.name, kind: "mascot", request: mascotOption.request, basedOn: mascotOption.why }, brand);
       mascotFile = (await save(redrawn, "brand/mascot")) ?? chosen.file;
-    } else if (chosen.file) {
+    } else if (chosen.file && !own) {
       await mkdir(path.join(outDir, "brand/mascot/raw"), { recursive: true });
       await copyFile(path.join(outDir, chosen.file), path.join(outDir, "brand/mascot/mascot.svg"));
       await copyFile(path.join(outDir, chosen.file.replace(/\/([^/]+)$/, "/raw/$1")), path.join(outDir, "brand/mascot/raw/mascot.svg"));

@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { loadRepo } from "@/lib/repo.ts";
 import { brandTheme } from "@/lib/theme.ts";
+import { isSafeGradient } from "@/lib/brand/schema.ts";
 import { usableFontLinks } from "@/lib/fonts.ts";
 import { ThemeToggle } from "@/components/ThemeToggle.tsx";
 import { Pictures } from "@/components/showroom/Pictures.tsx";
@@ -37,6 +38,7 @@ function Section({ n, title, note, children }: { n: string; title: string; note?
 
 function originLabel(o: Origin | undefined): string {
   if (!o || o.kind === "site") return "From the site";
+  if (o.kind === "inside") return "From your files";
   if (o.kind === "taste") return `Taste · ${o.label}`;
   return `Correction v${o.version}`;
 }
@@ -85,6 +87,8 @@ export default async function BrandPage({ params }: { params: Promise<{ host: st
       other: { label: otherId === "a" ? axis.a : axis.b, preview: pick(otherId) },
     }];
   });
+  const gradients = t.gradients.filter((g) => isSafeGradient(g.css));
+  const material = t.material;
   const kindLabel = { intentional: "Intentional", drift: "Drift", conflict: "Conflict" } as const;
 
   return (
@@ -141,13 +145,34 @@ export default async function BrandPage({ params }: { params: Promise<{ host: st
                       return o?.kind === "correction" ? (
                         <p className="text-[12px] mt-2 font-[600]" title={o.instruction}>Added by correction v{o.version}: &ldquo;{words(o.instruction, 8)}&rdquo;</p>
                       ) : (
-                        <p className="text-[12px] b-muted mt-2">From the site</p>
+                        <p className="text-[12px] b-muted mt-2">{originLabel(o)}</p>
                       );
                     })()}
                   </div>
                 </div>
               ))}
             </div>
+
+            {gradients.length || material.glass || material.grain ? (
+              <div className="grid grid-cols-1 md:grid-cols-[repeat(auto-fit,minmax(240px,1fr))] gap-4 mt-4">
+                {(gradients.length ? gradients : [{ name: "Surface", css: "linear-gradient(135deg, var(--b-surface), var(--b-bg))", usage: "" }]).map((g, i) => (
+                  <div key={g.name + i} className="b-card overflow-hidden">
+                    <div className={`relative h-44 border-b b-line ${material.grain ? "grain" : ""}`} style={{ background: g.css }}>
+                      {material.glass && i === 0 ? (
+                        <div className="glass absolute left-4 right-4 bottom-4 px-4 py-3 text-[13px]" style={{ color: "#ffffff" }}>
+                          <span className="font-[600]">Liquid glass</span>
+                          <span className="opacity-70"> · blur 24, saturate 1.4{material.grain ? ", grain" : ""}</span>
+                        </div>
+                      ) : null}
+                    </div>
+                    <div className="p-3">
+                      <div className="font-[600] text-[14px]">{g.name}</div>
+                      {g.usage ? <p className="text-[12px] b-muted mt-1 line-clamp-3">{g.usage}</p> : null}
+                    </div>
+                  </div>
+                ))}
+              </div>
+            ) : null}
 
             <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_340px] gap-8 mt-10">
               <div className="b-card p-6 min-w-0">
@@ -202,7 +227,7 @@ export default async function BrandPage({ params }: { params: Promise<{ host: st
           </Section>
 
           {mascot ? (
-            <Section n="02" title={`Meet ${mascot.name}`} note="Gemini proposes, a person chooses, F13 draws, inherit applies the brand">
+            <Section n="02" title={`Meet ${mascot.name}`} note={visuals?.mascot.chosen === "own" ? "Their own mascot, from the company's files, used as it is" : "Gemini proposes, a person chooses, F13 draws, inherit applies the brand"}>
               <div className="grid grid-cols-1 lg:grid-cols-[360px_minmax(0,1fr)] gap-12 items-center">
                 {mascot.images[0] ? (
                   // eslint-disable-next-line @next/next/no-img-element
@@ -245,7 +270,7 @@ export default async function BrandPage({ params }: { params: Promise<{ host: st
           ) : null}
 
           <Section n="04" title="Touchpoints" note="Layout from the tokens, copy in the voice, checked">
-            <Touchpoints host={host} version={brand.version} name={brand.identity.name} logoSrc={logoSrc} mascotSrc={mascot?.images[0] ? file(mascot.images[0].path) : undefined} taste={brand.taste} />
+            <Touchpoints host={host} version={brand.version} name={brand.identity.name} logoSrc={logoSrc} mascotSrc={mascot?.images[0] ? file(mascot.images[0].path) : undefined} taste={brand.taste} gradient={gradients[0]?.css} glass={material.glass} grain={material.grain} />
           </Section>
 
           <Section n="05" title="Inspector" note="Any agent's draft, checked and fixed on-brand">

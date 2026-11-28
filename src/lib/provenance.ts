@@ -4,6 +4,7 @@ import type { Brand } from "./brand/schema.ts";
 
 export type Origin =
   | { kind: "site" }
+  | { kind: "inside" }
   | { kind: "taste"; label: string }
   | { kind: "correction"; version: string; instruction: string };
 
@@ -21,7 +22,8 @@ export function originsFor(brand: Brand, history: Brand[], changes: Change[]): O
   for (const color of brand.tokens.colors) {
     const hex = color.hex.toLowerCase();
     const first = history.findIndex((b) => b.tokens.colors.some((c) => c.hex.toLowerCase() === hex));
-    colors[hex] = first > 0 ? correction(history[first].version) ?? { kind: "site" } : { kind: "site" };
+    const fromStart: Origin = color.source === "inside" ? { kind: "inside" } : { kind: "site" };
+    colors[hex] = first > 0 ? correction(history[first].version) ?? fromStart : fromStart;
   }
 
   const rules: Record<string, Origin> = {};

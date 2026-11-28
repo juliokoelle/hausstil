@@ -274,6 +274,7 @@ export function RunView({ id, startedAt }: { id: string; startedAt?: number }) {
           <div className="rise text-[13px] muted">
             Read <span className="num font-[600] text-[var(--ink-1)]">{state.read.pages.length}</span> pages of the site and{" "}
             <span className="num font-[600] text-[var(--ink-1)]">{state.read.outside.length}</span> outside sources
+            {state.read.inside?.length ? <>, plus <span className="num font-[600] text-[var(--ink-1)]">{state.read.inside.length}</span> of the company&apos;s own files, which win over the site</> : null}
             {state.read.outside.length ? <>: {state.read.outside.slice(0, 4).map((o) => o.title).join(" · ")}</> : null}
           </div>
         ) : null}
@@ -310,7 +311,7 @@ export function RunView({ id, startedAt }: { id: string; startedAt?: number }) {
           <TasteChoice runId={id} asked={state.tasteAsked} answers={state.tasteAnswers} done={state.status.taste.state === "done"} />
         ) : null}
 
-        {state.plan && !state.question ? (
+        {state.plan && state.plan.mascots.length && !state.question ? (
           <div className="rise">
             <p className="text-[13px] faint">Drawing three mascot ideas</p>
             <p className="mt-1 muted">{state.plan.mascots.join(", ")}</p>

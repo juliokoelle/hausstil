@@ -80,3 +80,11 @@ test("font names are tried as written and split at capitals", async () => {
   assert.deepEqual(fontNameVariants("GeistMono"), ["GeistMono", "Geist Mono"]);
   assert.deepEqual(fontNameVariants("Kode Mono"), ["Kode Mono"]);
 });
+
+test("only plain CSS gradients pass as brand gradients", async () => {
+  const { isSafeGradient } = await import("../brand/schema.ts");
+  assert.equal(isSafeGradient("linear-gradient(135deg, #3050ff 0%, #aa59ff 100%)"), true);
+  assert.equal(isSafeGradient("radial-gradient(34% 30% at 64% 68%, rgb(28 52 255 / 0.62), transparent 78%)"), true);
+  assert.equal(isSafeGradient("url(https://evil.test/x.png)"), false);
+  assert.equal(isSafeGradient("linear-gradient(red, blue); background: url(x)"), false);
+});

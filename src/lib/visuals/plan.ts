@@ -91,3 +91,22 @@ function safeJson(text: string): unknown {
     return null;
   }
 }
+
+/** The company's own mascot, from its files: named and described in the brand voice, never redrawn. */
+export async function describeOwnMascot(brand: Brand, image: { name: string; mimeType: string; data: string }, model = "gemini-4-hydrogen"): Promise<MascotOption> {
+  const fromFile = image.name.replace(/\.[a-z]+$/i, "").replace(/^.*\//, "").replace(/^mascot[-_ ]*/i, "").replace(/[-_]+/g, " ").trim();
+  const call = await generate({
+    model,
+    json: true,
+    temperature: 0.4,
+    system: "You describe a company's existing mascot for its brand guideline. Describe only what you see. English.",
+    parts: [
+      { text: `Company: ${brand.identity.name}. ${brand.identity.oneLine}\nVoice: ${brand.voice.traits.join(", ")}.${fromFile ? ` The mascot is called ${fromFile}.` : ""}\nReturn JSON only: { "name": string, "concept": one sentence on what it is and looks like, "why": one sentence on why it fits the company, "personality": one sentence in the brand voice }` },
+      { inlineData: { mimeType: image.mimeType, data: image.data } },
+    ],
+  });
+  const d = z.object({ name: z.string(), concept: z.string(), why: z.string(), personality: z.string() }).parse(safeJson(call.text));
+  const name = fromFile ? fromFile.replace(/\b\w/g, (c) => c.toUpperCase()) : d.name;
+  const cap = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
+  return { id: "a", name, concept: cap(d.concept), why: cap(d.why), personality: cap(d.personality), request: `The company's own mascot ${name}, used as it is.` };
+}

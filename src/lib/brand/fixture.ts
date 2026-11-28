@@ -29,6 +29,8 @@ export const sampleBrand: Brand = {
     },
     spacing: { basePx: 8, scale: [4, 8, 16, 24, 40, 64] },
     radii: { smallPx: 6, mediumPx: 12, largePx: 24, pill: true },
+    gradients: [],
+    material: { glass: false, grain: false },
     motion: {
       easing: [{ name: "settle", value: "cubic-bezier(0.22, 1, 0.36, 1)" }],
       durationsMs: [{ name: "fast", ms: 160 }, { name: "calm", ms: 320 }],

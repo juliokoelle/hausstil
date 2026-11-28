@@ -41,10 +41,10 @@ function roleHex(brand: Brand, roles: string[]): string | undefined {
   return undefined;
 }
 
-/** The brand's most characteristic chromatic color: accent, then primary, then any saturated one. */
+/** The brand's lead color: primary, then accent, then any saturated one. An accent is often reserved for one job. */
 export function brandHueColor(brand: Brand): string {
   const chromatic = brand.tokens.colors.filter((c) => rgbToHsl(parseColor(c.hex)!).s > 0.25);
-  const pick = chromatic.find((c) => c.role === "accent") ?? chromatic.find((c) => c.role === "primary") ?? chromatic[0];
+  const pick = chromatic.find((c) => c.role === "primary") ?? chromatic.find((c) => c.role === "accent") ?? chromatic[0];
   return (pick?.hex ?? roleHex(brand, ["primary", "text"]) ?? "#333333").toLowerCase();
 }
 

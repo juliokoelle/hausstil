@@ -106,7 +106,7 @@ async function walk(dir: string, base = dir): Promise<string[]> {
   return out;
 }
 
-const TYPES: Record<string, string> = { ".md": "text/markdown; charset=utf-8", ".svg": "image/svg+xml", ".png": "image/png", ".json": "application/json; charset=utf-8" };
+const TYPES: Record<string, string> = { ".md": "text/markdown; charset=utf-8", ".svg": "image/svg+xml", ".png": "image/png", ".webp": "image/webp", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".json": "application/json; charset=utf-8" };
 
 /** Resolve a file inside a repository; refuses anything that escapes it. */
 export async function readRepoFile(host: string, rel: string): Promise<{ body: Buffer; type: string } | null> {

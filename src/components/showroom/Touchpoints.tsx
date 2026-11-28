@@ -5,7 +5,7 @@ import type { Touchpoints as Copy } from "@/lib/touchpoints.ts";
 type Taste = { axis: string; choice: string; label: string }[];
 
 /** Three places the brand has to work. Layout from the tokens and the taste, copy from the voice. */
-export function Touchpoints({ host, version, name, logoSrc, mascotSrc, taste }: { host: string; version: string; name: string; logoSrc?: string; mascotSrc?: string; taste: Taste }) {
+export function Touchpoints({ host, version, name, logoSrc, mascotSrc, taste, gradient, glass = false, grain = false }: { host: string; version: string; name: string; logoSrc?: string; mascotSrc?: string; taste: Taste; gradient?: string; glass?: boolean; grain?: boolean }) {
   const [copy, setCopy] = useState<Copy | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [attempt, setAttempt] = useState(0);
@@ -61,8 +61,10 @@ export function Touchpoints({ host, version, name, logoSrc, mascotSrc, taste }: 
       </p>
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
         <Frame label="Landing hero" className="lg:col-span-2">
-          <div className="grid grid-cols-1 md:grid-cols-[1fr_auto] items-center gap-8 min-h-[320px]" style={{ background: "var(--b-bg)", padding: pad }}>
-            <div className="max-w-[560px]">
+          <div className={`relative overflow-hidden grid grid-cols-1 md:grid-cols-[1fr_auto] items-center gap-8 min-h-[320px] ${grain && gradient ? "grain" : ""}`} style={{ background: "var(--b-bg)", padding: pad }}>
+            {/* The brand's gradient as its one moment: a soft glow behind the mascot. */}
+            {gradient ? <div aria-hidden className="absolute right-[-80px] top-1/2 -translate-y-1/2 w-[520px] h-[420px] rounded-full pointer-events-none" style={{ background: gradient, filter: "blur(70px)", opacity: vivid ? 0.85 : 0.5 }} /> : null}
+            <div className="relative max-w-[560px]">
               {brandMark()}
               <p className="text-[13px] b-muted mt-8">{copy.hero.eyebrow}</p>
               <h3 className="mt-2 text-[40px] leading-[1.06] tracking-[-0.02em]" style={{ fontWeight: weight }}>{copy.hero.headline}</h3>
@@ -71,17 +73,18 @@ export function Touchpoints({ host, version, name, logoSrc, mascotSrc, taste }: 
             </div>
             {mascotSrc ? (
               // eslint-disable-next-line @next/next/no-img-element
-              <img src={mascotSrc} alt="" className="mascot w-[220px] h-[220px] object-contain justify-self-center" />
+              <img src={mascotSrc} alt="" className="mascot relative w-[220px] h-[220px] object-contain justify-self-center" />
             ) : null}
           </div>
         </Frame>
 
         <Frame label="Social post · 1:1">
-          <div className="aspect-square flex flex-col" style={{ background: vivid ? "var(--b-action)" : "var(--b-surface)", color: vivid ? "var(--b-on-action)" : "var(--b-text)", padding: pad }}>
-            <span className="text-[12px] opacity-75">{copy.social.tag}</span>
-            <h3 className="mt-auto text-[32px] leading-[1.08] tracking-[-0.02em]" style={{ fontWeight: weight }}>{copy.social.headline}</h3>
-            <p className="mt-3 text-[14px] leading-[1.5] opacity-85">{copy.social.body}</p>
-            <div className="mt-6 flex items-end justify-between">
+          <div className={`relative overflow-hidden aspect-square flex flex-col ${grain && gradient ? "grain" : ""}`} style={{ background: vivid ? gradient ?? "var(--b-action)" : "var(--b-surface)", color: vivid ? (gradient ? "#ffffff" : "var(--b-on-action)") : "var(--b-text)", padding: pad }}>
+            {gradient && !vivid ? <div aria-hidden className="absolute left-1/2 bottom-[-160px] -translate-x-1/2 w-[420px] h-[300px] rounded-full pointer-events-none" style={{ background: gradient, filter: "blur(60px)", opacity: 0.55 }} /> : null}
+            <span className={`relative self-start text-[12px] ${glass ? "glass px-3 py-1" : "opacity-75"}`} style={glass ? { color: "#ffffff", borderRadius: 999 } : undefined}>{copy.social.tag}</span>
+            <h3 className="relative mt-auto text-[32px] leading-[1.08] tracking-[-0.02em]" style={{ fontWeight: weight }}>{copy.social.headline}</h3>
+            <p className="relative mt-3 text-[14px] leading-[1.5] opacity-85">{copy.social.body}</p>
+            <div className="relative mt-6 flex items-end justify-between">
               {brandMark(vivid)}
               {mascotSrc ? (
                 // eslint-disable-next-line @next/next/no-img-element
@@ -97,6 +100,7 @@ export function Touchpoints({ host, version, name, logoSrc, mascotSrc, taste }: 
               <p><span className="font-[600]">{name}</span> <span className="b-muted">· {copy.email.subject}</span></p>
               <p className="b-muted truncate">{copy.email.preheader}</p>
             </div>
+            {gradient ? <div aria-hidden className="h-[3px]" style={{ background: gradient }} /> : null}
             <div className="flex-1 flex flex-col" style={{ background: "var(--b-bg)", padding: pad - 8 }}>
               {brandMark()}
               <h3 className="mt-8 text-[26px] leading-[1.12] tracking-[-0.015em]" style={{ fontWeight: weight }}>{copy.email.headline}</h3>

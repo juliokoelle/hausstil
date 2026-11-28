@@ -1,11 +1,13 @@
 // Raw signals from a website -> a validated brand system (version 1.0).
-import { BrandSchema } from "./schema.ts";
+import { BrandSchema, isSafeGradient } from "./schema.ts";
 import type { Brand } from "./schema.ts";
 import type { PageSignals } from "../extract/page-signals.ts";
 import type { Mention, Page } from "../extract/tavily.ts";
 import { deltaE, parseColor } from "../check/color.ts";
 import { generate, imagePart, parseJson } from "../gemini.ts";
 import type { GeminiResult } from "../gemini.ts";
+import { insideText } from "../inside.ts";
+import type { Inside } from "../inside.ts";
 
 export type AnalyzeInput = {
   url: string;
@@ -14,6 +16,7 @@ export type AnalyzeInput = {
   fullPage?: Buffer;
   pages: Page[];
   mentions: Mention[];
+  inside?: Inside | null;
 };
 
 export type AnalyzeResult = { brand: Brand; calls: GeminiResult[] };
@@ -25,19 +28,22 @@ You turn a live website into a precise brand system that AI agents can follow to
 Be faithful to evidence: prefer measured values over impressions, never invent colors or fonts that were not measured or are not clearly visible, and lower the confidence when you infer.
 Separate intentional brand decisions from drift: near-duplicate values, one-off colors and inconsistent radii are usually drift.
 The palette in tokens.colors holds only intentional colors. A color you report as drift in the audit must not appear in the palette.
+When the company's own internal sources are given, they are the brand as it is meant to be: they win over the public website wherever the two disagree (the website is often older). Take colors, fonts, gradients, materials, voice and rules from them, cite them, and report in the audit where the live website drifts from them.
 Write everything in English, except quoted examples, which stay in the site's language.`;
 
 const OUTPUT_SPEC = `Return one JSON object, nothing else, with exactly this shape:
 {
   "identity": { "name": string, "oneLine": string (max 15 words), "audience": string },
   "tokens": {
-    "colors": [ { "hex": "#rrggbb", "name": string (1-2 evocative words), "role": "primary"|"secondary"|"accent"|"background"|"surface"|"text"|"muted"|"border"|"success"|"warning"|"danger", "usage": string } ]  (4 to 8 colors, only measured or clearly visible ones),
+    "colors": [ { "hex": "#rrggbb", "name": string (1-2 evocative words), "role": "primary"|"secondary"|"accent"|"background"|"surface"|"text"|"muted"|"border"|"success"|"warning"|"danger", "usage": string, "source": "site"|"inside" } ]  (4 to 8 colors, only measured, clearly visible or named in the internal sources; source says where the color comes from),
     "typography": {
       "families": [ { "name": string (exact family as measured), "role": "display"|"heading"|"body"|"mono", "fallback": string } ],
       "scale": [ { "name": "display"|"h1"|"h2"|"h3"|"body"|"small"|"caption", "sizePx": number, "weight": number (100-900), "lineHeight": number (unitless ratio), "letterSpacing": string } ]
     },
     "spacing": { "basePx": number, "scale": number[] },
     "radii": { "smallPx": number, "mediumPx": number, "largePx": number, "pill": boolean },
+    "gradients": [ { "name": string, "css": a CSS linear-gradient(...) or radial-gradient(...) value with hex or rgb colors only, "usage": string } ]  (0 to 3; only gradients measured in the CSS or named in the internal sources),
+    "material": { "glass": boolean (frosted or liquid glass surfaces are part of the brand), "grain": boolean (film grain or noise on surfaces is part of the brand) },
     "motion": { "easing": [ { "name": string, "value": string (CSS timing function) } ], "durationsMs": [ { "name": string, "ms": number } ], "principle": string (one sentence on how things move) }
   },
   "logoOnBackground": "light"|"dark"|"any",
@@ -54,6 +60,7 @@ export async function analyzeBrand(input: AnalyzeInput, model = DEFAULT_BRAND_MO
     { text: prompt },
     imagePart(input.screenshot),
     ...(input.fullPage ? [{ text: "Full page, top 5000px:" }, imagePart(input.fullPage)] : []),
+    ...(input.inside?.images ?? []).flatMap((img) => [{ text: `Internal image inside:${img.name}:` }, { inlineData: { mimeType: img.mimeType, data: img.data } }]),
   ];
   const calls: GeminiResult[] = [];
 
@@ -111,6 +118,9 @@ ${pages || "none"}
 
 ## What others write about the company
 ${mentions || "none"}
+
+## Internal sources (the company's own files; they win over the website)
+${insideText(input.inside ?? null)}
 
 ${OUTPUT_SPEC}`;
 }
@@ -170,7 +180,7 @@ function toBrand(text: string, input: AnalyzeInput, host: string): { ok: true; b
       sourceUrl: input.url,
       extends: null,
     },
-    tokens: draft.tokens,
+    tokens: safeTokens(draft.tokens),
     assets: { logos, mascot: null, imagery: draft.imagery ?? [] },
     voice: draft.voice,
     rules: (draft.rules ?? []).map((r, i) => ({ ...r, id: `r${i + 1}`, source: "extracted", sinceVersion: "1.0" })),
@@ -185,4 +195,11 @@ function toBrand(text: string, input: AnalyzeInput, host: string): { ok: true; b
     return { ok: false, error: parsed.error.issues.slice(0, 12).map((i) => `${i.path.join(".")}: ${i.message}`).join("\n") };
   }
   return { ok: true, brand: parsed.data };
+}
+
+/** Gradients the model returns are rendered as CSS: anything that is not a plain gradient is dropped. */
+function safeTokens(tokens: unknown): unknown {
+  if (!tokens || typeof tokens !== "object") return tokens;
+  const t = tokens as { gradients?: { css?: unknown }[] };
+  return { ...t, gradients: (t.gradients ?? []).filter((g) => typeof g?.css === "string" && isSafeGradient(g.css)).slice(0, 3) };
 }
