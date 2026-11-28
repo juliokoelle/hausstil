@@ -83,7 +83,18 @@ h1, h2, h3 { text-wrap: balance; letter-spacing: -0.02em; }
 .skeleton { background: var(--surface-2); border-radius: var(--r-sm); animation: shimmer 1.4s ease-in-out infinite; }
 
 /* Showroom: everything inside .brand uses the learned brand */
+/* The brand in light and dark, both from its own colors (src/lib/theme.ts). Without a choice the page shows
+   the mode the brand's site uses; Light and Dark in the toggle switch the brand together with the page. */
+.brand { --b-bg: var(--bl-bg); --b-surface: var(--bl-surface); --b-text: var(--bl-text); --b-muted: var(--bl-muted); --b-line: var(--bl-line);
+  --b-action: var(--bl-action); --b-on-action: var(--bl-on-action); --b-accent: var(--bl-accent); color-scheme: light; }
+.brand[data-native="dark"], :root[data-theme="dark"] .brand { --b-bg: var(--bd-bg); --b-surface: var(--bd-surface); --b-text: var(--bd-text); --b-muted: var(--bd-muted);
+  --b-line: var(--bd-line); --b-action: var(--bd-action); --b-on-action: var(--bd-on-action); --b-accent: var(--bd-accent); color-scheme: dark; }
+:root[data-theme="light"] .brand[data-native="dark"] { --b-bg: var(--bl-bg); --b-surface: var(--bl-surface); --b-text: var(--bl-text); --b-muted: var(--bl-muted);
+  --b-line: var(--bl-line); --b-action: var(--bl-action); --b-on-action: var(--bl-on-action); --b-accent: var(--bl-accent); color-scheme: light; }
 .brand { --b-ease: var(--ease); --b-dur: 240ms; background: var(--b-bg); color: var(--b-text); font-family: var(--b-font-body); }
+/* In the mode the brand's site does not use, the logo sits on a plate of its own background, so a dark mark stays visible. */
+:root[data-theme="dark"] .brand[data-native="light"] .b-logo { box-sizing: content-box; background: var(--bl-bg); padding: 8px 12px; border-radius: var(--b-radius); }
+:root[data-theme="light"] .brand[data-native="dark"] .b-logo { box-sizing: content-box; background: var(--bd-bg); padding: 8px 12px; border-radius: var(--b-radius); }
 .brand h1, .brand h2, .brand h3 { font-family: var(--b-font-heading); }
 .brand .b-muted { color: var(--b-muted); }
 .brand .b-card { background: var(--b-surface); border: 1px solid var(--b-line); border-radius: var(--b-radius); }
