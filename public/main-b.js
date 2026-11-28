@@ -41,6 +41,7 @@
       let best = null, bestR = 0;
       seen.forEach((r, id) => { if (r > bestR) { bestR = r; best = id; } });
       navLinks.forEach((a) => a.classList.toggle('on', best && a.getAttribute('href') === `#${best}`));
+      if (best) document.dispatchEvent(new CustomEvent('section', { detail: best }));
     }, { rootMargin: '-80px 0px -45% 0px', threshold: [0, 0.15, 0.4, 0.7] });
     navTargets.forEach((t) => nio.observe(t));
   }
@@ -242,6 +243,55 @@
       bdSay(`The app answered ${res.status}. Try again in a moment.`, true);
     }
   });
+
+
+  /* ---------- Phone: one row of sections under the bar, like ibip; the current one is underlined and kept in view ---------- */
+  const rowBox = document.querySelector('[data-slot="mrow"]');
+  const rowLinks = navLinks.map((a2) => {
+    const id = a2.getAttribute('href').slice(1);
+    const l = h('a', { href: `#${id}`, 'data-sec': id }, a2.textContent);
+    l.addEventListener('click', (e) => { e.preventDefault(); const t = document.getElementById(id); if (t) t.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' }); });
+    rowBox.append(l);
+    return l;
+  });
+  document.addEventListener('section', (e) => {
+    const id = e.detail;
+    rowLinks.forEach((l) => { const on = l.dataset.sec === id; l.classList.toggle('on', on); if (on) l.setAttribute('aria-current', 'location'); else l.removeAttribute('aria-current'); });
+    const cur = rowLinks.find((l) => l.dataset.sec === id);
+    if (cur && rowBox.scrollWidth > rowBox.clientWidth) rowBox.scrollTo({ left: Math.max(0, cur.offsetLeft - 16), behavior: reduce ? 'auto' : 'smooth' });
+  });
+
+  /* ---------- Figures stay visible: measure each figure, give dark ones a light halo in dark mode and light ones a deeper halo in light mode ---------- */
+  const FIG_SEL = '.bc-stage img, .big-stage img, .ch-stage img, .state-stage img, .tb-figs img, .sl-figs img, .big-states img';
+  function figTone(img) {
+    // brightness and see-through share of the figure; null when it cannot be measured (another origin)
+    try {
+      const c = document.createElement('canvas'); c.width = 48; c.height = 48;
+      const x = c.getContext('2d', { willReadFrequently: true });
+      x.drawImage(img, 0, 0, 48, 48);
+      const px = x.getImageData(0, 0, 48, 48).data;
+      let sum = 0, n = 0, vis = 0, semi = 0;
+      for (let i = 0; i < px.length; i += 4) {
+        const a = px[i + 3];
+        if (a > 40) { vis++; if (a < 230) semi++; }
+        if (a > 140) { sum += (0.2126 * px[i] + 0.7152 * px[i + 1] + 0.0722 * px[i + 2]) / 255; n++; }
+      }
+      if (!n) return null;
+      const L = sum / n, glass = semi / vis;
+      return {
+        // calibrated on the 17 chosen figures of 29 Nov: dark bodies and light glass vanish on dark, light bodies and dark glass on light
+        dark: L < 0.32 || (glass >= 0.3 && L >= 0.45) ? 'lift' : '',
+        light: L > 0.68 || (glass >= 0.3 && L < 0.5) ? 'deepen' : '',
+      };
+    } catch (e) { return null; }
+  }
+  const markFig = (img) => {
+    if (!img.matches || !img.matches(FIG_SEL) || !img.naturalWidth) return;
+    const t = figTone(img);
+    if (t && t.dark) img.dataset.figDark = t.dark; else delete img.dataset.figDark;
+    if (t && t.light) img.dataset.figLight = t.light; else delete img.dataset.figLight;
+  };
+  document.addEventListener('load', (e) => { if (e.target && e.target.tagName === 'IMG') markFig(e.target); }, true);
 
   /* ---------- Enter on scroll, short stagger ---------- */
   const io = !reduce && 'IntersectionObserver' in window ? new IntersectionObserver((entries) => {
