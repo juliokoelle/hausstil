@@ -1,0 +1,115 @@
+{
+ "host": "techeurope.io",
+ "name": "{Tech: Europe}",
+ "oneLine": "One ecosystem for the people shipping the future of European tech.",
+ "version": "1.6",
+ "url": "/b/techeurope.io",
+ "logo": null,
+ "colors": [
+  {
+   "hex": "#09090b",
+   "name": "Void Canvas",
+   "role": "background",
+   "origin": "From the site"
+  },
+  {
+   "hex": "#111114",
+   "name": "Terminal Surface",
+   "role": "surface",
+   "origin": "From the site"
+  },
+  {
+   "hex": "#ffffff",
+   "name": "Terminal White",
+   "role": "text",
+   "origin": "From the site"
+  },
+  {
+   "hex": "#b6b6b7",
+   "name": "Muted Ash",
+   "role": "muted",
+   "origin": "From the site"
+  },
+  {
+   "hex": "#27272a",
+   "name": "Shadow Slate",
+   "role": "border",
+   "origin": "From the site"
+  },
+  {
+   "hex": "#22c55e",
+   "name": "Terminal Green",
+   "role": "accent",
+   "origin": "Correction v1.5"
+  }
+ ],
+ "gradients": [],
+ "fonts": [
+  "Kode Mono",
+  "Inter"
+ ],
+ "voice": [
+  "direct",
+  "builder-centric",
+  "ambitious",
+  "unpretentious",
+  "pan-European"
+ ],
+ "taste": [],
+ "mascot": {
+  "name": "Bram",
+  "concept": "A compact European power plug from the hackathon tables where prototypes are built.",
+  "image": "/assets/snapshot/techeurope.io/mascot.webp"
+ },
+ "characters": [
+  {
+   "name": "Bram",
+   "image": "/assets/snapshot/techeurope.io/char-0.webp",
+   "note": null,
+   "refinedFrom": null
+  },
+  {
+   "name": "Ivo",
+   "image": "/assets/snapshot/techeurope.io/char-1.webp",
+   "note": null,
+   "refinedFrom": null
+  },
+  {
+   "name": "Tove",
+   "image": "/assets/snapshot/techeurope.io/char-2.webp",
+   "note": null,
+   "refinedFrom": null
+  }
+ ],
+ "pictures": [
+  {
+   "title": "{Tech: Europe} Key Milestones",
+   "kind": "diagram",
+   "image": "/assets/snapshot/techeurope.io/picture-0.svg"
+  },
+  {
+   "title": "Brand Messaging Pillars",
+   "kind": "diagram",
+   "image": "/assets/snapshot/techeurope.io/picture-1.svg"
+  },
+  {
+   "title": "How {Tech: Europe} Connects Builders and Partners",
+   "kind": "diagram",
+   "image": "/assets/snapshot/techeurope.io/picture-2.svg"
+  },
+  {
+   "title": "Headquarters and European Hackathon Hubs",
+   "kind": "map",
+   "image": "/assets/snapshot/techeurope.io/picture-3.svg"
+  }
+ ],
+ "counts": {
+  "rules": 11,
+  "audit": 5,
+  "products": 6,
+  "competitors": 0,
+  "openQuestions": 6,
+  "versions": 7
+ },
+ "snapshot": "2026-11-28"
+}

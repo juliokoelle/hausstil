@@ -26,11 +26,12 @@
     <span>inherit.</span>
   </a>
   <nav class="nav-links" aria-label="Main">
+    <a href="#why">Why</a>
     <a href="#how">How it works</a>
     <a href="#showroom">Showroom</a>
-    <a href="#repo">Repository</a>
+    <a href="#characters">Characters</a>
     <a href="#agents">For agents</a>
-    <a href="#living">Corrections</a>
+    <a href="#value">Value</a>
   </nav>
   <div class="nav-end">
     <div class="theme" role="group" aria-label="Appearance">
@@ -51,13 +52,14 @@
       <div class="pal" data-p="qontext.ai"><div class="ring"></div><div class="cool"></div><div class="rim"></div><div class="glint"></div></div>
       <div class="pal" data-p="techeurope.io"><div class="ring"></div><div class="cool"></div><div class="rim"></div><div class="glint"></div></div>
       <div class="pal" data-p="starnotch.app"><div class="ring"></div><div class="cool"></div><div class="rim"></div><div class="glint"></div></div>
+      <div class="pal" data-p="raycast.com"><div class="ring"></div><div class="cool"></div><div class="rim"></div><div class="glint"></div></div>
       <div class="grain grain-tex"></div>
       <div class="core"></div>
     </div>
     <div class="page hero-inner">
       <h1 id="hero-title"><span>Every agent.</span> <span class="quiet">Your identity.</span></h1>
       <p class="sub">Paste a company URL. inherit reads the site and what the world writes about it, then builds the brand system and context repository your agents work from.</p>
-      <form class="build" action="#" autocomplete="off" data-main>
+      <form class="build" action="#" autocomplete="off" data-main data-run>
         <div class="field">
           <label for="company-url">Company URL</label>
           <div class="field-line">
@@ -67,86 +69,87 @@
         </div>
         <button class="btn-primary" type="submit">Build the brand</button>
       </form>
+      <p class="note run-note" role="status" aria-live="polite"></p>
       <p class="note">Agents use it through MCP or a skill file. Teams use it in Slack: <span class="mention">@inherit</span> <span class="msg">qontext.ai</span></p>
       <div class="legend">
+        <span class="legend-logo" aria-hidden="true"></span>
         <span class="dots" aria-hidden="true"><i style="background:#3a2bd8"></i><i style="background:#ff4a2e"></i><i style="background:#ffd8c4"></i></span>
         <span class="legend-text">Colors: <b>inherit.</b></span>
       </div>
     </div>
   </section>
 
-  <!-- Showroom -->
+  <!-- Showroom: live from the app, snapshot as fallback -->
   <section class="sec showroom page" id="showroom" aria-labelledby="showroom-title">
     <header class="sec-head">
       <div class="kicker"><i></i>Showroom</div>
-      <h2 id="showroom-title">Built from three URLs today. <span class="quiet">Every card is real output.</span></h2>
+      <h2 id="showroom-title">Four companies, read today. <span class="quiet">Every card is real output.</span></h2>
+      <p class="live-line"><span class="live-dot" aria-hidden="true"></span><span data-live-status>Loading the brands from the app.</span></p>
     </header>
 
     <div class="grid">
-      <a class="card card--feature rv" href="#repo">
-        <div class="thumb" data-brand="te">
+      <a class="card card--feature rv" data-brand-card="starnotch.app" href="#">
+        <div class="thumb thumb--nova">
           <div class="tint"></div><div class="grain-tex"></div>
-          <div class="feature-stage">
-            <div class="shot"><img src="/assets/techeurope.io/screenshot.png" alt="techeurope.io homepage as inherit captured it" loading="lazy"></div>
-            <div class="tokens" role="list" aria-label="Color tokens from the techeurope.io brand system">
-              <div class="tok" role="listitem"><i style="background:#09090b"></i><b>Void Canvas</b><code>#09090b</code></div>
-              <div class="tok" role="listitem"><i style="background:#111114"></i><b>Terminal Surface</b><code>#111114</code></div>
-              <div class="tok" role="listitem"><i style="background:#ffffff"></i><b>Terminal White</b><code>#ffffff</code></div>
-              <div class="tok" role="listitem"><i style="background:#b6b6b7"></i><b>Muted Ash</b><code>#b6b6b7</code></div>
-              <div class="tok" role="listitem"><i style="background:#27272a"></i><b>Shadow Slate</b><code>#27272a</code></div>
-              <div class="tok" role="listitem"><i style="background:#22c55e"></i><b>Terminal Green</b><code>#22c55e</code></div>
+          <div class="feature-stage nova-stage">
+            <div class="nova-top">
+              <span class="logo-chip" data-slot="logo"></span>
+              <div class="nova-grad" data-slot="gradient"><span data-slot="gradient-name">Nova Brand</span></div>
+            </div>
+            <div class="nova-body">
+              <img class="nova-mascot" data-slot="mascot" alt="" loading="lazy">
+              <div class="tokens tokens--live" data-slot="tokens" role="list" aria-label="Color tokens with their source"></div>
             </div>
           </div>
         </div>
         <div class="meta">
-          <div class="meta-row"><span class="type">Guideline</span><span class="host">techeurope.io</span><time datetime="2026-11-28">28 Nov 2026</time></div>
-          <h3>Brand guideline for {Tech: Europe}</h3>
-          <span class="view">View <span class="arr" aria-hidden="true">→</span></span>
+          <div class="meta-row"><span class="type">Brand system</span><span class="host">starnotch.app</span><time class="num" data-slot="version"></time></div>
+          <h3>Starnotch, read from its own files</h3>
+          <p class="card-sub" data-slot="sub"></p>
+          <span class="view">Open the showroom <span class="arr" aria-hidden="true">→</span></span>
         </div>
       </a>
 
-      <a class="card rv" href="#agents">
+      <a class="card rv" data-brand-card="qontext.ai" href="#">
         <div class="thumb" data-brand="qx">
           <div class="tint"></div><div class="grain-tex"></div>
-          <div class="stage">
-            <div class="mascots">
-              <figure class="picked"><img src="/assets/qontext.ai/mascot/option-a.svg" alt="Option A for Qontext: a beaver with glasses and a book" loading="lazy"><figcaption>A, picked</figcaption></figure>
-              <figure><img src="/assets/qontext.ai/mascot/option-b.svg" alt="Option B: a figure with an accordion" loading="lazy"><figcaption>B</figcaption></figure>
-              <figure><img src="/assets/qontext.ai/mascot/option-c.svg" alt="Option C: a waving robot" loading="lazy"><figcaption>C</figcaption></figure>
-            </div>
-          </div>
+          <div class="stage brand-stage"><span class="logo-chip" data-slot="logo"></span><img class="figure" data-slot="figure" alt="" loading="lazy"><div class="strip" data-slot="strip"></div></div>
         </div>
         <div class="meta">
-          <div class="meta-row"><span class="type">Mascot</span><span class="host">qontext.ai</span><time datetime="2026-11-28">28 Nov 2026</time></div>
-          <h3>Three mascots, the team picked one</h3>
-          <span class="view">View <span class="arr" aria-hidden="true">→</span></span>
+          <div class="meta-row"><span class="type">Brand system</span><span class="host">qontext.ai</span><time class="num" data-slot="version"></time></div>
+          <h3 data-slot="name">Qontext</h3>
+          <p class="card-sub" data-slot="sub"></p>
+          <span class="view">Open the showroom <span class="arr" aria-hidden="true">→</span></span>
         </div>
       </a>
 
-      <a class="card rv" href="#repo">
-        <div class="thumb" data-brand="sn">
+      <a class="card rv" data-brand-card="raycast.com" href="#">
+        <div class="thumb" data-brand="rc">
           <div class="tint"></div><div class="grain-tex"></div>
-          <div class="stage">
-            <div class="sn">
-              <div class="spectrum" role="img" aria-label="Starnotch colors: Deep Void, Night Surface, Lunar Ink, Muted Slate, Electric Star, Celestial Blue, Signal Green, Critical Coral">
-                <i style="background:#07080c"></i><i style="background:#0f1118"></i><i style="background:#dcdce1"></i><i style="background:#9a9eab"></i><i style="background:#4c8dff"></i><i style="background:#86b2ff"></i><i style="background:#4cc38a"></i><i style="background:#f0645a"></i>
-              </div>
-              <div class="sn-rows">
-                <div class="sn-row"><i style="background:#4c8dff"></i>Electric Star <code>#4c8dff</code><span class="sv">--accent</span></div>
-                <div class="sn-row"><i style="background:#dcdce1"></i>Lunar Ink <code>#dcdce1</code><span class="sv">--ink-body</span></div>
-                <div class="sn-row"><i style="background:#f0645a"></i>Critical Coral <code>#f0645a</code><span class="sv">--crit</span></div>
-              </div>
-            </div>
-          </div>
+          <div class="stage brand-stage"><span class="logo-chip" data-slot="logo"></span><img class="figure" data-slot="figure" alt="" loading="lazy"><div class="strip" data-slot="strip"></div></div>
         </div>
         <div class="meta">
-          <div class="meta-row"><span class="type">Tokens</span><span class="host">starnotch.app</span><time datetime="2026-11-28">28 Nov 2026</time></div>
-          <h3>Colors, each with its source</h3>
-          <span class="view">View <span class="arr" aria-hidden="true">→</span></span>
+          <div class="meta-row"><span class="type">Brand system</span><span class="host">raycast.com</span><time class="num" data-slot="version"></time></div>
+          <h3 data-slot="name">Raycast</h3>
+          <p class="card-sub" data-slot="sub"></p>
+          <span class="view">Open the showroom <span class="arr" aria-hidden="true">→</span></span>
         </div>
       </a>
 
-      <a class="card rv" href="#repo">
+      <a class="card rv" data-brand-card="techeurope.io" href="#">
+        <div class="thumb" data-brand="te">
+          <div class="tint"></div><div class="grain-tex"></div>
+          <div class="stage brand-stage"><span class="logo-chip" data-slot="logo"></span><img class="figure" data-slot="figure" alt="" loading="lazy"><div class="strip" data-slot="strip"></div></div>
+        </div>
+        <div class="meta">
+          <div class="meta-row"><span class="type">Brand system</span><span class="host">techeurope.io</span><time class="num" data-slot="version"></time></div>
+          <h3 data-slot="name">{Tech: Europe}</h3>
+          <p class="card-sub" data-slot="sub"></p>
+          <span class="view">Open the showroom <span class="arr" aria-hidden="true">→</span></span>
+        </div>
+      </a>
+
+      <a class="card rv" data-brand-link="techeurope.io" href="#understand">
         <div class="thumb" data-brand="te">
           <div class="tint"></div><div class="grain-tex"></div>
           <div class="stage">
@@ -164,7 +167,7 @@
         </div>
       </a>
 
-      <a class="card rv" href="#living">
+      <a class="card rv" href="#pictures">
         <div class="thumb" data-brand="te">
           <div class="tint"></div><div class="grain-tex"></div>
           <div class="stage">
@@ -181,21 +184,21 @@
           <span class="view">View <span class="arr" aria-hidden="true">→</span></span>
         </div>
       </a>
-
-      <a class="card rv" href="#repo">
-        <div class="thumb" data-brand="qx">
-          <div class="tint"></div><div class="grain-tex"></div>
-          <div class="stage">
-            <div class="shot"><img src="/assets/qontext.ai/screenshot.png" alt="qontext.ai homepage, one of 26 sources" loading="lazy"></div>
-          </div>
-        </div>
-        <div class="meta">
-          <div class="meta-row"><span class="type">Context</span><span class="host">qontext.ai</span><time datetime="2026-11-28">28 Nov 2026</time></div>
-          <h3>Every fact with its source</h3>
-          <span class="view">View <span class="arr" aria-hidden="true">→</span></span>
-        </div>
-      </a>
     </div>
+  </section>
+
+  <!-- Why -->
+  <section class="sec page" id="why" aria-labelledby="why-title">
+    <header class="sec-head">
+      <div class="kicker"><i></i>Why</div>
+      <h2 id="why-title">Agents write for your company now. <span class="quiet">None of them knows the brand.</span></h2>
+    </header>
+    <div class="trio">
+      <div class="step rv"><h3>Agents do the writing</h3><p>Emails, pages, slides and posts are drafted by agents. Each one starts from zero, with no idea how the company looks or sounds.</p></div>
+      <div class="step rv"><h3>Guidelines are PDFs</h3><p>The brand lives in a document nobody reads and no agent can load. It is out of date the week after it ships.</p></div>
+      <div class="step rv"><h3>Every output drifts</h3><p>A little off in color, a little off in tone. Nobody checks, so the drift adds up across hundreds of outputs.</p></div>
+    </div>
+    <p class="answer rv">inherit turns the identity into something agents read, follow and are checked against. And it keeps itself current.</p>
   </section>
 
   <!-- How it works -->
@@ -203,57 +206,291 @@
     <header class="sec-head">
       <div class="kicker"><i></i>How it works</div>
       <h2 id="how-title">One URL in. <span class="quiet">A brand system out.</span></h2>
+      <p>Six steps, about four minutes per company. A person makes four choices and picks a figure. Everything else is measured, read and written down with its source.</p>
     </header>
-    <ol class="flow">
+    <ol class="flow flow--six">
       <li class="step rv">
-        <div class="step-top"><span class="ico" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg></span><h3>Paste</h3></div>
-        <p>Paste a company URL on the page, or mention @inherit with the website in Slack.</p>
-        <p class="by">Web or Slack</p>
+        <div class="step-top"><span class="ico" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span><h3>Look</h3></div>
+        <p>A headless browser opens the site and measures what it really renders: colors weighted by area, fonts by text length, radii, shadows, easing, buttons, the logo.</p>
+        <p class="by"><img class="plg" src="/assets/partners/chrome.png" alt="">Headless Chrome</p>
       </li>
       <li class="step rv">
         <div class="step-top"><span class="ico" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg></span><h3>Read</h3></div>
-        <p>The pages are extracted and a headless browser measures what the site really renders: colors, type, radii. Then inherit collects what others write about the company.</p>
-        <p class="by">Tavily · headless Chrome</p>
+        <p>Tavily crawls the company&rsquo;s own pages and searches the outside view: press, reviews, competitors. The company&rsquo;s own files win over its website.</p>
+        <p class="by"><img class="plg" src="/assets/partners/tavily.svg" alt="">Tavily</p>
+      </li>
+      <li class="step rv">
+        <div class="step-top"><span class="ico" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/></svg></span><h3>Understand</h3></div>
+        <p>Gemini turns measurements, screenshots and texts into the brand and a company context. Every fact carries its source; facts without one are dropped.</p>
+        <p class="by"><img class="plg" src="/assets/partners/gemini.png" alt="">Gemini 4 Neon</p>
+      </li>
+      <li class="step rv">
+        <div class="step-top"><span class="ico" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="8" height="14" rx="2"/><rect x="13" y="5" width="8" height="14" rx="2"/></svg></span><h3>Taste</h3></div>
+        <p>Four A/B choices rendered in the brand. A person only points, each choice becomes a rule. Works for companies without a design system.</p>
+        <p class="by">A person, four taps</p>
       </li>
       <li class="step rv">
         <div class="step-top"><span class="ico" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9a2.8 2.8 0 0 0-4-4L4 16v4z"/><path d="M13.5 6.5l4 4"/></svg></span><h3>Build</h3></div>
-        <p>A guideline with an audit of intentional vs drift, voice, rules and three mascot options. F13 draws pictures of the company, recolored in the brand.</p>
-        <p class="by">Gemini 4 · F13</p>
+        <p>Characters that start from an idea of the brand, pictures of the company drawn as vectors, a landing hero, a social post and an email header, each checked.</p>
+        <p class="by"><img class="plg" src="/assets/partners/gemini.png" alt="">Gemini 3 Pro Image &middot; <span class="plg plg--tile"><img src="/assets/partners/f13-mark.svg" alt=""></span>F13</p>
       </li>
       <li class="step rv">
         <div class="step-top"><span class="ico" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 7V3M15 7V3"/><path d="M6 7h12v4a6 6 0 0 1-12 0V7z"/><path d="M12 17v4"/></svg></span><h3>Use</h3></div>
-        <p>Everything lands in a context repository. Agents load it through MCP or a skill file, teams use it in Slack.</p>
-        <p class="by">MCP · skill file · Slack</p>
+        <p>A context repository in plain Markdown and JSON. Agents load it through MCP or a skill file, teams use it in Slack.</p>
+        <p class="by">MCP &middot; skill file &middot; <img class="plg" src="/assets/partners/slack.png" alt="">Slack</p>
       </li>
     </ol>
-    <div class="facts rv" role="list" aria-label="What inherit built for qontext.ai">
-      <div class="fact" role="listitem"><b>26</b><span>sources, 14 from outside the site</span></div>
-      <div class="fact" role="listitem"><b>12</b><span>rules, each one checkable</span></div>
-      <div class="fact" role="listitem"><b>7</b><span>company files</span></div>
-      <div class="fact" role="listitem"><b>5</b><span>pictures drawn by F13</span></div>
-      <div class="fact" role="listitem"><b>10</b><span>open questions for a person</span></div>
+    <div class="facts facts--six rv" role="list" aria-label="What inherit built for qontext.ai" data-facts="qontext.ai">
+      <div class="fact" role="listitem"><b data-count="rules">12</b><span>rules, each one checkable</span></div>
+      <div class="fact" role="listitem"><b data-count="audit">5</b><span>audit findings</span></div>
+      <div class="fact" role="listitem"><b data-count="products">4</b><span>products</span></div>
+      <div class="fact" role="listitem"><b data-count="competitors">6</b><span>competitors</span></div>
+      <div class="fact" role="listitem"><b data-count="openQuestions">10</b><span>open questions for a person</span></div>
+      <div class="fact" role="listitem"><b data-count="versions">9</b><span>versions, each restorable</span></div>
     </div>
-    <p class="facts-cap">qontext.ai, brand v1.8, built 28 Nov 2026.</p>
+    <p class="facts-cap" data-facts-cap>qontext.ai, brand v1.8.</p>
   </section>
 
-  <!-- Context repository -->
-  <section class="sec page" id="repo" aria-labelledby="repo-title">
+  <!-- Look and read -->
+  <section class="sec page" id="research" aria-labelledby="research-title">
     <header class="sec-head">
-      <div class="kicker"><i></i>Context repository</div>
+      <div class="kicker"><i></i>Look and read</div>
+      <h2 id="research-title">It measures what the site renders. <span class="quiet">Then it reads what the company and the world say.</span></h2>
+    </header>
+    <div class="two">
+      <div class="panel rv">
+        <div class="panel-head"><img class="plg" src="/assets/partners/chrome.png" alt=""><h3>Look</h3></div>
+        <p>Headless Chrome opens the site and measures the rendered page, not the stylesheet.</p>
+        <ul class="measure">
+          <li><span>Colors</span><span>weighted by the area they cover</span></li>
+          <li><span>Fonts</span><span>weighted by the length of text they set</span></li>
+          <li><span>Shape</span><span>radii, shadows, easing curves</span></li>
+          <li><span>Parts</span><span>buttons and the logo</span></li>
+        </ul>
+        <div class="evidence">
+          <div class="ev-head">Measured on techeurope.io</div>
+          <div class="finding"><span class="status ok">Measured</span><span>92.5% of backgrounds are <span class="hex">#09090b</span></span></div>
+          <div class="finding"><span class="status ok">Measured</span><span>Kode Mono sets 95.5% of the text, Inter 4.5%</span></div>
+        </div>
+      </div>
+      <div class="panel rv">
+        <div class="panel-head"><img class="plg" src="/assets/partners/tavily.svg" alt=""><h3>Read</h3></div>
+        <p>Tavily crawls the company&rsquo;s own pages and searches the outside view: press, reviews, competitors. A company&rsquo;s own files (design tokens, guidelines, notes, its own mascot) win over the website and are cited as <code>inside:&lt;file&gt;</code>.</p>
+        <table class="src-table">
+          <thead><tr><th scope="col">Company</th><th scope="col" class="num">Own pages</th><th scope="col" class="num">Outside</th><th scope="col" class="num">Own files</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><span class="logo-mini" data-logo="qontext.ai"></span>qontext.ai</th><td class="num">12</td><td class="num">14</td><td class="num">0</td></tr>
+            <tr><th scope="row"><span class="logo-mini" data-logo="raycast.com"></span>raycast.com</th><td class="num">15</td><td class="num">15</td><td class="num">0</td></tr>
+            <tr><th scope="row"><span class="logo-mini" data-logo="techeurope.io"></span>techeurope.io</th><td class="num">14</td><td class="num">5</td><td class="num">0</td></tr>
+            <tr><th scope="row"><span class="logo-mini" data-logo="starnotch.app"></span>starnotch.app</th><td class="num">2</td><td class="num">12</td><td class="num">3</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div class="inside rv">
+      <div class="inside-col">
+        <div class="ins-label">starnotch.app, the live site</div>
+        <div class="swatch-row">
+          <div class="sw2"><i style="background:#4c8dff"></i><b>Electric Star</b><code>#4c8dff</code></div>
+          <div class="sw2"><i style="background:#86b2ff"></i><b>Celestial Blue</b><code>#86b2ff</code></div>
+        </div>
+        <p class="ins-note">What the site still renders today.</p>
+      </div>
+      <div class="inside-arrow" aria-hidden="true">→</div>
+      <div class="inside-col">
+        <div class="ins-label">Starnotch&rsquo;s own files <span class="tag">inside:brand-direction.md</span> <span class="tag">inside:site-v2-tokens.css</span></div>
+        <div class="swatch-row">
+          <div class="sw2"><i style="background:#3050ff"></i><b>Nova Blue</b><code>#3050ff</code></div>
+          <div class="sw2"><i style="background:#aa59ff"></i><b>Nova Violet</b><code>#aa59ff</code></div>
+          <div class="sw2"><i style="background:#e246c4"></i><b>Turn Magenta</b><code>#e246c4</code></div>
+        </div>
+        <p class="ins-note">The files say Nova. inherit took Nova.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Understand -->
+  <section class="sec page" id="understand" aria-labelledby="understand-title">
+    <header class="sec-head">
+      <div class="kicker"><i></i>Understand</div>
+      <h2 id="understand-title">Every color says where it comes from. <span class="quiet">So does every rule.</span></h2>
+      <p>Gemini 4 Neon turns measurements, screenshots and texts into tokens, gradients and materials, voice, rules and an audit of intentional vs drift. Next to it a company context where every fact carries its source.</p>
+    </header>
+    <div class="two two--wide">
+      <div class="panel rv">
+        <div class="panel-row"><h3>Tokens</h3><div class="bswitch" role="tablist" aria-label="Company" data-switch="tokens"></div></div>
+        <div class="tok-list" data-slot="tok-list" role="list"></div>
+        <div class="grad-list" data-slot="grad-list"></div>
+        <div class="tok-foot"><span data-slot="fonts"></span><span data-slot="voice"></span></div>
+      </div>
+      <div class="panel rv">
+        <div class="panel-row"><h3>Audit</h3><span class="host">techeurope.io, v1.5</span></div>
+        <p>What looks intentional, what looks like drift, and where the site contradicts itself. Each finding comes with the measured evidence and a fix.</p>
+        <div class="audit audit--panel">
+          <div class="finding"><span class="status ok">Intentional</span><span>Disciplined monochrome palette, 92.5% <span class="hex">#09090b</span> backgrounds</span></div>
+          <div class="finding"><span class="status warn">Drift</span><span>Inter leaks into 4.5% of text outside Kode Mono</span></div>
+          <div class="finding"><span class="status warn">Drift</span><span>Body line-height computes to 48px at 14px type</span></div>
+          <div class="finding"><span class="status crit">Conflict</span><span>10px radius clashes with sharp ASCII geometry</span></div>
+          <div class="finding"><span class="status crit">Conflict</span><span>Subscribe button renders black text on the dark canvas</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Taste -->
+  <section class="sec page" id="taste" aria-labelledby="taste-title">
+    <header class="sec-head">
+      <div class="kicker"><i></i>Taste</div>
+      <h2 id="taste-title">Four choices. <span class="quiet">A person only points.</span></h2>
+      <p>Each pair is rendered in the brand, one tap picks a side, and the choice becomes a rule. That gives companies without a design system a direction too.</p>
+    </header>
+    <div class="panel rv taste-panel">
+      <div class="panel-row"><h3>Chosen so far</h3><div class="bswitch" role="tablist" aria-label="Company" data-switch="taste"></div></div>
+      <div class="taste-grid" data-slot="taste">
+        <div class="taste-row"><span class="axis">Tone</span><span class="opt" data-axis="tone" data-v="Calm">Calm</span><span class="opt" data-axis="tone" data-v="Bold">Bold</span></div>
+        <div class="taste-row"><span class="axis">Density</span><span class="opt" data-axis="density" data-v="Airy">Airy</span><span class="opt" data-axis="density" data-v="Dense">Dense</span></div>
+        <div class="taste-row"><span class="axis">Shape</span><span class="opt" data-axis="shape" data-v="Soft">Soft</span><span class="opt" data-axis="shape" data-v="Crisp">Crisp</span></div>
+        <div class="taste-row"><span class="axis">Color</span><span class="opt" data-axis="color" data-v="Restrained">Restrained</span><span class="opt" data-axis="color" data-v="Vivid">Vivid</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Characters -->
+  <section class="sec page" id="characters" aria-labelledby="characters-title">
+    <header class="sec-head">
+      <div class="kicker"><i></i>Characters</div>
+      <h2 id="characters-title">Principles, not one look. <span class="quiet">Every figure starts from the brand.</span></h2>
+      <p>Learned from Starnotch&rsquo;s Tara and Staffel&rsquo;s Der Balken, the yellow bar from Staffel&rsquo;s own logo that stood up. One idea taken from the brand itself: its mark, its name, or the object its product is about. A silhouette that still reads as a 32-pixel avatar. A minimal face chosen for each character, calm and friendly. A style that suits the brand: flat and clean for a flat brand, soft 3D for a playful or premium one, glass or glow only where the brand has them. And the brand&rsquo;s colors, used the way the brand uses them.</p>
+    </header>
+    <div class="chars rv">
+      <div class="chars-ref">
+        <div class="ref-stage"><img data-slot="tara" alt="Tara, Starnotch's own mascot" loading="lazy"></div>
+        <div class="ref-meta"><b>Tara</b><span>Starnotch&rsquo;s own mascot, one of the two figures the principles come from</span></div>
+      </div>
+      <div class="chars-main">
+        <div class="panel-row"><h3>Figures from the mascot studio</h3><div class="bswitch" role="tablist" aria-label="Company" data-switch="chars"></div></div>
+        <div class="char-grid" data-slot="chars"></div>
+        <ul class="studio">
+          <li><b>Plan</b>: Gemini 4 Neon plans three ideas that differ in idea and in rendering: one from the logo or name, one from the product&rsquo;s object, one free character. It looks at the real logo, the website screenshot and the taste choices.</li>
+          <li><b>Render</b>: Gemini 3 Pro Image draws them. Every figure comes from Gemini.</li>
+          <li><b>Pick</b> one, <b>refine</b> it with a note, or <b>ask</b> for three new ideas in the studio.</li>
+          <li><b>Nothing is lost</b>: every switch is a new version. Newest round first.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pictures -->
+  <section class="sec page" id="pictures" aria-labelledby="pictures-title">
+    <header class="sec-head">
+      <div class="kicker"><i></i>Pictures</div>
+      <h2 id="pictures-title">F13 draws the facts. <span class="quiet">inherit applies the brand.</span></h2>
+      <p>Positioning maps, flows and pricing, drawn by F13 as SVG from the company context. The brand goes on top as a layer, so when the brand changes, every picture follows.</p>
+    </header>
+    <div class="panel rv pics-panel">
+      <div class="panel-row"><h3 data-slot="pics-title">Pictures</h3><div class="bswitch" role="tablist" aria-label="Company" data-switch="pics"></div></div>
+      <div class="pic-rail" data-slot="pics"></div>
+    </div>
+  </section>
+
+  <!-- Touchpoints and inspector -->
+  <section class="sec page" id="checked" aria-labelledby="checked-title">
+    <header class="sec-head">
+      <div class="kicker"><i></i>Touchpoints and inspector</div>
+      <h2 id="checked-title">Built in the brand. <span class="quiet">Checked against it.</span></h2>
+    </header>
+    <div class="two">
+      <div class="panel rv">
+        <h3>Touchpoints</h3>
+        <p>A landing hero, a social post and an email header, laid out from the tokens and the taste, with copy in the brand voice. Each one is checked before it is shown.</p>
+        <div class="tp-nova">
+          <div class="tp-eyebrow">macOS 14 or later</div>
+          <div class="tp-head">See when a coding agent needs you.</div>
+          <div class="tp-sub">Approve Claude Code, Codex, and Cursor prompts alongside calendar and notes.</div>
+          <span class="tp-cta">Download for macOS</span>
+        </div>
+        <p class="tp-cap">Landing hero for starnotch.app, as inherit wrote it.</p>
+        <div class="bars" role="list" aria-label="Tone and fit of the touchpoints per company">
+          <div class="bar" role="listitem"><span class="bl"><span class="logo-mini" data-logo="qontext.ai"></span>qontext.ai</span><span class="bt"><i style="--v:90"></i></span><b class="num">90</b></div>
+          <div class="bar" role="listitem"><span class="bl"><span class="logo-mini" data-logo="techeurope.io"></span>techeurope.io</span><span class="bt"><i style="--v:88"></i></span><b class="num">88</b></div>
+          <div class="bar" role="listitem"><span class="bl"><span class="logo-mini" data-logo="starnotch.app"></span>starnotch.app</span><span class="bt"><i style="--v:84"></i></span><b class="num">84</b></div>
+          <div class="bar" role="listitem"><span class="bl"><span class="logo-mini" data-logo="raycast.com"></span>raycast.com</span><span class="bt"><i style="--v:76"></i></span><b class="num">76</b></div>
+        </div>
+        <p class="tp-cap">Tone and fit of the touchpoints, out of 100, in our runs today.</p>
+      </div>
+      <div class="panel rv">
+        <h3>Inspector</h3>
+        <p>Paste any agent&rsquo;s draft. Exact checks for palette and fonts, judgment for tone and fit. Then rewrite it on-brand and check again.</p>
+        <ol class="insp-steps"><li>Paste</li><li>Check</li><li>Rewrite</li><li>Check again</li></ol>
+        <div class="score">
+          <div class="score-head"><span class="logo-mini" data-logo="qontext.ai"></span>An off-brand draft for qontext.ai</div>
+          <div class="bar"><span class="bl">Exact</span><span class="bt bt--crit"><i style="--v:55"></i></span><b class="num">55</b></div>
+          <div class="bar"><span class="bl">Fit</span><span class="bt bt--crit"><i style="--v:5"></i></span><b class="num">5</b></div>
+        </div>
+        <div class="score">
+          <div class="score-head">The fixed version</div>
+          <div class="bar"><span class="bl">Exact</span><span class="bt bt--ok"><i style="--v:100"></i></span><b class="num">100</b></div>
+          <div class="bar"><span class="bl">Fit</span><span class="bt bt--ok"><i style="--v:92"></i></span><b class="num">92</b></div>
+        </div>
+      </div>
+    </div>
+  </section>
+<section class="sec page" id="living" aria-labelledby="living-title">
+    <header class="sec-head">
+      <div class="kicker"><i></i>Corrections and versions</div>
+      <h2 id="living-title">Corrections become rules. <span class="quiet">Every picture follows.</span></h2>
+      <p>Corrections in plain words, like &ldquo;warmer&rdquo; or &ldquo;never use pure black&rdquo;, become rules and a new version. Pictures and touchpoints follow. Any earlier version can be restored in one click.</p>
+      <div class="prov rv" aria-label="Where a color or rule can come from"><span class="tag">From the site</span><span class="tag">From their files</span><span class="tag">Taste choice</span><span class="tag ok">Correction v1.5</span></div>
+    </header>
+    <div class="living">
+      <div class="rulecard rv">
+        <div class="rule-id"><span class="tag">Rule r12</span><span class="tag">color</span><span class="tag ok">corrected</span><span class="tag num">1.0</span></div>
+        <p class="rule-text">Reserve <code>#22c55e</code> (Terminal Green) sparingly and exclusively for primary call-to-action elements, while keeping all other UI elements monochrome.</p>
+        <ol class="chain">
+          <li><span class="k">Source</span>Corrected by a person</li>
+          <li><span class="k">Version</span><span class="ver-chip">v1.4</span>→<span class="ver-chip"><span class="green-dot"></span>v1.5</span></li>
+          <li><span class="k">Pictures</span>4 of 4 redrawn for techeurope.io</li>
+          <li><span class="k">Kept</span><span><span data-versions="techeurope.io">6</span> versions, each restorable</span></li>
+        </ol>
+        <div class="redrawn" role="list" aria-label="The four techeurope.io pictures in brand v1.5">
+          <img role="listitem" src="/assets/techeurope.io/visuals/ecosystem-flywheel-flowchart.svg" alt="Ecosystem flywheel, v1.5" loading="lazy">
+          <img role="listitem" src="/assets/techeurope.io/visuals/company-milestones-timeline.svg" alt="Company milestones timeline, v1.5" loading="lazy">
+          <img role="listitem" src="/assets/techeurope.io/visuals/messaging-pillars-mind-map.svg" alt="Messaging pillars mind map, v1.5" loading="lazy">
+          <img role="listitem" src="/assets/techeurope.io/visuals/european-hubs-map.svg" alt="European hubs map, v1.5" loading="lazy">
+        </div>
+      </div>
+      <div class="mapcard rv">
+        <div class="map-top">
+          <div><div class="t">European hubs map</div><div class="s">techeurope.io · drawn by F13</div></div>
+          <div class="seg" role="group" aria-label="Brand version">
+            <span class="ind" aria-hidden="true"></span>
+            <button type="button" data-v="0" aria-pressed="true">v1.4</button>
+            <button type="button" data-v="1" aria-pressed="false">v1.5</button>
+          </div>
+        </div>
+        <div class="map" id="map">
+          <img class="v14" src="/assets/techeurope.io/visuals/v1.4/european-hubs-map.svg" alt="European hubs map in brand v1.4, white and grey on near-black" loading="lazy">
+          <img class="v15" src="/assets/techeurope.io/visuals/european-hubs-map.svg" alt="The same map in brand v1.5, hubs in Terminal Green" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section><section class="sec page" id="repo" aria-labelledby="repo-title">
+    <header class="sec-head">
+      <div class="kicker"><i></i>How agents read it</div>
       <h2 id="repo-title">Every fact with its source. <span class="quiet">And what is still open.</span></h2>
-      <p>One folder per company in plain Markdown and JSON, so people can read it and agents can load it.</p>
+      <p>A context repository per company, in plain Markdown and JSON: README, company/, brand/ with voice, rules, tokens, visuals and mascot, a skill file, open questions and sources. Readable without inherit running.</p>
     </header>
 
     <div class="repo rv">
       <div class="tree" role="tablist" aria-label="Files in the qontext.ai repository" aria-orientation="vertical">
-        <div class="tree-root"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7z"/></svg>qontext.ai<span class="ver">brand v1.8</span></div>
+        <div class="tree-root"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7z"/></svg>qontext.ai<span class="ver" data-version-of="qontext.ai">brand v1.8</span></div>
         <div class="dir">company/</div>
         <button role="tab" id="t-customers" aria-controls="d-customers" aria-selected="true" tabindex="0"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/></svg>customers.md</button>
         <div class="muted">overview, products, pricing, people, positioning, messaging</div>
         <div class="dir">brand/</div>
         <button role="tab" id="t-voice" aria-controls="d-voice" aria-selected="false" tabindex="-1"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/></svg>voice.md</button>
         <button role="tab" id="t-rules" aria-controls="d-rules" aria-selected="false" tabindex="-1"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/></svg>rules.md</button>
-        <div class="muted">identity, audit, imagery, visuals/, mascot/</div>
+        <div class="muted">identity, tokens, audit, imagery, visuals/, mascot/</div>
         <div class="dir">skills/on-brand/</div>
         <button role="tab" id="t-skill" aria-controls="d-skill" aria-selected="false" tabindex="-1"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/></svg>SKILL.md</button>
         <div class="dir">./</div>
@@ -324,37 +561,28 @@ description: Use before creating anything Qontext shows to the outside
       </div>
     </div>
   </section>
-
-  <!-- Agents and teams -->
+  <!-- How agents work on it -->
   <section class="sec page" id="agents" aria-labelledby="agents-title">
     <header class="sec-head">
-      <div class="kicker"><i></i>Where it works</div>
+      <div class="kicker"><i></i>How agents work on it</div>
       <h2 id="agents-title">Agents follow it. <span class="quiet">Teams talk to it.</span></h2>
     </header>
     <div class="two">
       <div class="panel rv">
         <h3>For agents</h3>
-        <p>Connect through MCP, or give any agent the skill file. Before it hands anything over, the agent checks colors, type and voice against the rules.</p>
+        <p>An MCP server with six tools, or the skill file from the repository for agents that read skills.</p>
         <div class="chan"><span class="tag">MCP</span><span class="tag">Skill file</span></div>
-<pre class="code"><span class="c"># techeurope.io/skills/on-brand/SKILL.md · brand v1.5</span>
-1. Read brand/identity.md and brand/voice.md.
-2. Use only these colors:
-   Void Canvas #09090b (background)
-   Terminal Surface #111114 (surface)
-   Terminal White #ffffff (text)
-   Muted Ash #b6b6b7 (muted)
-   Shadow Slate #27272a (border)
-   Terminal Green #22c55e (accent)
-3. Use only these typefaces: Kode Mono, Inter.
-4. Write like this: direct, builder-centric,
-   ambitious, unpretentious, pan-european.
-5. Follow every rule in brand/rules.md.
-6. Before you hand anything over, check colors,
-   fonts and contrast against the rules.</pre>
+<pre class="code"><span class="c"># inherit MCP server</span>
+list_brands      every brand in the repository
+get_brand        tokens, voice, rules, mascot
+check_output     exact checks, tone and fit
+fix_output       rewrite on-brand, check again
+correct_brand    a correction becomes a rule
+build_brand      a new brand from a URL</pre>
       </div>
       <div class="panel rv">
-        <h3>In Slack</h3>
-        <p>Mention @inherit with a website. It builds the brand in the thread, lets the team pick the mascot and links the showroom.</p>
+        <div class="panel-head"><img class="plg" src="/assets/partners/slack.png" alt=""><h3>In Slack</h3></div>
+        <p>Mention @inherit with a domain. Progress shows in the thread, the taste takes one tap each, the team picks the mascot, and the thread ends with a link to the showroom.</p>
         <div class="thread" aria-label="Example Slack thread">
           <div class="msgrow">
             <span class="av" aria-hidden="true">JK</span>
@@ -365,17 +593,15 @@ description: Use before creating anything Qontext shows to the outside
             <div>
               <div class="who">inherit.<span>app</span></div>
               <ul class="prog">
-                <li>Read qontext.ai and 14 outside sources</li>
-                <li>Wrote the guideline, voice and 12 rules</li>
-                <li>F13 drew 5 pictures in the brand</li>
+                <li>Looked at qontext.ai and read 26 sources</li>
+                <li><span>Wrote the brand, <span data-count-of="qontext.ai:rules">12</span> rules and the audit</span></li>
+                <li>F13 drew the pictures in the brand</li>
               </ul>
+              <div class="said" style="margin-top:10px">Pick the taste:</div>
+              <div class="taps"><span>Calm</span><span>Bold</span><span>Airy</span><span>Dense</span></div>
               <div class="said" style="margin-top:10px">Pick a mascot:</div>
-              <div class="choose">
-                <figure class="picked"><img src="/assets/qontext.ai/mascot/option-a.svg" alt="Option A" loading="lazy"><span>Chosen</span></figure>
-                <figure><img src="/assets/qontext.ai/mascot/option-b.svg" alt="Option B" loading="lazy"><span>Choose B</span></figure>
-                <figure><img src="/assets/qontext.ai/mascot/option-c.svg" alt="Option C" loading="lazy"><span>Choose C</span></figure>
-              </div>
-              <div class="linkline">Open the showroom →</div>
+              <div class="choose" data-slot="slack-chars"></div>
+              <a class="linkline" data-brand-link="qontext.ai" href="#">Open the showroom →</a>
             </div>
           </div>
         </div>
@@ -383,44 +609,34 @@ description: Use before creating anything Qontext shows to the outside
     </div>
   </section>
 
-  <!-- Corrections become rules -->
-  <section class="sec page" id="living" aria-labelledby="living-title">
+  <!-- Value -->
+  <section class="sec page" id="value" aria-labelledby="value-title">
     <header class="sec-head">
-      <div class="kicker"><i></i>Living vectors</div>
-      <h2 id="living-title">Corrections become rules. <span class="quiet">Every picture follows.</span></h2>
-      <p>Correct inherit once. It writes the rule, raises the brand version and redraws every picture in the new colors.</p>
+      <div class="kicker"><i></i>Value</div>
+      <h2 id="value-title">One source of truth. <span class="quiet">For every agent, from day one.</span></h2>
     </header>
-    <div class="living">
-      <div class="rulecard rv">
-        <div class="rule-id"><span class="tag">Rule r12</span><span class="tag">color</span><span class="tag ok">corrected</span><span class="tag num">1.0</span></div>
-        <p class="rule-text">Reserve <code>#22c55e</code> (Terminal Green) sparingly and exclusively for primary call-to-action elements, while keeping all other UI elements monochrome.</p>
-        <ol class="chain">
-          <li><span class="k">Source</span>Corrected by a person</li>
-          <li><span class="k">Version</span><span class="ver-chip">v1.4</span>→<span class="ver-chip"><span class="green-dot"></span>v1.5</span></li>
-          <li><span class="k">Pictures</span>4 of 4 redrawn for techeurope.io</li>
-        </ol>
-        <div class="redrawn" role="list" aria-label="The four techeurope.io pictures in brand v1.5">
-          <img role="listitem" src="/assets/techeurope.io/visuals/ecosystem-flywheel-flowchart.svg" alt="Ecosystem flywheel, v1.5" loading="lazy">
-          <img role="listitem" src="/assets/techeurope.io/visuals/company-milestones-timeline.svg" alt="Company milestones timeline, v1.5" loading="lazy">
-          <img role="listitem" src="/assets/techeurope.io/visuals/messaging-pillars-mind-map.svg" alt="Messaging pillars mind map, v1.5" loading="lazy">
-          <img role="listitem" src="/assets/techeurope.io/visuals/european-hubs-map.svg" alt="European hubs map, v1.5" loading="lazy">
-        </div>
-      </div>
-      <div class="mapcard rv">
-        <div class="map-top">
-          <div><div class="t">European hubs map</div><div class="s">techeurope.io · drawn by F13</div></div>
-          <div class="seg" role="group" aria-label="Brand version">
-            <span class="ind" aria-hidden="true"></span>
-            <button type="button" data-v="0" aria-pressed="true">v1.4</button>
-            <button type="button" data-v="1" aria-pressed="false">v1.5</button>
-          </div>
-        </div>
-        <div class="map" id="map">
-          <img class="v14" src="/assets/techeurope.io/visuals/v1.4/european-hubs-map.svg" alt="European hubs map in brand v1.4, white and grey on near-black" loading="lazy">
-          <img class="v15" src="/assets/techeurope.io/visuals/european-hubs-map.svg" alt="The same map in brand v1.5, hubs in Terminal Green" loading="lazy">
-        </div>
-      </div>
+    <div class="facts facts--five rv" role="list">
+      <div class="fact" role="listitem"><b>4 min</b><span>for a brand system, instead of weeks</span></div>
+      <div class="fact" role="listitem"><b>1</b><span>repository every agent reads</span></div>
+      <div class="fact" role="listitem"><b>55 → 100</b><span>a draft&rsquo;s exact score, checked before it went out</span></div>
+      <div class="fact" role="listitem"><b data-versions="qontext.ai">9</b><span>versions of qontext.ai, it learns from every correction</span></div>
+      <div class="fact" role="listitem"><b>3</b><span>own files that kept Starnotch current</span></div>
     </div>
+  </section>
+
+  <!-- Security -->
+  <section class="sec page" id="security" aria-labelledby="security-title">
+    <header class="sec-head">
+      <div class="kicker"><i></i>Security</div>
+      <h2 id="security-title">It opens strangers&rsquo; websites. <span class="quiet">So it is built carefully.</span></h2>
+    </header>
+    <div class="partners rv">
+      <div class="partner"><h3 class="sec-item">Every URL checked</h3><p>Before the browser or the crawler opens it.</p></div>
+      <div class="partner"><h3 class="sec-item">Every path confined</h3><p>Files stay inside the company&rsquo;s repository.</p></div>
+      <div class="partner"><h3 class="sec-item">Output sandboxed</h3><p>What a model writes is rendered sandboxed.</p></div>
+      <div class="partner"><h3 class="sec-item">No secrets in the repo</h3><p>Keys live in the environment only.</p></div>
+    </div>
+    <p class="aikido-line rv"><img class="plg" src="/assets/partners/aikido.png" alt="">Aikido scanned the build and found two issues. Both are fixed.</p>
   </section>
 
   <!-- Built with -->
@@ -430,14 +646,13 @@ description: Use before creating anything Qontext shows to the outside
       <h2 id="built-title">Four partners, one pipeline.</h2>
     </header>
     <div class="partners rv">
-      <div class="partner"><div class="plogo"><span class="pico"><img src="/assets/partners/gemini.png" alt=""></span>Gemini 4</div><p>Google DeepMind. Brand analysis, rules, mascot options and the check.</p></div>
-      <div class="partner"><div class="plogo"><span class="pico"><img src="/assets/partners/tavily.svg" alt=""></span>Tavily</div><p>Extracts the website.</p></div>
-      <div class="partner"><div class="plogo"><span class="pico pico--tile"><img src="/assets/partners/f13-mark.svg" alt=""></span>F13</div><p>Draws on-brand pictures of the company as vectors.</p></div>
+      <div class="partner"><div class="plogo"><span class="pico"><img src="/assets/partners/gemini.png" alt=""></span>Gemini</div><p>Gemini 4 Neon and Hydrogen for analysis, checks and copy. Gemini 3 Pro Image for the characters.</p></div>
+      <div class="partner"><div class="plogo"><span class="pico"><img src="/assets/partners/tavily.svg" alt=""></span>Tavily</div><p>Crawls the company&rsquo;s pages and searches the outside view.</p></div>
+      <div class="partner"><div class="plogo"><span class="pico pico--tile"><img src="/assets/partners/f13-mark.svg" alt=""></span>F13</div><p>Draws the pictures of the company as SVG.</p></div>
       <div class="partner"><div class="plogo"><span class="pico"><img src="/assets/partners/aikido.png" alt=""></span>Aikido</div><p>Security scanning of the build.</p></div>
     </div>
   </section>
 
-  <!-- Closing -->
   <section class="closing page" aria-labelledby="close-title">
     <div class="closing-box">
       <div class="aura closing-aura" aria-hidden="true">
@@ -446,13 +661,14 @@ description: Use before creating anything Qontext shows to the outside
         <div class="core"></div>
       </div>
       <h2 id="close-title">Your brand, in every agent. <span class="quiet">Start with one URL.</span></h2>
-      <form class="build" action="#" autocomplete="off">
+      <form class="build" action="#" autocomplete="off" data-run>
         <div class="field">
           <label for="company-url-2">Company URL</label>
           <div class="field-line"><input id="company-url-2" name="url" type="text" inputmode="url" spellcheck="false" autocapitalize="off"></div>
         </div>
         <button class="btn-primary" type="submit">Build the brand</button>
       </form>
+      <p class="note run-note" role="status" aria-live="polite"></p>
     </div>
   </section>
 </main>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 289" width="640" height="289" role="img" aria-labelledby="dvd2b6b9-t dvd2b6b9-d" font-family="'Inter', 'Inter Fallback', sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dvd2b6b9-t">Desktop launcher positioning</title>
+<desc id="dvd2b6b9-d">Matrix diagram: Desktop launcher positioning. 2 rows by 2 columns; columns: Built-in Tools Only, Extensible Ecosystem; rows: Integrated AI Workflows, Traditional Speed Focus. Integrated AI Workflows · Built-in Tools Only: Brow. Integrated AI Workflows · Extensible Ecosystem: Raycast. Traditional Speed Focus · Built-in Tools Only: Sol. Traditional Speed Focus · Extensible Ecosystem: Alfred, LaunchBar, Spotlight.</desc>
+<rect width="640" height="289" fill="#07080a" data-role="background"/>
+<!--Title--><g data-part="title" data-role="title"><title>Title</title>
+<text x="320" y="31.4" font-size="15" font-weight="500" fill="#ffffff" text-anchor="middle" data-role="title">Desktop launcher positioning</text>
+</g>
+<!--Integrated AI Workflows · Built-in Tools Only--><g data-part="integrated-ai-workflows-built-in-tools-only"><title>Integrated AI Workflows · Built-in Tools Only</title>
+<rect x="149.18" y="71" width="235.41" height="98.87" fill="#07080a"/>
+<circle cx="163.18" cy="88" r="1.6" fill="#ffffff" data-role="leader"/>
+<text x="169.18" y="91.97" font-size="11" fill="#ffffff" data-role="label">Brow</text>
+</g>
+<!--Integrated AI Workflows · Extensible Ecosystem--><g data-part="integrated-ai-workflows-extensible-ecosystem"><title>Integrated AI Workflows · Extensible Ecosystem</title>
+<rect x="384.59" y="71" width="235.41" height="98.87" fill="#07080a"/>
+<circle cx="398.59" cy="88" r="1.6" fill="#ffffff" data-role="leader"/>
+<text x="404.59" y="91.97" font-size="11" fill="#ffffff" data-role="label">Raycast</text>
+</g>
+<!--Traditional Speed Focus · Built-in Tools Only--><g data-part="traditional-speed-focus-built-in-tools-only"><title>Traditional Speed Focus · Built-in Tools Only</title>
+<rect x="149.18" y="169.87" width="235.41" height="98.87" fill="#07080a"/>
+<circle cx="163.18" cy="186.87" r="1.6" fill="#ffffff" data-role="leader"/>
+<text x="169.18" y="190.84" font-size="11" fill="#ffffff" data-role="label">Sol</text>
+</g>
+<!--Traditional Speed Focus · Extensible Ecosystem--><g data-part="traditional-speed-focus-extensible-ecosystem"><title>Traditional Speed Focus · Extensible Ecosystem</title>
+<rect x="384.59" y="169.87" width="235.41" height="98.87" fill="#07080a"/>
+<circle cx="398.59" cy="186.87" r="1.6" fill="#ffffff" data-role="leader"/>
+<text x="404.59" y="190.84" font-size="11" fill="#ffffff" data-role="label">Alfred</text>
+<circle cx="398.59" cy="203.87" r="1.6" fill="#ffffff" data-role="leader"/>
+<text x="404.59" y="207.84" font-size="11" fill="#ffffff" data-role="label">LaunchBar</text>
+<circle cx="398.59" cy="220.87" r="1.6" fill="#ffffff" data-role="leader"/>
+<text x="404.59" y="224.84" font-size="11" fill="#ffffff" data-role="label">Spotlight</text>
+</g>
+<!--Gridlines--><g data-part="gridlines" data-role="grid"><title>Gridlines</title>
+<line x1="384.59" y1="71" x2="384.59" y2="268.75" stroke="#9c9c9d" stroke-width="0.75" stroke-dasharray="0.1 3.5" stroke-linecap="round"/>
+<line x1="149.18" y1="169.87" x2="620" y2="169.87" stroke="#9c9c9d" stroke-width="0.75" stroke-dasharray="0.1 3.5" stroke-linecap="round"/>
+</g>
+<!--Gridlines--><g data-part="gridlines" data-role="grid"><title>Gridlines</title>
+<rect x="149.18" y="71" width="470.82" height="197.75" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+</g>
+<!--Columns--><g data-part="x-axis"><title>Columns</title>
+<text x="266.88" y="59.97" font-size="11" font-weight="500" fill="#ffffff" text-anchor="middle" data-role="tick">Built-in Tools Only</text>
+<text x="502.29" y="59.97" font-size="11" font-weight="500" fill="#ffffff" text-anchor="middle" data-role="tick">Extensible Ecosystem</text>
+</g>
+<!--Rows--><g data-part="y-axis"><title>Rows</title>
+<text x="141.18" y="124.4" font-size="11" font-weight="500" fill="#ffffff" text-anchor="end" data-role="tick">Integrated AI Workflows</text>
+<text x="141.18" y="223.28" font-size="11" font-weight="500" fill="#ffffff" text-anchor="end" data-role="tick">Traditional Speed Focus</text>
+</g>
+</svg>

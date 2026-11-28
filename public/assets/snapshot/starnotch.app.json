@@ -1,0 +1,142 @@
+{
+ "host": "starnotch.app",
+ "name": "Starnotch",
+ "oneLine": "Calm MacBook notch control strip uniting local AI coding agents, calendar, and personal memory.",
+ "version": "1.8",
+ "url": "/b/starnotch.app",
+ "logo": "https://starnotch.app/assets/astra/nova/happy@xl.webp",
+ "colors": [
+  {
+   "hex": "#3050ff",
+   "name": "Nova Blue",
+   "role": "primary",
+   "origin": "From their files"
+  },
+  {
+   "hex": "#aa59ff",
+   "name": "Nova Violet",
+   "role": "secondary",
+   "origin": "From their files"
+  },
+  {
+   "hex": "#e246c4",
+   "name": "Turn Magenta",
+   "role": "accent",
+   "origin": "From their files"
+  },
+  {
+   "hex": "#030309",
+   "name": "Night Canvas",
+   "role": "background",
+   "origin": "From their files"
+  },
+  {
+   "hex": "#0c0c14",
+   "name": "Night Surface",
+   "role": "surface",
+   "origin": "From their files"
+  },
+  {
+   "hex": "#dcdce1",
+   "name": "Starlight Ink",
+   "role": "text",
+   "origin": "From their files"
+  },
+  {
+   "hex": "#9d9dab",
+   "name": "Nebula Gray",
+   "role": "muted",
+   "origin": "From their files"
+  },
+  {
+   "hex": "#27e7b3",
+   "name": "Mint Done",
+   "role": "success",
+   "origin": "From their files"
+  }
+ ],
+ "gradients": [
+  {
+   "name": "Nova Brand",
+   "css": "linear-gradient(135deg, #3050ff 0%, #aa59ff 100%)",
+   "usage": "The single signature brand accent gradient derived from Tara's Nova colourway; use sparingly while neutrals carry the rest of the interface."
+  },
+  {
+   "name": "Night Sky Stage",
+   "css": "radial-gradient(34% 30% at 64% 68%, rgb(28 52 255 / 0.62), rgb(20 36 200 / 0.22) 55%, rgb(20 36 200 / 0) 78%), radial-gradient(26% 22% at 34% 84%, rgb(226 70 196 / 0.3), rgb(226 70 196 / 0) 72%), radial-gradient(24% 22% at 88% 74%, rgb(70 214 255 / 0.22), rgb(70 214 255 / 0) 72%), linear-gradient(180deg, #010104 0%, #030309 55%, #05061a 100%)",
+   "usage": "Dark-mode hero and stage backdrop layering cobalt, magenta, and cyan nebulae over deep night, always finished with star dust and film grain."
+  },
+  {
+   "name": "Dark Liquid Glass",
+   "css": "linear-gradient(135deg, rgb(255 255 255 / 0.2), rgb(255 255 255 / 0.07))",
+   "usage": "Surface fill for translucent liquid glass panels paired with backdrop blur 24px, saturate 1.4, and an inner white hairline ring."
+  }
+ ],
+ "fonts": [
+  "SF Pro Display",
+  "SF Pro Text",
+  "SF Mono"
+ ],
+ "voice": [
+  "Direct",
+  "Concrete",
+  "Calm",
+  "Restrained",
+  "Precise"
+ ],
+ "taste": [
+  {
+   "axis": "tone",
+   "label": "Calm"
+  },
+  {
+   "axis": "density",
+   "label": "Airy"
+  },
+  {
+   "axis": "shape",
+   "label": "Soft"
+  },
+  {
+   "axis": "color",
+   "label": "Restrained"
+  }
+ ],
+ "mascot": {
+  "name": "Tara",
+  "concept": "A rounded, glossy purple-and-blue five-pointed star with tiny white sparkles, a layered pink-to-coral outer glow, and a central black oval face with two vertical white pill-shaped eyes.",
+  "image": "/assets/snapshot/starnotch.app/mascot.webp"
+ },
+ "characters": [],
+ "pictures": [
+  {
+   "title": "Starnotch Messaging Pillars",
+   "kind": "diagram",
+   "image": "/assets/snapshot/starnotch.app/picture-0.svg"
+  },
+  {
+   "title": "Local Memory and Context Flow",
+   "kind": "diagram",
+   "image": "/assets/snapshot/starnotch.app/picture-1.svg"
+  },
+  {
+   "title": "Local AI Coding Agent Approval Flow",
+   "kind": "diagram",
+   "image": "/assets/snapshot/starnotch.app/picture-2.svg"
+  },
+  {
+   "title": "Starnotch Notch Control Strip Capabilities",
+   "kind": "diagram",
+   "image": "/assets/snapshot/starnotch.app/picture-3.svg"
+  }
+ ],
+ "counts": {
+  "rules": 16,
+  "audit": 5,
+  "products": 2,
+  "competitors": 0,
+  "openQuestions": 10,
+  "versions": 9
+ },
+ "snapshot": "2026-11-28"
+}
