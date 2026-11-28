@@ -31,7 +31,7 @@ export async function saveBrandChange(host: string, changed: Brand, note: { inst
   const log = path.join(dir, "changes.md");
   const exists = await access(log).then(() => true, () => false);
   if (!exists) await writeFile(log, `# Changes\n\nEvery correction becomes a rule and a new version.\n`);
-  await appendFile(log, `\n## v${brand.version} · ${new Date().toISOString().slice(0, 16).replace("T", " ")}\n\n- Correction: "${note.instruction}"\n- ${note.summary}\n`);
+  await appendFile(log, `\n## v${brand.version} · ${new Date().toLocaleString("sv-SE", { timeZone: "Europe/Berlin" }).slice(0, 16)}\n\n- Correction: "${note.instruction}"\n- ${note.summary}\n`);
   return brand;
 }
 

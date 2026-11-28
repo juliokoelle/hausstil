@@ -3,6 +3,13 @@ import { activeRun, startRun } from "@/lib/runs.ts";
 import { hostOf } from "@/lib/pipeline.ts";
 
 export const runtime = "nodejs";
+export const dynamic = "force-dynamic";
+
+/** The run in progress, if any. Reading never starts anything. */
+export async function GET() {
+  const run = activeRun();
+  return Response.json({ active: run ? { id: run.id, url: run.url, startedAt: new Date(run.startedAt).toISOString() } : null });
+}
 
 export async function POST(request: Request) {
   let body: { url?: unknown; fast?: unknown };
