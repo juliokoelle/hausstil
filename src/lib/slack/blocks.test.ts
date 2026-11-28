@@ -1,0 +1,31 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { choiceBlocks, extractUrl, statusBlocks } from "./blocks.ts";
+
+test("extracts the company URL from a Slack mention", () => {
+  assert.equal(extractUrl("<@U123> <https://qontext.ai|qontext.ai>"), "https://qontext.ai");
+  assert.equal(extractUrl("<@U123> please do <http://techeurope.io>"), "http://techeurope.io");
+  assert.equal(extractUrl("<@U123> starnotch.app"), "starnotch.app");
+  assert.equal(extractUrl("<@U123> hello there"), null);
+});
+
+test("status shows done, running and waiting stages", () => {
+  const { blocks } = statusBlocks({ host: "qontext.ai", stages: { look: { done: true, ms: 5000 }, read: { done: false } } });
+  const body = JSON.stringify(blocks);
+  assert.match(body, /✓  Look at the site  _5s_/);
+  assert.match(body, /◌  \*Read inside and outside\*/);
+  assert.match(body, /○  Understand the brand/);
+});
+
+test("each mascot option gets a button carrying the run and option", () => {
+  const { blocks } = choiceBlocks("run-1", {
+    id: "mascot",
+    title: "Which mascot fits Qontext?",
+    options: [
+      { id: "a", name: "Otto", concept: "A marmot", why: "Alpine calm", personality: "", file: "x.svg" },
+      { id: "b", name: "Pip", concept: "A terminal", why: "ASCII look", personality: "", file: null },
+    ],
+  });
+  const buttons = (blocks as { accessory?: { value: string } }[]).filter((b) => b.accessory).map((b) => JSON.parse(b.accessory!.value));
+  assert.deepEqual(buttons, [{ runId: "run-1", questionId: "mascot", optionId: "a", name: "Otto" }]);
+});

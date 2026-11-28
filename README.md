@@ -20,6 +20,27 @@ Work in progress during the hackathon. The full design is in [docs/design.md](do
 | Gradium | Tara's voice |
 | Aikido | Security scanning |
 
+## Run it
+
+Requirements: Node 25, Google Chrome (used headless to read websites), API keys in `.env` (see `.env.example`).
+
+```bash
+npm install
+npm run dev -- -p 3010
+```
+
+Open http://localhost:3010, paste a company URL, and choose the mascot when Hausstil asks.
+
+From the command line, the same pipeline: `node --env-file=.env scripts/context.ts qontext.ai`.
+
+### In Slack
+
+Mention the bot with a company website and it builds the brand in the thread: progress, the three mascot options with buttons (and an optional note), then the link to the showroom. Answers from Slack and from the web page reach the same run.
+
+1. Create a Slack app with Socket Mode on (app-level token with `connections:write`), bot scopes `app_mentions:read`, `chat:write`, `files:write`, the bot event `app_mention`, and Interactivity on.
+2. Put `SLACK_APP_TOKEN` (xapp-...) and `SLACK_BOT_TOKEN` (xoxb-...) in `.env`, invite the bot to a channel.
+3. With the web app running: `npm run slack`, then `@Hausstil qontext.ai`.
+
 ## Development
 
 Secrets live in `.env` (see `.env.example`) and never in the repository. Enable the secret scan before your first commit:
@@ -27,6 +48,8 @@ Secrets live in `.env` (see `.env.example`) and never in the repository. Enable 
 ```bash
 git config core.hooksPath .githooks
 ```
+
+Tests: `npm test`. Types: `npm run typecheck`.
 
 ## License
 

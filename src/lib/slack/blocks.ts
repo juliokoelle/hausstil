@@ -1,0 +1,96 @@
+// Slack messages for a run, as plain data (Block Kit). No network here, so it is testable.
+import type { Question, Stage } from "../pipeline.ts";
+
+export const STAGE_LABELS: Record<Stage, string> = {
+  look: "Look at the site",
+  read: "Read inside and outside",
+  brand: "Understand the brand",
+  company: "Understand the company",
+  plan: "Plan the pictures",
+  choose: "Choose the mascot",
+  draw: "Draw in the brand",
+};
+
+export type StatusState = {
+  host: string;
+  stages: Partial<Record<Stage, { done: boolean; ms?: number }>>;
+  brandLine?: string;
+  companyLine?: string;
+};
+
+/** The company URL in a mention. Slack wraps links as <https://x|label>; plain domains also count. */
+export function extractUrl(text: string): string | null {
+  const linked = text.match(/<(https?:\/\/[^|>\s]+)(?:\|[^>]*)?>/);
+  if (linked) return linked[1];
+  const plain = text.replace(/<@[^>]+>/g, " ").match(/\b((?:[a-z0-9-]+\.)+[a-z]{2,}(?:\/[^\s<>]*)?)/i);
+  return plain ? plain[1] : null;
+}
+
+export function statusBlocks(s: StatusState): { text: string; blocks: unknown[] } {
+  const lines = (Object.keys(STAGE_LABELS) as Stage[]).map((stage) => {
+    const st = s.stages[stage];
+    if (!st) return `○  ${STAGE_LABELS[stage]}`;
+    if (!st.done) return `◌  *${STAGE_LABELS[stage]}* …`;
+    return `✓  ${STAGE_LABELS[stage]}${st.ms !== undefined ? `  _${Math.round(st.ms / 1000)}s_` : ""}`;
+  });
+  const text = `Building the brand for ${s.host}`;
+  const blocks: unknown[] = [
+    { type: "section", text: { type: "mrkdwn", text: `*${text}*` } },
+    { type: "section", text: { type: "mrkdwn", text: lines.join("\n") } },
+  ];
+  const context = [s.brandLine, s.companyLine].filter(Boolean) as string[];
+  if (context.length) blocks.push({ type: "context", elements: context.map((t) => ({ type: "mrkdwn", text: t.slice(0, 2900) })) });
+  return { text, blocks };
+}
+
+export type ChoiceValue = { runId: string; questionId: string; optionId: string; name: string };
+
+export function choiceBlocks(runId: string, q: Question): { text: string; blocks: unknown[] } {
+  const blocks: unknown[] = [{ type: "section", text: { type: "mrkdwn", text: `*${q.title}*\nThree directions, each with a reason. Choose one; you can add a note for the drawing. The pictures keep drawing while you decide.` } }];
+  for (const o of q.options) {
+    const value: ChoiceValue = { runId, questionId: q.id, optionId: o.id, name: o.name };
+    blocks.push({ type: "divider" });
+    blocks.push({
+      type: "section",
+      text: { type: "mrkdwn", text: `*${o.name}*  ${o.concept}\n${o.why}`.slice(0, 2900) },
+      accessory: o.file
+        ? { type: "button", action_id: `choose_${o.id}`, text: { type: "plain_text", text: `Choose ${o.name}`.slice(0, 75) }, value: JSON.stringify(value) }
+        : undefined,
+    });
+  }
+  return { text: q.title, blocks };
+}
+
+export function chosenBlocks(q: Question, optionId: string, comment: string | undefined, auto: boolean): { text: string; blocks: unknown[] } {
+  const chosen = q.options.find((o) => o.id === optionId);
+  const text = `${auto ? "Picked automatically" : "Chosen"}: ${chosen?.name ?? optionId}${comment ? `, with the note "${comment}"` : ""}`;
+  return {
+    text,
+    blocks: [
+      { type: "section", text: { type: "mrkdwn", text: `*${q.title}*` } },
+      { type: "section", text: { type: "mrkdwn", text: `${text}\n_${chosen?.concept ?? ""}_` } },
+    ],
+  };
+}
+
+export function noteModal(meta: ChoiceValue & { channel: string; threadTs: string }): unknown {
+  return {
+    type: "modal",
+    callback_id: "mascot_note",
+    private_metadata: JSON.stringify(meta),
+    title: { type: "plain_text", text: "Choose the mascot" },
+    submit: { type: "plain_text", text: `Choose ${meta.name}`.slice(0, 24) },
+    close: { type: "plain_text", text: "Cancel" },
+    blocks: [
+      { type: "section", text: { type: "mrkdwn", text: `Go with *${meta.name}*?` } },
+      {
+        type: "input",
+        block_id: "note",
+        optional: true,
+        label: { type: "plain_text", text: "Note for the drawing" },
+        hint: { type: "plain_text", text: "Shape, details or color. Leave empty to keep the drawing as it is." },
+        element: { type: "plain_text_input", action_id: "value", max_length: 300, placeholder: { type: "plain_text", text: "e.g. rounder, no padlock, green screen" } },
+      },
+    ],
+  };
+}
