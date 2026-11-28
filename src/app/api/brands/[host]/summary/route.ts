@@ -40,6 +40,14 @@ export async function GET(request: Request, { params }: { params: Promise<{ host
       fonts: [...new Set(brand.tokens.typography.families.map((f) => f.name.split(",")[0].replace(/["']/g, "").trim()))],
       voice: brand.voice.traits,
       taste: brand.taste.map((t) => ({ axis: t.axis, label: t.label })),
+      // Each taste question as it was asked: both options with the preview a person saw, and the side they chose.
+      tastePairs: (repo.tastePairs ?? []).map((p) => {
+        const side = (id: "a" | "b") => {
+          const o = p.options.find((x) => x.id === id);
+          return o ? { label: o.label, description: o.description, rule: o.rule, preview: o.preview } : null;
+        };
+        return { axis: p.axis, ask: p.ask, chosen: brand.taste.find((t) => t.axis === p.axis)?.choice ?? null, a: side("a"), b: side("b") };
+      }),
       mascot: brand.assets.mascot ? { name: brand.assets.mascot.name, concept: visuals?.mascot.concept ?? "", image: brand.assets.mascot.images[0] ? file(brand.assets.mascot.images[0].path) : null } : null,
       characters: candidates.map((c) => ({ name: c.name, image: file(c.file!), note: c.note ?? null, refinedFrom: c.from ?? null })),
       pictures: (visuals?.visuals ?? []).filter((v) => !v.error).map((v) => ({ title: v.title, kind: v.kind, image: file(`brand/${v.file}`) })),
