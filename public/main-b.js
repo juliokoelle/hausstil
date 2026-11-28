@@ -769,7 +769,7 @@
   /* ---------- Load and render ---------- */
   // every public brand from the app, in the order Julio set for the hackathon partners
   const ORDER = ['qontext.ai', 'techeurope.io', 'deepmind.google', 'tavily.com', 'f13.com', 'aikido.dev', 'gradium.ai', 'clickhouse.com', 'vonage.com', 'distillabs.ai', 'cortea.ai', 'arbio.com', 'almedia.co', 'reonic.com', 'code.berlin', 'thedelta.io', 'starnotch.app', 'raycast.com'];
-  const HIDE = new Set(['skylrk.com']);   // a test run from Slack, not for the row
+  const HIDE = new Set();   // every brand built so far is shown (Julio, 28.11.)
   async function hostList() {
     if (FORCE_SNAPSHOT) return HOSTS;
     try {
