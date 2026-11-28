@@ -19,6 +19,26 @@ const fact = (f: Fact | null, empty = "_Not stated in public sources._") =>
 const facts = (list: Fact[], empty = "_None found in public sources._") => (list.length ? list.map((f) => `- ${fact(f)}`).join("\n") : empty);
 const bullets = (list: string[], empty = "_None._") => (list.length ? list.map((s) => `- ${s}`).join("\n") : empty);
 
+export function renderVisualsIndex(
+  brand: Brand,
+  mascot: { name: string; concept: string; personality: string } | null,
+  visuals: { id: string; title: string; kind: string; request: string; basedOn: string; checkScore: number | null; error?: string; file: string }[],
+): string {
+  const ok = visuals.filter((v) => !v.error);
+  return `# Visuals
+
+_${brand.identity.name} · drawn by F13, recolored and typeset in the brand · brand v${brand.version}_
+
+${mascot ? `## Mascot: ${mascot.name}\n\n${mascot.concept}\n\n${mascot.personality}\n\n${ok.filter((v) => v.kind === "mascot").map((v) => `- [${v.title}](${v.file})`).join("\n")}\n\n` : ""}## Pictures of the company
+
+| Picture | Kind | Based on | Brand check |
+|---|---|---|---|
+${ok.filter((v) => v.kind !== "mascot").map((v) => `| [${v.title}](${v.file}) | ${v.kind} | ${v.basedOn} | ${v.checkScore === null ? "n/a" : `${v.checkScore}/100`} |`).join("\n")}
+
+Every picture keeps its original next to it in \`raw/\`, so you can see what the brand changed.
+${visuals.some((v) => v.error) ? `\nNot drawn: ${visuals.filter((v) => v.error).map((v) => `${v.title} (${v.error})`).join("; ")}\n` : ""}`;
+}
+
 export function renderRepository(brand: Brand, company: CompanyContext, meta: RepoMeta): Record<string, string> {
   const name = brand.identity.name;
   const t = brand.tokens;

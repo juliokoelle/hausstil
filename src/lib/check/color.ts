@@ -16,6 +16,11 @@ export function parseColor(input: string): Rgb | null {
   return null;
 }
 
+/** Blend a toward b: t = 0 gives a, t = 1 gives b. A tint is a brand color mixed toward the background. */
+export function mix(a: Rgb, b: Rgb, t: number): Rgb {
+  return { r: a.r + (b.r - a.r) * t, g: a.g + (b.g - a.g) * t, b: a.b + (b.b - a.b) * t };
+}
+
 export function toHex({ r, g, b }: Rgb): string {
   return "#" + [r, g, b].map((n) => Math.round(n).toString(16).padStart(2, "0")).join("");
 }

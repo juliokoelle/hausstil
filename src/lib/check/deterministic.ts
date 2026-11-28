@@ -1,7 +1,8 @@
 // Checks that need no judgment: palette, fonts, contrast. Tone and coherence are
 // judged separately by a model; this part is exact and free.
 import type { Brand } from "../brand/schema.ts";
-import { contrastRatio, deltaE, parseColor, toHex } from "./color.ts";
+import { contrastRatio, deltaE, mix, parseColor, toHex } from "./color.ts";
+import type { Rgb } from "./color.ts";
 
 export type Finding = {
   severity: "error" | "warning";
@@ -34,6 +35,7 @@ export function checkDeterministic(brand: Brand, used: UsedStyles): Deterministi
       .map((p) => ({ ...p, distance: deltaE(rgb, p.rgb) }))
       .sort((a, b) => a.distance - b.distance)[0];
     if (nearest.distance <= SAME_COLOR) continue;
+    if (isTintOfPalette(rgb, palette.map((p) => p.rgb), background(brand))) continue;
     const name = brand.tokens.colors.find((c) => c.hex.toLowerCase() === nearest.hex)?.name ?? nearest.hex;
     findings.push(
       nearest.distance <= NEAR_COLOR
@@ -76,6 +78,21 @@ export function stylesFromMarkup(markup: string): UsedStyles {
   ];
   const fonts = [...markup.matchAll(/font-family\s*[:=]\s*["']?([^;"'>]+)/gi)].map((m) => m[1].trim());
   return { colors, fonts, textPairs: [] };
+}
+
+function background(brand: Brand): Rgb {
+  const bg = brand.tokens.colors.find((c) => c.role === "background") ?? brand.tokens.colors.find((c) => c.role === "surface");
+  return parseColor(bg?.hex ?? "#ffffff")!;
+}
+
+/** Tints (a palette color blended toward the background) count as on-brand, as in most design systems. */
+function isTintOfPalette(rgb: Rgb, palette: Rgb[], bg: Rgb): boolean {
+  for (const p of palette) {
+    for (let t = 0.05; t < 0.96; t += 0.05) {
+      if (deltaE(rgb, mix(p, bg, t)) <= SAME_COLOR) return true;
+    }
+  }
+  return false;
 }
 
 function normalizeFont(name: string): string {

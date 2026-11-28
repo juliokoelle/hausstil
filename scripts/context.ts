@@ -9,7 +9,9 @@ import type { Mention, Page } from "../src/lib/extract/tavily.ts";
 import type { PageSignals } from "../src/lib/extract/page-signals.ts";
 import { analyzeBrand } from "../src/lib/brand/analyze.ts";
 import { analyzeCompany } from "../src/lib/context/analyze.ts";
-import { renderRepository } from "../src/lib/context/render.ts";
+import { renderRepository, renderVisualsIndex } from "../src/lib/context/render.ts";
+import { planVisuals } from "../src/lib/visuals/plan.ts";
+import { renderVisuals } from "../src/lib/visuals/render.ts";
 import { BrandStore } from "../src/lib/store/db.ts";
 
 const args = process.argv.slice(2);
@@ -85,10 +87,40 @@ for (const [file, content] of Object.entries(files)) {
   await mkdir(path.dirname(path.join(outDir, file)), { recursive: true });
   await writeFile(path.join(outDir, file), content);
 }
-await writeFile(path.join(outDir, "brand.json"), JSON.stringify(brand, null, 2));
 await writeFile(path.join(outDir, "company.json"), JSON.stringify(companyResult.context, null, 2));
 
+// 5. Make the company visible: Gemini plans, F13 draws, we apply the brand.
+let finalBrand = brand;
+if (!args.includes("--no-visuals")) {
+  const t5 = Date.now();
+  const { plan } = await planVisuals(brand, companyResult.context, CONTEXT_MODEL);
+  console.log(`  visual plan (${CONTEXT_MODEL}): ${secs(t5)}, mascot "${plan.mascot.name}", ${plan.visuals.length} pictures`);
+  const visuals = await renderVisuals(plan, brand, (v) =>
+    console.log(`  drew ${v.title}${v.error ? ` FAILED: ${v.error}` : ` in ${(v.ms / 1000).toFixed(1)}s${v.checkScore !== null ? `, brand check ${v.checkScore}/100` : ""}`}`),
+  );
+  const index: Parameters<typeof renderVisualsIndex>[2] = [];
+  for (const v of visuals) {
+    const dir = v.kind === "mascot" ? "brand/mascot" : "brand/visuals";
+    const file = `${v.id}.svg`;
+    index.push({ ...v, file: `${dir.replace("brand/", "")}/${file}` });
+    if (v.error) continue;
+    await mkdir(path.join(outDir, dir, "raw"), { recursive: true });
+    await writeFile(path.join(outDir, dir, file), v.branded);
+    await writeFile(path.join(outDir, dir, "raw", file), v.raw);
+  }
+  const mascotImages = visuals.filter((v) => v.kind === "mascot" && !v.error).map((v) => ({ expression: v.id.replace("mascot-", ""), path: `brand/mascot/${v.id}.svg` }));
+  const store2 = new BrandStore();
+  finalBrand = store2.saveNewVersion({
+    ...brand,
+    assets: { ...brand.assets, mascot: { name: plan.mascot.name, personality: plan.mascot.personality, images: mascotImages } },
+  });
+  store2.close();
+  await writeFile(path.join(outDir, "brand", "visuals.md"), renderVisualsIndex(finalBrand, plan.mascot, index));
+  console.log(`draw: ${secs(t5)}, brand now v${finalBrand.version} with mascot`);
+}
+await writeFile(path.join(outDir, "brand.json"), JSON.stringify(finalBrand, null, 2));
+
 const c = companyResult.context;
-console.log(`\n${brand.identity.name} v${brand.version}: ${Object.keys(files).length} files in ${outDir}, total ${secs(t0)}`);
+console.log(`\n${finalBrand.identity.name} v${finalBrand.version}: repository in ${outDir}, total ${secs(t0)}`);
 console.log(`what: ${c.overview.whatTheyDo.text}`);
 console.log(`products ${c.products.length}, plans ${c.pricing.plans.length}, customers ${c.customers.named.length}, competitors ${c.positioning.competitors.length}, outside views ${c.positioning.outsideView.length}, people ${c.people.length}, open questions ${c.openQuestions.length}`);
