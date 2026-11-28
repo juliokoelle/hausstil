@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Dex",
+    "concept": "A compact, self-locking index box from a physical knowledge archive.",
+    "why": "Qontext structures fragmented company knowledge into one governed repository so AI agents can reliably share and reuse accurate context. The stepped divider tab evokes a disciplined, permission-aware catalog built for fast, structured retrieval.",
+    "personality": "He keeps every record in its assigned slot and reconciles his own shelves before anyone asks.",
+    "form": "A sturdy, rounded rectangular archive box silhouette with a single stepped divider tab rising from its top right edge.",
+    "id": "r1-1",
+    "material": "glass",
+    "round": 1,
+    "createdAt": "2026-11-28T20:53:19.532Z",
+    "file": "brand/mascot/candidates/r1-1.png",
+    "raw": "brand/mascot/candidates/r1-1.raw.jpg"
+  },
+  {
+    "name": "Quor",
+    "concept": "A solid geometric node formed as an enclosed loop with an integrated gate.",
+    "why": "Inspired by the initial of Qontext, the enclosed loop represents a unified repository while the bridging key reflects strict governance over what AI agents can access. Its balanced, self-contained geometry mirrors a context layer that maintains its own alignment without manual upkeep.",
+    "personality": "He checks permissions at the perimeter and routes only verified, current context through.",
+    "form": "A thick, rounded-square ring silhouette with a short angled block bridging its lower-right corner.",
+    "id": "r1-2",
+    "material": "vinyl",
+    "round": 1,
+    "createdAt": "2026-11-28T20:53:19.533Z",
+    "file": "brand/mascot/candidates/r1-2.png",
+    "raw": "brand/mascot/candidates/r1-2.raw.jpg"
+  },
+  {
+    "name": "Marc",
+    "concept": "A manual desk stamp that verifies and authorizes structured records.",
+    "why": "Qontext governs and curates company knowledge inside a permission-aware repository, much like a stamp validates what enters an official record. Because every AI agent depends on up-to-date, authorized business context, the stamp form signals enforced structure and clearance at a glance.",
+    "personality": "Marc does not speculate; if a record lacks clearance, it does not pass.",
+    "form": "A squat desk stamp silhouette with a wide rectangular base tapering through a narrow neck into a rounded top handle, with a single stepped collar just above the base.",
+    "id": "r2-1",
+    "material": "glass",
+    "round": 2,
+    "createdAt": "2026-11-28T20:55:03.285Z",
+    "file": "brand/mascot/candidates/r2-1.png",
+    "raw": "brand/mascot/candidates/r2-1.raw.jpg"
+  },
+  {
+    "name": "Tex",
+    "concept": "An interlocking intersection node drawn from the final syllable of Qontext.",
+    "why": "Qontext serves as one agent-first context repository where multiple AI agents converge to share and reuse the same business knowledge. Its four-way junction form directly reflects the X in Qontext while representing structured paths meeting at a single governed core.",
+    "personality": "Tex routes every query through one verified junction so no agent works from stale assumptions.",
+    "form": "A thick, rounded X-shaped silhouette with four short arms meeting at a broad central body, with a small rectangular notch in the tip of its upper-right arm.",
+    "id": "r2-2",
+    "material": "vinyl",
+    "round": 2,
+    "createdAt": "2026-11-28T20:55:03.286Z",
+    "file": "brand/mascot/candidates/r2-2.png",
+    "raw": "brand/mascot/candidates/r2-2.raw.jpg"
+  },
+  {
+    "name": "Bram",
+    "concept": "A quiet beaver that continuously builds, repairs, and regulates structured infrastructure.",
+    "why": "Qontext is a self-maintaining context repository that keeps company knowledge structured and current without constant manual intervention. Like a beaver maintaining a dam to govern flow, Bram embodies steady architectural upkeep and controlled access across the system.",
+    "personality": "Bram inspects load-bearing joints daily and reinforces weak links before anything leaks.",
+    "form": "A rounded, upright beaver silhouette with two small oval ears at the top and a wide, flat paddle tail extending out to its lower right.",
+    "id": "r2-3",
+    "material": "chrome",
+    "round": 2,
+    "createdAt": "2026-11-28T20:55:03.286Z",
+    "file": "brand/mascot/candidates/r2-3.png",
+    "raw": "brand/mascot/candidates/r2-3.raw.jpg"
+  },
+  {
+    "name": "Tex",
+    "concept": "An interlocking intersection node drawn from the final syllable of Qontext.",
+    "why": "Qontext serves as one agent-first context repository where multiple AI agents converge to share and reuse the same business knowledge. Its four-way junction form directly reflects the X in Qontext while representing structured paths meeting at a single governed core.",
+    "personality": "Tex routes every query through one verified junction so no agent works from stale assumptions.",
+    "form": "A thick, rounded X-shaped silhouette with four short arms meeting at a broad central body, with a small rectangular notch in the tip of its upper-right arm.",
+    "id": "r3-1",
+    "material": "vinyl",
+    "round": 3,
+    "createdAt": "2026-11-28T20:56:16.168Z",
+    "file": "brand/mascot/candidates/r3-1.png",
+    "raw": "brand/mascot/candidates/r3-1.raw.jpg",
+    "note": "happy eyes as two white arcs, like a smile",
+    "from": "r2-2"
+  }
+]

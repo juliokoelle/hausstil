@@ -1,0 +1,461 @@
+{
+  "identity": {
+    "slug": "starnotch",
+    "name": "Starnotch",
+    "oneLine": "Calm MacBook notch control strip uniting local AI coding agents, calendar, and personal memory.",
+    "audience": "macOS software developers running local AI coding agents such as Claude Code, Codex, Cursor, Copilot CLI, Gemini CLI, and opencode.",
+    "sourceUrl": "https://starnotch.app/",
+    "extends": null
+  },
+  "tokens": {
+    "colors": [
+      {
+        "hex": "#3050ff",
+        "name": "Nova Blue",
+        "role": "primary",
+        "usage": "Core brand hue, start stop of the Nova gradient, running-agent status, and medium-effort Astra colourway.",
+        "source": "inside"
+      },
+      {
+        "hex": "#aa59ff",
+        "name": "Nova Violet",
+        "role": "secondary",
+        "usage": "End stop of the Nova brand gradient and violet luminous edge of Tara and the notch aura.",
+        "source": "inside"
+      },
+      {
+        "hex": "#e246c4",
+        "name": "Turn Magenta",
+        "role": "accent",
+        "usage": "Reserved strictly for 'your turn' states when an agent waits for human input, plus secondary nebula glow.",
+        "source": "inside"
+      },
+      {
+        "hex": "#030309",
+        "name": "Night Canvas",
+        "role": "background",
+        "usage": "Primary dark-first page canvas and base void beneath night-sky stages (light theme switches to #f6f6f9).",
+        "source": "inside"
+      },
+      {
+        "hex": "#0c0c14",
+        "name": "Night Surface",
+        "role": "surface",
+        "usage": "Default dark-mode card and container surface, stepping up to #14141e for raised surfaces.",
+        "source": "inside"
+      },
+      {
+        "hex": "#dcdce1",
+        "name": "Starlight Ink",
+        "role": "text",
+        "usage": "Primary body copy on dark canvases, paired with pure #ffffff for display and section headings.",
+        "source": "inside"
+      },
+      {
+        "hex": "#9d9dab",
+        "name": "Nebula Gray",
+        "role": "muted",
+        "usage": "Secondary metadata, timestamps, captions, and subdued descriptions on dark surfaces.",
+        "source": "inside"
+      },
+      {
+        "hex": "#27e7b3",
+        "name": "Mint Done",
+        "role": "success",
+        "usage": "Completed agent or build status and the low-effort Mint Astra colourway.",
+        "source": "inside"
+      }
+    ],
+    "typography": {
+      "families": [
+        {
+          "name": "SF Pro Display",
+          "role": "heading",
+          "fallback": "-apple-system, BlinkMacSystemFont, \"Helvetica Neue\", system-ui, sans-serif"
+        },
+        {
+          "name": "SF Pro Text",
+          "role": "body",
+          "fallback": "-apple-system, BlinkMacSystemFont, \"Helvetica Neue\", system-ui, sans-serif"
+        },
+        {
+          "name": "SF Mono",
+          "role": "mono",
+          "fallback": "ui-monospace, Menlo, monospace"
+        }
+      ],
+      "scale": [
+        {
+          "name": "display",
+          "sizePx": 64,
+          "weight": 500,
+          "lineHeight": 1.04,
+          "letterSpacing": "-0.034em"
+        },
+        {
+          "name": "h1",
+          "sizePx": 56,
+          "weight": 500,
+          "lineHeight": 1.04,
+          "letterSpacing": "-1.904px"
+        },
+        {
+          "name": "h2",
+          "sizePx": 40,
+          "weight": 500,
+          "lineHeight": 1.1,
+          "letterSpacing": "-1.04px"
+        },
+        {
+          "name": "h3",
+          "sizePx": 20,
+          "weight": 500,
+          "lineHeight": 1.3,
+          "letterSpacing": "-0.24px"
+        },
+        {
+          "name": "body",
+          "sizePx": 16,
+          "weight": 400,
+          "lineHeight": 1.5,
+          "letterSpacing": "0px"
+        },
+        {
+          "name": "small",
+          "sizePx": 14,
+          "weight": 400,
+          "lineHeight": 1.43,
+          "letterSpacing": "0px"
+        },
+        {
+          "name": "caption",
+          "sizePx": 12,
+          "weight": 500,
+          "lineHeight": 1.33,
+          "letterSpacing": "0px"
+        }
+      ]
+    },
+    "spacing": {
+      "basePx": 4,
+      "scale": [
+        4,
+        8,
+        12,
+        16,
+        24,
+        32,
+        44,
+        52,
+        64
+      ]
+    },
+    "radii": {
+      "smallPx": 7,
+      "mediumPx": 14,
+      "largePx": 20,
+      "pill": true
+    },
+    "gradients": [
+      {
+        "name": "Nova Brand",
+        "css": "linear-gradient(135deg, #3050ff 0%, #aa59ff 100%)",
+        "usage": "The single signature brand accent gradient derived from Tara's Nova colourway; use sparingly while neutrals carry the rest of the interface."
+      },
+      {
+        "name": "Night Sky Stage",
+        "css": "radial-gradient(34% 30% at 64% 68%, rgb(28 52 255 / 0.62), rgb(20 36 200 / 0.22) 55%, rgb(20 36 200 / 0) 78%), radial-gradient(26% 22% at 34% 84%, rgb(226 70 196 / 0.3), rgb(226 70 196 / 0) 72%), radial-gradient(24% 22% at 88% 74%, rgb(70 214 255 / 0.22), rgb(70 214 255 / 0) 72%), linear-gradient(180deg, #010104 0%, #030309 55%, #05061a 100%)",
+        "usage": "Dark-mode hero and stage backdrop layering cobalt, magenta, and cyan nebulae over deep night, always finished with star dust and film grain."
+      },
+      {
+        "name": "Dark Liquid Glass",
+        "css": "linear-gradient(135deg, rgb(255 255 255 / 0.2), rgb(255 255 255 / 0.07))",
+        "usage": "Surface fill for translucent liquid glass panels paired with backdrop blur 24px, saturate 1.4, and an inner white hairline ring."
+      }
+    ],
+    "material": {
+      "glass": true,
+      "grain": true
+    },
+    "motion": {
+      "easing": [
+        {
+          "name": "ease-out",
+          "value": "cubic-bezier(0.23, 1, 0.32, 1)"
+        },
+        {
+          "name": "ease-in-out",
+          "value": "cubic-bezier(0.65, 0, 0.35, 1)"
+        }
+      ],
+      "durationsMs": [
+        {
+          "name": "press",
+          "ms": 120
+        },
+        {
+          "name": "ui",
+          "ms": 160
+        },
+        {
+          "name": "interface-max",
+          "ms": 200
+        },
+        {
+          "name": "enter",
+          "ms": 280
+        }
+      ],
+      "principle": "Animate only transform and opacity on a brisk ease-out curve under 200ms for UI changes and 280ms for entrances, reserving playful physics for Tara's signature Notch-Drop squash."
+    }
+  },
+  "assets": {
+    "logos": [
+      {
+        "kind": "img",
+        "src": "https://starnotch.app/assets/astra/nova/happy@xl.webp",
+        "onBackground": "any"
+      }
+    ],
+    "mascot": {
+      "name": "Tara",
+      "personality": "Tara stays quiet at the top edge of the display, keeping coding agents, schedules, and personal context organized without distraction.",
+      "images": [
+        {
+          "expression": "main",
+          "path": "brand/mascot/mascot.webp"
+        }
+      ]
+    },
+    "imagery": [
+      "Render Tara in her Nova jelly-glass five-pointed star style—deep blue-to-violet translucency, soft pink rim glow, tiny four-point sparkles, and a dark oval face with calm vertical white eyes—never as flat vector clip-art or cartoonish outlines.",
+      "Use the six Astra colourways strictly as semantic effort indicators in product UI: Mint (#27e7b3) low, Nova (#3050ff) medium, Aurora (#ff59b3) high, Cosmo (#956ce7) xhigh, Sol (#ff9b30) max, and Rosé (#ffbfda) ultra.",
+      "Pair every gradient stage with visible film grain (0.22 screen in dark mode, 0.3 multiply in light mode) and subtle night-sky star dust so atmospheric backdrops feel optical and tactile rather than sterile.",
+      "Keep the MacBook notch solid hardware black in both dark and light themes, framed by a subtle violet notch glow (rgb(170 110 255 / 0.42)) and crisp liquid glass product cards instead of stock photography."
+    ]
+  },
+  "voice": {
+    "traits": [
+      "Direct",
+      "Concrete",
+      "Calm",
+      "Restrained",
+      "Precise"
+    ],
+    "do": [
+      "Write short, declarative sentences grounded in real product terms, keyboard shortcuts (⌃⌥K, ⌃⌥A), and exact numbers.",
+      "State privacy, permissions, and local-first behavior plainly, naming what stays on this Mac and what stays off by default.",
+      "Name supported agents, tools, and integrations explicitly (Claude Code, Codex, Cursor, Obsidian, Apple Notes).",
+      "Lead with the exact moment of utility—what waits for you, when to leave, or which terminal tab opens."
+    ],
+    "dont": [
+      "Never use exclamation-mark hype, buzzwords like \"revolutionize\", or empty marketing adjectives.",
+      "Never decorate headings, lists, or UI copy with emojis or cutesy, playful-cheap phrasing.",
+      "Never style labels, headings, or buttons in ALL CAPS.",
+      "Never pad copy with filler when a single concrete fact communicates the feature."
+    ],
+    "examples": [
+      "Know the moment an agent needs you.",
+      "A calm control strip in your MacBook's notch for Claude Code, Codex and four more coding agents.",
+      "No more amber in the notch. What waits for you shows in Tara's colour, a high value in brighter text, and only a critical state is red.",
+      "The file is only read, never moved."
+    ]
+  },
+  "rules": [
+    {
+      "id": "r1",
+      "area": "color",
+      "text": "Use the Nova gradient (#3050ff to #aa59ff) as the single brand color moment and let dark/light neutrals carry all other surfaces; never use the retired live-site blue #4c8dff.",
+      "source": "extracted",
+      "confidence": 0.98,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r2",
+      "area": "color",
+      "text": "Reserve magenta (#e246c4) exclusively for 'your turn' states when an agent waits for human action; use #3050ff for running, #27e7b3 for done, #956ce7 for rest, and never display amber in the notch.",
+      "source": "extracted",
+      "confidence": 0.98,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r3",
+      "area": "color",
+      "text": "Default to the dark theme (#030309 canvas, #0c0c14 surface, #14141e raised, #ffffff headings, #dcdce1 body, #9d9dab secondary, white at 8% hairlines) and support the light switch (#f6f6f9 canvas, #ffffff surface, #eff0f5 raised, #0b0b12 headings, #2a2a30 body, #5d5e6c secondary), keeping the notch pure black in both themes.",
+      "source": "extracted",
+      "confidence": 0.98,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r4",
+      "area": "typography",
+      "text": "Set headings in SF Pro Display, body copy in SF Pro Text, and numbers, shortcuts, or micro-labels in SF Mono; create hierarchy only through size and weight (400–500) and never use all-caps text.",
+      "source": "extracted",
+      "confidence": 0.96,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r5",
+      "area": "layout",
+      "text": "Restrict component corner radii to 7px (small chips/inputs), 10px (controls), 14px (standard cards), 20px (liquid glass panels), and 999px (primary pill CTAs).",
+      "source": "extracted",
+      "confidence": 0.97,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r6",
+      "area": "layout",
+      "text": "Enforce a minimum interactive hit target of 44px height (54px for large .pill-lg buttons) within a 1120px max container width and 24px gutters.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r7",
+      "area": "imagery",
+      "text": "Style liquid glass containers with backdrop-filter: blur(24px) saturate(1.4), 20px radius, and an inner white hairline ring (14%–20% white on dark), and apply film grain to every gradient surface.",
+      "source": "extracted",
+      "confidence": 0.96,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r8",
+      "area": "imagery",
+      "text": "Map the six Astra character colourways strictly to agent effort levels: Mint (#27e7b3) low, Nova (#3050ff) medium, Aurora (#ff59b3) high, Cosmo (#956ce7) xhigh, Sol (#ff9b30) max, and Rosé (#ffbfda) ultra.",
+      "source": "extracted",
+      "confidence": 0.98,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r9",
+      "area": "logo",
+      "text": "Pair the jelly-glass Nova Tara mark with the medium-weight SF Pro Display Starnotch wordmark in #ffffff on dark backgrounds or #0b0b12 on light backgrounds without borders or badges.",
+      "source": "extracted",
+      "confidence": 0.92,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r10",
+      "area": "motion",
+      "text": "Animate only transform and opacity using cubic-bezier(0.23, 1, 0.32, 1), keeping UI transitions at or below 200ms (120ms press, 160ms pill) and entrances at or below 280ms; keep Tara's eyes still when Reduce Motion is enabled.",
+      "source": "extracted",
+      "confidence": 0.97,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r11",
+      "area": "voice",
+      "text": "Keep all copy direct and concrete with short sentences, exact numbers, and real product terminology; ban exclamation-mark marketing, \"revolutionize\" hype, and emoji decoration.",
+      "source": "extracted",
+      "confidence": 0.98,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r12",
+      "area": "general",
+      "text": "Apply subtraction to every screen: every visual element must carry live information or intentional brand attitude, or be removed.",
+      "source": "extracted",
+      "confidence": 0.94,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r13",
+      "area": "voice",
+      "text": "Use calm, declarative phrasing, avoid exclamation marks and superlatives, and keep verbs grounded and literal.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.6"
+    },
+    {
+      "id": "r14",
+      "area": "layout",
+      "text": "Include 0 bullet points, keep subcopy to one sentence of 12 words or fewer, and apply at least 32px internal padding.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.6"
+    },
+    {
+      "id": "r15",
+      "area": "layout",
+      "text": "Apply border-radius: 24px on the card container, 12px on inner badges, and 9999px pill rounding on the CTA button.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.6"
+    },
+    {
+      "id": "r16",
+      "area": "color",
+      "text": "Set card background to #FAFAFA, text to #111111, borders to #E5E5E5, and apply the brand accent color only to the CTA button.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.6"
+    }
+  ],
+  "examples": [],
+  "audit": [
+    {
+      "kind": "conflict",
+      "area": "color",
+      "finding": "The live website still ships the retired v1 blue accent and amber warning tokens instead of the internal v2 Nova and Turn Magenta palette.",
+      "evidence": "Live CSS declares --accent: #4c8dff, --accent-fill: #2f6fea, --accent-ink: #86b2ff, and --wait: #e9a23b, whereas inside:brand-direction.md explicitly replaces #4c8dff with Nova (#3050ff to #aa59ff), assigns #e246c4 to waiting states, and the changelog removes amber from the notch.",
+      "suggestion": "Replace all #4c8dff, #2f6fea, #86b2ff, and #e9a23b occurrences with the v2 Nova gradient, #e246c4 waiting accent, and dual-theme tokens from inside:site-v2-tokens.css."
+    },
+    {
+      "kind": "drift",
+      "area": "color",
+      "finding": "Live dark surfaces and light inks fracture into near-duplicate color clusters instead of clean token steps.",
+      "evidence": "Measured dark backgrounds scatter across #05060c (36.2%), #060607 (16.4%), #0f1118 (10.3%), #000000 (5.3%), #07080c (2.1%), and #0b0c12 (1.2%), while light text splits across #f1f2f6 (11.8%), #fffffff0 (8.4%), and #9a9eab (7.6%) alongside canonical #dcdce1 (60.4%) and #ffffff (1.1%).",
+      "suggestion": "Consolidate all dark layers onto the three v2 night neutrals (#030309 canvas, #0c0c14 surface, #14141e raised) and normalize text to #ffffff, #dcdce1, and #9d9dab."
+    },
+    {
+      "kind": "drift",
+      "area": "layout",
+      "finding": "Embedded scaled mockups leak fractional border radii and sub-9px font sizes into the live page's measured styles.",
+      "evidence": "Measured radii include 6.1576px (10.9%), 4.23335px (10.9%), 5.37px (9.6%), 7.16px, 4.475px, 5px, 8px, and 16px, and font sizes include 8.95px, 7.697px, 8.055px, 12.6px, and 14.5px rather than the v2 7px/10px/14px/20px radii and integer type ramp.",
+      "suggestion": "Isolate scaled preview mockups from global UI tokens and snap all page controls and cards to the canonical 7px, 10px, 14px, 20px, and 999px radius tokens."
+    },
+    {
+      "kind": "conflict",
+      "area": "motion",
+      "finding": "Live transition easing and upper durations diverge from the v2 motion specification.",
+      "evidence": "Live CSS uses cubic-bezier(0.22, 1, 0.36, 1) (86.3% weight) and includes 0.9s (5.0%) and 0.3s (3.3%) durations, while inside:brand-direction.md and inside:site-v2-tokens.css mandate cubic-bezier(0.23, 1, 0.32, 1) with ceilings of 200ms for UI changes and 280ms for entrances.",
+      "suggestion": "Update --ease to cubic-bezier(0.23, 1, 0.32, 1) and cap all non-ambient UI transitions at 200ms and entrances at 280ms."
+    },
+    {
+      "kind": "intentional",
+      "area": "typography",
+      "finding": "Native Apple font families and tight medium-weight heading tracking align closely with macOS product precision.",
+      "evidence": "Measured fonts are 97.8% -apple-system and 2.2% SF Mono, with 500-weight headings at 56px/-1.904px (h1), 40px/-1.04px (h2), and 20px/-0.24px (h3); only the live body element's 30px size conflicts with --fs-base: 16px.",
+      "suggestion": "Retain the SF Pro Display / SF Pro Text / SF Mono stack and tight display tracking in v2 while setting the root body size to 16px and isolating 30px as a dedicated lead-copy style."
+    }
+  ],
+  "taste": [
+    {
+      "axis": "tone",
+      "choice": "a",
+      "label": "Calm",
+      "rule": "Use calm, declarative phrasing, avoid exclamation marks and superlatives, and keep verbs grounded and literal."
+    },
+    {
+      "axis": "density",
+      "choice": "a",
+      "label": "Airy",
+      "rule": "Include 0 bullet points, keep subcopy to one sentence of 12 words or fewer, and apply at least 32px internal padding."
+    },
+    {
+      "axis": "shape",
+      "choice": "a",
+      "label": "Soft",
+      "rule": "Apply border-radius: 24px on the card container, 12px on inner badges, and 9999px pill rounding on the CTA button."
+    },
+    {
+      "axis": "color",
+      "choice": "a",
+      "label": "Restrained",
+      "rule": "Set card background to #FAFAFA, text to #111111, borders to #E5E5E5, and apply the brand accent color only to the CTA button."
+    }
+  ],
+  "version": "1.8",
+  "parentVersion": "1.7",
+  "createdAt": "2026-11-28T20:27:47.357Z"
+}

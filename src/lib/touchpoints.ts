@@ -69,9 +69,14 @@ const FILE = "brand/touchpoints.json";
 const inFlight = new Map<string, Promise<Touchpoints>>();
 
 /** Stored touchpoints, rewritten when the voice, rules or taste changed since. */
-export async function touchpointsFor(dir: string, brand: Brand, company: CompanyContext): Promise<Touchpoints> {
+export async function touchpointsFor(dir: string, brand: Brand, company: CompanyContext, opts: { write?: boolean } = {}): Promise<Touchpoints> {
   const stored = await readFile(within(dir, FILE), "utf8").then((s) => JSON.parse(s) as Touchpoints).catch(() => null);
   if (stored && stored.key === copyKey(brand)) return stored;
+  // Without access nothing new is written: the last stored copy, or nothing.
+  if (opts.write === false) {
+    if (stored) return stored;
+    throw new Error("The touchpoints are written the first time someone with access opens this page.");
+  }
   const running = inFlight.get(dir);
   if (running) return running;
   const job = writeTouchpoints(brand, company)

@@ -1,0 +1,230 @@
+{
+  "pairs": [
+    {
+      "axis": "tone",
+      "ask": "Which voice feels more like you?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Calm",
+          "description": "Uses plain, unhurried language with zero hype.",
+          "rule": "Use calm, declarative phrasing, avoid exclamation marks and superlatives, and keep verbs grounded and literal.",
+          "preview": {
+            "headline": "A quiet control strip in your notch",
+            "sub": "Keep local AI coding agents, approvals, notes, and system tools within easy reach.",
+            "cta": "Download for macOS",
+            "bullets": [],
+            "bg": "#030309",
+            "text": "#dcdce1",
+            "accent": "#3050ff",
+            "font": "'SF Pro Display', system-ui, sans-serif",
+            "radius": 14,
+            "weight": 500,
+            "size": 28,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        },
+        {
+          "id": "b",
+          "label": "Bold",
+          "description": "Uses direct, energetic phrasing built around immediate action.",
+          "rule": "Lead headlines with strong imperative verbs, emphasize active control, and keep CTAs punchy and action-oriented.",
+          "preview": {
+            "headline": "Command every local AI agent right now",
+            "sub": "Put local AI coding approvals, notes, calendar, and system tools right in your notch.",
+            "cta": "Get Starnotch free",
+            "bullets": [],
+            "bg": "#030309",
+            "text": "#dcdce1",
+            "accent": "#3050ff",
+            "font": "'SF Pro Display', system-ui, sans-serif",
+            "radius": 14,
+            "weight": 800,
+            "size": 36,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        }
+      ]
+    },
+    {
+      "axis": "density",
+      "ask": "How much should one screen say?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Airy",
+          "description": "Focuses on a single value proposition with generous breathing room.",
+          "rule": "Include 0 bullet points, keep subcopy to one sentence of 12 words or fewer, and apply at least 32px internal padding.",
+          "preview": {
+            "headline": "Your coding agents, right in the notch",
+            "sub": "Approve agent requests without switching windows on macOS 14 or later.",
+            "cta": "Download free",
+            "bullets": [],
+            "bg": "#030309",
+            "text": "#dcdce1",
+            "accent": "#3050ff",
+            "font": "'SF Pro Display', system-ui, sans-serif",
+            "radius": 14,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        },
+        {
+          "id": "b",
+          "label": "Dense",
+          "description": "Packs concrete product specifications and integrations into a scannable list.",
+          "rule": "Display exactly 3 factual bullet points naming supported agents, bundled utilities, and macOS 14+ compatibility with 12px to 16px gaps.",
+          "preview": {
+            "headline": "Built for local AI coding workflows",
+            "sub": "Starnotch puts agent prompts and daily Mac utilities into one open-source notch strip.",
+            "cta": "Download for Mac",
+            "bullets": [
+              "Supports Claude Code, Codex, Cursor, Copilot CLI, Gemini CLI, and opencode",
+              "Includes notes, meetings, calendar, media, and system tools",
+              "Free and open-source for macOS 14 or later"
+            ],
+            "bg": "#030309",
+            "text": "#dcdce1",
+            "accent": "#3050ff",
+            "font": "'SF Pro Display', system-ui, sans-serif",
+            "radius": 14,
+            "weight": 600,
+            "size": 24,
+            "density": "dense",
+            "fill": "restrained"
+          }
+        }
+      ]
+    },
+    {
+      "axis": "shape",
+      "ask": "Which shapes feel like you?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Soft",
+          "description": "Softens the card and button with generous, pill-like corner rounding.",
+          "rule": "Apply border-radius: 24px on the card container, 12px on inner badges, and 9999px pill rounding on the CTA button.",
+          "preview": {
+            "headline": "Approve AI agents from your notch",
+            "sub": "A free, open-source macOS 14+ app for coding prompts, notes, calendar, and media.",
+            "cta": "Get Starnotch",
+            "bullets": [
+              "Free and open-source on macOS 14+",
+              "Works with six local AI coding agents"
+            ],
+            "bg": "#030309",
+            "text": "#dcdce1",
+            "accent": "#3050ff",
+            "font": "'SF Pro Display', system-ui, sans-serif",
+            "radius": 22,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        },
+        {
+          "id": "b",
+          "label": "Crisp",
+          "description": "Frames the card and controls with crisp, sharp architectural edges.",
+          "rule": "Apply border-radius: 0px (maximum 2px) on the card container, inner elements, and CTA button with a 1px solid border.",
+          "preview": {
+            "headline": "Approve AI agents from your notch",
+            "sub": "A free, open-source macOS 14+ app for coding prompts, notes, calendar, and media.",
+            "cta": "Get Starnotch",
+            "bullets": [
+              "Free and open-source on macOS 14+",
+              "Works with six local AI coding agents"
+            ],
+            "bg": "#030309",
+            "text": "#dcdce1",
+            "accent": "#3050ff",
+            "font": "'SF Pro Display', system-ui, sans-serif",
+            "radius": 2,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        }
+      ]
+    },
+    {
+      "axis": "color",
+      "ask": "How much color do you show?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Restrained",
+          "description": "Keeps surfaces neutral and reserves the brand accent strictly for the primary button.",
+          "rule": "Set card background to #FAFAFA, text to #111111, borders to #E5E5E5, and apply the brand accent color only to the CTA button.",
+          "preview": {
+            "headline": "One calm strip for local agents",
+            "sub": "Handle agent questions, meetings, notes, and system tools directly from your MacBook notch.",
+            "cta": "Download free",
+            "bullets": [
+              "Requires macOS 14 or later",
+              "Free and open-source"
+            ],
+            "bg": "#030309",
+            "text": "#dcdce1",
+            "accent": "#3050ff",
+            "font": "'SF Pro Display', system-ui, sans-serif",
+            "radius": 14,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        },
+        {
+          "id": "b",
+          "label": "Vivid",
+          "description": "Floods the entire card surface with the brand color for high visual impact.",
+          "rule": "Fill 100% of the card background with the primary brand color, use high-contrast #FFFFFF text, and render the CTA as an inverted solid button.",
+          "preview": {
+            "headline": "One calm strip for local agents",
+            "sub": "Handle agent questions, meetings, notes, and system tools directly from your MacBook notch.",
+            "cta": "Download free",
+            "bullets": [
+              "Requires macOS 14 or later",
+              "Free and open-source"
+            ],
+            "bg": "#030309",
+            "text": "#dcdce1",
+            "accent": "#3050ff",
+            "font": "'SF Pro Display', system-ui, sans-serif",
+            "radius": 14,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "vivid"
+          }
+        }
+      ]
+    }
+  ],
+  "picks": [
+    {
+      "axis": "tone",
+      "optionId": "a"
+    },
+    {
+      "axis": "density",
+      "optionId": "a"
+    },
+    {
+      "axis": "shape",
+      "optionId": "a"
+    },
+    {
+      "axis": "color",
+      "optionId": "a"
+    }
+  ]
+}

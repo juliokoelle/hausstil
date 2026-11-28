@@ -1,0 +1,41 @@
+[
+  {
+    "name": "Bram",
+    "concept": "A compact European power plug from the hackathon tables where prototypes are built.",
+    "why": "{Tech: Europe} connects founders and engineers across 38 countries through hackathons and events where every team runs on the same shared outlets. Its silhouette captures the hands-on moment of plugging in together to ship new European technology.",
+    "personality": "Shows up early with spare adapters, helps strangers debug before the deadline, and cares more about working demos than hype.",
+    "form": "A European power plug with a rounded-hexagonal upright body and two parallel cylindrical prongs rising from the top.",
+    "id": "r1-1",
+    "material": "glass",
+    "round": 1,
+    "createdAt": "2026-11-28T20:54:29.153Z",
+    "file": "brand/mascot/candidates/r1-1.png",
+    "raw": "brand/mascot/candidates/r1-1.raw.jpg"
+  },
+  {
+    "name": "Ivo",
+    "concept": "An abstract curly-brace form lifted directly from the punctuation framing {Tech: Europe}.",
+    "why": "The braces in {Tech: Europe} enclose the brand just as its Berlin founder residency, The Sandbox, and Applied AI Conf bring builders and investors under one roof. Its silhouette turns that typographic bracket into a physical container for the continent's tech ecosystem.",
+    "personality": "Direct, structured, and unpretentious—always holding space for serious builders across borders.",
+    "form": "An upright curly-brace silhouette with a wide capsule-like torso, inward-curling tips at the top and bottom, and a single sharp peak jutting from the middle of its back.",
+    "id": "r1-2",
+    "material": "vinyl",
+    "round": 1,
+    "createdAt": "2026-11-28T20:54:29.154Z",
+    "file": "brand/mascot/candidates/r1-2.png",
+    "raw": "brand/mascot/candidates/r1-2.raw.jpg"
+  },
+  {
+    "name": "Tove",
+    "concept": "A round Eurasian beaver that relentlessly constructs and ships alongside Europe's tech builders.",
+    "why": "From recruiting services and a curated jobs board to a pan-European newsletter, {Tech: Europe} supports the operators and founders laying the foundations of European tech. As a native European builder creature, it embodies steady, practical execution across all 38 countries.",
+    "personality": "Skips the buzzwords, gets straight to work, and turns raw ambition from Lisbon to Tallinn into shipped infrastructure.",
+    "form": "A beaver with a compact, upright pear-shaped silhouette and a single broad, flat paddle tail curving behind it.",
+    "id": "r1-3",
+    "material": "chrome",
+    "round": 1,
+    "createdAt": "2026-11-28T20:54:29.155Z",
+    "file": "brand/mascot/candidates/r1-3.png",
+    "raw": "brand/mascot/candidates/r1-3.raw.jpg"
+  }
+]

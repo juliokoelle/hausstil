@@ -1,6 +1,7 @@
 "use client";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
+import { postJson } from "@/lib/client-api.ts";
 
 const EXAMPLES = ["qontext.ai", "starnotch.app", "techeurope.io"];
 
@@ -15,7 +16,7 @@ export function UrlForm() {
     setBusy(true);
     setError(null);
     try {
-      const res = await fetch("/api/runs", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ url: target }) });
+      const res = await postJson("/api/runs", { url: target });
       const body = (await res.json()) as { id?: string; error?: string };
       if (res.status === 409 && body.id) return router.push(`/run/${body.id}`);
       if (!res.ok || !body.id) throw new Error(body.error ?? "Could not start.");

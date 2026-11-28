@@ -2,6 +2,7 @@
 // styles of visible elements. Uses the locally installed Google Chrome, so no
 // browser download is needed. Runs only on the user's machine.
 import { chromium } from "playwright-core";
+import { chromeOptions } from "../chrome.ts";
 import { collectSignalsInPage, hideOverlaysInPage } from "./page-signals.ts";
 import type { PageSignals } from "./page-signals.ts";
 
@@ -20,7 +21,7 @@ const FULL_PAGE_MAX_HEIGHT = 5000;
 
 export async function capture(url: string): Promise<Capture> {
   const target = normalizeUrl(url);
-  const browser = await chromium.launch({ channel: "chrome", headless: true });
+  const browser = await chromium.launch(chromeOptions());
   try {
     const context = await browser.newContext({
       viewport: VIEWPORT,

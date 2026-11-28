@@ -1,0 +1,492 @@
+{
+  "overview": {
+    "whatTheyDo": {
+      "text": "A collection of powerful productivity tools all within an extendable launcher that is fast, ergonomic, and reliable.",
+      "source": "https://raycast.com/",
+      "confidence": 1
+    },
+    "category": {
+      "text": "Productivity Software, Keyboard Launcher, Workflow Automation, and AI-Powered Productivity Tools.",
+      "source": "https://tavily.com/knowledge/company/EStkgR7kEXam",
+      "confidence": 0.9
+    },
+    "mission": {
+      "text": "Keep pushing what productivity means on the desktop, especially now that AI is changing how people interact with their machines.",
+      "source": "https://raycast.com/blog/a-technical-deep-dive-into-the-new-raycast",
+      "confidence": 0.85
+    },
+    "founded": {
+      "text": "Founded in 2020 in London by Thomas Paul Mann and Petr Nikolaev.",
+      "source": "https://getleadwave.io/dossier/raycast",
+      "confidence": 0.95
+    },
+    "headquarters": {
+      "text": "London, UK (fully remote).",
+      "source": "https://getleadwave.io/dossier/raycast",
+      "confidence": 0.9
+    },
+    "stage": {
+      "text": "Privately held Series B company; raised about $47.7 million across three rounds (including a $30 million Series B led by Atomico), with 39 fully remote employees across 17 countries as of 2026.",
+      "source": "https://getleadwave.io/dossier/raycast",
+      "confidence": 0.85
+    }
+  },
+  "products": [
+    {
+      "name": "Raycast Launcher (Core Productivity Suite)",
+      "description": "A native-feeling, extendable desktop application launcher unifying core system utilities and third-party extensions.",
+      "features": [
+        "Raycast AI",
+        "Raycast Notes",
+        "Raycast Focus",
+        "Clipboard History",
+        "Window Management",
+        "Snippets",
+        "File Search",
+        "Quicklinks",
+        "Calculator",
+        "Calendar",
+        "System",
+        "Emoji Picker",
+        "Extensions Store and API"
+      ],
+      "source": "https://raycast.com/blog/how-raycast-api-extensions-work"
+    },
+    {
+      "name": "Raycast 2.0 (macOS and Windows)",
+      "description": "The next-generation cross-platform rewrite of Raycast (in public beta), running on both macOS and Windows using TypeScript, Swift, C#, Rust, Node, and React.",
+      "features": [
+        "Cross-platform macOS and Windows support",
+        "Ground-up rewritten architecture",
+        "Native-feeling speed and interface",
+        "Shared web-technology foundation powering extensions and Notes"
+      ],
+      "source": "https://raycast.com/blog/a-technical-deep-dive-into-the-new-raycast"
+    },
+    {
+      "name": "Raycast AI",
+      "description": "Built-in AI assistant and agent integrated directly into the OS workflow to answer questions and complete multi-step tasks using extensions and local files.",
+      "features": [
+        "Built-in AI Agent integrating with everyday tools",
+        "Quick AI accessible via a single hotkey",
+        "AI Chat with realtime knowledge anywhere in the OS",
+        "Drafting emails, summarizing content, explaining errors, and managing calendar events"
+      ],
+      "source": "https://raycast.com/"
+    },
+    {
+      "name": "Raycast AI Projects, Automations & Pro Add-ons",
+      "description": "Workflow automation, context-aware AI workspaces, dictation, and cloud sync included in Raycast Pro and Pro+.",
+      "features": [
+        "Dictation",
+        "Cloud Sync",
+        "Scheduled AI Automations",
+        "Projects with shared instructions, chat memory, and a local working directory",
+        "Access to Flagship AI models on Pro+"
+      ],
+      "source": "https://raycast.com/blog/black-friday-2026"
+    },
+    {
+      "name": "Raycast Notes",
+      "description": "A quick way to capture a thought while working on something else.",
+      "features": [
+        "Fast thought capture",
+        "Meeting notes and checklists",
+        "Character count tracking"
+      ],
+      "source": "https://raycast.com/"
+    },
+    {
+      "name": "Raycast for Teams & Private Extensions",
+      "description": "A platform for organizations and engineering teams to build and distribute internal productivity tools tailored to their workflows.",
+      "features": [
+        "Shared Commands",
+        "Shared Quicklinks",
+        "Shared Snippets",
+        "Private Store for internal extensions",
+        "Developer API built on Node, React, and TypeScript"
+      ],
+      "source": "https://raycast.com/blog/bringing-raycast-to-teams"
+    },
+    {
+      "name": "Raycast for Enterprise",
+      "description": "Enterprise offering providing administrative governance over extensions and AI integrations.",
+      "features": [
+        "Admin approval required before new extensions are enabled",
+        "Raycast MCP disabled by default on every Mac until turned on by a member"
+      ],
+      "source": "https://x.com/raycast"
+    },
+    {
+      "name": "Raycast for iOS",
+      "description": "Mobile companion app designed to help users stay productive and organized wherever life takes them.",
+      "features": [
+        "iOS productivity and organization"
+      ],
+      "source": "https://raycast.com/blog"
+    },
+    {
+      "name": "Glaze",
+      "description": "Software made personal: users describe what they want by chatting with AI and Glaze builds a real desktop app.",
+      "features": [
+        "AI chat interface for creating desktop apps in minutes",
+        "Builds real desktop applications"
+      ],
+      "source": "https://raycast.com/blog"
+    },
+    {
+      "name": "ray.so",
+      "description": "Raycast's free web utilities for developers and creators.",
+      "features": [
+        "Code screenshots",
+        "Icon tools",
+        "AI presets"
+      ],
+      "source": "https://getleadwave.io/dossier/raycast-email-format"
+    }
+  ],
+  "pricing": {
+    "model": {
+      "text": "Subscription plans have moved from rate-limited to usage-based AI Credits while subscription prices stayed the same; includes a Max tier for heavier usage and allows Pro subscribers to connect their Claude and ChatGPT subscriptions.",
+      "source": "https://raycast.com/blog/changing-how-raycast-ai-is-priced",
+      "confidence": 0.95
+    },
+    "plans": [
+      {
+        "name": "Free",
+        "price": "Free",
+        "includes": "Download and use core Raycast launcher, productivity tools, and Raycast Notes for free.",
+        "source": "https://raycast.com/"
+      },
+      {
+        "name": "Basic Team Plan",
+        "price": "Free",
+        "includes": "Allows teams to explore Raycast for Teams features including Shared Commands, Quicklinks, and Snippets.",
+        "source": "https://raycast.com/blog/bringing-raycast-to-teams"
+      },
+      {
+        "name": "Pro",
+        "price": "$10 a month",
+        "includes": "Paid individual subscription tier (as of Sep 2026).",
+        "source": "https://getleadwave.io/dossier/raycast"
+      },
+      {
+        "name": "Plus",
+        "price": "$20 a month",
+        "includes": "Higher individual paid subscription tier above Pro (as of Sep 2026).",
+        "source": "https://getleadwave.io/dossier/raycast"
+      },
+      {
+        "name": "Pro+",
+        "price": "Not stated on page",
+        "includes": "Everything in Pro plus access to Flagship AI models (such as Claude Opus 5.5, Claude Fable 5.2, and GPT-6 Astra) and 6x the monthly AI credits of Pro (3,000 vs. 500 credits).",
+        "source": "https://raycast.com/blog/black-friday-2026"
+      },
+      {
+        "name": "Max",
+        "price": "$50 per month",
+        "includes": "Usage-based AI Credits plan designed for heavier AI usage.",
+        "source": "https://raycast.com/blog/changing-how-raycast-ai-is-priced"
+      },
+      {
+        "name": "Teams Pro",
+        "price": "Not stated on page",
+        "includes": "All of Pro plus shared Snippets, Quicklinks, AI Commands, AI Agents, Dictation styles, a private Store for team extensions, and centralized billing.",
+        "source": "https://raycast.com/blog/black-friday-2026"
+      }
+    ]
+  },
+  "customers": {
+    "idealCustomer": {
+      "text": "Individuals seeking faster desktop workflows, software developers, and engineering teams building custom internal productivity tools.",
+      "source": "https://raycast.com/blog/bringing-raycast-to-teams",
+      "confidence": 0.9
+    },
+    "named": [
+      {
+        "name": "Atlassian",
+        "detail": "Engineering team used Raycast for Teams during the beta phase to make internal operations more efficient.",
+        "source": "https://raycast.com/blog/bringing-raycast-to-teams"
+      },
+      {
+        "name": "GitHub",
+        "detail": "Engineering team used Raycast for Teams during the beta phase to make internal operations more efficient.",
+        "source": "https://raycast.com/blog/bringing-raycast-to-teams"
+      },
+      {
+        "name": "Shopify",
+        "detail": "Engineering team used Raycast for Teams during the beta phase to make internal operations more efficient.",
+        "source": "https://raycast.com/blog/bringing-raycast-to-teams"
+      },
+      {
+        "name": "Antonio Stoilkov",
+        "detail": "Individual user quoted praising Raycast's feedback response speed ('Amazing response speed. You are the only app I write feedback for. You are actually listening and helping.').",
+        "source": "https://raycast.com/blog/feedback"
+      }
+    ],
+    "proofPoints": [
+      {
+        "text": "Used by hundreds of thousands of people every day (as of March 2026).",
+        "source": "https://getleadwave.io/dossier/raycast",
+        "confidence": 0.85
+      },
+      {
+        "text": "Raised about $47.7 million in three funding rounds, including a $30 million Series B led by Atomico.",
+        "source": "https://getleadwave.io/dossier/raycast",
+        "confidence": 0.9
+      },
+      {
+        "text": "Raised $15 million in Series A funding led by Accel and Coatue, with angels from Hopin, Stripe, GitHub, and Checkout.com.",
+        "source": "https://techcrunch.com/2021/11/30/developer-productivity-tools-startup-raycast-raises-15m-from-accel-and-coatue",
+        "confidence": 0.95
+      },
+      {
+        "text": "Series B investors include Atomico, Accel, Coatue, Y Combinator, Atlassian Ventures, World Innovation Lab, Thomas Dohmke, Tobi Lütke, and Guillermo Rauch.",
+        "source": "https://www.instagram.com/p/DAZNvBUPEj7",
+        "confidence": 0.85
+      },
+      {
+        "text": "Community built more than 500 extensions and 600 scripts by the time Raycast for Teams launched.",
+        "source": "https://raycast.com/blog/bringing-raycast-to-teams",
+        "confidence": 0.9
+      },
+      {
+        "text": "Slack Community grew to more than 6,000 members with tens of thousands of users within almost two years of launch.",
+        "source": "https://raycast.com/blog/a-fresh-look-and-feel",
+        "confidence": 0.9
+      },
+      {
+        "text": "10,864 followers on LinkedIn.",
+        "source": "https://tavily.com/knowledge/company/EStkgR7kEXam",
+        "confidence": 0.85
+      }
+    ]
+  },
+  "positioning": {
+    "differentiators": [
+      {
+        "text": "Treats extensions as first-class citizens by consistently rendering a native user interface rather than a second-class webview mini-app.",
+        "source": "https://raycast.com/blog/how-raycast-api-extensions-work",
+        "confidence": 0.95
+      },
+      {
+        "text": "Developer API built on Node, React, and TypeScript lets engineers connect to APIs, access databases, or execute shell scripts and distribute them via a Private Store.",
+        "source": "https://raycast.com/blog/bringing-raycast-to-teams",
+        "confidence": 0.95
+      },
+      {
+        "text": "Cross-platform rewrite (Raycast 2.0) brings the same fast, native-feeling launcher experience to both macOS and Windows.",
+        "source": "https://raycast.com/blog/a-technical-deep-dive-into-the-new-raycast",
+        "confidence": 0.95
+      },
+      {
+        "text": "Task-oriented AI integrated into local workflows: AI Chat runs extensions, writes and executes code, works in local directories via Projects, and lets Pro users connect their own Claude and ChatGPT subscriptions.",
+        "source": "https://raycast.com/blog/changing-how-raycast-ai-is-priced",
+        "confidence": 0.95
+      },
+      {
+        "text": "Privacy-conscious core architecture that does not require a login for local use, encrypts sensitive data on the local hard drive, and sends API requests directly to third-party services.",
+        "source": "https://raycast.com/blog/hello-world",
+        "confidence": 0.8
+      },
+      {
+        "text": "Enterprise-ready controls where new extensions remain off until approved by an admin and Raycast MCP stays off by default.",
+        "source": "https://x.com/raycast",
+        "confidence": 0.95
+      }
+    ],
+    "competitors": [
+      {
+        "name": "Alfred",
+        "detail": "Mac-only launcher offering workflows without a subscription via a one-time Powerpack purchase (clipboard history, snippets, visual Workflows); feels more traditional, lacks a comparable built-in extension store, and does not treat AI as a core product feature.",
+        "source": "https://cool-desk.com/blog/raycast-alternatives-windows"
+      },
+      {
+        "name": "Spotlight (macOS)",
+        "detail": "macOS's native search tool that has improved in macOS 15+ but still lacks clipboard history, snippets, and window management.",
+        "source": "https://brow-app.com/blog/best-free-raycast-alternatives-mac"
+      },
+      {
+        "name": "LaunchBar",
+        "detail": "Mature, one-time paid Mac launcher with a long-time following focused on speed and control, though other tools beat it outside pure speed and control.",
+        "source": "https://cool-desk.com/blog/raycast-alternatives-windows"
+      },
+      {
+        "name": "Brow",
+        "detail": "Free Mac alternative bundling a launcher with 14 productivity tools (clipboard, screenshots, window manager, focus timer, AI grammar) with no account or cloud sync required.",
+        "source": "https://brow-app.com/blog/best-free-raycast-alternatives-mac"
+      },
+      {
+        "name": "Sol",
+        "detail": "Described as the only fully open-source Mac alternative that genuinely competes with Raycast on speed.",
+        "source": "https://brow-app.com/blog/best-free-raycast-alternatives-mac"
+      },
+      {
+        "name": "TextExpander",
+        "detail": "Listed on G2 as the top overall alternative to Raycast (rated ~4.8 stars from 637+ reviewers), frequently praised for time-saving.",
+        "source": "https://www.g2.com/products/raycast/competitors/alternatives"
+      }
+    ],
+    "outsideView": [
+      {
+        "text": "Wired called it 'the Launcher App Apple Wishes It Made'.",
+        "source": "https://en.wikipedia.org/wiki/Raycast_(software)",
+        "confidence": 0.9
+      },
+      {
+        "text": "Forbes described it as 'The Free App That Every Mac Owner Should Install Now'.",
+        "source": "https://en.wikipedia.org/wiki/Raycast_(software)",
+        "confidence": 0.9
+      },
+      {
+        "text": "Efficient App calls Raycast 'hands-down the best spotlight search replacement available' on macOS and 'usually the first app we install on a new computer'.",
+        "source": "https://efficient.app/apps/raycast",
+        "confidence": 0.9
+      },
+      {
+        "text": "NoCodeMentor describes Raycast as more customizable than Spotlight, more modern and polished than Alfred, with an extensive extension ecosystem and automation capabilities.",
+        "source": "https://www.nocodementor.io/blog/raycast-review",
+        "confidence": 0.85
+      },
+      {
+        "text": "Cool-Desk notes that Raycast's Pro subscription pricing is what pushes some users toward Alfred's one-time Powerpack purchase.",
+        "source": "https://cool-desk.com/blog/raycast-alternatives-windows",
+        "confidence": 0.8
+      },
+      {
+        "text": "Brow claims most users switching away from Raycast in 2026 cite the $10/month Pro tier and the cloud-sync account requirement.",
+        "source": "https://brow-app.com/blog/best-free-raycast-alternatives-mac",
+        "confidence": 0.75
+      }
+    ]
+  },
+  "people": [
+    {
+      "name": "Thomas Paul Mann",
+      "role": "Co-Founder & CEO (Board Member)",
+      "source": "https://tracxn.com/d/companies/raycast/__VNiI9rqA4HFcosfhPf0QoAIcecG3jJRlMCseC8jQeOw"
+    },
+    {
+      "name": "Petr Nikolaev",
+      "role": "Co-Founder & CTO (Board Member)",
+      "source": "https://tracxn.com/d/companies/raycast/__VNiI9rqA4HFcosfhPf0QoAIcecG3jJRlMCseC8jQeOw"
+    },
+    {
+      "name": "Felix Raab",
+      "role": "Raycast blog author (API & extensions engineering)",
+      "source": "https://raycast.com/blog/how-raycast-api-extensions-work"
+    },
+    {
+      "name": "Pedro Duarte",
+      "role": "Raycast company blog author",
+      "source": "https://raycast.com/blog/category/company"
+    },
+    {
+      "name": "Tirta Wulandari",
+      "role": "Raycast company blog author",
+      "source": "https://raycast.com/blog/category/company"
+    },
+    {
+      "name": "Dianne McEwan",
+      "role": "Co-author on Raycast Blog ('Raycast for Windows')",
+      "source": "https://en.wikipedia.org/wiki/Raycast_(software)"
+    }
+  ],
+  "messaging": {
+    "pillars": [
+      {
+        "title": "Fast, Simple, and Delightful Craft",
+        "message": "Guided by three design principles—fast, simple, and delightful—to make the app easy, ergonomic, and keyboard-accessible from big features down to tiny details.",
+        "source": "https://raycast.com/blog/a-fresh-look-and-feel"
+      },
+      {
+        "title": "Keyboard-First Productivity Without Context Switching",
+        "message": "Unifies everyday tools as keyboard-accessible commands in an extendable launcher so users feel like they are never wasting time.",
+        "source": "https://raycast.com/"
+      },
+      {
+        "title": "AI That Completes Real Tasks in Your Workflow",
+        "message": "Moves beyond Q&A to an AI Agent integrated with extensions, local files, and Projects that completes multi-step work without leaving your OS workflow.",
+        "source": "https://raycast.com/blog/changing-how-raycast-ai-is-priced"
+      },
+      {
+        "title": "Extensible Ecosystem for Developers and Teams",
+        "message": "Empowers developers and teams to replace brittle scripts with custom internal tools built on Node, React, and TypeScript and shared in a Private Store.",
+        "source": "https://raycast.com/blog/bringing-raycast-to-teams"
+      },
+      {
+        "title": "Obsessed With User Feedback",
+        "message": "Collaborates directly with the community by reading and responding to every piece of feedback, valuing direct user conversations over heavy analytics.",
+        "source": "https://raycast.com/blog/feedback"
+      }
+    ],
+    "wordsTheyUse": [
+      "Keyboard First",
+      "extendable launcher",
+      "fast, simple, and delightful",
+      "frictionless",
+      "seriously productive people",
+      "Quick AI",
+      "Root Search",
+      "Script Commands",
+      "first-class citizens",
+      "context switching",
+      "AI Credits",
+      "ergonomic",
+      "Your shortcut to everything"
+    ],
+    "wordsTheyAvoid": [
+      "synergy",
+      "digital transformation",
+      "disruptive",
+      "enterprise-grade",
+      "turnkey",
+      "best-in-class",
+      "paradigm shift",
+      "revolutionary"
+    ],
+    "claims": [
+      {
+        "text": "A collection of powerful productivity tools all within an extendable launcher that is fast, ergonomic, and reliable.",
+        "source": "https://raycast.com/",
+        "confidence": 0.95
+      },
+      {
+        "text": "Raycast 2.0 is the biggest release since launching in 2020 and the first version running on both macOS and Windows.",
+        "source": "https://raycast.com/blog/a-technical-deep-dive-into-the-new-raycast",
+        "confidence": 0.95
+      },
+      {
+        "text": "Pays equal, location-independent salaries wherever employees work.",
+        "source": "https://raycast.com/blog/category/company",
+        "confidence": 0.95
+      },
+      {
+        "text": "Operates with a trust-based engineering culture featuring no code reviews by default, weekly Friday hacking, and monthly focus documents instead of roadmaps.",
+        "source": "https://raycast.com/blog/category/company",
+        "confidence": 0.95
+      },
+      {
+        "text": "Reads and answers every piece of user feedback received, valuing feedback more than metrics.",
+        "source": "https://raycast.com/blog/feedback",
+        "confidence": 0.9
+      },
+      {
+        "text": "Affiliate Program pays a 30% commission on all payments from referred Raycast Pro users, while referrals receive a 10% discount.",
+        "source": "https://raycast.com/blog/affiliate-program",
+        "confidence": 0.95
+      }
+    ]
+  },
+  "openQuestions": [
+    "What are the exact current prices, seat minimums, and billing terms for Raycast Teams Pro and Raycast for Enterprise?",
+    "Is the 'Plus' ($20/month) tier reported by LeadWave the same plan as 'Pro+' referenced in the Black Friday 2026 announcement, and what are the exact AI Credit allowances for every tier (Free, Pro, Pro+/Plus, Max, Teams, Enterprise)?",
+    "What are Raycast's current revenue, ARR, valuation, and breakdown between free users, paid individual subscribers, and team/enterprise accounts?",
+    "What is Raycast's exact current employee count and organizational structure (LeadWave reports 39 remote employees across 17 countries while PitchBook reports 48)?",
+    "What are the exact OS and hardware requirements across versions (the homepage notes 'macOS Tahoe and Apple Silicon required' while Raycast 2.0 is in public beta for macOS and Windows)?",
+    "What is the current number of extensions in the Raycast Store and active community members (the 500+ extensions and 6,000+ Slack members figures are from earlier launches)?",
+    "What security certifications (e.g., SOC 2, ISO 27001) and enterprise data-privacy guarantees apply to Raycast AI, Cloud Sync, and Raycast for Enterprise?",
+    "What is the pricing model and availability status for Glaze and Raycast for iOS?",
+    "What is Raycast's exact crash-free rate (the homepage references 'crash-free rate.' without the numeric figure in the captured text)?"
+  ]
+}

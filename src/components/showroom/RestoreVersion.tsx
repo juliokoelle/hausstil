@@ -1,6 +1,7 @@
 "use client";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
+import { postJson } from "@/lib/client-api.ts";
 
 /** One click back to an earlier version. It returns as a new version, so it can be undone the same way. */
 export function RestoreVersion({ host, version }: { host: string; version: string }) {
@@ -10,7 +11,7 @@ export function RestoreVersion({ host, version }: { host: string; version: strin
   async function restore() {
     setBusy(true);
     setError(null);
-    const res = await fetch(`/api/brands/${host}/versions`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ version }) });
+    const res = await postJson(`/api/brands/${host}/versions`, { version });
     if (res.ok) router.refresh();
     else setError(((await res.json()) as { error?: string }).error ?? "Could not restore.");
     setBusy(false);

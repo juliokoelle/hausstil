@@ -1,0 +1,12 @@
+# Pricing
+
+_Qontext · generated from http://qontext.ai/ on 2026-11-28 · brand v1.7_
+
+Model: Tiered monthly subscription (Explore, Build, Scale, Enterprise) with included monthly usage credits and opt-in or pay-as-you-go overages. Context repository credit costs are 1,500 credits per 1,000 hybrid searches, 400 credits per 1,000 writes, and 300 credits per 1,000 synced records (context curation also consumes credits). ([docs.qontext.ai/get-started/pricing](https://docs.qontext.ai/get-started/pricing))
+
+| Plan | Price | Includes | Source |
+|---|---|---|---|
+| Explore | Free | 100k included credits/month, conversational agent, 3 sources, unlimited members, change reviews, access controls, 7-day version and log history, MCP/API/CLI access, skill distribution, Google and Microsoft SSO, cloud hosting, business hours support (no credit overage, continuous updates, scheduled sync, groups, or custom API key permissions). | [docs.qontext.ai/get-started/pricing](https://docs.qontext.ai/get-started/pricing) |
+| Build | €500 / month | 1M included credits/month, opt-in credit overage, conversational agent, continuous updates, 5 sources, daily sync frequency, unlimited members and groups, change reviews, access controls, custom API key permissions, 90-day version and log history, MCP/API/CLI access, skill distribution, Google and Microsoft SSO, cloud hosting, business hours and private Slack support. | [docs.qontext.ai/get-started/pricing](https://docs.qontext.ai/get-started/pricing) |
+| Scale | €2,000 / month | 5M included credits/month, opt-in credit overage, conversational agent, continuous updates, 10 sources, hourly sync frequency, unlimited members and groups, change reviews, access controls, custom API key permissions, 180-day version and log history, MCP/API/CLI access, skill distribution, Google and Microsoft SSO, cloud hosting, 24/5 support. | [docs.qontext.ai/get-started/pricing](https://docs.qontext.ai/get-started/pricing) |
+| Enterprise | Custom | Custom included credits/month, pay-as-you-go credit overage, conversational agent, continuous updates, unlimited sources including custom, real-time sync frequency, unlimited members and groups, change reviews, access controls, custom API key permissions, 365-day version and log history, MCP/API/CLI access, skill distribution, Google/Microsoft/SAML SSO, cloud or on-premise hosting, 24/7 support with SLA. | [docs.qontext.ai/get-started/pricing](https://docs.qontext.ai/get-started/pricing) |

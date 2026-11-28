@@ -1,0 +1,27 @@
+{
+  "hero": {
+    "eyebrow": "ACROSS 38 COUNTRIES",
+    "headline": "Ship the future of European tech.",
+    "sub": "Hackathons, Applied AI Conf, The Sandbox in Berlin, and a curated jobs board connecting founders, engineers, investors, and operators.",
+    "cta": "See upcoming events"
+  },
+  "social": {
+    "headline": "Meet European builders mid-build, not mid-interview.",
+    "body": "From Berlin's The Sandbox residency and Applied AI Conf to hackathons and curated jobs across 38 countries. Show up and build.",
+    "tag": "BUILDERS"
+  },
+  "email": {
+    "subject": "Where European founders and engineers ship together",
+    "preheader": "Hackathons, Berlin's The Sandbox, Applied AI Conf, and curated tech roles.",
+    "headline": "One ecosystem across 38 European countries.",
+    "body": "{Tech: Europe} connects founders, engineers, investors, and operators building European technology. Join our hackathons, Applied AI Conf, Berlin's The Sandbox residency, or browse the curated jobs board.",
+    "cta": "Explore events"
+  },
+  "key": "972967d203d23bbf",
+  "version": "1.5",
+  "check": {
+    "verdict": "on-brand",
+    "fit": 88,
+    "summary": "Verdict: on-brand. Exact checks 100/100. Tone and fit 88/100 (confidence 0.90): The email repeats the exact same program list twice back-to-back ('Hackathons, Berlin's The Sandbox, Applied AI Conf, and curated tech roles' followed by 'Join our hackathons, Applied AI Conf, Berlin's The Sandbox residency, or browse the curated jobs board'), adding unnecessary length instead of crisp, utilitarian sentences. Fix: Cut the duplicate list and merge into a single declarative sentence or concise bullet points with concrete details (e.g., dates, cities, or specific technologies). Aside from '38 countries' and 'Berlin', the copy relies on qualitative phrases ('curated jobs board', 'curated tech roles') rather than concrete builder metrics and multiple European city hubs as advised in the brand guidelines. Fix: Anchor the copy with specific numbers and hubs—such as exact open role counts (e.g., '586 curated roles'), community size ('12,000+ engineers'), or additional European cities hosting hackathons. The button copy 'Explore events' ignores the curated jobs board mentioned right before it and feels slightly generic compared to direct action language. Fix: Align the CTA with the email's scope or use more direct builder-focused phrasing like 'See upcoming events' or 'Events & open roles'. The trailing standalone 'BUILDERS' label lacks clear context or utility. Fix: Either replace 'BUILDERS' with a concrete call to action and link or integrate it cleanly as a category header if required by the post format."
+  }
+}

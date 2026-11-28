@@ -2,6 +2,7 @@
 import { useState } from "react";
 import type { Inspection } from "@/lib/check/fix.ts";
 import type { CheckResult } from "@/lib/check/judge.ts";
+import { postJson } from "@/lib/client-api.ts";
 
 const sample = (name: string) => `<section style="background:#ff2d95;color:#ffffff;font-family:'Comic Sans MS';padding:32px;border-radius:0">
   <h1 style="font-size:40px;margin:0">Revolutionize your workflow with ${name}!!!</h1>
@@ -22,7 +23,7 @@ export function Inspector({ host, name, fontLinks }: { host: string; name: strin
     setBusy(true);
     setError(null);
     try {
-      const res = await fetch(`/api/brands/${host}/inspect`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ draft, fix: true }) });
+      const res = await postJson(`/api/brands/${host}/inspect`, { draft, fix: true });
       const body = (await res.json()) as Inspection & { error?: string };
       if (!res.ok) throw new Error(body.error ?? "The inspection did not go through.");
       setResult({ draft, inspection: body });

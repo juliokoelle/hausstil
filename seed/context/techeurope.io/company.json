@@ -1,0 +1,408 @@
+{
+  "overview": {
+    "whatTheyDo": {
+      "text": "{Tech: Europe} brings together founders, engineers, investors, and operators building European technology through events, hackathons, a Berlin founder residency (The Sandbox), a conference (Applied AI Conf), a curated jobs board, recruiting services, and a newsletter across 38 countries.",
+      "source": "https://techeurope.io/",
+      "confidence": 0.98
+    },
+    "category": {
+      "text": "Tech Community and Networking, Event Management, Startup Ecosystem Development (B2B, non-SaaS).",
+      "source": "https://tavily.com/knowledge/company/REkskbHXNus7",
+      "confidence": 0.9
+    },
+    "mission": {
+      "text": "One ecosystem for the people shipping the future of European tech.",
+      "source": "https://techeurope.io/",
+      "confidence": 0.98
+    },
+    "founded": {
+      "text": "Launched June 2024.",
+      "source": "https://startup-map.berlin/companies/_tech_europe_",
+      "confidence": 0.8
+    },
+    "headquarters": {
+      "text": "Berlin, Germany.",
+      "source": "https://tavily.com/knowledge/company/REkskbHXNus7",
+      "confidence": 0.92
+    },
+    "stage": null
+  },
+  "products": [
+    {
+      "name": "Hackathons",
+      "description": "Online and in-person hackathons across Europe's tech hubs (including Berlin, London, Paris, Stockholm, Zurich, Barcelona, and Karlsruhe) for technical builders.",
+      "features": [
+        "Themed formats including Agentic AI Hack, AI Gaming Hack, The Summer Lock-In, and BIG BERLIN HACK",
+        "Prize pools (e.g., €10,000 for BIG BERLIN HACK)",
+        "Co-hosted and track-sponsored events with AI and tech companies",
+        "Public archive of completed events, submitted projects, demos, and winners"
+      ],
+      "source": "https://hackathons.techeurope.io/"
+    },
+    {
+      "name": "The Sandbox",
+      "description": "Berlin's founder residency for technical builders—a physical space and community for builders working full-time on a new venture with the ambition to build a €100bn company.",
+      "features": [
+        "Physical desk in Berlin surrounded by full-time builders",
+        "Compute credits",
+        "Warm introductions to investors and founders",
+        "Dinners with experienced founders and operators",
+        "Always-open applications with no equity, no program, no pitch days, and no fixed cohort"
+      ],
+      "source": "https://sandbox.techeurope.io/"
+    },
+    {
+      "name": "Applied AI Conf",
+      "description": "An AI conference held at The Delta Campus in Berlin (May 28, 2026) accompanied by an Applied AI newsletter for builders.",
+      "features": [
+        "Main stage keynotes and technical sessions",
+        "Partner expo booths and community spaces",
+        "Applied AI newsletter covering production AI and practical insights"
+      ],
+      "source": "https://conference.techeurope.io/"
+    },
+    {
+      "name": "Jobs Board & Co-Founder Matching",
+      "description": "Curated jobs board for European tech startups and global teams opening European offices, updated hourly across Technical and Ops & Business roles.",
+      "features": [
+        "586 curated roles across 97 companies in Europe",
+        "Filtering by city and company stage (unlocked with newsletter subscription)",
+        "Editorial picks highlighting outlier European startups",
+        "Talent pool application and co-founder matching service"
+      ],
+      "source": "https://jobs.techeurope.io/"
+    },
+    {
+      "name": "Partnerships & Recruiting",
+      "description": "End-to-end B2B partner programs spanning Talent (hiring and recruiting), Distribution (product adoption among builders), and Community (events, media, and sponsorships).",
+      "features": [
+        "Recruiting and candidate placement via a talent team in London and Berlin covering the UK and Germany",
+        "Hackathon track and technology partnerships or co-hosting",
+        "The Sandbox technology partnerships and Applied AI Conference brand sponsorships",
+        "Custom events, dinners, media, and newsletter sponsorships or product placements"
+      ],
+      "source": "https://partner.techeurope.io/"
+    },
+    {
+      "name": "Newsletter",
+      "description": "Email newsletter reaching 16,000+ subscribers with ecosystem news, Applied AI updates, featured early-stage teams, open roles, and partner product placements.",
+      "features": [
+        "Over 16,000 subscribers",
+        "Dedicated roles section and early-stage teams to join",
+        "Product placement and sponsorship options for partners"
+      ],
+      "source": "https://partner.techeurope.io/talent"
+    }
+  ],
+  "pricing": {
+    "model": null,
+    "plans": []
+  },
+  "customers": {
+    "idealCustomer": {
+      "text": "Technology and AI companies seeking to hire engineers and technical founders, put developer/AI products into builders' hands, or build relationships in the European tech ecosystem, alongside full-time technical founders and engineers.",
+      "source": "https://partner.techeurope.io/",
+      "confidence": 0.95
+    },
+    "named": [
+      {
+        "name": "Google DeepMind",
+        "detail": "Partner, Applied AI Conf Community partner, and supporter of Agentic AI Hack events in London, Stockholm, and Zurich",
+        "source": "https://conference.techeurope.io/"
+      },
+      {
+        "name": "OpenAI",
+        "detail": "Partner, Applied AI Conf Gold partner, and supporter of Summer Lock-In hackathons in Berlin, London, and Barcelona",
+        "source": "https://partner.techeurope.io/"
+      },
+      {
+        "name": "Anthropic",
+        "detail": "Ecosystem partner building with {Tech: Europe}",
+        "source": "https://partner.techeurope.io/"
+      },
+      {
+        "name": "Nebius",
+        "detail": "Applied AI Conf Premium partner, ecosystem partner, and partner on Nebius Build Week Hackathon in Berlin",
+        "source": "https://conference.techeurope.io/"
+      },
+      {
+        "name": "Stripe",
+        "detail": "Ecosystem partner and Applied AI Conf Gold partner",
+        "source": "https://partner.techeurope.io/"
+      },
+      {
+        "name": "Lovable",
+        "detail": "Ecosystem partner building with {Tech: Europe}",
+        "source": "https://partner.techeurope.io/"
+      },
+      {
+        "name": "Legora",
+        "detail": "Ecosystem partner building with {Tech: Europe}",
+        "source": "https://partner.techeurope.io/"
+      },
+      {
+        "name": "Langdock",
+        "detail": "Ecosystem partner building with {Tech: Europe}",
+        "source": "https://partner.techeurope.io/"
+      },
+      {
+        "name": "Attio",
+        "detail": "Ecosystem partner and past hackathon track partner",
+        "source": "https://partner.techeurope.io/talent"
+      },
+      {
+        "name": "Peec AI",
+        "detail": "Recruiting placement client and Applied AI Conf Community partner",
+        "source": "https://partner.techeurope.io/talent"
+      },
+      {
+        "name": "Tacto",
+        "detail": "Ecosystem partner and past hackathon track partner",
+        "source": "https://partner.techeurope.io/talent"
+      },
+      {
+        "name": "dltHub",
+        "detail": "Recruiting placement client and Applied AI Conf Gold partner",
+        "source": "https://partner.techeurope.io/talent"
+      },
+      {
+        "name": "VEED",
+        "detail": "Past hackathon track partner and co-host of The Summer Lock-In: London Edition",
+        "source": "https://techeurope.io/hackathons/london-summer-lock-in"
+      },
+      {
+        "name": "telli",
+        "detail": "Recruiting placement client and supporter of The Summer Lock-In: Berlin Edition",
+        "source": "https://partner.techeurope.io/talent"
+      },
+      {
+        "name": "Lio",
+        "detail": "Recruiting placement client",
+        "source": "https://partner.techeurope.io/talent"
+      },
+      {
+        "name": "Arbio",
+        "detail": "Recruiting placement client",
+        "source": "https://partner.techeurope.io/talent"
+      },
+      {
+        "name": "Conduct",
+        "detail": "Past hackathon track partner",
+        "source": "https://partner.techeurope.io/talent"
+      },
+      {
+        "name": "Zauber",
+        "detail": "Past hackathon track partner",
+        "source": "https://partner.techeurope.io/talent"
+      },
+      {
+        "name": "V7",
+        "detail": "Past hackathon track partner",
+        "source": "https://partner.techeurope.io/talent"
+      },
+      {
+        "name": "Qontext",
+        "detail": "Past hackathon track partner",
+        "source": "https://partner.techeurope.io/talent"
+      },
+      {
+        "name": "RunPod",
+        "detail": "Applied AI Conf Gold partner",
+        "source": "https://conference.techeurope.io/"
+      },
+      {
+        "name": "Modal",
+        "detail": "Applied AI Conf Gold partner",
+        "source": "https://conference.techeurope.io/"
+      },
+      {
+        "name": "Dust",
+        "detail": "Applied AI Conf Gold partner",
+        "source": "https://conference.techeurope.io/"
+      },
+      {
+        "name": "Elastic",
+        "detail": "Applied AI Conf Gold partner",
+        "source": "https://conference.techeurope.io/"
+      },
+      {
+        "name": "Almedia",
+        "detail": "Co-host of The Summer Lock-In: Berlin Edition",
+        "source": "https://techeurope.io/hackathons/berlin-summer-lock-in"
+      },
+      {
+        "name": "Cala",
+        "detail": "Co-host of The Summer Lock-In: Barcelona Edition",
+        "source": "https://techeurope.io/hackathons/barcelona-summer-lock-in"
+      },
+      {
+        "name": "Tavily",
+        "detail": "Supporter of Summer Lock-In hackathons in Berlin and London",
+        "source": "https://techeurope.io/hackathons/berlin-summer-lock-in"
+      },
+      {
+        "name": "fal",
+        "detail": "Supporter of Summer Lock-In hackathons in London and Barcelona",
+        "source": "https://techeurope.io/hackathons/london-summer-lock-in"
+      }
+    ],
+    "proofPoints": [
+      {
+        "text": "Community spans 38 countries.",
+        "source": "https://techeurope.io/",
+        "confidence": 0.98
+      },
+      {
+        "text": "12,000+ engineers and technical founders in the ecosystem.",
+        "source": "https://partner.techeurope.io/",
+        "confidence": 0.98
+      },
+      {
+        "text": "~70% of the community are technical founders and engineers.",
+        "source": "https://partner.techeurope.io/",
+        "confidence": 0.95
+      },
+      {
+        "text": "Ran 21 hackathons in 2025 across Europe's tech hubs.",
+        "source": "https://partner.techeurope.io/",
+        "confidence": 0.98
+      },
+      {
+        "text": "Over 2M content impressions and 16,000+ newsletter subscribers.",
+        "source": "https://partner.techeurope.io/",
+        "confidence": 0.98
+      },
+      {
+        "text": "586 curated roles at 97 companies across Europe on the jobs board.",
+        "source": "https://jobs.techeurope.io/",
+        "confidence": 0.95
+      },
+      {
+        "text": "10,282 LinkedIn followers.",
+        "source": "https://tavily.com/knowledge/company/REkskbHXNus7",
+        "confidence": 0.85
+      }
+    ]
+  },
+  "positioning": {
+    "differentiators": [
+      {
+        "text": "Partners meet engineers and technical founders while they are actively building at hackathons rather than in traditional interviews.",
+        "source": "https://partner.techeurope.io/talent",
+        "confidence": 0.95
+      },
+      {
+        "text": "The Sandbox explicitly differentiates itself from accelerators: no equity, no program, no pitch days, and no fixed cohort dates.",
+        "source": "https://sandbox.techeurope.io/",
+        "confidence": 0.98
+      },
+      {
+        "text": "Focuses strictly on full-time, high-ambition technical builders rather than part-time or bootstrapped indie projects.",
+        "source": "https://sandbox.techeurope.io/",
+        "confidence": 0.98
+      },
+      {
+        "text": "Combines in-person density across European tech hubs with media and newsletter reach that outlasts weekend events.",
+        "source": "https://partner.techeurope.io/",
+        "confidence": 0.95
+      }
+    ],
+    "competitors": [],
+    "outsideView": [
+      {
+        "text": "Described by Tavily Knowledge as a Berlin-headquartered B2B organization operating in Tech Community and Networking, Event Management, and Startup Ecosystem Development.",
+        "source": "https://tavily.com/knowledge/company/REkskbHXNus7",
+        "confidence": 0.88
+      },
+      {
+        "text": "Described by Berlin Startup Map as a media platform for European tech and startup news launched in June 2024.",
+        "source": "https://startup-map.berlin/companies/_tech_europe_",
+        "confidence": 0.82
+      },
+      {
+        "text": "Positioned on Instagram and TikTok as 'Europe's Builder Community' sharing startup career advice and hackathon content.",
+        "source": "https://www.instagram.com/tech.europe",
+        "confidence": 0.9
+      }
+    ]
+  },
+  "people": [],
+  "messaging": {
+    "pillars": [
+      {
+        "title": "One Ecosystem for European Tech",
+        "message": "Uniting founders, engineers, investors, and operators across 38 countries who are shipping the future of European technology.",
+        "source": "https://techeurope.io/"
+      },
+      {
+        "title": "High-Ambition, Full-Time Builders",
+        "message": "Prioritizing serious technical founders who ship over part-time projects or structured accelerator programs ('We care about who's in the room, not when they started').",
+        "source": "https://sandbox.techeurope.io/"
+      },
+      {
+        "title": "Mid-Build Talent & Product Distribution",
+        "message": "Connecting AI and tech companies with the ~70% technical builder community while they build—for hiring, product adoption, and long-term relationships.",
+        "source": "https://partner.techeurope.io/"
+      },
+      {
+        "title": "Applied & Agentic AI Execution",
+        "message": "Focusing on production AI, practical insights, and hands-on agentic AI building through specialized hackathons and Applied AI Conf.",
+        "source": "https://conference.techeurope.io/"
+      }
+    ],
+    "wordsTheyUse": [
+      "builders",
+      "shipping",
+      "ecosystem",
+      "technical founders",
+      "high talent density",
+      "mid-build",
+      "agentic AI",
+      "production AI",
+      "The Summer Lock-In",
+      "outlier companies",
+      "global champions",
+      "pre-idea"
+    ],
+    "wordsTheyAvoid": [
+      "accelerator",
+      "cohort-based",
+      "pitch days",
+      "part-time",
+      "indie hacking",
+      "thought leadership",
+      "synergy",
+      "turnkey"
+    ],
+    "claims": [
+      {
+        "text": "One ecosystem for the people shipping the future of European tech.",
+        "source": "https://techeurope.io/",
+        "confidence": 0.98
+      },
+      {
+        "text": "Berlin is missing a place for its new generation of breakout companies to emerge from—a place with high talent density and huge ambition.",
+        "source": "https://sandbox.techeurope.io/",
+        "confidence": 0.98
+      },
+      {
+        "text": "We put you in the room with technical people while they are building, and we go and find the ones who are not looking.",
+        "source": "https://partner.techeurope.io/talent",
+        "confidence": 0.98
+      },
+      {
+        "text": "~70% of our community are technical founders and engineers. The people who choose what gets built with.",
+        "source": "https://partner.techeurope.io/",
+        "confidence": 0.98
+      }
+    ]
+  },
+  "openQuestions": [
+    "Who are the founders, executives, and team members behind {Tech: Europe} (including the London and Berlin talent team)?",
+    "What is the legal entity name, corporate structure (noting Tavily lists 'Public Company' which may be inaccurate), and funding/ownership status of {Tech: Europe}?",
+    "What are the pricing models, sponsorship tiers, and recruiting fee structures for {Tech: Europe} partnerships?",
+    "Who are the unnamed institutional or corporate supporters of The Sandbox residency in Berlin, and how many builders currently reside there?",
+    "Who do {Tech: Europe} and its partners view as direct competitors or alternatives in European hackathons, developer communities, and technical recruiting?",
+    "What are the full terms, conditions, and career details on the linked Notion pages (`techeurope.notion.site` and `app.notion.com`), which were not included in the provided sources?"
+  ]
+}

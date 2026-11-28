@@ -1,0 +1,418 @@
+{
+  "identity": {
+    "slug": "raycast",
+    "name": "Raycast",
+    "oneLine": "A fast, keyboard-first extendable launcher and AI productivity hub for Mac and Windows.",
+    "audience": "Software developers, designers, power users, and engineering teams seeking fast, keyboard-driven desktop productivity, custom extensions, and integrated AI workflows.",
+    "sourceUrl": "https://raycast.com/",
+    "extends": null
+  },
+  "tokens": {
+    "colors": [
+      {
+        "hex": "#ff6363",
+        "name": "Raycast Red",
+        "role": "primary",
+        "usage": "Signature brand accent for the logo mark, glowing hero light streaks, active borders, and emphasized links."
+      },
+      {
+        "hex": "#07080a",
+        "name": "Obsidian Base",
+        "role": "background",
+        "usage": "Primary page background (--color-bg, --grey-900) providing deep dark-mode contrast across the entire site."
+      },
+      {
+        "hex": "#1b1c1e",
+        "name": "Carbon Frame",
+        "role": "surface",
+        "usage": "Elevated dark container framing (--grey-600) and crisp 1px outer ring shadows around UI panels and keycaps."
+      },
+      {
+        "hex": "#e6e6e6",
+        "name": "Keycap Silver",
+        "role": "accent",
+        "usage": "High-contrast inverted surface (--grey-50) reserved for primary Download CTA buttons on dark backgrounds."
+      },
+      {
+        "hex": "#ffffff",
+        "name": "Pure White",
+        "role": "text",
+        "usage": "Primary foreground ink for hero headlines, active command list items, and the Raycast wordmark."
+      },
+      {
+        "hex": "#9c9c9d",
+        "name": "Slate Silver",
+        "role": "muted",
+        "usage": "Secondary text (--grey-200) for navigation items, supporting descriptions, and muted underlined links."
+      },
+      {
+        "hex": "#2f3031",
+        "name": "Graphite Ink",
+        "role": "border",
+        "usage": "Structural dark borders (--grey-500) and dark button label text rendered over #e6e6e6 CTAs."
+      }
+    ],
+    "typography": {
+      "families": [
+        {
+          "name": "Inter",
+          "role": "heading",
+          "fallback": "\"Inter Fallback\", sans-serif"
+        },
+        {
+          "name": "Inter",
+          "role": "body",
+          "fallback": "\"Inter Fallback\", sans-serif"
+        },
+        {
+          "name": "GeistMono",
+          "role": "mono",
+          "fallback": "ui-monospace, SFMono-Regular, Menlo, Monaco, monospace"
+        }
+      ],
+      "scale": [
+        {
+          "name": "h1",
+          "sizePx": 64,
+          "weight": 600,
+          "lineHeight": 1.1,
+          "letterSpacing": "normal"
+        },
+        {
+          "name": "h3",
+          "sizePx": 24,
+          "weight": 500,
+          "lineHeight": 1.25,
+          "letterSpacing": "0.2px"
+        },
+        {
+          "name": "h2",
+          "sizePx": 20,
+          "weight": 500,
+          "lineHeight": 1.25,
+          "letterSpacing": "0.2px"
+        },
+        {
+          "name": "body",
+          "sizePx": 18,
+          "weight": 400,
+          "lineHeight": 1.5,
+          "letterSpacing": "normal"
+        },
+        {
+          "name": "small",
+          "sizePx": 14,
+          "weight": 500,
+          "lineHeight": 1.4,
+          "letterSpacing": "normal"
+        },
+        {
+          "name": "caption",
+          "sizePx": 13,
+          "weight": 400,
+          "lineHeight": 1.4,
+          "letterSpacing": "normal"
+        }
+      ]
+    },
+    "spacing": {
+      "basePx": 8,
+      "scale": [
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        32,
+        40,
+        48,
+        56,
+        64,
+        80,
+        96,
+        112,
+        168,
+        224
+      ]
+    },
+    "radii": {
+      "smallPx": 6,
+      "mediumPx": 12,
+      "largePx": 16,
+      "pill": true
+    },
+    "gradients": [],
+    "material": {
+      "glass": false,
+      "grain": false
+    },
+    "motion": {
+      "easing": [
+        {
+          "name": "snappy-out",
+          "value": "cubic-bezier(0.23, 1, 0.32, 1)"
+        },
+        {
+          "name": "standard",
+          "value": "ease"
+        },
+        {
+          "name": "smooth",
+          "value": "ease-in-out"
+        }
+      ],
+      "durationsMs": [
+        {
+          "name": "fast",
+          "ms": 200
+        },
+        {
+          "name": "base",
+          "ms": 300
+        },
+        {
+          "name": "slow",
+          "ms": 400
+        }
+      ],
+      "principle": "Interactions feel instantaneous and mechanical like a keystroke, using steep ease-out deceleration (cubic-bezier(0.23, 1, 0.32, 1)) within 200–400ms so motion never slows the workflow."
+    }
+  },
+  "assets": {
+    "logos": [
+      {
+        "kind": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" viewBox=\"0 0 93 24\" class=\"pSp8Ga_logoFull\"><g clip-path=\"url(#logo-full_svg__a)\"><path fill=\"#FF6363\" fill-rule=\"evenodd\" d=\"M6 15.491v2.504l-6-6 1.251-1.251zm2.504 2.504H6l6 6 1.251-1.251zm14.24-4.747 1.253-1.253-12-12-1.25 1.256 4.747 4.747h-2.868L9.312 2.691 8.061 3.942l2.06 2.061h-1.44v9.314h9.314v-1.44l2.061 2.06 1.251-1.25-3.312-3.314v-2.87zM6.626 5.374 5.37 6.627 6.714 7.97l1.252-1.252zM17.282 16.03l-1.252 1.253 1.343 1.344 1.253-1.253zM3.939 8.06 2.686 9.315 6 12.627v-2.506zM13.88 18h-2.506l3.313 3.314 1.253-1.253z\" clip-rule=\"evenodd\"></path><path fill=\"#E6E6E6\" d=\"M90.987 17.98q-1.214 0-1.89-.659-.678-.661-.678-1.825v-4.8h-1.45V8.899h1.458l.26-2.4h1.707v2.4h2.227v1.8h-2.227v4.538a.95.95 0 0 0 .256.667.88.88 0 0 0 .68.278h1.29v1.799zM82.268 18.15q-1.616 0-2.6-.77a3.45 3.45 0 0 1-1.259-2.049h2.143c.093.312.301.577.582.742.344.199.737.296 1.134.28 1.143 0 1.717-.32 1.717-.937q0-.462-.539-.706a6 6 0 0 0-1.302-.389 16 16 0 0 1-1.538-.376 2.67 2.67 0 0 1-1.314-.875q-.535-.64-.537-1.681a2.38 2.38 0 0 1 .905-1.903q.909-.758 2.52-.757c1.074 0 1.92.24 2.56.719a3.22 3.22 0 0 1 1.215 1.94h-2.146q-.343-.857-1.624-.857-1.374 0-1.373.86a.74.74 0 0 0 .386.64c.293.18.62.296.96.345q.64.109 1.26.291.645.184 1.26.451c.399.181.737.475.971.845.272.435.407.942.389 1.455a2.4 2.4 0 0 1-.96 1.974q-.959.756-2.81.758M75.88 9.636q-.991-.89-2.773-.89-1.425 0-2.386.766a3.6 3.6 0 0 0-1.28 1.979h2.026c.103-.297.3-.553.56-.728a1.8 1.8 0 0 1 1.072-.303 1.92 1.92 0 0 1 1.317.427 1.51 1.51 0 0 1 .48 1.197v.436h-2.31q-1.607 0-2.514.8a2.59 2.59 0 0 0-.907 2.019 2.66 2.66 0 0 0 .844 2.033q.845.8 2.24.8a3.4 3.4 0 0 0 1.658-.385c.411-.2.759-.51 1.005-.896h.083l.16 1.12h1.715v-5.92q.002-1.56-.99-2.455m-.975 4.852a1.83 1.83 0 0 1-.6 1.44q-.595.53-1.627.53-.751 0-1.149-.34a1.08 1.08 0 0 1-.4-.866c0-.8.523-1.197 1.55-1.197h2.226zM64.021 18.17q-1.95 0-3.117-1.252-1.166-1.25-1.168-3.462c0-1.476.39-2.624 1.164-3.46q1.162-1.251 3.121-1.25 1.59 0 2.637.849a4 4 0 0 1 1.389 2.147h-1.965a2.2 2.2 0 0 0-2.06-1.197 2.08 2.08 0 0 0-1.683.76q-.64.764-.64 2.15 0 1.388.64 2.153a2.08 2.08 0 0 0 1.682.763 2.21 2.21 0 0 0 2.06-1.2h1.966a4.03 4.03 0 0 1-1.39 2.15q-1.041.848-2.636.848M52.43 21.432l1.371-3.43-3.683-9.082h2.143l2.486 6.427h.082l2.49-6.427h2.142l-4.975 12.512zM48.267 9.636q-.99-.89-2.774-.89-1.423 0-2.386.766a3.57 3.57 0 0 0-1.27 1.979h2.024c.103-.297.299-.553.56-.728a1.8 1.8 0 0 1 1.072-.303q.835 0 1.316.427a1.5 1.5 0 0 1 .48 1.197v.436h-2.32q-1.6 0-2.513.8a2.59 2.59 0 0 0-.909 2.019 2.66 2.66 0 0 0 .845 2.025q.845.8 2.24.8a3.4 3.4 0 0 0 1.656-.385c.412-.2.76-.51 1.006-.896h.082l.17 1.12h1.712v-5.92q0-1.552-.99-2.447m-.978 4.852a1.83 1.83 0 0 1-.6 1.44q-.595.53-1.628.53-.751 0-1.15-.34a1.09 1.09 0 0 1-.4-.866q.01-1.194 1.55-1.197h2.228zM37.152 13.456q.46-.122.88-.346.49-.268.909-.64c.336-.31.595-.693.757-1.12.194-.502.29-1.036.283-1.574q0-1.714-1.094-2.746-1.096-1.032-2.848-1.027h-4.972v12h2.143v-4.454h1.625L37.923 18h2.4zM33.21 11.65v-3.76h2.654c.608 0 1.088.16 1.44.494.352.335.531.792.531 1.386q0 .892-.534 1.389c-.392.34-.9.517-1.42.491z\"></path></g><defs><clipPath id=\"logo-full_svg__a\"><path fill=\"#fff\" d=\"M0 0h92.622v24H0z\"></path></clipPath></defs></svg>",
+        "onBackground": "dark"
+      }
+    ],
+    "mascot": {
+      "name": "Luma",
+      "personality": "Direct, modular, and developer-native—expanding one simple prompt into powerful custom workflows.",
+      "images": [
+        {
+          "expression": "main",
+          "path": "brand/mascot/mascot.svg"
+        }
+      ]
+    },
+    "imagery": [
+      "Anchor hero and feature headers with dramatic, grainy diagonal red-to-obsidian light streaks (#ff6363 fading into #07080a) instead of stock photography.",
+      "Showcase the product through authentic, high-craft dark-mode UI mockups—command bars, AI chat workflows, and notes—framed with 1px translucent white borders (#ffffff1a).",
+      "Use tactile hardware metaphors inspired by Apple's Magic Keyboard, including sculpted dark keycaps with layered inset highlights and dark drop shadows."
+    ]
+  },
+  "voice": {
+    "traits": [
+      "concise",
+      "craft-obsessed",
+      "direct",
+      "developer-native",
+      "approachable"
+    ],
+    "do": [
+      "Lead with short, punchy statements centered on speed, ergonomics, and removing friction from daily computer work.",
+      "Speak like a builder talking to fellow makers using concrete product terms such as hotkeys, extensions, snippets, and commands.",
+      "Communicate transparently about engineering tradeoffs, pricing updates, and community-driven product decisions.",
+      "Keep CTAs scannable and pragmatic (e.g., Download for Mac, Install via Homebrew, No spam.)."
+    ],
+    "dont": [
+      "Avoid enterprise buzzwords, inflated marketing hype, or vague abstract claims.",
+      "Do not write long multi-clause hero statements; keep display headlines to 3–6 words and subheads under two lines.",
+      "Avoid talking down to users or hiding technical details when developers want to know how things work under the hood.",
+      "Never use aggressive sales pressure or dark-pattern urgency copy."
+    ],
+    "examples": [
+      "A collection of powerful productivity tools all within an extendable launcher. Fast, ergonomic and reliable.",
+      "Here at Raycast, we have three design principles: fast, simple, and delightful.",
+      "We see code as a means to an end. What matters to us is the product, not the stack.",
+      "Get product updates and news in your inbox. No spam."
+    ]
+  },
+  "rules": [
+    {
+      "id": "r1",
+      "area": "color",
+      "text": "Use #07080a as the default page canvas and reserve #ff6363 for the logo mark, atmospheric hero lighting, active focus borders, and highlighted links rather than large flat fills.",
+      "source": "extracted",
+      "confidence": 0.96,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r2",
+      "area": "color",
+      "text": "Style primary CTA buttons with an inverted #e6e6e6 background, #2f3031 text, 8px border radius, and 8px 12px padding so they achieve maximum contrast on #07080a.",
+      "source": "extracted",
+      "confidence": 0.98,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r3",
+      "area": "color",
+      "text": "Separate dark glass and card surfaces with hairline translucent white borders (#ffffff1a or #ffffff0f) and 1px solid ring shadows (rgb(27, 28, 30) 0px 0px 0px 1px) rather than heavy outer drop shadows.",
+      "source": "extracted",
+      "confidence": 0.94,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r4",
+      "area": "typography",
+      "text": "Use Inter across all marketing and UI copy: 64px weight 600 (line-height 1.1) for hero h1, 18px weight 400 for lead paragraphs, and 14px weight 500 for navigation and primary buttons.",
+      "source": "extracted",
+      "confidence": 0.96,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r5",
+      "area": "typography",
+      "text": "Render technical requirements, CLI install hints, and shortcut metadata in GeistMono at 12px–13px using muted text (#9c9c9d or translucent white).",
+      "source": "extracted",
+      "confidence": 0.9,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r6",
+      "area": "layout",
+      "text": "Constrain primary content to 1204px (--container-width, up to 1280px max) beneath a floating 76px-tall navigation bar with 16px corner radius inset 16px from the top viewport edge.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r7",
+      "area": "layout",
+      "text": "Space all layouts on the 8px base scale (4, 8, 12, 16, 24, 32, 48, 64, 80, 96px) with 32px grid gaps (--grid-gap) and centered single-column hero framing.",
+      "source": "extracted",
+      "confidence": 0.94,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r8",
+      "area": "motion",
+      "text": "Default interactive hover and state transitions to 200ms (and larger UI reveals to 300–400ms) with cubic-bezier(0.23, 1, 0.32, 1) easing.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r9",
+      "area": "logo",
+      "text": "Display the red shard mark paired with the pure white Raycast wordmark exclusively on dark backgrounds (#07080a or #1b1c1e), anchored to the left of the floating header.",
+      "source": "extracted",
+      "confidence": 0.92,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r10",
+      "area": "imagery",
+      "text": "Pair dark-mode product captures and sculpted hardware keycap graphics with grainy red-and-obsidian diagonal light streaks, keeping at least half the viewport breathing in pure #07080a.",
+      "source": "extracted",
+      "confidence": 0.9,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r11",
+      "area": "voice",
+      "text": "Keep hero headlines between 3 and 6 words with plain, active language and support every feature claim with concrete desktop workflow examples (hotkeys, commands, extensions, or AI actions).",
+      "source": "extracted",
+      "confidence": 0.92,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r12",
+      "area": "voice",
+      "text": "Start the headline and CTA with imperative action verbs, include high-energy modifiers like powerful or fast, and keep headlines at 6 words or fewer.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r13",
+      "area": "layout",
+      "text": "Render 0 bullet points, limit subcopy to 14 words or fewer, and apply at least 32px of internal card padding.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r14",
+      "area": "layout",
+      "text": "Set card border-radius to 4px, CTA button border-radius to 2px, and apply a 1px solid outer border.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r15",
+      "area": "color",
+      "text": "Use #18181B card fill, #FFFFFF headline text, #D4D4D8 subcopy text, #FF6363 bullet markers, and a #FF6363 CTA button with #FFFFFF text.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    }
+  ],
+  "examples": [],
+  "audit": [
+    {
+      "kind": "drift",
+      "area": "color",
+      "finding": "Near-duplicate dark canvas grays and two almost identical brand red tokens coexist across measured styles and CSS variables.",
+      "evidence": "Color cluster pairs #07080a (0.337 weight) with #111214 (0.027), while CSS tokens also define #0c0d0f (--grey-800) and #101111 (--color-bg-100); similarly, --red-dark (#ff6363, measured in borders/links) drifts from --color-red (#ff6161).",
+      "suggestion": "Standardize page backgrounds on #07080a, elevated frames on #1b1c1e, and all brand red usages on #ff6363, deprecating #111214, #0c0d0f, #101111, and #ff6161."
+    },
+    {
+      "kind": "drift",
+      "area": "typography",
+      "finding": "Monospace and system UI font families are fragmented across three secondary stacks.",
+      "evidence": "Measured text includes GeistMono (0.069), SF Pro Text (0.04), and jetBrainsMono (0.001), while --monospace-font still references jetBrainsMono despite GeistMono carrying nearly all visible monospace copy.",
+      "suggestion": "Point --monospace-font to GeistMono exclusively and migrate stray SF Pro Text labels into Inter to keep the type system to two intentional families."
+    },
+    {
+      "kind": "conflict",
+      "area": "typography",
+      "finding": "Measured heading sizes invert semantic hierarchy between h2 and h3.",
+      "evidence": "Measured h2 renders at 20px (weight 500, letter-spacing 0.2px) while h3 renders larger at 24px (weight 500, letter-spacing 0.2px).",
+      "suggestion": "Enforce a strictly descending heading scale (such as h1 64px, h2 32px, h3 24px, h4 20px) so DOM semantics match visual hierarchy."
+    },
+    {
+      "kind": "drift",
+      "area": "layout",
+      "finding": "Mid-range corner radii cluster inconsistently at 10px, 11px, and 12px alongside conflicting radius CSS variables.",
+      "evidence": "Measured radii include 11px (0.226 weight), 12px (0.192), and 10px (0.07) while buttons use 8px (--rounding-normal) and CSS defines both --rounding-md: 12px and --radius-md: 6px.",
+      "suggestion": "Snap 10px and 11px corners to the intentional 8px (buttons/list rows) or 12px (cards/panels) steps and remove the conflicting --radius-md: 6px alias."
+    },
+    {
+      "kind": "intentional",
+      "area": "motion",
+      "finding": "Motion timing is strongly unified around a crisp, fast-decelerating bezier curve.",
+      "evidence": "cubic-bezier(0.23, 1, 0.32, 1) accounts for 71% of measured transitions, paired primarily with 0.2s (42.4%) and 0.4s (36.6%) durations.",
+      "suggestion": "Expose cubic-bezier(0.23, 1, 0.32, 1) and the 200ms/300ms/400ms steps as shared CSS custom properties so the remaining generic ease (18.5%) transitions adopt the signature feel."
+    }
+  ],
+  "taste": [
+    {
+      "axis": "tone",
+      "choice": "b",
+      "label": "Bold"
+    },
+    {
+      "axis": "density",
+      "choice": "a",
+      "label": "Airy"
+    },
+    {
+      "axis": "shape",
+      "choice": "a",
+      "label": "Soft"
+    },
+    {
+      "axis": "color",
+      "choice": "b",
+      "label": "Vivid"
+    }
+  ],
+  "version": "1.7",
+  "parentVersion": "1.6",
+  "createdAt": "2026-11-28T20:57:13.422Z"
+}

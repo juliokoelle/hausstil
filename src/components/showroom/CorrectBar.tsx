@@ -1,6 +1,7 @@
 "use client";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
+import { postJson } from "@/lib/client-api.ts";
 
 const EXAMPLES = ["Warmer", "Bolder accent", "Never use pure black"];
 
@@ -17,7 +18,7 @@ export function CorrectBar({ host, version }: { host: string; version: string })
     setBusy(true);
     setError(null);
     try {
-      const res = await fetch(`/api/brands/${host}/corrections`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ instruction }) });
+      const res = await postJson(`/api/brands/${host}/corrections`, { instruction });
       const body = (await res.json()) as { version?: string; summary?: string; rules?: string[]; error?: string };
       if (!res.ok || !body.version) throw new Error(body.error ?? "The correction did not go through.");
       setResult({ version: body.version, summary: body.summary ?? "", rules: body.rules ?? [] });

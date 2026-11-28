@@ -1,11 +1,12 @@
 // Render SVG to PNG with the local Chrome, for places that cannot show SVG (Slack).
 import { chromium } from "playwright-core";
+import { chromeOptions } from "./chrome.ts";
 import type { Browser } from "playwright-core";
 
 let browser: Promise<Browser> | null = null;
 
 function getBrowser(): Promise<Browser> {
-  browser ??= chromium.launch({ channel: "chrome", headless: true });
+  browser ??= chromium.launch(chromeOptions());
   return browser;
 }
 

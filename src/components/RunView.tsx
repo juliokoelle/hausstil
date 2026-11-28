@@ -3,15 +3,12 @@ import { useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import type { Question, RunEvent, Stage } from "@/lib/pipeline.ts";
 import { TasteCard } from "./TasteCard.tsx";
+import { postJson } from "@/lib/client-api.ts";
 
 type Answered = Extract<RunEvent, { type: "answered" }>;
 
 async function sendAnswer(runId: string, questionId: string, optionId: string, comment?: string): Promise<string | null> {
-  const res = await fetch(`/api/runs/${runId}/answer`, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ questionId, optionId, comment }),
-  });
+  const res = await postJson(`/api/runs/${runId}/answer`, { questionId, optionId, comment });
   return res.ok ? null : (((await res.json()) as { error?: string }).error ?? "Could not send the choice.");
 }
 

@@ -1,0 +1,27 @@
+{
+  "hero": {
+    "eyebrow": "macOS 14 or later",
+    "headline": "See when a coding agent needs you.",
+    "sub": "Approve Claude Code, Codex, and Cursor prompts alongside calendar and notes.",
+    "cta": "Download for macOS"
+  },
+  "social": {
+    "headline": "Six local coding agents, one calm notch strip.",
+    "body": "Starnotch brings Claude Code, Codex, Cursor, and opencode questions to your MacBook notch alongside calendar, notes, and media. Free for macOS 14.",
+    "tag": "Open source"
+  },
+  "email": {
+    "subject": "Calm notch controls for local coding agents",
+    "preheader": "Handle Claude Code, Codex, and Cursor approvals from your MacBook notch.",
+    "headline": "Agent questions, calendar, and notes in one strip.",
+    "body": "Starnotch is a free, open-source app for macOS 14 or later. Review Claude Code, Codex, and Cursor approvals alongside calendar, meetings, notes, media, and system tools.",
+    "cta": "Download Starnotch"
+  },
+  "key": "15b9565628b163eb",
+  "version": "1.7",
+  "check": {
+    "verdict": "on-brand",
+    "fit": 84,
+    "summary": "Verdict: on-brand. Exact checks 100/100. Tone and fit 84/100 (confidence 0.85): Says \"Free for macOS 14\" instead of \"macOS 14 or later\", which is imprecise compared to the hero and email, and opens with \"Six local coding agents\" while only naming four and using generic \"notes\". Fix: Change \"Free for macOS 14.\" to \"Free and open source for macOS 14 or later.\", name the supported note integrations (Apple Notes, Obsidian), or tighten to match the exact agents listed. Pads the copy by repeating the same capabilities across three consecutive lines (\"Handle ... approvals\", \"Agent questions, calendar, and notes in one strip.\", and \"Review ... approvals alongside calendar, meetings, notes, media, and system tools.\"), and exceeds the one-sentence, 12-word subcopy limit while relying on generic terms like \"notes\" and \"system tools\". Fix: Remove the redundant list and keep the subcopy to one concrete sentence of 12 words or fewer, using specific details like Apple Notes, Obsidian, local-first behavior, or shortcuts (⌃⌥K, ⌃⌥A). Uses generic \"notes\" instead of naming supported integrations explicitly as requested by the voice guidelines. Fix: Replace \"notes\" with \"Apple Notes and Obsidian\" if space allows while keeping the subcopy at 12 words or fewer, e.g., \"Approve Claude Code, Codex, and Cursor alongside calendar and Obsidian.\""
+  }
+}

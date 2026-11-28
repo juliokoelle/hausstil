@@ -1,0 +1,27 @@
+{
+  "hero": {
+    "eyebrow": "Enterprise context infrastructure",
+    "headline": "One governed repository for every AI agent",
+    "sub": "Structure company knowledge in permission-aware Markdown files with <1s retrieval, human review on critical folders, and vendor independence.",
+    "cta": "Request access"
+  },
+  "social": {
+    "headline": "Context is core infrastructure, not a chatbot feature.",
+    "body": "Qontext governs shared Markdown context with concurrency controls, folder-level human review, and <1s retrieval across your multi-agent workflows.",
+    "tag": "Infrastructure"
+  },
+  "email": {
+    "subject": "Governed context infrastructure for multi-agent teams",
+    "preheader": "Permission-aware Markdown repositories with <1s retrieval and ISO 27001 certification.",
+    "headline": "Keep company context accurate across every agent",
+    "body": "Without governance, a wrong fact spreads to every agent. Qontext structures knowledge in a self-maintaining, GDPR-compliant repository with concurrency controls, permission governance, and human review on critical folders.",
+    "cta": "View documentation"
+  },
+  "key": "85e5047a7f764e25",
+  "version": "1.8",
+  "check": {
+    "verdict": "on-brand",
+    "fit": 90,
+    "summary": "Verdict: on-brand. Exact checks 100/100. Tone and fit 90/100 (confidence 0.90): Phrases like 'critical folders' and 'vendor independence' are slightly abstract compared to the brand's preference for concrete file paths and operational phrasing. Fix: Ground the hero body copy with specific examples or operational language, such as 'human review on folders like /sales-process, and shared access across any agent vendor.' The copy repeats the exact same feature checklist as the hero and social post ('permission-aware', '<1s retrieval', 'concurrency controls', 'human review on critical folders') while omitting concrete folder paths or a clear vendor-independence contrast. Fix: Differentiate the email by showing a concrete operational workflow—for example, how '/customers' updates automatically while '/policies' requires human approval—rather than repeating the generic 'critical folders' phrase. The closing line 'across your multi-agent workflows' misses an opportunity to explicitly distinguish Qontext from verticalized AI silos and reinforce vendor independence. Fix: Replace 'across your multi-agent workflows' with concrete vendor-neutral framing such as 'across every agent and model without creating another vertical silo.'"
+  }
+}

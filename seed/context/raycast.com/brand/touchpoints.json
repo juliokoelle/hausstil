@@ -1,0 +1,27 @@
+{
+  "hero": {
+    "eyebrow": "Mac and Windows launcher",
+    "headline": "Run fast commands and powerful extensions",
+    "sub": "Trigger hotkeys, snippets, and AI actions from one ergonomic hub on Mac and Windows.",
+    "cta": "Download for Mac"
+  },
+  "social": {
+    "headline": "Trigger fast commands with powerful hotkeys",
+    "body": "Combine custom extensions and AI actions in one reliable launcher for Mac and Windows.",
+    "tag": "Productivity"
+  },
+  "email": {
+    "subject": "New fast commands, snippets, and extensions",
+    "preheader": "Explore reliable keyboard workflows for Mac and Windows. No spam.",
+    "headline": "Master fast workflows with powerful commands",
+    "body": "Read product updates on hotkeys, custom extensions, and AI workflows for developers. No spam.",
+    "cta": "Install via Homebrew"
+  },
+  "key": "6b1d1c71fc01f6a2",
+  "version": "1.4",
+  "check": {
+    "verdict": "on-brand",
+    "fit": 76,
+    "summary": "Verdict: on-brand. Exact checks 100/100. Tone and fit 76/100 (confidence 0.88): Copy promotes 'Mac and Windows' twice (in the eyebrow and subcopy), but the sole CTA is 'Download for Mac', creating a platform mismatch for Windows users. Fix: Drop the redundant 'on Mac and Windows' from the subcopy or pair 'Download for Mac' with a secondary Windows download option so the CTA matches the hero promise. 'No spam.' is repeated twice in the same email (after the first line and at the end of the body), and the 'Install via Homebrew' CTA conflicts with body copy that asks the reader to 'Read product updates' while also excluding Windows users mentioned earlier. Fix: Keep 'No spam.' once at the end, align the body copy with installing/updating Raycast (or change the CTA to 'Read the changelog' / 'Explore updates'), and clarify platform availability. The subject line ('New fast commands, snippets, and extensions') reads like a dry feature list without an imperative verb, and 'Master fast workflows with powerful commands' leans toward generic marketing phrasing rather than Raycast's grounded, builder-native voice. Fix: Use a sharper, action-led subject (e.g., 'Ship faster with new commands and snippets') and replace 'Master fast workflows' with a concrete developer benefit. All three headlines rely on an identical formula ('[Verb] fast [noun] with/and powerful [noun]'), making the copy feel mechanical rather than craft-obsessed and naturally direct. Fix: Vary the sentence rhythm across the hero, social post, and email while keeping concrete product terms and concise, punchy phrasing."
+  }
+}

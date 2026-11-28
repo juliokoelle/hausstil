@@ -1,0 +1,310 @@
+{
+  "identity": {
+    "slug": "techeurope",
+    "name": "{Tech: Europe}",
+    "oneLine": "One ecosystem for the people shipping the future of European tech.",
+    "audience": "Technical founders, software engineers, AI builders, investors, and startup operators across Europe.",
+    "sourceUrl": "https://techeurope.io/",
+    "extends": null
+  },
+  "tokens": {
+    "colors": [
+      {
+        "hex": "#09090b",
+        "name": "Void Canvas",
+        "role": "background",
+        "usage": "Primary full-bleed viewport background across all core pages."
+      },
+      {
+        "hex": "#111114",
+        "name": "Terminal Surface",
+        "role": "surface",
+        "usage": "Subtle dark backdrop framing the hero ASCII wordmark block."
+      },
+      {
+        "hex": "#ffffff",
+        "name": "Terminal White",
+        "role": "text",
+        "usage": "Primary copy, headings, underlined links, ASCII box borders, EU stars, and monochrome partner logos."
+      },
+      {
+        "hex": "#b6b6b7",
+        "name": "Muted Ash",
+        "role": "muted",
+        "usage": "Composite of measured #ffffffb3 over #09090b; used for inactive/current navigation state and secondary labels."
+      },
+      {
+        "hex": "#27272a",
+        "name": "Shadow Slate",
+        "role": "border",
+        "usage": "Low-contrast background ASCII European city skylines and subtle structural separators."
+      },
+      {
+        "hex": "#22c55e",
+        "name": "Terminal Green",
+        "role": "accent",
+        "usage": "Sparingly applied accent reserved exclusively for primary call-to-action buttons and key action links."
+      }
+    ],
+    "typography": {
+      "families": [
+        {
+          "name": "Kode Mono",
+          "role": "mono",
+          "fallback": "\"Kode Mono Placeholder\", monospace"
+        },
+        {
+          "name": "Inter",
+          "role": "body",
+          "fallback": "sans-serif"
+        }
+      ],
+      "scale": [
+        {
+          "name": "h2",
+          "sizePx": 16,
+          "weight": 400,
+          "lineHeight": 1.4,
+          "letterSpacing": "normal"
+        },
+        {
+          "name": "h1",
+          "sizePx": 14,
+          "weight": 400,
+          "lineHeight": 1,
+          "letterSpacing": "normal"
+        },
+        {
+          "name": "body",
+          "sizePx": 14,
+          "weight": 400,
+          "lineHeight": 1.5,
+          "letterSpacing": "normal"
+        },
+        {
+          "name": "small",
+          "sizePx": 10,
+          "weight": 400,
+          "lineHeight": 1.4,
+          "letterSpacing": "normal"
+        },
+        {
+          "name": "caption",
+          "sizePx": 8,
+          "weight": 400,
+          "lineHeight": 1,
+          "letterSpacing": "normal"
+        }
+      ]
+    },
+    "spacing": {
+      "basePx": 4,
+      "scale": [
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        32,
+        48
+      ]
+    },
+    "radii": {
+      "smallPx": 0,
+      "mediumPx": 10,
+      "largePx": 10,
+      "pill": false
+    },
+    "motion": {
+      "easing": [
+        {
+          "name": "default",
+          "value": "ease"
+        }
+      ],
+      "durationsMs": [
+        {
+          "name": "default",
+          "ms": 300
+        }
+      ],
+      "principle": "Interactions are crisp and understated, relying on a single 300ms ease curve without decorative or bouncy motion."
+    }
+  },
+  "assets": {
+    "logos": [],
+    "mascot": {
+      "name": "Pip",
+      "personality": "Sharp, practical, and happiest when surrounded by builders debugging something ambitious at midnight.",
+      "images": [
+        {
+          "expression": "main",
+          "path": "brand/mascot/mascot.svg"
+        }
+      ]
+    },
+    "imagery": [
+      "Build brand illustrations, the Euro-glyph wordmark, EU stars, and European landmark silhouettes strictly as monospace ASCII art.",
+      "Render all partner and sponsor logos in flat monochrome white (#ffffff) separated by vertical pipe (|) glyphs on the dark canvas.",
+      "Use ASCII box-drawing characters (+, -, |) for structural containers, form inputs, and section dividers instead of solid UI chrome.",
+      "For sub-brand event pages (conferences and hackathons), pair raw documentary photography of builders in action with dark monochrome layouts."
+    ]
+  },
+  "voice": {
+    "traits": [
+      "direct",
+      "builder-centric",
+      "ambitious",
+      "unpretentious",
+      "pan-European"
+    ],
+    "do": [
+      "Lead with concrete builder outcomes, numbers, and European cities (e.g., 38 countries, 586 curated roles, 12,000+ engineers).",
+      "Use crisp, utilitarian sentences focused on shipping products and technical execution.",
+      "Name specific technologies, cities, and community formats rather than speaking in abstractions."
+    ],
+    "dont": [
+      "Avoid corporate buzzwords, investor clichés, or inflated marketing superlatives.",
+      "Do not write long-winded preambles when a single declarative sentence or bullet point works.",
+      "Avoid generic global framing; anchor everything in European tech ecosystems and hubs."
+    ],
+    "examples": [
+      "One ecosystem for the people shipping the future of European tech.",
+      "{Tech: Europe} brings together the founders, engineers, investors, and operators building the next generation of European technology — through events, hackathons, and a community that spans 38 countries.",
+      "You meet builders mid-build, not mid-interview.",
+      "We're not an accelerator. No equity, no program, no pitch days, no fixed cohort. Just a space where the right people show up and build."
+    ]
+  },
+  "rules": [
+    {
+      "id": "r1",
+      "area": "color",
+      "text": "Use #09090b as the primary page background and #ffffff for primary copy, headings, underlined links, and ASCII borders.",
+      "source": "extracted",
+      "confidence": 0.98,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r2",
+      "area": "color",
+      "text": "Style the inactive or current navigation link at #ffffffb3 (#b6b6b7 over #09090b) with text-decoration: none, while interactive links use #ffffff with text-decoration: underline.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r4",
+      "area": "typography",
+      "text": "Set all headings, body copy, navigation items, and form controls in Kode Mono at weight 400.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r5",
+      "area": "typography",
+      "text": "Preserve the flat terminal type hierarchy: 14px for h1 and body copy, 16px for larger labels, and 8px reserved for dense ASCII illustrations.",
+      "source": "extracted",
+      "confidence": 0.9,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r6",
+      "area": "layout",
+      "text": "Enclose primary page content inside a centered single-column frame built from dashed ASCII borders (+, -, |).",
+      "source": "extracted",
+      "confidence": 0.93,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r7",
+      "area": "layout",
+      "text": "Divide vertical sections using full-width dashed ASCII horizontal rules with inline left-aligned titles (e.g., ---- Upcoming events ----).",
+      "source": "extracted",
+      "confidence": 0.93,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r8",
+      "area": "logo",
+      "text": "Render the {Tech: Europe} Euro-glyph ASCII wordmark only on #09090b or #111114 dark backgrounds, never on light surfaces.",
+      "source": "extracted",
+      "confidence": 0.96,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r9",
+      "area": "imagery",
+      "text": "Present partner logos exclusively in flat monochrome white (#ffffff) separated by monospace pipe (|) characters.",
+      "source": "extracted",
+      "confidence": 0.94,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r10",
+      "area": "motion",
+      "text": "Limit state transitions to 0.3s ease timing without spring, bounce, or parallax effects.",
+      "source": "extracted",
+      "confidence": 0.85,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r11",
+      "area": "voice",
+      "text": "Write all copy in direct, unpretentious English anchored by concrete community metrics and European city hubs.",
+      "source": "extracted",
+      "confidence": 0.94,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r12",
+      "area": "color",
+      "text": "Reserve #22c55e (Terminal Green) sparingly and exclusively for primary call-to-action elements (paired with #09090b text on solid #22c55e fills, or #22c55e text/borders on #09090b), while keeping all other UI elements monochrome.",
+      "source": "corrected",
+      "confidence": 1,
+      "sinceVersion": "1.5"
+    }
+  ],
+  "examples": [],
+  "audit": [
+    {
+      "kind": "conflict",
+      "area": "color",
+      "finding": "Subscribe button DOM styling conflicts with dark background.",
+      "evidence": "Measured button data reports background: transparent, color: #000000, and font: 400 12px sans-serif, whereas the screenshot displays Subscribe as #ffffff underlined Kode Mono text.",
+      "suggestion": "Override native button defaults so computed color is #ffffff and font-family is \"Kode Mono\", monospace at 14px."
+    },
+    {
+      "kind": "drift",
+      "area": "typography",
+      "finding": "Minor Inter and sans-serif font leakage outside Kode Mono.",
+      "evidence": "Kode Mono covers 95.5% of measured text, while Inter accounts for 4.5% and the Subscribe button reports sans-serif.",
+      "suggestion": "Enforce \"Kode Mono\", monospace on all form controls, embeds, and utility wrappers to eliminate Inter and sans-serif drift."
+    },
+    {
+      "kind": "drift",
+      "area": "typography",
+      "finding": "Anomalous 48px computed line-height on body element.",
+      "evidence": "Measured body reports 14px font-size with 48px line-height (3.43 ratio), while visible paragraph text renders near 1.5x spacing.",
+      "suggestion": "Set body line-height explicitly to 1.5 (21px) and manage vertical spacing with layout margins instead of inherited line-height."
+    },
+    {
+      "kind": "conflict",
+      "area": "layout",
+      "finding": "10px CSS border-radius clashes with sharp ASCII terminal geometry.",
+      "evidence": "Measured radii shows 10px at 100% weight (including the Subscribe button), contrasting with square +---+ ASCII boxes.",
+      "suggestion": "Reset interactive elements and inputs to 0px border-radius so CSS boxes match the sharp monospace framing."
+    },
+    {
+      "kind": "intentional",
+      "area": "color",
+      "finding": "Disciplined monochrome palette with zero near-duplicate color drift.",
+      "evidence": "Measured backgrounds are 92.5% #09090b, text is 99.7% #ffffff and 0.3% #ffffffb3, and color clusters are none.",
+      "suggestion": "Maintain this strict monochrome contrast system across all future landing pages and sub-brand headers."
+    }
+  ],
+  "version": "1.5",
+  "parentVersion": "1.4",
+  "createdAt": "2026-11-28T17:54:03.287Z"
+}

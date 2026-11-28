@@ -1,0 +1,14 @@
+node_modules
+.next
+data
+models
+.env
+.env.*
+!.env.example
+.git
+.githooks
+eval
+*.wav
+*.m4a
+*.gguf
+.DS_Store

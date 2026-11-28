@@ -2,6 +2,7 @@
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import type { Candidate } from "@/lib/mascot-studio.ts";
+import { postJson } from "@/lib/client-api.ts";
 
 type Busy = { kind: "ideas" | "refine" | "use"; count: number } | null;
 
@@ -21,7 +22,7 @@ export function MascotStudio({ host, version, initial, current }: { host: string
     setBusy({ kind: action, count: action === "ideas" ? 3 : action === "refine" ? 1 : 0 });
     setError(null);
     try {
-      const res = await fetch(`/api/brands/${host}/mascot`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ action, id: selected, note: note.trim() || undefined }) });
+      const res = await postJson(`/api/brands/${host}/mascot`, { action, id: selected, note: note.trim() || undefined });
       const body = (await res.json()) as { candidates?: Candidate[]; current?: string | null; error?: string };
       if (!res.ok || !body.candidates) throw new Error(body.error ?? "The studio did not answer.");
       const added = body.candidates.filter((c) => !candidates.some((o) => o.id === c.id));
