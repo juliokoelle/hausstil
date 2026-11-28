@@ -20,6 +20,7 @@ export type PageSignals = {
   buttons: { text: string; background: string; color: string; radius: string; font: string; padding: string }[];
   links: { color: string; decoration: string }[];
   headlines: string[];
+  visibleText: string;
   elementCount: number;
 };
 
@@ -143,10 +144,20 @@ export function collectSignalsInPage(): PageSignals {
   const bodyEl = document.querySelector("main p, article p, p");
   const bodyCs = bodyEl ? getComputedStyle(bodyEl) : null;
 
+  const shown = (el: Element) => {
+    const r = el.getBoundingClientRect();
+    const cs = getComputedStyle(el);
+    return r.width > 0 && r.height > 0 && cs.visibility !== "hidden" && Number(cs.opacity) > 0.05;
+  };
+  // Unstyled wrappers (transparent, no padding, no border) are not real buttons.
+  const styledButton = (el: Element) => {
+    const cs = getComputedStyle(el);
+    return toHex(cs.backgroundColor) !== null || cs.paddingLeft !== "0px" || (cs.borderTopStyle !== "none" && cs.borderTopWidth !== "0px");
+  };
   const buttons = Array.from(document.querySelectorAll("button, a[class*='button' i], a[class*='btn' i], [role='button']"))
     .filter((el) => {
       const r = el.getBoundingClientRect();
-      return r.width > 40 && r.height > 20 && (el.textContent ?? "").trim().length > 0;
+      return shown(el) && styledButton(el) && r.width > 40 && r.height > 20 && (el.textContent ?? "").trim().length > 0;
     })
     .slice(0, 8)
     .map((el) => {
@@ -162,6 +173,7 @@ export function collectSignalsInPage(): PageSignals {
     });
 
   const links = Array.from(document.querySelectorAll("main a, p a"))
+    .filter(shown)
     .slice(0, 5)
     .map((el) => {
       const cs = getComputedStyle(el);
@@ -230,6 +242,7 @@ export function collectSignalsInPage(): PageSignals {
     buttons,
     links,
     headlines,
+    visibleText: ((document.querySelector("main") as HTMLElement | null) ?? document.body).innerText.replace(/\n{3,}/g, "\n\n").slice(0, 8000),
     elementCount: all.length,
   };
 }
