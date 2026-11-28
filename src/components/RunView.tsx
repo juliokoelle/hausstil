@@ -4,6 +4,7 @@ import { useRouter } from "next/navigation";
 import type { Question, RunEvent, Stage } from "@/lib/pipeline.ts";
 import { TasteCard } from "./TasteCard.tsx";
 import { postJson } from "@/lib/client-api.ts";
+import { PrivateLink, linkKeyFor } from "./PrivateLink.tsx";
 
 type Answered = Extract<RunEvent, { type: "answered" }>;
 
@@ -241,6 +242,7 @@ export function RunView({ id, startedAt }: { id: string; startedAt?: number }) {
             );
           })}
         </ol>
+        <PrivateLink storageKey={linkKeyFor.run(id)} />
         {state.error ? (
           <div role="alert" className="mt-6 card p-4">
             <p className="font-[600]" style={{ color: "var(--crit)" }}>Something went wrong</p>

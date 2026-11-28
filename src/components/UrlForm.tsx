@@ -2,23 +2,29 @@
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { postJson } from "@/lib/client-api.ts";
+import { BuildDialog } from "./BuildDialog.tsx";
 
 const EXAMPLES = ["qontext.ai", "starnotch.app", "techeurope.io"];
 
-export function UrlForm() {
+/** The admin starts demo brands directly; everyone else says who the private showroom is for first. */
+export function UrlForm({ admin = false }: { admin?: boolean }) {
   const router = useRouter();
   const [url, setUrl] = useState("");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const [asking, setAsking] = useState<string | null>(null);
 
   async function start(target: string) {
     if (!target.trim()) return;
+    if (!admin) {
+      setAsking(target.trim());
+      return;
+    }
     setBusy(true);
     setError(null);
     try {
       const res = await postJson("/api/runs", { url: target });
       const body = (await res.json()) as { id?: string; error?: string };
-      if (res.status === 409 && body.id) return router.push(`/run/${body.id}`);
       if (!res.ok || !body.id) throw new Error(body.error ?? "Could not start.");
       router.push(`/run/${body.id}`);
     } catch (e) {
@@ -47,6 +53,7 @@ export function UrlForm() {
         </div>
       </div>
       {error ? <p role="alert" style={{ color: "var(--crit)" }} className="text-[14px]">{error}</p> : null}
+      <BuildDialog url={asking ?? ""} open={asking !== null} onClose={() => setAsking(null)} />
       <p className="text-[13px] faint">
         Try{" "}
         {EXAMPLES.map((ex, i) => (

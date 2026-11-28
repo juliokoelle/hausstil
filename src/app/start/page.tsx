@@ -1,5 +1,7 @@
 import Link from "next/link";
+import { headers } from "next/headers";
 import { listRepos } from "@/lib/repo.ts";
+import { readOwner } from "@/lib/owners.ts";
 import { UrlForm } from "@/components/UrlForm.tsx";
 import { ThemeToggle } from "@/components/ThemeToggle.tsx";
 
@@ -9,11 +11,14 @@ const STEPS = [
   ["Look", "A browser visits the site and measures colors, type, spacing and motion."],
   ["Read", "Tavily reads the company's own pages and what others write about it."],
   ["Understand", "Gemini writes the brand system and the company context, every fact with its source."],
-  ["Draw", "F13 draws the mascot and pictures of the company, recolored in the brand."],
+  ["Draw", "Gemini renders the characters, F13 draws pictures of the company in the brand."],
 ];
 
 export default async function Home() {
-  const repos = await listRepos();
+  const admin = (await headers()).get("x-inherit-admin") === "1";
+  // Private showrooms are never listed; only the admin sees every brand.
+  const all = await listRepos();
+  const repos = admin ? all : (await Promise.all(all.map(async (r) => ((await readOwner(r.host)) ? null : r)))).filter((r) => r !== null);
   return (
     <>
       <header className="bar">
@@ -28,7 +33,7 @@ export default async function Home() {
             Paste your company&apos;s URL. inherit reads the website and what the world writes about it, then builds your brand system and context:
             guideline, audit, voice, mascot and pictures of the company. Agents read it through MCP or a skill file.
           </p>
-          <div className="mt-10 max-w-[620px]"><UrlForm /></div>
+          <div className="mt-10 max-w-[620px]"><UrlForm admin={admin} /></div>
         </section>
 
         <ol className="grid grid-cols-1 sm:grid-cols-4 gap-6 py-10 hair">

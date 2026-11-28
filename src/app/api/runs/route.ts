@@ -1,18 +1,33 @@
+import { randomBytes } from "node:crypto";
+import { existsSync } from "node:fs";
 import { assertPublicUrl } from "@/lib/safe-url.ts";
-import { activeRun, startRun } from "@/lib/runs.ts";
-import { hostOf } from "@/lib/pipeline.ts";
+import { activeRun, runCookie, startRun } from "@/lib/runs.ts";
+import { hostOf, repoDir } from "@/lib/pipeline.ts";
+import { validHost } from "@/lib/paths.ts";
+import { createOwner, ownerCookie, parsePerson, readOwner, removeOwner, sha256 } from "@/lib/owners.ts";
+import { checkLimit, loadLimits, recordRun, saveLimits } from "@/lib/limits.ts";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
-/** The run in progress, if any. Reading never starts anything. */
-export async function GET() {
+/** Whether a build is running. Only the admin sees which one: a run's id opens its page. */
+export async function GET(request: Request) {
   const run = activeRun();
-  return Response.json({ active: run ? { id: run.id, url: run.url, startedAt: new Date(run.startedAt).toISOString() } : null });
+  if (request.headers.get("x-inherit-admin") === "1") {
+    return Response.json({ active: run ? { id: run.id, url: run.url, startedAt: new Date(run.startedAt).toISOString() } : null });
+  }
+  return Response.json({ busy: Boolean(run) });
 }
 
+let starting = false;
+
+/**
+ * Start a build. The admin starts public demo brands. Anyone else gives their name and email,
+ * gets a private showroom for a company that has none yet, and a link with the key to it.
+ */
 export async function POST(request: Request) {
-  let body: { url?: unknown; fast?: unknown };
+  const admin = request.headers.get("x-inherit-admin") === "1";
+  let body: { url?: unknown; fast?: unknown; firstName?: unknown; lastName?: unknown; email?: unknown };
   try {
     body = await request.json();
   } catch {
@@ -25,9 +40,52 @@ export async function POST(request: Request) {
   } catch (e) {
     return Response.json({ error: (e as Error).message }, { status: 400 });
   }
-  const busy = activeRun();
-  if (busy) return Response.json({ error: "Another brand is being built right now.", id: busy.id }, { status: 409 });
-  const fast = body.fast === true;
-  const run = startRun(url, fast ? { brandModel: "gemini-4-hydrogen", contextModel: "gemini-4-hydrogen" } : {});
-  return Response.json({ id: run.id, host: hostOf(url) }, { status: 202 });
+  const host = hostOf(url);
+  if (!validHost(host)) return Response.json({ error: "That does not look like a company website." }, { status: 400 });
+
+  if (activeRun() || starting) return Response.json({ error: "Another brand is being built right now. Please try again in a few minutes.", busy: true }, { status: 409 });
+
+  if (admin) {
+    const fast = body.fast === true;
+    const run = startRun(url, fast ? { brandModel: "gemini-4-hydrogen", contextModel: "gemini-4-hydrogen" } : {});
+    return Response.json({ id: run.id, host, run: `/run/${run.id}` }, { status: 202 });
+  }
+
+  const person = parsePerson(body);
+  if ("error" in person) return Response.json({ error: person.error }, { status: 400 });
+
+  // Public builds never touch an existing brand; a private one is not even named.
+  const owner = await readOwner(host);
+  if (owner || existsSync(repoDir(host))) {
+    return Response.json({ error: "This company already has a showroom.", exists: true, showroom: owner ? undefined : `/b/${host}` }, { status: 409 });
+  }
+
+  starting = true;
+  try {
+    const now = Date.now();
+    const limits = await loadLimits();
+    const allowed = checkLimit(limits, person.email, now);
+    if (!allowed.ok) return Response.json({ error: allowed.error }, { status: 429 });
+
+    // The owner exists before the first file does, so the brand is never public, not even for a moment.
+    const { owner: created, key } = await createOwner(host, person);
+    const token = randomBytes(24).toString("base64url");
+    let run: ReturnType<typeof startRun>;
+    try {
+      run = startRun(url, {}, sha256(token));
+    } catch (e) {
+      await removeOwner(host);
+      throw e;
+    }
+    await saveLimits(recordRun(limits, person.email, now));
+
+    const secure = request.headers.get("x-forwarded-proto") === "https" || new URL(request.url).protocol === "https:";
+    const cookie = (name: string, value: string, maxAge: number) => `${name}=${value}; Path=/; HttpOnly; SameSite=Lax; Max-Age=${maxAge}${secure ? "; Secure" : ""}`;
+    const res = Response.json({ id: run.id, host, run: `/run/${run.id}`, showroom: `/b/${host}?key=${key}` }, { status: 202 });
+    res.headers.append("Set-Cookie", cookie(runCookie(run.id), token, 60 * 60 * 24));
+    res.headers.append("Set-Cookie", cookie(ownerCookie(host), created.keyHash, 60 * 60 * 24 * 90));
+    return res;
+  } finally {
+    starting = false;
+  }
 }

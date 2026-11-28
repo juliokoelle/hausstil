@@ -1,4 +1,5 @@
 import { readFile } from "node:fs/promises";
+import { headers } from "next/headers";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { loadRepo } from "@/lib/repo.ts";
@@ -18,6 +19,9 @@ import { RestoreVersion } from "@/components/showroom/RestoreVersion.tsx";
 import { GuidelineDeep } from "@/components/showroom/GuidelineDeep.tsx";
 import { GuidelineRefresh } from "@/components/showroom/GuidelineRefresh.tsx";
 import { MascotConcept } from "@/components/showroom/MascotConcept.tsx";
+import { Reserved } from "@/components/showroom/Reserved.tsx";
+import { PrivateLink, linkKeyFor } from "@/components/PrivateLink.tsx";
+import { readOwner } from "@/lib/owners.ts";
 import { guidelineKey } from "@/lib/guideline.ts";
 import type { GuidelineFile } from "@/lib/guideline.ts";
 import { studioCandidates } from "@/lib/mascot-studio.ts";
@@ -61,6 +65,9 @@ export default async function BrandPage({ params }: { params: Promise<{ host: st
   const repo = await loadRepo(host);
   if (!repo) notFound();
   const { brand, company, visuals, files, versions, hasScreenshot, origins, tastePairs } = repo;
+  // The proxy decided who this is: the admin or the owner of a private brand may change it, everyone else looks.
+  const canEdit = (await headers()).get("x-inherit-authorized") === "1";
+  const owner = await readOwner(host);
   const { style } = brandTheme(brand);
   const fontLinks = await usableFontLinks(brand);
   const t = brand.tokens;
@@ -109,7 +116,11 @@ export default async function BrandPage({ params }: { params: Promise<{ host: st
         <a href="/" className="wordmark">inherit.</a>
         <span className="faint text-[13px] truncate">{host}</span>
         <span className="mono text-[12px] faint">v{brand.version}</span>
-        <div className="ml-auto flex items-center gap-3"><ThemeToggle /></div>
+        {owner ? <span className="text-[12px] faint hidden sm:inline">Private showroom</span> : null}
+        <div className="ml-auto flex items-center gap-3">
+          {owner && canEdit ? <PrivateLink storageKey={linkKeyFor.brand(host)} variant="button" /> : null}
+          <ThemeToggle />
+        </div>
       </header>
 
       <div className="brand" style={style as React.CSSProperties}>
@@ -139,7 +150,9 @@ export default async function BrandPage({ params }: { params: Promise<{ host: st
           </section>
 
           <div className="pb-12">
-            <CorrectBar host={host} version={brand.version} />
+            {canEdit ? <CorrectBar host={host} version={brand.version} /> : (
+              <Reserved host={host}>This is a demo showroom. Its owner corrects the brand in plain words, comments on any part of it and draws the mascot again. Build one for your company to do the same.</Reserved>
+            )}
           </div>
 
           <Section n="01" title="Guideline" note={`${t.colors.length} colors · ${brand.rules.length} rules`}>
@@ -236,7 +249,7 @@ export default async function BrandPage({ params }: { params: Promise<{ host: st
 
             {tasteItems.length ? <TasteFingerprint items={tasteItems} /> : null}
             {guide ? <GuidelineDeep brand={brand} g={guide.guideline} /> : null}
-            {guideStale ? <GuidelineRefresh host={host} version={brand.version} missing={!guide} /> : null}
+            {guideStale && canEdit ? <GuidelineRefresh host={host} version={brand.version} missing={!guide} /> : null}
           </Section>
 
           {mascot ? (
@@ -255,7 +268,7 @@ export default async function BrandPage({ params }: { params: Promise<{ host: st
                 </div>
               </div>
               {guide?.concept ? <MascotConcept name={mascot.name} c={guide.concept} states={guide.states} file={file} /> : null}
-              <MascotStudio host={host} version={brand.version} initial={candidates} current={mascot.images[0]?.path ?? null} />
+              {canEdit ? <MascotStudio host={host} version={brand.version} initial={candidates} current={mascot.images[0]?.path ?? null} /> : null}
             </Section>
           ) : null}
 
@@ -270,7 +283,9 @@ export default async function BrandPage({ params }: { params: Promise<{ host: st
           </Section>
 
           <Section n="05" title="Inspector" note="Any agent's draft, checked and fixed on-brand">
-            <Inspector host={host} name={brand.identity.name} fontLinks={fontLinks} />
+            {canEdit ? <Inspector host={host} name={brand.identity.name} fontLinks={fontLinks} /> : (
+              <Reserved host={host}>Paste any agent&apos;s draft here and inherit checks it against these rules, then fixes what breaks them: colors snapped to the palette, fonts with their fallbacks, copy in the voice.</Reserved>
+            )}
           </Section>
 
           <Section n="06" title="Audit" note="What is intentional, what drifted">
@@ -312,7 +327,7 @@ export default async function BrandPage({ params }: { params: Promise<{ host: st
                     <span className="mono">v{v.version}</span>
                     <span className="b-muted num hidden md:block">{new Date(v.createdAt).toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short" })}</span>
                     <span>{change ? <>&ldquo;{change.instruction}&rdquo;. <span className="b-muted">{change.summary}</span></> : <span className="b-muted">Built from the website</span>}</span>
-                    {v.version === brand.version ? <span className="text-[13px]">current</span> : <RestoreVersion host={host} version={v.version} />}
+                    {v.version === brand.version ? <span className="text-[13px]">current</span> : canEdit ? <RestoreVersion host={host} version={v.version} /> : <span />}
                   </li>
                 );
               })}
