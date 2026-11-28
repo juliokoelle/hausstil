@@ -1,6 +1,6 @@
 # Raycast context repository
 
-_Raycast · generated from https://raycast.com/ on 2026-11-28 · brand v1.7_
+_Raycast · generated from https://raycast.com/ on 2026-11-28 · brand v1.8_
 
 A fast, keyboard-first extendable launcher and AI productivity hub for Mac and Windows.
 

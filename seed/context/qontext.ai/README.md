@@ -1,6 +1,6 @@
 # Qontext context repository
 
-_Qontext · generated from http://qontext.ai/ on 2026-11-28 · brand v1.7_
+_Qontext · generated from http://qontext.ai/ on 2026-11-28 · brand v1.9_
 
 Self-maintaining context repository that keeps company knowledge structured and governed for AI agents.
 

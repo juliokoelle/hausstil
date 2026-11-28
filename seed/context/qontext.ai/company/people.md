@@ -1,6 +1,6 @@
 # People
 
-_Qontext · generated from http://qontext.ai/ on 2026-11-28 · brand v1.7_
+_Qontext · generated from http://qontext.ai/ on 2026-11-28 · brand v1.9_
 
 - **Lorenz Hieber**, Co-founder & CEO, Qontext ([tech.eu/2026/02/05/qontext-closes-27m-pre-seed-round-to-develop-a-context-layer-for-ai](https://tech.eu/2026/02/05/qontext-closes-27m-pre-seed-round-to-develop-a-context-layer-for-ai))
 - **Nikita Kowalski**, Co-founder & CTO, Qontext ([invest-in.berlin/n/qontext-secures-27m-to-solve-ai-context-problem](https://invest-in.berlin/n/qontext-secures-27m-to-solve-ai-context-problem))

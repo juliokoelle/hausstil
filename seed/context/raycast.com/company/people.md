@@ -1,6 +1,6 @@
 # People
 
-_Raycast · generated from https://raycast.com/ on 2026-11-28 · brand v1.7_
+_Raycast · generated from https://raycast.com/ on 2026-11-28 · brand v1.8_
 
 - **Thomas Paul Mann**, Co-Founder & CEO (Board Member) ([tracxn.com/d/companies/raycast/__VNiI9rqA4HFcosfhPf0QoAIcecG3jJRlMCseC8jQeOw](https://tracxn.com/d/companies/raycast/__VNiI9rqA4HFcosfhPf0QoAIcecG3jJRlMCseC8jQeOw))
 - **Petr Nikolaev**, Co-Founder & CTO (Board Member) ([tracxn.com/d/companies/raycast/__VNiI9rqA4HFcosfhPf0QoAIcecG3jJRlMCseC8jQeOw](https://tracxn.com/d/companies/raycast/__VNiI9rqA4HFcosfhPf0QoAIcecG3jJRlMCseC8jQeOw))

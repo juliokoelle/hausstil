@@ -29,7 +29,7 @@ export async function POST(request: Request, { params }: { params: Promise<{ hos
   const repo = await loadRepo(host);
   if (!repo) return Response.json({ error: "Unknown brand." }, { status: 404 });
   const note = typeof body.note === "string" ? body.note.trim().slice(0, 300) : "";
-  const id = typeof body.id === "string" && /^(r\d{1,3}-\d|legacy-[abc])$/.test(body.id) ? body.id : null;
+  const id = typeof body.id === "string" && /^r\d{1,3}-\d$/.test(body.id) ? body.id : null;
   if (busy.has(host)) return Response.json({ error: "The studio is still working on the last request." }, { status: 409 });
   busy.add(host);
   try {

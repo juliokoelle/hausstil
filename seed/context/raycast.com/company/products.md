@@ -1,6 +1,6 @@
 # Products
 
-_Raycast · generated from https://raycast.com/ on 2026-11-28 · brand v1.7_
+_Raycast · generated from https://raycast.com/ on 2026-11-28 · brand v1.8_
 
 ## Raycast Launcher (Core Productivity Suite)
 

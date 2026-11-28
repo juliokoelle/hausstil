@@ -105,11 +105,7 @@ Return JSON only: { "ideas": [ { "name": short first name, "concept": one senten
   return IdeasSchema.parse(parseJson(call.text)).ideas;
 }
 
-/** Every character tried for this brand, the drawn options from before the studio included. */
-export async function studioCandidates(dir: string, visuals: VisualsIndex | null): Promise<Candidate[]> {
-  const legacy: Candidate[] = (visuals?.mascot.options ?? []).filter((o) => o.file && !o.file.startsWith("brand/mascot/candidates/")).map((o) => ({
-    id: `legacy-${o.id}`, name: o.name, concept: o.concept, why: o.why, personality: "", form: "", material: "vinyl",
-    file: o.file, raw: null, round: 0, createdAt: "",
-  }));
-  return [...legacy, ...(await loadCandidates(dir))];
+/** Every character tried for this brand. All of them are rendered by Gemini; older drawings are not shown. */
+export async function studioCandidates(dir: string, _visuals: VisualsIndex | null): Promise<Candidate[]> {
+  return loadCandidates(dir);
 }

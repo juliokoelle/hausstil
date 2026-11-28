@@ -1,10 +1,10 @@
 {
   "mascot": {
-    "name": "Bram",
-    "concept": "A methodical, upright Eurasian beaver that serves as the quiet structural caretaker of a company's shared knowledge base.",
-    "personality": "Pragmatic, direct, and quietly reliable, valuing durable structure over flash.",
-    "why": "Qontext is a self-maintaining context repository engineered in Berlin to organize company knowledge into structured folders and relational Markdown files for AI agents. Like a beaver continuously maintaining interconnected channels with architectural precision, Bram represents dependable core infrastructure that keeps operational data flowing without breaking governance rules.",
-    "chosen": "a",
+    "name": "Tex",
+    "concept": "An interlocking intersection node drawn from the final syllable of Qontext.",
+    "personality": "Tex routes every query through one verified junction so no agent works from stale assumptions.",
+    "why": "Qontext serves as one agent-first context repository where multiple AI agents converge to share and reuse the same business knowledge. Its four-way junction form directly reflects the X in Qontext while representing structured paths meeting at a single governed core.",
+    "chosen": "r3-1",
     "options": [
       {
         "id": "a",

@@ -116,6 +116,11 @@
       "largePx": 10,
       "pill": false
     },
+    "gradients": [],
+    "material": {
+      "glass": false,
+      "grain": false
+    },
     "motion": {
       "easing": [
         {
@@ -135,12 +140,12 @@
   "assets": {
     "logos": [],
     "mascot": {
-      "name": "Pip",
-      "personality": "Sharp, practical, and happiest when surrounded by builders debugging something ambitious at midnight.",
+      "name": "Bram",
+      "personality": "Shows up early with spare adapters, helps strangers debug before the deadline, and cares more about working demos than hype.",
       "images": [
         {
           "expression": "main",
-          "path": "brand/mascot/mascot.svg"
+          "path": "brand/mascot/candidates/r1-1.png"
         }
       ]
     },
@@ -304,7 +309,8 @@
       "suggestion": "Maintain this strict monochrome contrast system across all future landing pages and sub-brand headers."
     }
   ],
-  "version": "1.5",
-  "parentVersion": "1.4",
-  "createdAt": "2026-11-28T17:54:03.287Z"
+  "taste": [],
+  "version": "1.6",
+  "parentVersion": "1.5",
+  "createdAt": "2026-11-28T21:06:37.844Z"
 }

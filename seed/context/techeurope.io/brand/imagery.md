@@ -1,6 +1,6 @@
 # Imagery
 
-_{Tech: Europe} · generated from https://techeurope.io/ on 2026-11-28 · brand v1.5_
+_{Tech: Europe} · generated from https://techeurope.io/ on 2026-11-28 · brand v1.6_
 
 - Build brand illustrations, the Euro-glyph wordmark, EU stars, and European landmark silhouettes strictly as monospace ASCII art.
 - Render all partner and sponsor logos in flat monochrome white (#ffffff) separated by vertical pipe (|) glyphs on the dark canvas.

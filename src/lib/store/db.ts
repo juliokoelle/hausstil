@@ -32,6 +32,11 @@ export class BrandStore {
     return valid;
   }
 
+  /** Forget every version of a brand; used only to publish a finished demo brand as one first version. */
+  forget(slug: string): void {
+    this.db.prepare("DELETE FROM brands WHERE slug = ?").run(slug);
+  }
+
   /** Store a changed brand as the next version of the latest one. */
   saveNewVersion(changed: Brand): Brand {
     const latest = this.latest(changed.identity.slug);

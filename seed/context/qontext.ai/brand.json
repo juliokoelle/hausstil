@@ -130,6 +130,11 @@
       "largePx": 32,
       "pill": true
     },
+    "gradients": [],
+    "material": {
+      "glass": false,
+      "grain": false
+    },
     "motion": {
       "easing": [
         {
@@ -155,12 +160,12 @@
       }
     ],
     "mascot": {
-      "name": "Bram",
-      "personality": "Pragmatic, direct, and quietly reliable, valuing durable structure over flash.",
+      "name": "Tex",
+      "personality": "Tex routes every query through one verified junction so no agent works from stale assumptions.",
       "images": [
         {
           "expression": "main",
-          "path": "brand/mascot/mascot.svg"
+          "path": "brand/mascot/candidates/r3-1.png"
         }
       ]
     },
@@ -334,7 +339,8 @@
       "suggestion": "Preserve the compact 24px editorial scale and crisp tracking as a signature brand differentiator against loud, oversized SaaS hero typography."
     }
   ],
-  "version": "1.8",
-  "parentVersion": "1.7",
-  "createdAt": "2026-11-28T17:41:40.456Z"
+  "taste": [],
+  "version": "1.9",
+  "parentVersion": "1.8",
+  "createdAt": "2026-11-28T21:06:17.142Z"
 }

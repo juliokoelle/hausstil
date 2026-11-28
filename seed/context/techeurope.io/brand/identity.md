@@ -1,6 +1,6 @@
 # Visual identity
 
-_{Tech: Europe} · generated from https://techeurope.io/ on 2026-11-28 · brand v1.5_
+_{Tech: Europe} · generated from https://techeurope.io/ on 2026-11-28 · brand v1.6_
 
 ## Colors
 

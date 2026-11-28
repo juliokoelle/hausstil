@@ -1,11 +1,11 @@
 {
   "mascot": {
-    "name": "Pip",
-    "concept": "A pixel-art retro desktop computer terminal character with jointed arms and stubby boots.",
-    "personality": "Sharp, practical, and happiest when surrounded by builders debugging something ambitious at midnight.",
-    "why": "Pip brings {Tech: Europe}'s monospace ASCII art and box-drawing brand aesthetic into a living character. It represents the production AI tools, compute credits, and hackathons where 12,000+ engineers build mid-project.",
+    "name": "Bram",
+    "concept": "A compact European power plug from the hackathon tables where prototypes are built.",
+    "personality": "Shows up early with spare adapters, helps strangers debug before the deadline, and cares more about working demos than hype.",
+    "why": "{Tech: Europe} connects founders and engineers across 38 countries through hackathons and events where every team runs on the same shared outlets. Its silhouette captures the hands-on moment of plugging in together to ship new European technology.",
     "comment": "pixel art style, more terminal green",
-    "chosen": "b",
+    "chosen": "r1-1",
     "options": [
       {
         "id": "a",

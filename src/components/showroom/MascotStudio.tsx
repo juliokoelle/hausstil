@@ -82,7 +82,7 @@ export function MascotStudio({ host, version, initial, current }: { host: string
                 {isNow ? <span className="text-[12px] ml-auto shrink-0" style={{ color: "var(--ok)" }}>current</span> : null}
               </span>
               <span className="block text-[12px] b-muted px-1 pb-1 truncate" title={c.note}>
-                {c.from ? `Refined: ${c.note}` : c.round === 0 ? "First drawing" : c.note ? `Idea: ${c.note}` : `Idea, round ${c.round}`}
+                {c.from ? `Refined: ${c.note}` : c.note ? `Idea: ${c.note}` : `Idea, round ${c.round}`}
               </span>
             </button>
           );
@@ -110,7 +110,6 @@ export function MascotStudio({ host, version, initial, current }: { host: string
             Three new ideas
           </button>
         </div>
-        {pick && !pick.raw && pick.file ? <p className="text-[12px] b-muted">{pick.name} was drawn before the studio existed. It can be used, but only new ideas can be refined.</p> : null}
         {error ? <p role="alert" className="text-[13px]" style={{ color: "var(--crit)" }}>{error}</p> : null}
       </div>
     </div>

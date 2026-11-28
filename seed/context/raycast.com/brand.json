@@ -188,12 +188,12 @@
       }
     ],
     "mascot": {
-      "name": "Luma",
-      "personality": "Direct, modular, and developer-native—expanding one simple prompt into powerful custom workflows.",
+      "name": "Kip",
+      "personality": "Always primed for your next shortcut, I execute the command before your hand even thinks about reaching for a trackpad.",
       "images": [
         {
           "expression": "main",
-          "path": "brand/mascot/mascot.svg"
+          "path": "brand/mascot/candidates/r1-1.png"
         }
       ]
     },
@@ -412,7 +412,7 @@
       "label": "Vivid"
     }
   ],
-  "version": "1.7",
-  "parentVersion": "1.6",
-  "createdAt": "2026-11-28T20:57:13.422Z"
+  "version": "1.0",
+  "parentVersion": null,
+  "createdAt": "2026-11-28T21:07:14.191Z"
 }

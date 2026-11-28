@@ -1,6 +1,6 @@
 # Imagery
 
-_Qontext · generated from http://qontext.ai/ on 2026-11-28 · brand v1.7_
+_Qontext · generated from http://qontext.ai/ on 2026-11-28 · brand v1.9_
 
 - Frame crisp, light-mode product UI screenshots over desaturated, classical painterly landscape backdrops (misty mountains and water in muted blue-gray and earthy tones) inside softly rounded containers.
 - Populate UI mockups with authentic operational artifacts—such as structured folder trees and real Markdown files like `pricing-and-packaging.md` and `soc-2-controls.md`—never abstract wireframes or placeholder text.

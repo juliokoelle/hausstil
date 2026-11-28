@@ -1,0 +1,41 @@
+[
+  {
+    "name": "Kip",
+    "concept": "A standalone keyboard keycap that serves as a tactile trigger for instant commands.",
+    "why": "Raycast is built around a keyboard-first workflow that replaces slow mouse navigation with hotkeys and a central command bar. A single keycap captures the ergonomic speed and craft of launching apps, clipboard history, and AI tools straight from the home row.",
+    "personality": "Always primed for your next shortcut, I execute the command before your hand even thinks about reaching for a trackpad.",
+    "form": "A rounded, gently tapered square keycap standing upright on two short stubby legs, with a shallow concave dip across its top edge.",
+    "id": "r1-1",
+    "material": "glass",
+    "round": 1,
+    "createdAt": "2026-11-28T21:05:45.847Z",
+    "file": "brand/mascot/candidates/r1-1.png",
+    "raw": "brand/mascot/candidates/r1-1.raw.jpg"
+  },
+  {
+    "name": "Raya",
+    "concept": "An abstract directional ray shaped like a forward-moving beam of geometry.",
+    "why": "Drawing directly from the name Raycast and the slanted, high-velocity geometry of its brand mark, this shape embodies instant launch speed. It reflects how the launcher slices cleanly through cluttered desktops and scattered developer tools across Mac and Windows.",
+    "personality": "Zero drag and zero bloat—tell me what you want to run and I am already on screen.",
+    "form": "A compact, forward-tilted wedge silhouette with a rounded front profile that splits into three angled trailing points at the back.",
+    "id": "r1-2",
+    "material": "vinyl",
+    "round": 1,
+    "createdAt": "2026-11-28T21:05:45.849Z",
+    "file": "brand/mascot/candidates/r1-2.png",
+    "raw": "brand/mascot/candidates/r1-2.raw.jpg"
+  },
+  {
+    "name": "Pip",
+    "concept": "A small, soft-bodied axolotl built for quick bursts of movement and adaptability.",
+    "why": "Famous for its ability to adapt and grow, an axolotl mirrors Raycast's extendable architecture powered by thousands of custom scripts and community extensions. Its friendly, compact silhouette adds an approachable presence to a fast, developer-native productivity hub.",
+    "personality": "I stay tucked neatly out of sight until you need me, then snap in whatever extension gets the job done cleanly.",
+    "form": "A rounded, stubby-legged amphibian silhouette tapering into a broad paddle tail, with three small fronds fanning out from each side of its head.",
+    "id": "r1-3",
+    "material": "chrome",
+    "round": 1,
+    "createdAt": "2026-11-28T21:05:45.850Z",
+    "file": "brand/mascot/candidates/r1-3.png",
+    "raw": "brand/mascot/candidates/r1-3.raw.jpg"
+  }
+]

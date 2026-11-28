@@ -1,6 +1,6 @@
 # Rules
 
-_Raycast · generated from https://raycast.com/ on 2026-11-28 · brand v1.7_
+_Raycast · generated from https://raycast.com/ on 2026-11-28 · brand v1.8_
 
 Each rule is one checkable instruction. Source shows where it came from: extracted from the site, chosen by a person, or corrected after a mistake.
 

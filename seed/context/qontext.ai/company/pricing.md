@@ -1,6 +1,6 @@
 # Pricing
 
-_Qontext · generated from http://qontext.ai/ on 2026-11-28 · brand v1.7_
+_Qontext · generated from http://qontext.ai/ on 2026-11-28 · brand v1.9_
 
 Model: Tiered monthly subscription (Explore, Build, Scale, Enterprise) with included monthly usage credits and opt-in or pay-as-you-go overages. Context repository credit costs are 1,500 credits per 1,000 hybrid searches, 400 credits per 1,000 writes, and 300 credits per 1,000 synced records (context curation also consumes credits). ([docs.qontext.ai/get-started/pricing](https://docs.qontext.ai/get-started/pricing))
 

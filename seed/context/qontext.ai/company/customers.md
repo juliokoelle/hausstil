@@ -1,6 +1,6 @@
 # Customers
 
-_Qontext · generated from http://qontext.ai/ on 2026-11-28 · brand v1.7_
+_Qontext · generated from http://qontext.ai/ on 2026-11-28 · brand v1.9_
 
 ## Ideal customer
 

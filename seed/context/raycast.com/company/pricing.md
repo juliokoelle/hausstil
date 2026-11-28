@@ -1,6 +1,6 @@
 # Pricing
 
-_Raycast · generated from https://raycast.com/ on 2026-11-28 · brand v1.7_
+_Raycast · generated from https://raycast.com/ on 2026-11-28 · brand v1.8_
 
 Model: Subscription plans have moved from rate-limited to usage-based AI Credits while subscription prices stayed the same; includes a Max tier for heavier usage and allows Pro subscribers to connect their Claude and ChatGPT subscriptions. ([raycast.com/blog/changing-how-raycast-ai-is-priced](https://raycast.com/blog/changing-how-raycast-ai-is-priced))
 

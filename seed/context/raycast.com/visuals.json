@@ -1,11 +1,11 @@
 {
   "mascot": {
-    "name": "Luma",
-    "concept": "A friendly abstract character shaped like a tall slanted faceted prism accompanied by two small floating diamond shapes.",
-    "personality": "Direct, modular, and developer-native—expanding one simple prompt into powerful custom workflows.",
-    "why": "Raycast's brand imagery anchors hero moments with dramatic diagonal light streaks while its product unifies core utilities, Raycast AI, and developer tools built on Node, React, and TypeScript. Luma visualizes a single command input refracting into local Projects, scheduled automations, and Private Store extensions for engineering teams.",
+    "name": "Kip",
+    "concept": "A standalone keyboard keycap that serves as a tactile trigger for instant commands.",
+    "personality": "Always primed for your next shortcut, I execute the command before your hand even thinks about reaching for a trackpad.",
+    "why": "Raycast is built around a keyboard-first workflow that replaces slow mouse navigation with hotkeys and a central command bar. A single keycap captures the ergonomic speed and craft of launching apps, clipboard history, and AI tools straight from the home row.",
     "comment": "flat and geometric, Raycast red with dark outlines",
-    "chosen": "legacy-c",
+    "chosen": "r1-1",
     "options": [
       {
         "id": "a",
