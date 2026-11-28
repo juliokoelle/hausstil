@@ -27,6 +27,15 @@ const fromText = (keys: [string, string], extra: Record<string, unknown> = {}) =
 };
 const obj = <T extends z.ZodTypeAny>(keys: [string, string], schema: T, extra: Record<string, unknown> = {}) => z.preprocess(fromText(keys, extra), schema);
 
+/** "Alabaster Canvas 55%", "55% Alabaster Canvas" or "Ink: 45" as a ratio entry. */
+function ratioFromText(v: unknown): unknown {
+  if (typeof v !== "string") return v;
+  const pct = v.match(/(\d+(?:\.\d+)?)\s*%/) ?? v.match(/(\d+(?:\.\d+)?)(?!.*\d)/);
+  if (!pct) return v;
+  const label = v.replace(pct[0], "").replace(/^[\s:=–—,-]+|[\s:=–—,(-]+$/g, "").trim();
+  return { label: label || v, percent: Number(pct[1]) };
+}
+
 export const GuidelineSchema = z.object({
   core: z.object({
     claim: t(200),
@@ -39,7 +48,7 @@ export const GuidelineSchema = z.object({
   }),
   color: z.object({
     roles: z.array(z.object({ hex, name: t(40), job: t(240), onLight: maybeHex, onDark: maybeHex, never: z.array(t(160)).max(3) })).min(1),
-    ratio: listOf(z.object({ label: t(90), percent: z.coerce.number().min(0).max(100) }), (k, v) => ({ label: k, percent: v })).pipe(z.array(z.any()).min(2).max(8)),
+    ratio: listOf(z.preprocess(ratioFromText, z.object({ label: t(90), percent: z.coerce.number().min(0).max(100) })), (k, v) => ({ label: k, percent: v })).pipe(z.array(z.any()).min(2).max(8)).catch([]),
     gradients: z.array(obj(["name", "use"], z.object({ name: t(60), use: t(240) }))).max(3),
     forbidden: z.array(t(160)).max(6),
   }),

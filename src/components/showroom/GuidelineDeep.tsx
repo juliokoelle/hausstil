@@ -80,10 +80,14 @@ export function GuidelineDeep({ brand, g }: { brand: Brand; g: Guideline }) {
       </Block>
 
       <Block title="Color system" note="Every color has exactly one job">
+        {g.color.ratio.length ? (
+          <>
         <div className="flex h-10 w-full overflow-hidden rounded-[var(--b-radius)] border b-line" role="img" aria-label={`Ratio: ${g.color.ratio.map((r) => `${r.label} ${r.percent}%`).join(", ")}`}>
-          {g.color.ratio.map((r) => <div key={r.label} style={{ width: `${(r.percent / total) * 100}%`, background: colorOf(r.label) }} title={`${r.label} ${r.percent}%`} />)}
-        </div>
-        <p className="text-[12px] b-muted mt-2">{g.color.ratio.map((r) => `${r.label.replace(/\s*\(#[^)]*\)?/g, "")} ${r.percent}%`).join(" · ")}</p>
+              {g.color.ratio.map((r) => <div key={r.label} style={{ width: `${(r.percent / total) * 100}%`, background: colorOf(r.label) }} title={`${r.label} ${r.percent}%`} />)}
+            </div>
+            <p className="text-[12px] b-muted mt-2">{g.color.ratio.map((r) => `${r.label.replace(/\s*\(#[^)]*\)?/g, "")} ${r.percent}%`).join(" · ")}</p>
+          </>
+        ) : null}
         <div className="flex flex-col mt-6">
           {g.color.roles.map((c) => (
             <div key={c.hex + c.name} className="grid grid-cols-[48px_minmax(0,1fr)] md:grid-cols-[48px_200px_minmax(0,1fr)_minmax(0,1fr)] gap-4 py-4 border-t b-line first:border-t-0 items-start">

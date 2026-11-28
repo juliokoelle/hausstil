@@ -19,6 +19,9 @@ test("common answer shapes are accepted: a ratio map, 'Name: text' items, a regi
   assert.equal(r.data.core.values[0].name, "Proof");
   assert.equal(r.data.color.roles[0].onLight, null);
   assert.deepEqual(r.data.voice.address, [{ channel: "Website", form: "du" }]);
+  const asText = GuidelineSchema.safeParse({ ...partial, color: { ...partial.color, ratio: ["Alabaster Canvas 55%", "45% Ink on paper"] } });
+  assert.equal(asText.success, true);
+  if (asText.success) assert.deepEqual(asText.data.color.ratio, [{ label: "Alabaster Canvas", percent: 55 }, { label: "Ink on paper", percent: 45 }]);
 });
 
 test("a mascot concept needs states the person can draw", () => {
