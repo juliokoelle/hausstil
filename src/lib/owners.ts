@@ -1,5 +1,6 @@
 // Private showrooms. A brand built by a visitor belongs to them: their name and email, and the hash of a
-// random key. The key itself is shown once, in their link; the server keeps only its hash.
+// random key. The key itself is shown once, in their link, and kept in their browser's cookie; the server keeps
+// only its hash, so the owner file opens nothing by itself.
 // Owners live in data/owners/, outside the brand folder, so rebuilding a brand never loses them.
 import { createHash, randomBytes, timingSafeEqual } from "node:crypto";
 import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
@@ -13,8 +14,8 @@ const ownersDir = () => path.join(process.cwd(), "data", "owners");
 
 export const sha256 = (text: string) => createHash("sha256").update(text).digest("hex");
 
-/** One cookie per brand, so a key for one showroom never opens another. */
-export const ownerCookie = (host: string) => `inherit_k_${host.replace(/[^a-z0-9]/g, "_")}`;
+/** One cookie per brand, named by a hash of the host: no two hosts share one, and a key for one showroom never opens another. */
+export const ownerCookie = (host: string) => `inherit_k_${sha256(host).slice(0, 32)}`;
 
 export async function readOwner(host: string): Promise<Owner | null> {
   if (!validHost(host)) return null;
@@ -36,10 +37,12 @@ export async function removeOwner(host: string): Promise<void> {
   if (validHost(host)) await rm(within(ownersDir(), `${host}.json`), { force: true });
 }
 
-/** Does this hash (from the cookie, or of a key from a link) open the owner's showroom? */
-export function keyHashMatches(owner: Owner, hash: string | null | undefined): boolean {
-  if (!hash || !/^[0-9a-f]{64}$/.test(hash)) return false;
-  return timingSafeEqual(Buffer.from(hash, "hex"), Buffer.from(owner.keyHash, "hex"));
+/** Does this key (from the owner's cookie or link) open the showroom? The stored hash itself is no key. */
+export function keyMatches(owner: Owner, key: string | null | undefined): boolean {
+  if (!key) return false;
+  const given = createHash("sha256").update(key).digest();
+  const stored = Buffer.from(owner.keyHash, "hex");
+  return given.length === stored.length && timingSafeEqual(given, stored);
 }
 
 const EMAIL = /^[^\s@<>()[\]\\,;:"]{1,64}@[a-z0-9.-]{1,180}\.[a-z]{2,24}$/i;

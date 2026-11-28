@@ -1,6 +1,7 @@
 // Usage: node scripts/flatten.ts <domain> [--studio]
 // Publishes a finished demo brand as its first version: the current state becomes v1.0 and the
 // version history, changes.md and (with --studio) the studio's round numbers and notes are cleared.
+// Only this domain's versions go; another domain that shares the slug keeps its own.
 // Only for demo data; it cannot be undone, so back up data/ first.
 import { readFile, writeFile, rm } from "node:fs/promises";
 import { existsSync } from "node:fs";
@@ -20,8 +21,7 @@ const brand = BrandSchema.parse(JSON.parse(await readFile(within(dir, "brand.jso
 const first = { ...brand, version: "1.0", parentVersion: null, createdAt: new Date().toISOString(), rules: brand.rules.map((r) => ({ ...r, sinceVersion: "1.0" })) };
 
 const store = new BrandStore(path.join(DATA_DIR, "hausstil.sqlite"));
-store.forget(brand.identity.slug);
-store.insert(first);
+store.flatten(host, first);
 store.close();
 await writeFile(within(dir, "brand.json"), JSON.stringify(first, null, 2));
 await rm(within(dir, "changes.md"), { force: true });

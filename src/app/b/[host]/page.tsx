@@ -2,7 +2,7 @@ import { readFile } from "node:fs/promises";
 import { headers } from "next/headers";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { loadRepo } from "@/lib/repo.ts";
+import { isOwnerOnly, loadRepo } from "@/lib/repo.ts";
 import { brandTheme } from "@/lib/theme.ts";
 import { isSafeGradient } from "@/lib/brand/schema.ts";
 import { usableFontLinks } from "@/lib/fonts.ts";
@@ -70,6 +70,8 @@ export default async function BrandPage({ params }: { params: Promise<{ host: st
   const { brand, company, visuals, files, versions, hasScreenshot, origins, tastePairs } = repo;
   // The proxy decided who this is: the admin or the owner of a private brand may change it, everyone else looks.
   const canEdit = (await headers()).get("x-inherit-authorized") === "1";
+  // Comments are the owner's notes: visitors do not find them in the repository either.
+  const repoFiles = canEdit ? files : files.filter((f) => !isOwnerOnly(f));
   const owner = await readOwner(host);
   const comments = canEdit ? await readComments(repoDir(host)) : [];
   const { style, native } = brandTheme(brand);
@@ -318,8 +320,8 @@ export default async function BrandPage({ params }: { params: Promise<{ host: st
             </ol>
           </Section>
 
-          <Section n="08" title="Context repository" note={`${files.length} files, every fact with its source`}>
-            <RepoBrowser host={host} files={files} />
+          <Section n="08" title="Context repository" note={`${repoFiles.length} files, every fact with its source`}>
+            <RepoBrowser host={host} files={repoFiles} />
           </Section>
 
           <Section n="09" title="Versions" note="The brand maintains itself">

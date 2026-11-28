@@ -3,32 +3,33 @@ import type { NextRequest } from "next/server";
 import { ACCESS_COOKIE, hasAccess } from "@/lib/access.ts";
 import { brandHostOf, gate } from "@/lib/gate.ts";
 import type { BrandAccess } from "@/lib/gate.ts";
-import { keyHashMatches, ownerCookie, readOwner, sha256 } from "@/lib/owners.ts";
+import { clientOf } from "@/lib/limits.ts";
+import { keyMatches, ownerCookie, readOwner } from "@/lib/owners.ts";
 
 const OWNER_COOKIE_AGE = 60 * 60 * 24 * 90;
 
 // Who may see and change what is decided in src/lib/gate.ts; this file only gathers the facts.
 export async function proxy(request: NextRequest) {
   const url = request.nextUrl;
-  const admin = await hasAccess(request.cookies.get(ACCESS_COOKIE)?.value, request.headers.get("x-inherit-access"));
+  const admin = await hasAccess(request.cookies.get(ACCESS_COOKIE)?.value, request.headers.get("x-inherit-access"), clientOf(request.headers));
   const secure = request.headers.get("x-forwarded-proto") === "https" || url.protocol === "https:";
 
   const host = brandHostOf(url.pathname);
   const owner = host ? await readOwner(host) : null;
   let brand: BrandAccess = null;
   if (host) {
-    // The owner's link carries the key once: it becomes a cookie for this brand and leaves the address bar.
+    // The owner's link carries the key once: it moves into this brand's cookie (scripts cannot read it) and leaves the address bar.
     const key = url.searchParams.get("key");
     if (owner && key && url.pathname.startsWith("/b/")) {
       const clean = url.clone();
       clean.searchParams.delete("key");
       const res = NextResponse.redirect(clean);
-      if (keyHashMatches(owner, sha256(key))) {
-        res.cookies.set(ownerCookie(owner.host), owner.keyHash, { httpOnly: true, sameSite: "lax", secure, path: "/", maxAge: OWNER_COOKIE_AGE });
+      if (keyMatches(owner, key)) {
+        res.cookies.set(ownerCookie(owner.host), key, { httpOnly: true, sameSite: "lax", secure, path: "/", maxAge: OWNER_COOKIE_AGE });
       }
       return res;
     }
-    brand = { private: owner !== null, ownerOk: owner !== null && keyHashMatches(owner, request.cookies.get(ownerCookie(owner.host))?.value) };
+    brand = { private: owner !== null, ownerOk: owner !== null && keyMatches(owner, request.cookies.get(ownerCookie(owner.host))?.value) };
   }
 
   const decision = gate({ path: url.pathname, method: request.method, admin, brand });

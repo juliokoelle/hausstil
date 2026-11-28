@@ -152,9 +152,10 @@ async function buildBrand(rawUrl: string, emit: (e: RunEvent) => void, opts: Pip
     }),
   ]);
 
-  // 4. Write the repository.
+  // 4. Write the repository. Its versions go under a slug no other host holds, so no one sees or restores another's.
   const store = new BrandStore(path.join(DATA_DIR, "hausstil.sqlite"));
-  let brand = store.saveNewVersion(brandResult.brand);
+  const built = brandResult.brand;
+  let brand = store.saveNewVersion({ ...built, identity: { ...built.identity, slug: store.slugFor(host, built.identity.slug) } });
   const files = renderRepository(brand, companyResult.context, { url, generatedAt: new Date().toISOString(), pages, outside });
   for (const [file, content] of Object.entries(files)) {
     await mkdir(path.dirname(within(outDir, file)), { recursive: true });

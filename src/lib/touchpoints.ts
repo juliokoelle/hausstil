@@ -68,17 +68,23 @@ Return JSON only: { "hero": { "eyebrow", "headline", "sub", "cta" }, "social": {
 const FILE = "brand/touchpoints.json";
 const inFlight = new Map<string, Promise<Touchpoints>>();
 
-/** Stored touchpoints, rewritten when the voice, rules or taste changed since. */
-export async function touchpointsFor(dir: string, brand: Brand, company: CompanyContext, opts: { write?: boolean } = {}): Promise<Touchpoints> {
+/**
+ * Stored touchpoints, rewritten when the voice, rules or taste changed since.
+ * `write` may be a check that pays for the rewrite: it is asked only when one really starts (not for a
+ * fresh copy, not to join one already running), and when it says no the stored copy stays.
+ */
+export async function touchpointsFor(dir: string, brand: Brand, company: CompanyContext, opts: { write?: boolean | (() => boolean) } = {}): Promise<Touchpoints> {
   const stored = await readFile(within(dir, FILE), "utf8").then((s) => JSON.parse(s) as Touchpoints).catch(() => null);
   if (stored && stored.key === copyKey(brand)) return stored;
   // Without access nothing new is written: the last stored copy, or nothing.
-  if (opts.write === false) {
+  const keep = () => {
     if (stored) return stored;
     throw new Error("The touchpoints are written the first time someone with access opens this page.");
-  }
+  };
+  if (opts.write === false) return keep();
   const running = inFlight.get(dir);
   if (running) return running;
+  if (typeof opts.write === "function" && !opts.write()) return keep();
   const job = writeTouchpoints(brand, company)
     .then(async (t) => {
       await mkdir(within(dir, "brand"), { recursive: true });

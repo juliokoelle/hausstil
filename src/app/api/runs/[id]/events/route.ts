@@ -1,4 +1,4 @@
-import { getRun } from "@/lib/runs.ts";
+import { getRun, runOpenTo } from "@/lib/runs.ts";
 import type { RunEvent } from "@/lib/pipeline.ts";
 
 export const runtime = "nodejs";
@@ -9,6 +9,8 @@ export async function GET(request: Request, { params }: { params: Promise<{ id: 
   const { id } = await params;
   const run = getRun(id);
   if (!run) return new Response("Unknown run", { status: 404 });
+  // A run shows a private brand while it is made, so only whoever may answer it may follow it.
+  if (!runOpenTo(run, request)) return new Response("This build belongs to someone else.", { status: 401 });
 
   const encoder = new TextEncoder();
   let cleanup = () => {};

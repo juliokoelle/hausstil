@@ -7,11 +7,20 @@ const LABELS: Record<Mode, string> = { system: "System", light: "Light", dark: "
 export function ThemeToggle() {
   const [mode, setMode] = useState<Mode>("system");
   useEffect(() => {
-    setMode((localStorage.getItem("theme") as Mode | null) ?? "system");
+    // Storage can be blocked (private modes, strict settings); the toggle then simply does not remember.
+    try {
+      setMode((localStorage.getItem("theme") as Mode | null) ?? "system");
+    } catch {
+      setMode("system");
+    }
   }, []);
   const choose = (m: Mode) => {
     setMode(m);
-    localStorage.setItem("theme", m);
+    try {
+      localStorage.setItem("theme", m);
+    } catch {
+      // not remembered, still applied
+    }
     if (m === "system") document.documentElement.removeAttribute("data-theme");
     else document.documentElement.setAttribute("data-theme", m);
   };

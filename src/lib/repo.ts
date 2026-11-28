@@ -67,7 +67,8 @@ export async function loadRepo(host: string): Promise<{
     const files = all.filter((f) => f.endsWith(".md")).sort();
     const hasScreenshot = all.includes("screenshot.png");
     const store = new BrandStore(path.join(DATA_DIR, "hausstil.sqlite"));
-    const versions = store.versions(brand.identity.slug);
+    // Only this host's versions: another host with the same first label can share the slug (store/db.ts).
+    const versions = store.versions(brand.identity.slug, host);
     const history = [...versions].reverse().map((v) => store.get(brand.identity.slug, v.version)).filter((b): b is Brand => b !== null);
     store.close();
     const changes = parseChanges(await readFile(within(dir, "changes.md"), "utf8").catch(() => ""));
@@ -86,7 +87,8 @@ export function parseChanges(md: string): { version: string; instruction: string
     .slice(1)
     .map((block) => {
       const version = block.match(/^v(\d+\.\d+)/)?.[1] ?? "";
-      const instruction = block.match(/- Correction: "([^"]*)"/)?.[1] ?? "";
+      // Up to the last quote of the line, so quotes inside a correction do not cut it.
+      const instruction = block.match(/- Correction: "(.*)"$/m)?.[1] ?? "";
       const summary = block.split("\n").filter((l) => l.startsWith("- ") && !l.startsWith("- Correction:")).map((l) => l.slice(2)).join(" ");
       return { version, instruction, summary };
     })
@@ -106,12 +108,20 @@ async function walk(dir: string, base = dir): Promise<string[]> {
 
 const TYPES: Record<string, string> = { ".md": "text/markdown; charset=utf-8", ".svg": "image/svg+xml", ".png": "image/png", ".webp": "image/webp", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".json": "application/json; charset=utf-8" };
 
-/** Resolve a file inside a repository; refuses anything that escapes it. */
-export async function readRepoFile(host: string, rel: string): Promise<{ body: Buffer; type: string } | null> {
+// Comments are the owner's notes on the showroom, not part of the brand (src/lib/comments.ts).
+const OWNER_ONLY = new Set(["brand/comments.json", "brand/comments.md"]);
+
+/** Only the owner or the admin may read these. Folded like a Mac's disk folds names (case, "ſ" as "s"). */
+export const isOwnerOnly = (rel: string) => OWNER_ONLY.has(rel.split(path.sep).join("/").normalize("NFKC").toLowerCase());
+
+/** Resolve a file inside a repository; refuses anything that escapes it, and owner-only files unless authorized. */
+export async function readRepoFile(host: string, rel: string, { authorized = false }: { authorized?: boolean } = {}): Promise<{ body: Buffer; type: string } | null> {
   if (!validHost(host)) return null;
   const dir = repoDir(host);
   const full = path.resolve(dir, rel);
   if (!full.startsWith(dir + path.sep)) return null;
+  // Checked on the resolved path: "brand/./comments.json" and "company/../brand/comments.md" are the same files.
+  if (!authorized && isOwnerOnly(path.relative(dir, full))) return null;
   const type = TYPES[path.extname(full)];
   if (!type) return null;
   try {

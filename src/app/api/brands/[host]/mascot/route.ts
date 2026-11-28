@@ -6,10 +6,14 @@ import { repoDir } from "@/lib/pipeline.ts";
 import { within } from "@/lib/paths.ts";
 import { saveBrandChange } from "@/lib/repo-write.ts";
 import { loadCandidates, planIdeas, refineCandidate, renderIdeas, studioCandidates } from "@/lib/mascot-studio.ts";
+import { BRAND_BUSY, lockBrand } from "@/lib/brand-lock.ts";
+import { charge } from "@/lib/spend.ts";
 
 export const runtime = "nodejs";
 
 const busy = new Set<string>();
+
+type StudioRequest = { action?: unknown; id?: unknown; note?: unknown };
 
 export async function GET(_request: Request, { params }: { params: Promise<{ host: string }> }) {
   const { host } = await params;
@@ -21,12 +25,24 @@ export async function GET(_request: Request, { params }: { params: Promise<{ hos
 // Switch the mascot, refine one with a note, or ask for three new ideas.
 export async function POST(request: Request, { params }: { params: Promise<{ host: string }> }) {
   const { host } = await params;
-  let body: { action?: unknown; id?: unknown; note?: unknown };
+  let body: StudioRequest;
   try {
     body = await request.json();
   } catch {
     return Response.json({ error: "Send JSON." }, { status: 400 });
   }
+  // Switching saves a new brand version, so it holds the brand's lock from before the brand is read.
+  // Ideas and refinements save no version and do not wait for corrections.
+  const release = body.action === "use" ? lockBrand(host) : () => {};
+  if (!release) return Response.json({ error: BRAND_BUSY }, { status: 409 });
+  try {
+    return await studio(request, host, body);
+  } finally {
+    release();
+  }
+}
+
+async function studio(request: Request, host: string, body: StudioRequest): Promise<Response> {
   const repo = await loadRepo(host);
   if (!repo) return Response.json({ error: "Unknown brand." }, { status: 404 });
   const note = typeof body.note === "string" ? body.note.trim().slice(0, 300) : "";
@@ -36,6 +52,8 @@ export async function POST(request: Request, { params }: { params: Promise<{ hos
   try {
     const dir = repoDir(host);
     if (body.action === "ideas") {
+      const over = charge(request, host, "ideas");
+      if (over) return over;
       const logo = repo.brand.assets.logos[0]?.svg;
       const refs = {
         logoPng: logo ? await svgToPng(logo, 256).catch(() => null) : null,
@@ -45,6 +63,8 @@ export async function POST(request: Request, { params }: { params: Promise<{ hos
       await renderIdeas(dir, repo.brand, ideas, note || undefined);
     } else if (body.action === "refine") {
       if (!id || !note) return Response.json({ error: "Pick a character and say what to change." }, { status: 400 });
+      const over = charge(request, host, "refine");
+      if (over) return over;
       await refineCandidate(dir, repo.brand, id, note);
     } else if (body.action === "use") {
       const pick = (await studioCandidates(repoDir(host), repo.visuals)).find((c) => c.id === id && c.file);

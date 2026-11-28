@@ -6,7 +6,8 @@ export async function GET(request: Request, { params }: { params: Promise<{ host
   const { host } = await params;
   const rel = new URL(request.url).searchParams.get("path") ?? "";
   if (!rel || rel.length > 200) return new Response("Missing path", { status: 400 });
-  const file = await readRepoFile(host, rel);
+  // Comments need the owner or the admin. The proxy sets this header for them and drops any copy a client sends.
+  const file = await readRepoFile(host, rel, { authorized: request.headers.get("x-inherit-authorized") === "1" });
   if (!file) return new Response("Not found", { status: 404 });
   return new Response(new Uint8Array(file.body), {
     headers: {

@@ -1,6 +1,44 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { GuidelineSchema, MascotConceptSchema } from "./guideline.ts";
+import { mkdir, mkdtemp, writeFile } from "node:fs/promises";
+import { tmpdir } from "node:os";
+import path from "node:path";
+import { GuidelineSchema, MascotConceptSchema, guidelineFor, guidelineKey } from "./guideline.ts";
+import type { GuidelineFile } from "./guideline.ts";
+import { sampleBrand } from "./brand/fixture.ts";
+import type { CompanyContext } from "./context/schema.ts";
+
+// Without a key every model call fails before it is sent, so no test here can reach a paid model.
+delete process.env.GEMINI_API_KEY;
+
+const storedGuideline = (key: string) => ({ key, version: "1.0", generatedAt: "", guideline: {}, concept: null, states: [] }) as unknown as GuidelineFile;
+
+async function repoWith(stored: GuidelineFile | null): Promise<string> {
+  const dir = await mkdtemp(path.join(tmpdir(), "inherit-guideline-"));
+  if (stored) {
+    await mkdir(path.join(dir, "brand"), { recursive: true });
+    await writeFile(path.join(dir, "brand", "guideline.json"), JSON.stringify(stored));
+  }
+  return dir;
+}
+
+test("a rewrite is paid for only when one really starts; refused, the stored guideline stays", async () => {
+  const company = {} as CompanyContext; // never read: nothing here is rewritten
+  let asked = 0;
+  const pay = (ok: boolean) => () => {
+    asked++;
+    return ok;
+  };
+  const fresh = storedGuideline(guidelineKey(sampleBrand));
+  assert.deepEqual(await guidelineFor(await repoWith(fresh), sampleBrand, company, { write: pay(true) }), fresh);
+  assert.equal(asked, 0);
+  const old = storedGuideline("older");
+  assert.deepEqual(await guidelineFor(await repoWith(old), sampleBrand, company, { write: pay(false) }), old);
+  assert.equal(asked, 1);
+  await assert.rejects(guidelineFor(await repoWith(null), sampleBrand, company, { write: pay(false) }), /written the first time/);
+  assert.equal(asked, 2);
+  assert.deepEqual(await guidelineFor(await repoWith(old), sampleBrand, company, { write: false }), old); // without access, as before
+});
 
 test("common answer shapes are accepted: a ratio map, 'Name: text' items, a register sentence", () => {
   const partial = {

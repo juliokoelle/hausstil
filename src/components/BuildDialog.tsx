@@ -2,8 +2,12 @@
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { linkKeyFor } from "@/lib/private-link.ts";
+import { rememberLink } from "@/lib/public-build.ts";
 
 type StartAnswer = { id?: string; host?: string; run?: string; showroom?: string; error?: string; exists?: boolean; busy?: boolean };
+
+// Without a readable answer the build may be running already, so the dialog never says it failed.
+const UNCONFIRMED = "The start could not be confirmed. Please try again in a few minutes.";
 
 /** Before a public build: who it is for. The showroom that comes out is private to this person. */
 export function BuildDialog({ url, open, onClose }: { url: string; open: boolean; onClose: () => void }) {
@@ -37,18 +41,17 @@ export function BuildDialog({ url, open, onClose }: { url: string; open: boolean
       const body = (await res.json().catch(() => ({}))) as StartAnswer;
       if (res.ok && body.id) {
         // The server keeps only the key's hash: this browser holds the link, for the run page and the showroom.
+        // rememberLink never throws, so the run page opens even when storage is off or full.
         if (body.showroom && body.host) {
-          const link = new URL(body.showroom, window.location.origin).toString();
-          localStorage.setItem(linkKeyFor.run(body.id), link);
-          localStorage.setItem(linkKeyFor.brand(body.host), link);
+          rememberLink([linkKeyFor.run(body.id), linkKeyFor.brand(body.host)], new URL(body.showroom, window.location.origin).toString());
         }
         router.push(body.run ?? `/run/${body.id}`);
         return;
       }
       if (body.exists && body.showroom) setExisting(body.showroom);
-      setError(body.error ?? "The build could not start.");
+      setError(body.error ?? (res.ok ? UNCONFIRMED : "The build could not start."));
     } catch {
-      setError("The build could not start. Please try again.");
+      setError(UNCONFIRMED);
     }
     setBusy(false);
   }

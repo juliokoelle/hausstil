@@ -3,11 +3,14 @@ import { repoDir } from "@/lib/pipeline.ts";
 import { applyCorrection } from "@/lib/brand/correct.ts";
 import { saveBrandChange } from "@/lib/repo-write.ts";
 import { addComment, correctionFor, parseComment, readComments, updateComment } from "@/lib/comments.ts";
+import { BRAND_BUSY, lockBrand } from "@/lib/brand-lock.ts";
+import { charge } from "@/lib/spend.ts";
 
 export const runtime = "nodejs";
 
 const ID = /^[0-9a-f-]{36}$/;
-let applying = false;
+
+type CommentRequest = { action?: unknown; id?: unknown; section?: unknown; text?: unknown };
 
 const authorized = (request: Request) => request.headers.get("x-inherit-authorized") === "1";
 
@@ -23,12 +26,23 @@ export async function GET(request: Request, { params }: { params: Promise<{ host
 export async function POST(request: Request, { params }: { params: Promise<{ host: string }> }) {
   const { host } = await params;
   if (!authorized(request)) return Response.json({ error: "Only the owner can comment." }, { status: 401 });
-  let body: { action?: unknown; id?: unknown; section?: unknown; text?: unknown };
+  let body: CommentRequest;
   try {
     body = await request.json();
   } catch {
     return Response.json({ error: "Send JSON." }, { status: 400 });
   }
+  // Applying saves a new brand version, so it holds the brand's lock from before the brand and the comment are read.
+  const release = body.action === "apply" ? lockBrand(host) : () => {};
+  if (!release) return Response.json({ error: BRAND_BUSY }, { status: 409 });
+  try {
+    return await act(request, host, body);
+  } finally {
+    release();
+  }
+}
+
+async function act(request: Request, host: string, body: CommentRequest): Promise<Response> {
   const repo = await loadRepo(host);
   if (!repo) return Response.json({ error: "Unknown brand." }, { status: 404 });
   const dir = repoDir(host);
@@ -51,8 +65,8 @@ export async function POST(request: Request, { params }: { params: Promise<{ hos
 
   if (body.action === "apply") {
     if (comment.status !== "open") return Response.json({ error: "This comment is already done." }, { status: 409 });
-    if (applying) return Response.json({ error: "Another comment is being applied." }, { status: 409 });
-    applying = true;
+    const over = charge(request, host, "apply");
+    if (over) return over;
     try {
       const instruction = correctionFor(comment);
       const correction = await applyCorrection(repo.brand, instruction);
@@ -61,8 +75,6 @@ export async function POST(request: Request, { params }: { params: Promise<{ hos
       return Response.json({ comment: updated, version: saved.version, summary: correction.summary });
     } catch (e) {
       return Response.json({ error: (e as Error).message }, { status: 500 });
-    } finally {
-      applying = false;
     }
   }
   return Response.json({ error: "Unknown action." }, { status: 400 });

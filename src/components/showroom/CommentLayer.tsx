@@ -70,7 +70,8 @@ export function CommentLayer({ host, initial }: { host: string; initial: Comment
   }
 
   async function add() {
-    if (!draft || !text.trim()) return;
+    // Cmd+Enter lands here too, so it waits for the same busy state as the Add button.
+    if (!draft || !text.trim() || busy === "new") return;
     setBusy("new");
     const answer = await send({ action: "add", section: draft.section, text });
     setBusy(null);

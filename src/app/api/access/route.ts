@@ -1,4 +1,5 @@
 import { ACCESS_COOKIE, accessCode, recordMiss, sameText, sha256, tooManyMisses } from "@/lib/access.ts";
+import { clientOf } from "@/lib/limits.ts";
 
 export const runtime = "nodejs";
 
@@ -12,9 +13,11 @@ export async function POST(request: Request) {
   } catch {
     return Response.json({ error: "Send JSON." }, { status: 400 });
   }
-  if (tooManyMisses()) return Response.json({ error: "Too many wrong codes. Please wait a minute." }, { status: 429 });
+  // Wrong codes count per client, so one guesser cannot lock everyone else out.
+  const client = clientOf(request.headers);
+  if (tooManyMisses(client)) return Response.json({ error: "Too many wrong codes. Please wait a minute." }, { status: 429 });
   if (!given || !sameText(await sha256(given), await sha256(code))) {
-    recordMiss();
+    recordMiss(client);
     await new Promise((r) => setTimeout(r, 600));
     return Response.json({ error: "That code is not right." }, { status: 401 });
   }

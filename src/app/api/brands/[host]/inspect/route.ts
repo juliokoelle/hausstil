@@ -1,5 +1,6 @@
 import { loadRepo } from "@/lib/repo.ts";
 import { inspect } from "@/lib/check/fix.ts";
+import { charge } from "@/lib/spend.ts";
 
 export const runtime = "nodejs";
 
@@ -20,6 +21,8 @@ export async function POST(request: Request, { params }: { params: Promise<{ hos
   const repo = await loadRepo(host);
   if (!repo) return Response.json({ error: "Unknown brand." }, { status: 404 });
   if (inFlight >= 2) return Response.json({ error: "Two inspections are running. Try again in a moment." }, { status: 429 });
+  const over = charge(request, host, "inspect");
+  if (over) return over;
   inFlight++;
   try {
     const isMarkup = /<[a-z][\s\S]*>/i.test(draft);

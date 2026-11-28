@@ -271,16 +271,22 @@ export async function writeGuideline(dir: string, brand: Brand, company: Company
 
 const inFlight = new Map<string, Promise<GuidelineFile>>();
 
-/** Stored guideline, rewritten when the brand changed since; without access, the last stored one. */
-export async function guidelineFor(dir: string, brand: Brand, company: CompanyContext, opts: { write?: boolean } = {}): Promise<GuidelineFile> {
+/**
+ * Stored guideline, rewritten when the brand changed since; without access, the last stored one.
+ * `write` may be a check that pays for the rewrite: it is asked only when one really starts (not for a
+ * fresh copy, not to join one already running), and when it says no the stored copy stays.
+ */
+export async function guidelineFor(dir: string, brand: Brand, company: CompanyContext, opts: { write?: boolean | (() => boolean) } = {}): Promise<GuidelineFile> {
   const stored = await readFile(within(dir, FILE), "utf8").then((s) => JSON.parse(s) as GuidelineFile, () => null);
   if (stored && stored.key === guidelineKey(brand)) return stored;
-  if (opts.write === false) {
+  const keep = () => {
     if (stored) return stored;
     throw new Error("The guideline is written the first time someone with access opens this page.");
-  }
+  };
+  if (opts.write === false) return keep();
   const running = inFlight.get(dir);
   if (running) return running;
+  if (typeof opts.write === "function" && !opts.write()) return keep();
   const job = writeGuideline(dir, brand, company).finally(() => inFlight.delete(dir));
   inFlight.set(dir, job);
   return job;

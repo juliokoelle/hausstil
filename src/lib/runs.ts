@@ -16,9 +16,11 @@ export function answerRun(id: string, questionId: string, answer: Answer): boole
 }
 
 type Pending = { question: Question; resolve: (a: Answer | null) => void; timer: ReturnType<typeof setTimeout> };
-type Run = { id: string; url: string; events: RunEvent[]; listeners: Set<(e: RunEvent) => void>; finished: boolean; startedAt: number; pending?: Pending; tokenHash?: string };
+export type Run = { id: string; url: string; events: RunEvent[]; listeners: Set<(e: RunEvent) => void>; finished: boolean; startedAt: number; pending?: Pending; tokenHash?: string; unattended?: boolean };
 
-const ANSWER_TIMEOUT_MS = 10 * 60_000;
+export const ANSWER_TIMEOUT_MS = 10 * 60_000;
+// A visitor's run holds the only build slot, so it waits for them only briefly.
+export const VISITOR_ANSWER_TIMEOUT_MS = 2 * 60_000;
 
 const registry = ((globalThis as unknown as { __hausstilRuns?: Map<string, Run> }).__hausstilRuns ??= new Map<string, Run>());
 
@@ -30,7 +32,7 @@ export function getRun(id: string): Run | undefined {
   return registry.get(id);
 }
 
-/** The cookie that lets the person who started a run answer its questions. */
+/** The cookie that lets the person who started a run follow it and answer its questions. */
 export const runCookie = (id: string) => `inherit_run_${id.replace(/[^0-9a-f]/g, "")}`;
 
 /** Does this token belong to the run? Runs started by the admin have no token. */
@@ -38,6 +40,37 @@ export function runTokenOk(run: Run, token: string | null | undefined): boolean 
   if (!run.tokenHash || !token) return false;
   const hash = createHash("sha256").update(token).digest();
   return timingSafeEqual(hash, Buffer.from(run.tokenHash, "hex"));
+}
+
+/** A cookie's value as the request sent it. */
+export function cookieOf(request: Request, name: string): string | undefined {
+  return request.headers.get("cookie")?.split(/;\s*/).find((c) => c.startsWith(`${name}=`))?.slice(name.length + 1);
+}
+
+/** Only the person who started a run, or the admin, may follow it and answer its questions. */
+export function runOpenTo(run: Run, request: Request): boolean {
+  return request.headers.get("x-inherit-admin") === "1" || runTokenOk(run, cookieOf(request, runCookie(run.id)));
+}
+
+/**
+ * How a run asks a person. A visitor gets a short while per question; once they let one pass, nobody is
+ * watching, so every later question takes its default at once and the build slot frees soon.
+ */
+export function askerFor(run: Run): (question: Question) => Promise<Answer | null> {
+  const visitor = Boolean(run.tokenHash);
+  return (question) =>
+    new Promise<Answer | null>((resolve) => {
+      if (run.unattended) {
+        resolve(null);
+        return;
+      }
+      const timer = setTimeout(() => {
+        run.pending = undefined;
+        if (visitor) run.unattended = true;
+        resolve(null);
+      }, visitor ? VISITOR_ANSWER_TIMEOUT_MS : ANSWER_TIMEOUT_MS);
+      run.pending = { question, resolve, timer };
+    });
 }
 
 export function startRun(url: string, opts: PipelineOptions = {}, tokenHash?: string): Run {
@@ -49,15 +82,7 @@ export function startRun(url: string, opts: PipelineOptions = {}, tokenHash?: st
     run.events.push(e);
     for (const l of run.listeners) l(e);
   };
-  const ask = (question: Question) =>
-    new Promise<Answer | null>((resolve) => {
-      const timer = setTimeout(() => {
-        run.pending = undefined;
-        resolve(null);
-      }, ANSWER_TIMEOUT_MS);
-      run.pending = { question, resolve, timer };
-    });
-  runPipeline(url, emit, { ...opts, ask })
+  runPipeline(url, emit, { ...opts, ask: askerFor(run) })
     .catch((err: Error) => emit({ type: "error", message: err.message }))
     .finally(() => {
       run.finished = true;
