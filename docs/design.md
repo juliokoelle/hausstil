@@ -3,6 +3,7 @@
 Status: approved for the hackathon build, 28 Nov 2026
 Event: Big Berlin Hack, Berlin, 28 to 29 Nov 2026 (submission Sun 14:00)
 Team: Julio Koelle, Julien Schömann
+Track: Qontext ("Brand as Software") or F13, chosen at submission. The product serves both: it fulfils the Qontext brief, and F13 generates every visual in it.
 
 ## 1. One line
 
@@ -30,9 +31,10 @@ Every step ends in a demo we could show on its own. Later steps never block earl
 
 ### Step 2: Mascot and Brand Home
 
-- Gemini generates a mascot that fits the brand: one character, three expressions, a short personality.
-- Brand Home is the showroom: cards for Guideline, Mascot, Applications, Audit, Versions.
+- Gemini generates a mascot that fits the brand: one character, three expressions, a short personality. If F13 can turn it into a clean SVG, we animate its parts with the easing curves read from the site's CSS, so the mascot moves the way the brand's website moves.
+- Brand Home is the showroom: cards for Guideline, Mascot, Applications, Audit, Versions. Every graphic in it is an F13 vector: color plates, type specimens, flyers, one-pager, diagrams. No static images.
 - Every change creates a new version (v1.0, v1.1, ...).
+- Living vectors: because every graphic is an editable SVG, a change to the brand ("bolder", "warmer") re-renders the whole showroom in place.
 
 ### Step 3: Brand in action
 
