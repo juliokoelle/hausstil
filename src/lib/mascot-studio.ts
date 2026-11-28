@@ -4,10 +4,11 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { z } from "zod";
 import type { Brand } from "./brand/schema.ts";
 import type { CompanyContext } from "./context/schema.ts";
-import { generate, parseJson } from "./gemini.ts";
+import { generate, imagePart, parseJson } from "./gemini.ts";
+import type { Part } from "./gemini.ts";
 import { within } from "./paths.ts";
-import { FORM_RULES, refineCharacter, renderCharacter } from "./visuals/character.ts";
-import type { Material, Rendered } from "./visuals/character.ts";
+import { PRINCIPLES, refineCharacter, renderCharacter } from "./visuals/character.ts";
+import type { CharacterSpec, Rendered } from "./visuals/character.ts";
 import type { VisualsIndex } from "./repo.ts";
 
 export type Candidate = {
@@ -17,7 +18,10 @@ export type Candidate = {
   why: string;
   personality: string;
   form: string;
-  material: Material;
+  rendering?: string; // how it is rendered: medium, material, finish, light
+  face?: string;
+  colors?: string;
+  material?: string; // older candidates only
   file: string | null; // brand/mascot/candidates/<id>.png, relative to the repository
   raw: string | null; // the render before the background was removed, for refining
   round: number;
@@ -26,10 +30,9 @@ export type Candidate = {
   error?: string;
   createdAt: string;
 };
-export type Idea = Pick<Candidate, "name" | "concept" | "why" | "personality" | "form">;
+export type Idea = Pick<Candidate, "name" | "concept" | "why" | "personality"> & CharacterSpec;
 
 const INDEX = "brand/mascot/candidates.json";
-const MATERIAL_ORDER: Material[] = ["glass", "vinyl", "chrome"];
 
 export async function loadCandidates(dir: string): Promise<Candidate[]> {
   return readFile(within(dir, INDEX), "utf8").then((t) => JSON.parse(t) as Candidate[], () => []);
@@ -56,10 +59,9 @@ export async function renderIdeas(dir: string, brand: Brand, ideas: Idea[], note
   const made = await Promise.all(
     ideas.map(async (idea, i): Promise<Candidate> => {
       const id = `r${round}-${i + 1}`;
-      const material = MATERIAL_ORDER[i % MATERIAL_ORDER.length];
-      const base = { ...idea, id, material, round, note, createdAt: new Date().toISOString() };
+      const base = { ...idea, id, round, note, createdAt: new Date().toISOString() };
       try {
-        return { ...base, ...(await store(dir, id, await renderCharacter(brand, idea.form, material, note))) };
+        return { ...base, ...(await store(dir, id, await renderCharacter(brand, idea, note))) };
       } catch (e) {
         return { ...base, file: null, raw: null, error: (e as Error).message };
       }
@@ -84,24 +86,59 @@ export async function refineCandidate(dir: string, brand: Brand, fromId: string,
   return made;
 }
 
-const IdeasSchema = z.object({ ideas: z.array(z.object({ name: z.string(), concept: z.string(), why: z.string(), personality: z.string(), form: z.string().min(10).max(400) })).length(3) });
+/** A detailed art direction is welcome; only absurd lengths are cut, never refused. */
+const text = (min: number, max: number) => z.string().min(min).transform((t) => t.slice(0, max));
 
-/** Three new character ideas, different from the ones already tried, following a person's note if given. */
-export async function planIdeas(brand: Brand, company: CompanyContext, tried: Candidate[], note?: string, model = "gemini-4-hydrogen"): Promise<Idea[]> {
-  const call = await generate({
-    model,
-    json: true,
-    temperature: 0.8,
-    system: `You are the art director for company mascots. ${FORM_RULES}`,
-    parts: [{
-      text: `Company: ${brand.identity.name}. ${brand.identity.oneLine}
+const IdeasSchema = z.object({
+  ideas: z.array(z.object({
+    name: z.string(), concept: z.string(), why: z.string(), personality: z.string(),
+    form: text(10, 900), rendering: text(10, 900), face: text(2, 600), colors: text(4, 800),
+  })).length(3),
+});
+
+/** What the art director sees besides the brand: the real logo and the website as it looks. */
+export type IdeaRefs = { logoPng?: Buffer | null; screenshot?: Buffer | null };
+
+/**
+ * Three character ideas that differ in idea and in rendering, each fitted to the brand and to the
+ * person's taste. The first three are what a person judges the whole product by, so they get the
+ * strongest model and everything we know about the brand.
+ */
+export async function planIdeas(brand: Brand, company: CompanyContext, tried: Candidate[], note?: string, refs: IdeaRefs = {}, model = "gemini-4-neon"): Promise<Idea[]> {
+  const t = brand.tokens;
+  const parts: Part[] = [{
+    text: `Company: ${brand.identity.name}. ${brand.identity.oneLine}
 What they do: ${company.overview.whatTheyDo.text}
+Audience: ${brand.identity.audience}
 Voice: ${brand.voice.traits.join(", ")}.
-Already tried: ${tried.map((c) => `${c.name} (${c.form})`).join("; ") || "nothing yet"}.
-${note ? `The person wants: ${note}\n` : ""}Propose three new characters, clearly different from what was tried.
-Return JSON only: { "ideas": [ { "name": short first name, "concept": one sentence on what it is, "why": two sentences on why it fits this company with concrete facts, "personality": one sentence in the brand voice, "form": the form only, as FORM_RULES say } ] }`,
-    }],
-  });
+Colors: ${t.colors.map((c) => `${c.name} ${c.hex} (${c.role}: ${c.usage})`).join("; ")}
+Gradients: ${t.gradients.map((g) => `${g.name}: ${g.css}`).join("; ") || "none"}
+Material of the brand: ${t.material.glass ? "liquid glass" : "no glass"}, ${t.material.grain ? "film grain" : "no grain"}
+Type: ${[...new Set(t.typography.families.map((f) => f.name))].join(", ")}
+Imagery: ${brand.assets.imagery.join("; ") || "unknown"}
+The person's taste (chosen by them): ${brand.taste.map((x) => `${x.axis} ${x.label}`).join(", ") || "not given"}
+Already tried: ${tried.map((c) => `${c.name} (${c.form}; ${c.rendering ?? c.material ?? ""})`).join("; ") || "nothing yet"}
+${note ? `The person wants: ${note}\n` : ""}
+Propose three mascot characters for this company. They are the first thing the person judges, so each must be strong enough to choose as it is.
+- The three differ in idea: one taken from the brand's mark or name (look at the logo), one from the one object the product is about, one free character that carries the brand's personality.
+- They also differ in rendering where the brand allows it, and every rendering must suit this brand: look at the website screenshot and the person's taste.
+- Choose each character's face for it; do not give all three the same eyes.
+- Not like what was already tried.
+
+Return JSON only: { "ideas": [ {
+  "name": a short first name,
+  "concept": one sentence on what it is,
+  "why": two sentences on why it fits this company, with concrete facts,
+  "personality": one sentence in the brand's voice,
+  "form": what it is, its silhouette and proportions, at most one distinctive detail; no style words,
+  "rendering": medium, material, finish and light, chosen for this brand,
+  "face": the face this character gets,
+  "colors": which of the brand's hex colors go where
+} ] }`,
+  }];
+  if (refs.logoPng) parts.push({ text: "The company's logo:" }, imagePart(refs.logoPng));
+  if (refs.screenshot) parts.push({ text: "The company's website as it looks:" }, imagePart(refs.screenshot));
+  const call = await generate({ model, json: true, temperature: 0.9, system: `You are the art director for company mascots.\n${PRINCIPLES}`, parts });
   return IdeasSchema.parse(parseJson(call.text)).ideas;
 }
 

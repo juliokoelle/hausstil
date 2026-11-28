@@ -20,9 +20,9 @@ flowchart LR
   Read --> Company[Understand the company<br/>Gemini 4 Neon, cited facts only]
   Inside --> Company
   Brand --> Taste[Taste<br/>four A/B choices,<br/>a person points]
-  Taste --> Plan[Plan pictures and mascot<br/>Gemini]
+  Taste --> Plan[Plan pictures<br/>and three characters<br/>Gemini 4 Neon]
   Plan --> Draw[Draw<br/>F13 SVGs, inherit applies the brand]
-  Plan --> Mascot[Mascot<br/>three options, a person chooses]
+  Plan --> Mascot[Characters<br/>Gemini 3 Pro Image,<br/>a person chooses]
   Draw --> Out[Showroom · repository · MCP · Slack]
   Mascot --> Out
 ```
@@ -31,8 +31,8 @@ flowchart LR
 2. **Read.** Tavily crawls the company's own pages and searches what others write about it.
 3. **Understand.** Gemini 4 Neon turns measurements, screenshots and texts into a brand (tokens, voice, rules, an audit of intentional choices versus drift) and a company context in which every fact carries its source. Facts without a source are dropped.
 4. **Taste.** Four A/B pairs rendered in the brand: calm or bold, airy or dense, soft or crisp, restrained or vivid. A person only points; each choice becomes a rule. This works for companies without any design system.
-5. **Draw.** Gemini plans pictures of the company (positioning maps, flows, pricing) and three mascot directions with reasons. F13 draws them as SVG. inherit applies the brand on top, so the vectors stay alive: when the brand changes, every picture follows.
-6. **Choose.** A person picks the mascot and can add a note; the note means one more drawing that follows it.
+5. **Draw.** Gemini plans pictures of the company (positioning maps, flows, pricing). F13 draws them as SVG and inherit applies the brand on top, so the vectors stay alive: when the brand changes, every picture follows.
+6. **Characters.** Gemini 4 Neon plans three mascot ideas that differ in idea and in rendering (one from the logo or name, one from the product's object, one free character), looking at the real logo, the website and the person's taste. Gemini 3 Pro Image renders them from principles we learned from Starnotch's Tara and Staffel's mascot: one idea from the brand itself, a silhouette that reads as an avatar, a minimal face chosen per character, a rendering that suits the brand. A person picks one and can refine it with a note.
 
 Everything a person decides can be done on the web page or in Slack. Both reach the same run.
 
@@ -42,6 +42,7 @@ Everything a person decides can be done on the web page or in Slack. Both reach 
 - **Provenance.** Every color and rule says where it comes from: the website, the company's own files, a taste choice, or a correction in a named version. Taste choices open the card they were chosen from and the rule they became.
 - **Inspector.** Paste any agent's draft. inherit checks it exactly (palette, fonts) and with judgment (tone and fit), rewrites it on-brand, snaps any remaining off-palette color, removes anything that could run, and checks again. Before and after, with scores.
 - **Touchpoints.** A landing hero, a social post and an email header, laid out from the tokens and the taste, written in the brand voice, checked, with one round of self-correction.
+- **Mascot studio.** Every character tried is kept. Switch the mascot, refine one with a note (the same character, changed as asked), or ask for three new ideas.
 - **Inside sources.** Websites are often older than the brand. Files in `data/inside/<domain>/` (design tokens, guidelines, notes, images) win over the website and are cited as `inside:<file>`. A file named `mascot*` is the company's own mascot and is used as it is. Gradients and materials (liquid glass, grain) become tokens too.
 
 ## For agents
@@ -67,9 +68,9 @@ The context repository (`data/context/<domain>/`) is plain Markdown and JSON, re
 
 | Partner | Use in inherit |
 |---|---|
-| Google DeepMind | Gemini 4 Neon for brand and company analysis (screenshots, measurements and texts in one call); Gemini 4 Hydrogen for taste pairs, corrections, the checker's judgment, the inspector's rewrite and the touchpoint copy |
+| Google DeepMind | Gemini 4 Neon for brand and company analysis and for planning characters; Gemini 4 Hydrogen for taste pairs, corrections, the checker's judgment, the inspector's rewrite and the touchpoint copy; Gemini 3 Pro Image renders and refines every character |
 | Tavily | `/crawl` for the company's own pages, `/search` for the outside view (press, reviews, competitors) |
-| F13 | Espresso draws every picture and mascot option as SVG; inherit recolors the vectors in the brand |
+| F13 | Espresso draws every picture of the company as SVG; inherit recolors the vectors in the brand |
 | Aikido | Repository scan for code, dependencies and secrets; findings fixed (see Security) |
 
 ## Security
@@ -107,7 +108,8 @@ Mention the bot with a company website and it builds the brand in the thread: pr
 ## Limits we know
 
 - One run at a time: a run drives a real browser and paid APIs.
-- F13 sometimes drifts from a mascot concept; that is why a person chooses from three, can add a note, or brings the company's own mascot.
+- Image models sometimes miss a detail of a character idea; that is why a person chooses from three, refines with a note, or brings the company's own mascot.
+- Gemini 4 can render images itself, but not in our region yet; characters use Gemini 3 Pro Image.
 - The outside search can catch namesakes (a costume shop called Starnotch). Only facts the model cites survive, and citations must point to a source it was given.
 
 ## Development

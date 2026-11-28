@@ -10,12 +10,13 @@ import type { Brand } from "./brand/schema.ts";
 import { analyzeCompany } from "./context/analyze.ts";
 import { renderRepository, renderVisualsIndex } from "./context/render.ts";
 import { describeOwnMascot, planVisuals } from "./visuals/plan.ts";
-import type { MascotOption } from "./visuals/plan.ts";
 import { drawOne, drawPictures } from "./visuals/render.ts";
 import { BrandStore } from "./store/db.ts";
 import { applyTaste, planTaste } from "./taste.ts";
 import { touchpointsFor } from "./touchpoints.ts";
-import { refineCandidate, renderIdeas } from "./mascot-studio.ts";
+import { planIdeas, refineCandidate, renderIdeas } from "./mascot-studio.ts";
+import type { Idea } from "./mascot-studio.ts";
+import { svgToPng } from "./svg-png.ts";
 import { readInside } from "./inside.ts";
 import { hostDir, within } from "./paths.ts";
 import type { Axis, TastePreview } from "./taste.ts";
@@ -23,6 +24,7 @@ import type { Axis, TastePreview } from "./taste.ts";
 export type Stage = "look" | "read" | "brand" | "company" | "taste" | "plan" | "choose" | "draw";
 
 export type ChoiceOption = { id: string; name: string; concept: string; why: string; personality: string; file: string | null; preview?: TastePreview };
+type StudioOption = ChoiceOption & { candidateId?: string };
 export type Question = { id: string; kind: "mascot" | "taste"; title: string; options: ChoiceOption[]; step?: { index: number; total: number } };
 export type Answer = { optionId: string; comment?: string };
 
@@ -187,8 +189,17 @@ export async function runPipeline(rawUrl: string, emit: (e: RunEvent) => void, o
 
   // 5. Make the company visible.
   if (opts.visuals !== false) {
-    const { plan } = await timed("plan", () => planVisuals(brand, companyResult.context, contextModel));
-    emit({ type: "plan", mascots: inside?.mascot ? [] : plan.mascotOptions.map((m) => m.name), pictures: plan.visuals.map((v) => v.title) });
+    // Pictures and characters are planned at the same time. Characters get the real logo and the
+    // website as they look, so the first three ideas already fit the brand and the person's taste.
+    const own = inside?.mascot;
+    const logo = brand.assets.logos[0]?.svg;
+    const logoPng = logo ? await svgToPng(logo, 256).catch(() => null) : null;
+    const refs = { logoPng, screenshot };
+    const [{ plan }, ideas] = await Promise.all([
+      timed("plan", () => planVisuals(brand, companyResult.context, contextModel)),
+      own ? Promise.resolve([] as Idea[]) : planIdeas(brand, companyResult.context, [], undefined, refs).catch(() => planIdeas(brand, companyResult.context, [], undefined, refs)),
+    ]);
+    emit({ type: "plan", mascots: ideas.map((m) => m.name), pictures: plan.visuals.map((v) => v.title) });
     const index: Parameters<typeof renderVisualsIndex>[2] = [];
     const save = async (v: Awaited<ReturnType<typeof drawOne>>, dir: string) => {
       const file = `${dir}/${v.id}.svg`;
@@ -209,24 +220,22 @@ export async function runPipeline(rawUrl: string, emit: (e: RunEvent) => void, o
       emit({ type: "visual", id: v.id, title: v.title, kind: v.kind, file, checkScore: v.checkScore, error: v.error });
     });
 
-    // The company's own mascot, if its files have one: used as it is, nobody has to choose.
-    const own = inside?.mascot;
-    // Three mascot directions, drawn as previews, for a person to choose from.
+    // The company's own mascot, if its files have one, is used as it is; otherwise a person chooses from three.
     const { chosen, comment, options } = await timed("choose", async () => {
       if (own) {
         const ext = path.extname(own.file).toLowerCase();
         await mkdir(within(outDir, "brand/mascot"), { recursive: true });
         await copyFile(own.file, within(outDir, `brand/mascot/mascot${ext}`));
         const option = await describeOwnMascot(brand, { name: own.name, mimeType: own.mimeType, data: (await readFile(own.file)).toString("base64") });
-        const chosen = { id: "own", name: option.name, concept: option.concept, why: option.why, personality: option.personality, file: `brand/mascot/mascot${ext}`, option };
-        return { chosen, comment: undefined, options: [] as (ChoiceOption & { option: MascotOption; candidateId?: string })[] };
+        const chosen: StudioOption = { id: "own", name: option.name, concept: option.concept, why: option.why, personality: option.personality, file: `brand/mascot/mascot${ext}` };
+        return { chosen, comment: undefined, options: [] as StudioOption[] };
       }
-      // Three characters rendered in our art direction; every one stays in the mascot studio.
-      const made = await renderIdeas(outDir, brand, plan.mascotOptions.map((o) => ({ name: o.name, concept: o.concept, why: o.why, personality: o.personality, form: o.request })));
-      const options: (ChoiceOption & { option: MascotOption; candidateId?: string })[] = plan.mascotOptions.map((o, i) => ({
-        id: o.id, name: o.name, concept: o.concept, why: o.why, personality: o.personality, file: made[i]?.file ?? null, option: o, candidateId: made[i]?.id,
+      // Three characters, each rendered as its own idea; every one stays in the mascot studio.
+      const made = await renderIdeas(outDir, brand, ideas);
+      const options: StudioOption[] = ideas.map((o, i) => ({
+        id: ["a", "b", "c"][i] ?? `o${i}`, name: o.name, concept: o.concept, why: o.why, personality: o.personality, file: made[i]?.file ?? null, candidateId: made[i]?.id,
       }));
-      const question: Question = { id: "mascot", kind: "mascot", title: `Which mascot fits ${brand.identity.name}?`, options: options.map(({ option: _o, candidateId: _c, ...rest }) => rest) };
+      const question: Question = { id: "mascot", kind: "mascot", title: `Which mascot fits ${brand.identity.name}?`, options: options.map(({ candidateId: _c, ...rest }) => rest) };
       emit({ type: "question", question });
       const answer = (await opts.ask?.(question)) ?? null;
       const pick = options.find((o) => o.id === answer?.optionId && o.file) ?? options.find((o) => o.file) ?? options[0];
@@ -235,11 +244,10 @@ export async function runPipeline(rawUrl: string, emit: (e: RunEvent) => void, o
     });
 
     // The chosen character becomes the mascot; a note refines that same character once more.
-    const mascotOption = chosen.option;
+    const mascotOption = chosen;
     let mascotFile = chosen.file;
-    const candidateId = "candidateId" in chosen ? chosen.candidateId : undefined;
-    if (comment && candidateId) {
-      const refined = await refineCandidate(outDir, brand, candidateId, comment).catch((err: unknown) => {
+    if (comment && chosen.candidateId) {
+      const refined = await refineCandidate(outDir, brand, chosen.candidateId, comment).catch((err: unknown) => {
         console.error("refine skipped:", err instanceof Error ? err.message : err);
         return null;
       });
@@ -253,7 +261,7 @@ export async function runPipeline(rawUrl: string, emit: (e: RunEvent) => void, o
       ...brand,
       assets: { ...brand.assets, mascot: { name: mascotOption.name, personality: mascotOption.personality, images: mascotFile ? [{ expression: "main", path: mascotFile }] : [] } },
     });
-    const mascotMeta = { name: mascotOption.name, concept: mascotOption.concept, personality: mascotOption.personality, why: mascotOption.why, comment, chosen: chosen.id, options: options.map(({ option: _o, candidateId: _c, ...rest }) => rest) };
+    const mascotMeta = { name: mascotOption.name, concept: mascotOption.concept, personality: mascotOption.personality, why: mascotOption.why, comment, chosen: chosen.id, options: options.map(({ candidateId: _c, ...rest }) => rest) };
     await writeFile(within(outDir, "brand", "visuals.md"), renderVisualsIndex(brand, mascotMeta, index));
     await writeFile(within(outDir, "visuals.json"), JSON.stringify({ mascot: mascotMeta, visuals: index }, null, 2));
   }

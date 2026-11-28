@@ -1,4 +1,5 @@
-import { writeFile } from "node:fs/promises";
+import { readFile, writeFile } from "node:fs/promises";
+import { svgToPng } from "@/lib/svg-png.ts";
 import { loadRepo } from "@/lib/repo.ts";
 import type { VisualsIndex } from "@/lib/repo.ts";
 import { repoDir } from "@/lib/pipeline.ts";
@@ -35,7 +36,12 @@ export async function POST(request: Request, { params }: { params: Promise<{ hos
   try {
     const dir = repoDir(host);
     if (body.action === "ideas") {
-      const ideas = await planIdeas(repo.brand, repo.company, await loadCandidates(dir), note || undefined);
+      const logo = repo.brand.assets.logos[0]?.svg;
+      const refs = {
+        logoPng: logo ? await svgToPng(logo, 256).catch(() => null) : null,
+        screenshot: await readFile(within(dir, "screenshot.png")).catch(() => null),
+      };
+      const ideas = await planIdeas(repo.brand, repo.company, await loadCandidates(dir), note || undefined, refs);
       await renderIdeas(dir, repo.brand, ideas, note || undefined);
     } else if (body.action === "refine") {
       if (!id || !note) return Response.json({ error: "Pick a character and say what to change." }, { status: 400 });

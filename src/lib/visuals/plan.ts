@@ -5,7 +5,6 @@ import type { Brand } from "../brand/schema.ts";
 import type { CompanyContext } from "../context/schema.ts";
 import { generate, parseJson } from "../gemini.ts";
 import type { GeminiResult } from "../gemini.ts";
-import { FORM_RULES } from "./character.ts";
 
 export const MascotOptionSchema = z.object({
   id: z.enum(["a", "b", "c"]),
@@ -18,7 +17,6 @@ export const MascotOptionSchema = z.object({
 export type MascotOption = z.infer<typeof MascotOptionSchema>;
 
 export const VisualPlanSchema = z.object({
-  mascotOptions: z.array(MascotOptionSchema).length(3),
   visuals: z
     .array(z.object({
       id: z.string().regex(/^[a-z0-9-]+$/),
@@ -46,14 +44,6 @@ Use only facts from the context you are given. Write in English.`;
 
 const SPEC = `Return one JSON object, nothing else:
 {
-  "mascotOptions": [ three clearly different directions, ids "a", "b", "c":
-    { "id": "a"|"b"|"c",
-      "name": string (a short first name),
-      "concept": string (what the mascot is, one sentence),
-      "why": string (why it fits THIS company, citing concrete facts from the context, two sentences),
-      "personality": string (one sentence, in the brand's voice),
-      "request": string (the character's form only, following the character rules) }
-  ] (three ideas; character rules: ${FORM_RULES}),
   "visuals": [ { "id": string (kebab-case), "title": string, "kind": "chart"|"diagram"|"map", "request": string (full F13 request with data), "basedOn": string (which facts) } ] (4 to 6: a 2x2 positioning matrix against named competitors, a map of the headquarters region if known, a timeline of dated milestones if known, a chart of pricing plans if public, a mind map of the messaging pillars, a flowchart of how the product works)
 }
 Skip a visual when the context lacks its facts.`;
