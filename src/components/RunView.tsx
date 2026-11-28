@@ -196,8 +196,18 @@ export function RunView({ id, startedAt }: { id: string; startedAt?: number }) {
 
   useEffect(() => {
     const source = new EventSource(`/api/runs/${id}/events`);
-    source.onmessage = (m) => setState((s) => reduce(s, JSON.parse(m.data) as RunEvent));
-    source.onerror = () => source.close();
+    // Every connect replays the whole run, so a reconnect (a proxy may cut a long stream) starts clean.
+    source.onopen = () => setState(initial());
+    source.onmessage = (m) => {
+      const e = JSON.parse(m.data) as RunEvent;
+      setState((s) => reduce(s, e));
+      if (e.type === "done" || e.type === "error") source.close();
+    };
+    // The browser reconnects by itself; only a closed source is final (the run is gone, e.g. after a restart).
+    source.onerror = () => {
+      if (source.readyState !== EventSource.CLOSED) return;
+      setState((s) => (s.done || s.error ? s : { ...s, error: "The connection to this build was lost. Start it again if it does not come back." }));
+    };
     return () => source.close();
   }, [id]);
 

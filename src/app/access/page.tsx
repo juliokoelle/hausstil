@@ -4,7 +4,7 @@ import { AccessForm } from "@/components/AccessForm.tsx";
 export default async function AccessPage({ searchParams }: { searchParams: Promise<{ next?: string }> }) {
   const { next } = await searchParams;
   // Only paths on this site, never another origin.
-  const back = typeof next === "string" && next.startsWith("/") && !next.startsWith("//") ? next : "/";
+  const back = typeof next === "string" && /^\/(?![/\\])[^\\\s]*$/.test(next) ? next : "/";
   return (
     <>
       <header className="bar">
