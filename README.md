@@ -2,27 +2,91 @@
 
 Every agent. Your identity.
 
-inherit reads a website, understands the company and turns its brand into a living system: a guideline with an audit of what is intentional and what is drift, a mascot, and on-brand documents. Any agent can use the brand through an MCP server, a checker tells when an output is off-brand, and corrections become new rules. Tara, our assistant, turns client conversations into on-brand follow-ups, with the conversation processed locally.
+Agents now write a company's emails, slides, pages and posts. None of them knows the brand: the guideline is a PDF nobody reads, so every output drifts a little further from it. inherit turns a company's identity into something agents can read, follow and be checked against, and keeps it alive when people correct it.
+
+Paste a company URL. A few minutes later there is a brand system with a showroom, a context repository with every fact cited, a mascot, pictures of the company drawn in the brand, three touchpoints, a checker that fixes off-brand work, and an MCP server so any agent can use all of it.
 
 Built at Big Berlin Hack, Berlin, 28 to 29 November 2026, by Julio Koelle and Julien Schömann.
 
-## Status
+## What happens to one URL
 
-Work in progress during the hackathon. The full design is in [docs/design.md](docs/design.md).
+```mermaid
+flowchart LR
+  URL[Company URL] --> Look[Look<br/>Chrome measures colors, type,<br/>radii, motion, logo]
+  URL --> Read[Read<br/>Tavily crawls the site,<br/>searches the outside view]
+  Inside[Inside sources<br/>the company's own files] --> Brand
+  Look --> Brand[Understand the brand<br/>Gemini 4 Neon]
+  Read --> Brand
+  Read --> Company[Understand the company<br/>Gemini 4 Neon, cited facts only]
+  Inside --> Company
+  Brand --> Taste[Taste<br/>four A/B choices,<br/>a person points]
+  Taste --> Plan[Plan pictures and mascot<br/>Gemini]
+  Plan --> Draw[Draw<br/>F13 SVGs, inherit applies the brand]
+  Plan --> Mascot[Mascot<br/>three options, a person chooses]
+  Draw --> Out[Showroom · repository · MCP · Slack]
+  Mascot --> Out
+```
+
+1. **Look.** A headless Chrome opens the site and measures what is really there: colors weighted by area, fonts by text length, radii, shadows, easing curves, buttons, the logo.
+2. **Read.** Tavily crawls the company's own pages and searches what others write about it.
+3. **Understand.** Gemini 4 Neon turns measurements, screenshots and texts into a brand (tokens, voice, rules, an audit of intentional choices versus drift) and a company context in which every fact carries its source. Facts without a source are dropped.
+4. **Taste.** Four A/B pairs rendered in the brand: calm or bold, airy or dense, soft or crisp, restrained or vivid. A person only points; each choice becomes a rule. This works for companies without any design system.
+5. **Draw.** Gemini plans pictures of the company (positioning maps, flows, pricing) and three mascot directions with reasons. F13 draws them as SVG. inherit applies the brand on top, so the vectors stay alive: when the brand changes, every picture follows.
+6. **Choose.** A person picks the mascot and can add a note; the note means one more drawing that follows it.
+
+Everything a person decides can be done on the web page or in Slack. Both reach the same run.
+
+## What keeps it alive
+
+- **Corrections in plain words.** "Warmer", "never use pure black", "a green accent for calls to action, sparingly." Each becomes a rule and a new version; colors, pictures and touchpoints follow at once.
+- **Provenance.** Every color and rule says where it comes from: the website, the company's own files, a taste choice, or a correction in a named version. Taste choices open the card they were chosen from and the rule they became.
+- **Inspector.** Paste any agent's draft. inherit checks it exactly (palette, fonts) and with judgment (tone and fit), rewrites it on-brand, snaps any remaining off-palette color, removes anything that could run, and checks again. Before and after, with scores.
+- **Touchpoints.** A landing hero, a social post and an email header, laid out from the tokens and the taste, written in the brand voice, checked, with one round of self-correction.
+- **Inside sources.** Websites are often older than the brand. Files in `data/inside/<domain>/` (design tokens, guidelines, notes, images) win over the website and are cited as `inside:<file>`. A file named `mascot*` is the company's own mascot and is used as it is. Gradients and materials (liquid glass, grain) become tokens too.
+
+## For agents
+
+The MCP server gives any agent the brand and a way to be checked:
+
+| Tool | What it does |
+|---|---|
+| `list_brands` | Brands in the repository |
+| `get_brand` | Voice, rules and tokens of one brand, to follow before creating anything |
+| `check_output` | Verdict on a draft: on-brand, fix (with what to change), or needs a human |
+| `fix_output` | The draft rewritten on-brand, with both verdicts |
+| `correct_brand` | A correction in plain words becomes a rule and a new version |
+| `build_brand` | Build a brand from a URL |
+
+```bash
+claude mcp add inherit -- node /absolute/path/to/inherit/scripts/mcp.ts
+```
+
+The context repository (`data/context/<domain>/`) is plain Markdown and JSON, readable by any agent without inherit running.
 
 ## Partner technologies
 
-| Partner | Role |
+| Partner | Use in inherit |
 |---|---|
-| Google DeepMind (Gemini) | Brand analysis, mascot, checker, follow-up text |
-| Tavily | Website extraction |
-| F13 | On-brand SVG documents |
-| Gradium | Tara's voice |
-| Aikido | Security scanning |
+| Google DeepMind | Gemini 4 Neon for brand and company analysis (screenshots, measurements and texts in one call); Gemini 4 Hydrogen for taste pairs, corrections, the checker's judgment, the inspector's rewrite and the touchpoint copy |
+| Tavily | `/crawl` for the company's own pages, `/search` for the outside view (press, reviews, competitors) |
+| F13 | Espresso draws every picture and mascot option as SVG; inherit recolors the vectors in the brand |
+| Aikido | Repository scan for code, dependencies and secrets; findings fixed (see Security) |
+
+## Security
+
+inherit fetches URLs people type, reads and writes files, renders model output and calls paid APIs, so it treats all of that as hostile:
+
+- **Server-side requests** go only to public addresses: DNS is resolved and private, loopback and link-local ranges are refused.
+- **Paths** are confined: hostnames must look like hostnames, and every joined path must stay inside its folder. Found by Aikido: the URL `http://..` has the hostname `..`, which would have pointed a run at `data/` itself. Fixed in `src/lib/paths.ts`, with tests.
+- **Slack payloads** are accepted only in the shape the bot sent; request URLs are built from checked segments (Aikido: possible SSRF, fixed).
+- **Model output is data.** Drafts and rewrites render in a sandboxed frame without scripts; rewrites lose scripts, event handlers and `javascript:` links; brand gradients pass only as plain CSS gradients; SVGs are shown as images.
+- **Secrets** live in `.env`, never in the repository; a gitleaks pre-commit hook scans every commit.
+- **Dependencies:** `npm audit` reports none. Aikido flags `nanoid` 3.3.20, used by `postcss` at build time where no user input reaches it; no patched 3.x release exists and `postcss` requires 3.x.
+- inherit runs on the user's machine and has no login. Do not expose it to the internet without an access gate in front.
 
 ## Run it
 
-Requirements: Node 25, Google Chrome (used headless to read websites), API keys in `.env` (see `.env.example`).
+Requirements: Node 25, Google Chrome (used headless), API keys in `.env` (see `.env.example`: Gemini, Tavily, F13; Slack optional).
 
 ```bash
 npm install
@@ -30,27 +94,31 @@ cp -n .env.example .env   # -n never overwrites an existing .env
 npm run dev -- -p 3010
 ```
 
-Open http://localhost:3010, paste a company URL, and choose the mascot when inherit asks.
-
-From the command line, the same pipeline: `node --env-file=.env scripts/context.ts qontext.ai`.
+Open http://localhost:3010 and paste a company URL. From the command line: `node --env-file=.env scripts/context.ts qontext.ai`.
 
 ### In Slack
 
-Mention the bot with a company website and it builds the brand in the thread: progress, the three mascot options with buttons (and an optional note), then the link to the showroom. Answers from Slack and from the web page reach the same run.
+Mention the bot with a company website and it builds the brand in the thread: progress, the four taste choices (one tap each), the three mascot options with an optional note, then the link to the showroom.
 
-1. Create a Slack app with Socket Mode on (app-level token with `connections:write`), bot scopes `app_mentions:read`, `chat:write`, `files:write`, the bot event `app_mention`, and Interactivity on.
-2. Put `SLACK_APP_TOKEN` (xapp-...) and `SLACK_BOT_TOKEN` (xoxb-...) in `.env`, invite the bot to a channel.
+1. Create a Slack app with Socket Mode (app-level token with `connections:write`), bot scopes `app_mentions:read`, `chat:write`, `files:write`, the bot event `app_mention`, and Interactivity on.
+2. Put `SLACK_APP_TOKEN` (xapp-...) and `SLACK_BOT_TOKEN` (xoxb-...) in `.env` and invite the bot to a channel.
 3. With the web app running: `npm run slack`, then `@inherit qontext.ai`.
+
+## Limits we know
+
+- One run at a time: a run drives a real browser and paid APIs.
+- F13 sometimes drifts from a mascot concept; that is why a person chooses from three, can add a note, or brings the company's own mascot.
+- The outside search can catch namesakes (a costume shop called Starnotch). Only facts the model cites survive, and citations must point to a source it was given.
 
 ## Development
 
-Secrets live in `.env` (see `.env.example`) and never in the repository. Enable the secret scan before your first commit:
-
 ```bash
-git config core.hooksPath .githooks
+git config core.hooksPath .githooks   # secret scan before every commit
+npm test                              # 32 tests
+npm run typecheck
 ```
 
-Tests: `npm test`. Types: `npm run typecheck`.
+The design notes are in [docs/design.md](docs/design.md).
 
 ## License
 
