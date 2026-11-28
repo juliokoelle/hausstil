@@ -52,13 +52,12 @@ Every step ends in a demo we could show on its own. Later steps never block earl
 - Three A/B questions for people who cannot name their design language: calm or loud tone, round or sharp shapes, dense or airy layout.
 - Each choice becomes a rule with source "chosen".
 
-### Step 6 (upgrade): our own small model with Distil Labs
+### Step 6: measured cost, local model against Gemini
 
 - Task: transcript chunk in, JSON list of commitments, decisions and next steps out. Languages: English, German, French, Spanish, Portuguese.
-- Training data: fictional conversations only, a few dozen seed examples per language plus a held-out test set.
-- The fine-tuned model replaces the base model in the local model slot.
-- Evaluation on the held-out set: base model, fine-tuned model and Gemini side by side, accuracy, latency and cost per 1,000 conversations.
-- Stop point: if the fine-tuned model is not running locally by Sun 09:00, the base model stays.
+- The local model slot runs an open small model (Gemma via Ollama), no fine-tuning during the hackathon.
+- Evaluation on a held-out set of fictional conversations: local model and Gemini side by side, accuracy, latency and cost per 1,000 conversations.
+- Fine-tuning a task-specific small model is a follow-up after the hackathon.
 
 ### Step 7: Tara's voice with Gradium
 
@@ -79,7 +78,7 @@ Browser UI (Next.js, runs on localhost)
   |-- Mascot: Gemini image model
   |-- Applications: F13 (SVG) -> PDF; hero section built by any agent through the MCP
   |-- Checker: deterministic checks + Gemini judgment with confidence
-  |-- Tara: recording -> whisper.cpp (local) -> local model slot (base model, later Distil) -> follow-up
+  |-- Tara: recording -> whisper.cpp (local) -> local model slot (Gemma via Ollama) -> follow-up
   |-- Voice: Gradium TTS
   |
 Brand MCP server (stdio) reading the same brand store
@@ -121,7 +120,6 @@ The same shape works for a two-person startup and for a company with sub-brands:
 | Google DeepMind (Gemini) | Brand analysis from screenshot and styles, mascot, checker, follow-up text, comparison baseline |
 | Tavily | Website extraction |
 | F13 | On-brand SVG documents |
-| Distil Labs | Fine-tuned small model for local extraction (upgrade) |
 | Gradium | Tara's voice |
 | Aikido | Security scanning from the first commit |
 
@@ -130,7 +128,7 @@ The same shape works for a two-person startup and for a company with sub-brands:
 - Site blocks the crawler or the headless browser: fall back to Tavily content only and say which signals are missing. Five tested URLs are cached for the demo.
 - Gemini returns invalid JSON: validate against the schema, retry once with the validation error, then show partial results.
 - F13 unavailable: render the same layout from our own SVG template filled with brand tokens.
-- Local model too slow or wrong: keep the base model, show the comparison as is.
+- Local model too slow or wrong: show the comparison as measured, let Gemini handle extraction when online.
 - No network during the conversation: recording, transcription and extraction keep working, follow-up waits.
 
 ## 10. Testing and evaluation
@@ -158,7 +156,7 @@ The same shape works for a two-person startup and for a company with sub-brands:
 
 ## 13. Open questions
 
-- Can one project enter two tracks (Qontext and Distil Labs)? Do track partners and Aikido count toward the four partner technologies?
+- Do track partners (F13) and Aikido count toward the four partner technologies?
 - Which Gemini model fits each task: decided after listing the available models with our key.
 - F13 API details: taken from the event channel.
 - Does Qontext offer an API we could push the brand into?

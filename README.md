@@ -17,7 +17,6 @@ Work in progress during the hackathon. The full design is in [docs/design.md](do
 | Google DeepMind (Gemini) | Brand analysis, mascot, checker, follow-up text |
 | Tavily | Website extraction |
 | F13 | On-brand SVG documents |
-| Distil Labs | Fine-tuned small model for local extraction |
 | Gradium | Tara's voice |
 | Aikido | Security scanning |
 
