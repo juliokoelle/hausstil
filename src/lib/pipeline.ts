@@ -1,5 +1,5 @@
 // URL -> context repository, as a stream of events the interface shows live.
-import { mkdir, readFile, writeFile, access, rm, copyFile } from "node:fs/promises";
+import { mkdir, readFile, writeFile, access, copyFile } from "node:fs/promises";
 import path from "node:path";
 import { capture, normalizeUrl } from "./extract/capture.ts";
 import { crawlSite, searchOutside } from "./extract/tavily.ts";
@@ -20,6 +20,7 @@ import type { Idea } from "./mascot-studio.ts";
 import { svgToPng } from "./svg-png.ts";
 import { readInside } from "./inside.ts";
 import { hostDir, within } from "./paths.ts";
+import { dropPrevious, restorePrevious, setAside } from "./previous.ts";
 import type { Axis, TastePreview } from "./taste.ts";
 
 export type Stage = "look" | "read" | "brand" | "company" | "taste" | "plan" | "choose" | "draw" | "guide";
@@ -58,6 +59,17 @@ export const hostOf = (url: string) => new URL(normalizeUrl(url)).hostname.repla
 const exists = (p: string) => access(p).then(() => true, () => false);
 
 export async function runPipeline(rawUrl: string, emit: (e: RunEvent) => void, opts: PipelineOptions = {}): Promise<Brand> {
+  try {
+    return await buildBrand(rawUrl, emit, opts);
+  } catch (err) {
+    // A half-built brand never replaces a finished one: the brand from before comes back.
+    const host = (() => { try { return hostOf(rawUrl); } catch { return null; } })();
+    if (host) await restorePrevious(host).catch((e: unknown) => console.error("restore failed:", e));
+    throw err;
+  }
+}
+
+async function buildBrand(rawUrl: string, emit: (e: RunEvent) => void, opts: PipelineOptions): Promise<Brand> {
   const brandModel = opts.brandModel ?? "gemini-4-neon";
   const contextModel = opts.contextModel ?? "gemini-4-neon";
   const url = normalizeUrl(rawUrl);
@@ -88,9 +100,10 @@ export async function runPipeline(rawUrl: string, emit: (e: RunEvent) => void, o
     await writeFile(within(cacheDir, "signals.json"), JSON.stringify({ ...c, screenshot: undefined, fullPage: undefined }, null, 2));
     return c;
   });
-  // Start a clean repository and show the screenshot right away.
+  // Start a clean repository and show the screenshot right away. A finished brand that was here waits
+  // aside until this run has written its brand.json (src/lib/previous.ts).
   const outDir = repoDir(host);
-  await rm(outDir, { recursive: true, force: true });
+  await setAside(host);
   await mkdir(outDir, { recursive: true });
   await copyFile(within(cacheDir, "viewport.png"), within(outDir, "screenshot.png"));
   emit({
@@ -268,6 +281,7 @@ export async function runPipeline(rawUrl: string, emit: (e: RunEvent) => void, o
   }
   store.close();
   await writeFile(within(outDir, "brand.json"), JSON.stringify(brand, null, 2));
+  await dropPrevious(host);
   // The full guideline and the mascot concept come last: they read everything above, the chosen mascot included.
   await timed("guide", () => writeGuideline(outDir, brand, companyResult.context)).catch((err: unknown) => {
     console.error("guideline skipped:", err instanceof Error ? err.message : err);

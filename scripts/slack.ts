@@ -95,6 +95,7 @@ socket.on("interactive", async ({ body, ack }) => {
 /** Mirror one run into a Slack thread, from its first event to the showroom link. */
 async function follow(runId: string, host: string, where: Thread): Promise<void> {
   const state: StatusState = { host, stages: {} };
+  let brandName: string | undefined;
   const status = await web.chat.postMessage({ channel: where.channel, thread_ts: where.threadTs, unfurl_links: false, unfurl_media: false, ...statusBlocks(state) } as never);
   const asked = new Map<string, { question: Question; ts?: string }>();
   let pending: ReturnType<typeof setTimeout> | null = null;
@@ -113,6 +114,7 @@ async function follow(runId: string, host: string, where: Thread): Promise<void>
         refresh();
         break;
       case "brand":
+        brandName = e.name;
         state.brandLine = `*${e.name}*: ${e.colors.map((c) => `\`${c.hex}\``).join(" ")} · ${e.fonts.join(", ")} · ${e.traits.join(", ").toLowerCase()}`;
         refresh();
         break;
@@ -153,14 +155,20 @@ async function follow(runId: string, host: string, where: Thread): Promise<void>
       case "done": {
         await new Promise((r) => setTimeout(r, 900));
         await web.chat.update({ channel: where.channel, ts: status.ts!, ...statusBlocks(state) } as never).catch(() => {});
+        // The closing word: where the brand now lives, for people and for agents.
         const link = `${PUBLIC}/b/${host}`;
+        const name = brandName ?? host;
+        const minutes = Math.max(1, Math.round(e.ms / 60_000));
         await web.chat.postMessage({
           channel: where.channel,
           thread_ts: where.threadTs,
-          text: `The brand for ${host} is ready: ${link}`,
+          text: `The brand system for ${name} is ready: ${link}`,
+          unfurl_links: false,
           blocks: [
-            { type: "section", text: { type: "mrkdwn", text: `*The brand for ${host} is ready* (v${e.version}, ${Math.round(e.ms / 1000)}s).\nGuideline, audit, mascot, pictures of the company and a context repository every agent can read.` } },
-            { type: "section", text: { type: "mrkdwn", text: `<${link}|Open the showroom>` } },
+            { type: "section", text: { type: "mrkdwn", text: `*The brand system for ${name} is ready.* Version ${e.version}, built in about ${minutes} min.` } },
+            { type: "section", text: { type: "mrkdwn", text: `*Your showroom:* <${link}|open ${name} in inherit>\nGuideline, mascot and its states, pictures of the company, touchpoints and every version. Correct it there in plain words; each correction becomes a new version.` } },
+            { type: "section", text: { type: "mrkdwn", text: `*For your agents:* the same brand as an MCP server and a skill file, so every draft starts on-brand and is checked against it. <${PUBLIC}/#agents|How agents read it>` } },
+            { type: "context", elements: [{ type: "mrkdwn", text: `Your system lives at <${link}|${link.replace(/^https?:\/\//, "")}>. Ask me again here any time.` }] },
           ],
         } as never);
         return;

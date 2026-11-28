@@ -5,9 +5,23 @@ import type { Browser } from "playwright-core";
 
 let browser: Promise<Browser> | null = null;
 
+// A browser that failed to start or crashed is forgotten, so the next picture starts a fresh one.
 function getBrowser(): Promise<Browser> {
-  browser ??= chromium.launch(chromeOptions());
-  return browser;
+  if (browser) return browser;
+  const launching: Promise<Browser> = chromium.launch(chromeOptions()).then(
+    (b) => {
+      b.on("disconnected", () => {
+        if (browser === launching) browser = null;
+      });
+      return b;
+    },
+    (e: unknown) => {
+      if (browser === launching) browser = null;
+      throw e;
+    },
+  );
+  browser = launching;
+  return launching;
 }
 
 export async function svgToPng(svg: string, size = 512, background = "#ffffff"): Promise<Buffer> {

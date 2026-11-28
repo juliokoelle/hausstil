@@ -146,14 +146,15 @@ export function GuidelineDeep({ brand, g }: { brand: Brand; g: Guideline }) {
       <Block title="Form and motion" note={g.form.grid}>
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
           <div>
-            <div className="flex flex-wrap items-end gap-5">
+            {/* One fixed column for the shapes, so they line up however long each label is. */}
+            <ul className="flex flex-col gap-3">
               {g.form.radii.map((r) => (
-                <div key={r.part} className="flex flex-col items-center gap-2">
-                  <span className="block h-14 w-20 border-2" style={{ borderColor: "var(--b-text)", borderRadius: Math.min(r.px, 40) }} />
-                  <span className="text-[12px] b-muted">{r.part} · {r.px}px</span>
-                </div>
+                <li key={r.part} className="grid grid-cols-[80px_minmax(0,1fr)] items-center gap-4">
+                  <span className="block h-12 w-20 border-2" style={{ borderColor: "var(--b-text)", borderRadius: Math.min(r.px, 24) }} />
+                  <span className="text-[13px] leading-[1.45]"><span className="mono">{r.px}px</span> <span className="b-muted">· {r.part}</span></span>
+                </li>
               ))}
-            </div>
+            </ul>
             <div className="mt-6"><List items={[`Shadow: ${g.form.shadow}`, `Focus: ${g.form.focus}`, ...g.form.layout]} /></div>
           </div>
           <div className="flex flex-col gap-3">

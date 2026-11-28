@@ -144,7 +144,7 @@ export const GUIDELINE_SPEC = `Return JSON only:
     "idea": the brand idea in one sentence,
     "values": 3 to 4 [ { "name": one word, "meaning": what it means for this company, "showsAs": how it shows in design or words } ],
     "metaphors": up to 4 images the name, mark or product suggest, each one sentence,
-    "register": { "between": [two well-known brands it sits between], "explanation": one sentence on what it takes from each },
+    "register": { "between": [two qualities it sits between, two to four plain words each, never a company, brand or product name], "explanation": one sentence on what it takes from each, naming no other company or product },
     "verdict": an honest judgment of the current identity: what is strong, what is generic or drifting, in 2 to 3 sentences
   },
   "color": {

@@ -68,7 +68,7 @@ export default async function BrandPage({ params }: { params: Promise<{ host: st
   // The proxy decided who this is: the admin or the owner of a private brand may change it, everyone else looks.
   const canEdit = (await headers()).get("x-inherit-authorized") === "1";
   const owner = await readOwner(host);
-  const { style } = brandTheme(brand);
+  const { style, native } = brandTheme(brand);
   const fontLinks = await usableFontLinks(brand);
   const t = brand.tokens;
   // The version in the URL makes every picture reload after a correction.
@@ -123,13 +123,13 @@ export default async function BrandPage({ params }: { params: Promise<{ host: st
         </div>
       </header>
 
-      <div className="brand" style={style as React.CSSProperties}>
+      <div className="brand" data-native={native} style={style as React.CSSProperties}>
         <main className="mx-auto max-w-[1120px] px-6">
           <section className="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_520px] gap-12 items-center py-16">
             <div className="rise">
               {logoSrc ? (
                 // eslint-disable-next-line @next/next/no-img-element
-                <img src={logoSrc} alt={`${brand.identity.name} logo`} className="h-8 w-auto mb-8" />
+                <img src={logoSrc} alt={`${brand.identity.name} logo`} className="b-logo h-8 w-auto mb-8" />
               ) : (
                 <p className="text-[15px] font-[650] mb-8">{brand.identity.name}</p>
               )}
