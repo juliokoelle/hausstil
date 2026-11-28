@@ -6,6 +6,9 @@ import type { Brand } from "./brand/schema.ts";
 import { CompanyContextSchema } from "./context/schema.ts";
 import type { CompanyContext } from "./context/schema.ts";
 import { DATA_DIR, repoDir } from "./pipeline.ts";
+import { originsFor } from "./provenance.ts";
+import type { Origins } from "./provenance.ts";
+import type { TastePair } from "./taste.ts";
 import { BrandStore } from "./store/db.ts";
 
 export type VisualsIndex = {
@@ -53,6 +56,8 @@ export async function loadRepo(host: string): Promise<{
   hasScreenshot: boolean;
   versions: { version: string; createdAt: string }[];
   changes: { version: string; instruction: string; summary: string }[];
+  origins: Origins;
+  tastePairs: TastePair[] | null;
 } | null> {
   if (!validHost(host)) return null;
   const dir = repoDir(host);
@@ -65,9 +70,12 @@ export async function loadRepo(host: string): Promise<{
     const hasScreenshot = all.includes("screenshot.png");
     const store = new BrandStore(path.join(DATA_DIR, "hausstil.sqlite"));
     const versions = store.versions(brand.identity.slug);
+    const history = [...versions].reverse().map((v) => store.get(brand.identity.slug, v.version)).filter((b): b is Brand => b !== null);
     store.close();
     const changes = parseChanges(await readFile(path.join(dir, "changes.md"), "utf8").catch(() => ""));
-    return { brand, company, visuals, files, hasScreenshot, versions, changes };
+    const origins = originsFor(brand, history, changes);
+    const tastePairs = await readFile(path.join(dir, "brand", "taste.json"), "utf8").then((t) => (JSON.parse(t) as { pairs: TastePair[] }).pairs, () => null);
+    return { brand, company, visuals, files, hasScreenshot, versions, changes, origins, tastePairs };
   } catch {
     return null;
   }

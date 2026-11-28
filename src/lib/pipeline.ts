@@ -163,10 +163,12 @@ export async function runPipeline(rawUrl: string, emit: (e: RunEvent) => void, o
         emit({ type: "answered", questionId: question.id, optionId: answer?.optionId ?? "", auto: !answer });
         picks.push({ axis: pair.axis, optionId: answer?.optionId ?? null });
       }
-      return applyTaste(brand, pairs, picks, brand.version);
+      return { brand: applyTaste(brand, pairs, picks, brand.version), pairs, picks };
     });
-    if (tasted.taste.length) {
-      brand = store.saveNewVersion(tasted);
+    if (tasted.brand.taste.length) {
+      brand = store.saveNewVersion(tasted.brand);
+      // The pairs stay in the repository, so the showroom can show what each choice looked like.
+      await writeFile(path.join(outDir, "brand", "taste.json"), JSON.stringify({ pairs: tasted.pairs, picks: tasted.picks }, null, 2));
       const tastedFiles = renderRepository(brand, companyResult.context, { url, generatedAt: new Date().toISOString(), pages, outside });
       for (const [file, content] of Object.entries(tastedFiles)) await writeFile(path.join(outDir, file), content);
     }

@@ -32,7 +32,34 @@ export type TastePreview = {
 
 export type TasteOption = { id: "a" | "b"; label: string; description: string; rule: string; preview: TastePreview };
 export type TastePair = { axis: Axis; ask: string; options: [TasteOption, TasteOption] };
-export type TasteChoice = { axis: Axis; choice: string; label: string };
+export type TasteChoice = { axis: Axis; choice: string; label: string; rule: string };
+export type TasteCopy = Pick<TastePreview, "headline" | "sub" | "cta" | "bullets">;
+
+/** One option of one axis as a card in the brand: the same card, one quality changed. */
+export function previewFor(brand: Brand, axis: Axis, id: "a" | "b", copy: TasteCopy): TastePreview {
+  const c = brand.tokens.colors;
+  const role = (...roles: string[]) => roles.map((r) => c.find((x) => x.role === r)?.hex).find(Boolean);
+  const heading = brand.tokens.typography.families.find((f) => f.role === "heading") ?? brand.tokens.typography.families[0];
+  const base: TastePreview = {
+    ...copy,
+    bg: role("background", "surface") ?? "#ffffff",
+    text: role("text", "primary") ?? "#111111",
+    accent: role("primary", "accent") ?? "#111111",
+    font: `'${(heading?.name ?? "system-ui").split(",")[0].replace(/['"]/g, "")}', system-ui, sans-serif`,
+    radius: brand.tokens.radii.mediumPx,
+    weight: 600,
+    size: 30,
+    density: "airy",
+    fill: "restrained",
+  };
+  const variant: Record<Axis, { a: Partial<TastePreview>; b: Partial<TastePreview> }> = {
+    tone: { a: { weight: 500, size: 28 }, b: { weight: 800, size: 36 } },
+    density: { a: { density: "airy" }, b: { density: "dense", size: 24 } },
+    shape: { a: { radius: 22 }, b: { radius: 2 } },
+    color: { a: { fill: "restrained" }, b: { fill: "vivid" } },
+  };
+  return { ...base, ...variant[axis][id] };
+}
 
 const CopySchema = z.object({
   pairs: z.array(z.object({
@@ -63,26 +90,6 @@ Return JSON only: { "pairs": [ { "axis": "tone"|"density"|"shape"|"color", "a": 
   });
   const copy = CopySchema.parse(parseJson(call.text));
 
-  const c = brand.tokens.colors;
-  const role = (...roles: string[]) => roles.map((r) => c.find((x) => x.role === r)?.hex).find(Boolean);
-  const base = {
-    bg: role("background", "surface") ?? "#ffffff",
-    text: role("text", "primary") ?? "#111111",
-    accent: role("primary", "accent") ?? "#111111",
-    font: `'${(brand.tokens.typography.families.find((f) => f.role === "heading") ?? brand.tokens.typography.families[0]).name.split(",")[0].replace(/['"]/g, "")}', system-ui, sans-serif`,
-    radius: brand.tokens.radii.mediumPx,
-    weight: 600,
-    size: 30,
-    density: "airy" as const,
-    fill: "restrained" as const,
-  };
-  const variant: Record<Axis, { a: Partial<TastePreview>; b: Partial<TastePreview> }> = {
-    tone: { a: { weight: 500, size: 28 }, b: { weight: 800, size: 36 } },
-    density: { a: { density: "airy" }, b: { density: "dense", size: 24 } },
-    shape: { a: { radius: 22 }, b: { radius: 2 } },
-    color: { a: { fill: "restrained" }, b: { fill: "vivid" } },
-  };
-
   return AXES.map((ax) => {
     const p = copy.pairs.find((x) => x.axis === ax.axis)!;
     const option = (id: "a" | "b"): TasteOption => {
@@ -92,7 +99,7 @@ Return JSON only: { "pairs": [ { "axis": "tone"|"density"|"shape"|"color", "a": 
         label: id === "a" ? ax.a : ax.b,
         description: v.description,
         rule: v.rule,
-        preview: { ...base, ...variant[ax.axis][id], headline: v.headline, sub: v.sub, cta: v.cta, bullets: v.bullets.slice(0, 3) },
+        preview: previewFor(brand, ax.axis, id, { headline: v.headline, sub: v.sub, cta: v.cta, bullets: v.bullets.slice(0, 3) }),
       };
     };
     return { axis: ax.axis, ask: ax.ask, options: [option("a"), option("b")] as [TasteOption, TasteOption] };
@@ -109,7 +116,7 @@ export function applyTaste(brand: Brand, pairs: TastePair[], picks: { axis: Axis
     const pair = pairs.find((p) => p.axis === pick.axis);
     const option = pair?.options.find((o) => o.id === pick.optionId);
     if (!pair || !option) continue;
-    taste.push({ axis: pick.axis, choice: option.id, label: option.label });
+    taste.push({ axis: pick.axis, choice: option.id, label: option.label, rule: option.rule });
     rules.push({ id: `r${nextId + rules.length}`, area: area[pick.axis], text: option.rule, source: "chosen", confidence: 1, sinceVersion: version });
   }
   return { ...brand, taste, rules: [...brand.rules, ...rules] };

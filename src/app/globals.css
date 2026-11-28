@@ -113,3 +113,5 @@ h1, h2, h3 { text-wrap: balance; letter-spacing: -0.02em; }
 .taste-option:focus-visible { outline: 2px solid var(--ink-1); outline-offset: 4px; border-radius: var(--r-sm); }
 @media (hover: hover) { .taste-option:hover > div { box-shadow: 0 0 0 2px var(--ink-1); } }
 .taste-option[disabled] { cursor: wait; }
+.brand .taste-chip { cursor: pointer; transition: border-color 160ms var(--ease); }
+.brand .taste-chip:focus-visible { outline: 2px solid var(--b-text); outline-offset: 3px; border-radius: 2px; }

@@ -1,7 +1,10 @@
+import { readFile } from "node:fs/promises";
+import path from "node:path";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { loadRepo } from "@/lib/repo.ts";
 import { brandTheme } from "@/lib/theme.ts";
+import { usableFontLinks } from "@/lib/fonts.ts";
 import { ThemeToggle } from "@/components/ThemeToggle.tsx";
 import { Pictures } from "@/components/showroom/Pictures.tsx";
 import { RepoBrowser } from "@/components/showroom/RepoBrowser.tsx";
@@ -9,6 +12,13 @@ import { MotionDemo } from "@/components/showroom/MotionDemo.tsx";
 import { CorrectBar } from "@/components/showroom/CorrectBar.tsx";
 import { Touchpoints } from "@/components/showroom/Touchpoints.tsx";
 import { Inspector } from "@/components/showroom/Inspector.tsx";
+import { TasteFingerprint } from "@/components/showroom/TasteFingerprint.tsx";
+import type { TasteItem } from "@/components/showroom/TasteFingerprint.tsx";
+import { AXES, previewFor } from "@/lib/taste.ts";
+import type { Axis, TasteCopy } from "@/lib/taste.ts";
+import type { Origin } from "@/lib/provenance.ts";
+import type { Touchpoints as TouchpointCopy } from "@/lib/touchpoints.ts";
+import { repoDir } from "@/lib/pipeline.ts";
 
 export const dynamic = "force-dynamic";
 
@@ -25,12 +35,24 @@ function Section({ n, title, note, children }: { n: string; title: string; note?
   );
 }
 
+function originLabel(o: Origin | undefined): string {
+  if (!o || o.kind === "site") return "From the site";
+  if (o.kind === "taste") return `Taste · ${o.label}`;
+  return `Correction v${o.version}`;
+}
+
+const words = (t: string, n: number) => {
+  const w = t.split(/\s+/);
+  return w.length > n ? `${w.slice(0, n).join(" ")}…` : t;
+};
+
 export default async function BrandPage({ params }: { params: Promise<{ host: string }> }) {
   const { host } = await params;
   const repo = await loadRepo(host);
   if (!repo) notFound();
-  const { brand, company, visuals, files, versions, hasScreenshot } = repo;
-  const { style, fontLinks } = brandTheme(brand);
+  const { brand, company, visuals, files, versions, hasScreenshot, origins, tastePairs } = repo;
+  const { style } = brandTheme(brand);
+  const fontLinks = await usableFontLinks(brand);
   const t = brand.tokens;
   // The version in the URL makes every picture reload after a correction.
   const file = (p: string) => `/api/brands/${host}/file?path=${encodeURIComponent(p)}&v=${brand.version}`;
@@ -38,6 +60,31 @@ export default async function BrandPage({ params }: { params: Promise<{ host: st
   const logoSrc = logo?.svg ? `data:image/svg+xml;utf8,${encodeURIComponent(logo.svg)}` : logo?.src;
   const pictures = (visuals?.visuals ?? []).filter((v) => !v.error && v.kind !== "mascot");
   const mascot = brand.assets.mascot;
+  // Each taste choice as the card it was chosen from; brands built before the pairs were kept get rebuilt cards.
+  const hero = await readFile(path.join(repoDir(host), "brand", "touchpoints.json"), "utf8").then((t) => (JSON.parse(t) as TouchpointCopy).hero, () => null);
+  const fallbackCopy: TasteCopy = {
+    headline: hero?.headline ?? words(brand.identity.oneLine, 5),
+    sub: hero?.sub ?? words(brand.identity.oneLine, 14),
+    cta: hero?.cta ?? "Get started",
+    bullets: company.products.slice(0, 3).map((p) => words(p.name, 5)),
+  };
+  const chosenRules = brand.rules.filter((r) => r.source === "chosen");
+  const tasteItems: TasteItem[] = brand.taste.flatMap((t, i) => {
+    const axis = AXES.find((a) => a.axis === t.axis);
+    if (!axis) return [];
+    const id = t.choice === "b" ? "b" : "a";
+    const otherId = id === "a" ? "b" : "a";
+    const pair = tastePairs?.find((p) => p.axis === t.axis);
+    const pick = (x: "a" | "b") => pair?.options.find((o) => o.id === x)?.preview ?? previewFor(brand, t.axis as Axis, x, fallbackCopy);
+    return [{
+      axis: t.axis,
+      label: t.label,
+      // Only a rule the brand still has; a later correction may have replaced it.
+      rule: [t.rule, pair?.options.find((o) => o.id === id)?.rule].find((r) => r && chosenRules.some((c) => c.text === r)) ?? (chosenRules.length === brand.taste.length ? chosenRules[i].text : ""),
+      chosen: pick(id),
+      other: { label: otherId === "a" ? axis.a : axis.b, preview: pick(otherId) },
+    }];
+  });
   const kindLabel = { intentional: "Intentional", drift: "Drift", conflict: "Conflict" } as const;
 
   return (
@@ -89,6 +136,14 @@ export default async function BrandPage({ params }: { params: Promise<{ host: st
                     <div className="font-[600] text-[14px]">{c.name}</div>
                     <div className="mono text-[12px] b-muted">{c.hex} · {c.role}</div>
                     <p className="text-[12px] b-muted mt-2 line-clamp-3">{c.usage}</p>
+                    {(() => {
+                      const o = origins.colors[c.hex.toLowerCase()];
+                      return o?.kind === "correction" ? (
+                        <p className="text-[12px] mt-2 font-[600]" title={o.instruction}>Added by correction v{o.version}: &ldquo;{words(o.instruction, 8)}&rdquo;</p>
+                      ) : (
+                        <p className="text-[12px] b-muted mt-2">From the site</p>
+                      );
+                    })()}
                   </div>
                 </div>
               ))}
@@ -143,22 +198,7 @@ export default async function BrandPage({ params }: { params: Promise<{ host: st
               </div>
             </div>
 
-            {brand.taste.length ? (
-              <div className="mt-10 b-card p-5">
-                <div className="flex items-baseline gap-3">
-                  <p className="font-[600]">Taste</p>
-                  <p className="ml-auto text-[13px] b-muted">Chosen by a person, four A/B pairs, each a rule</p>
-                </div>
-                <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-4">
-                  {brand.taste.map((tc) => (
-                    <div key={tc.axis} className="border-t b-line pt-3">
-                      <p className="text-[12px] b-muted">{tc.axis}</p>
-                      <p className="text-[17px] font-[600] mt-1">{tc.label}</p>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            ) : null}
+            {tasteItems.length ? <TasteFingerprint items={tasteItems} /> : null}
           </Section>
 
           {mascot ? (
@@ -232,7 +272,7 @@ export default async function BrandPage({ params }: { params: Promise<{ host: st
                   <span className="mono text-[12px] b-muted pt-[2px]">{String(i + 1).padStart(2, "0")}</span>
                   <span className="text-[13px] b-muted">{r.area}</span>
                   <span>{r.text}</span>
-                  <span className="mono text-[12px] b-muted">{r.source} · {r.confidence.toFixed(2)}</span>
+                  <span className="text-[12px] b-muted text-right" title={(() => { const o = origins.rules[r.id]; return o?.kind === "correction" ? o.instruction : undefined; })()}>{originLabel(origins.rules[r.id])}</span>
                 </li>
               ))}
             </ol>

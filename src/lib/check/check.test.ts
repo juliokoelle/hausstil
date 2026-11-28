@@ -74,3 +74,9 @@ test("text on a brand color is picked by contrast", async () => {
   assert.equal(readableOn("#1f232b"), "#ffffff");
   assert.equal(readableOn("#412bcf"), "#ffffff");
 });
+
+test("font names are tried as written and split at capitals", async () => {
+  const { fontNameVariants } = await import("../theme.ts");
+  assert.deepEqual(fontNameVariants("GeistMono"), ["GeistMono", "Geist Mono"]);
+  assert.deepEqual(fontNameVariants("Kode Mono"), ["Kode Mono"]);
+});

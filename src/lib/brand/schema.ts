@@ -80,7 +80,7 @@ export const BrandSchema = z.object({
     suggestion: z.string(),
   })),
   // The taste fingerprint: what a person chose on each axis (tone, density, shape, color).
-  taste: z.array(z.object({ axis: z.string(), choice: z.string(), label: z.string() })).default([]),
+  taste: z.array(z.object({ axis: z.string(), choice: z.string(), label: z.string(), rule: z.string().optional() })).default([]),
   version: z.string().regex(/^\d+\.\d+$/),
   parentVersion: z.string().nullable(),
   createdAt: z.string(),
