@@ -105,6 +105,11 @@ h1, h2, h3 { text-wrap: balance; letter-spacing: -0.02em; }
   background: var(--b-action); color: var(--b-on-action); font-weight: 600; border: 0; cursor: pointer; font: inherit;
   transition: transform var(--dur-press) var(--b-ease); }
 .brand .b-btn:active { transform: scale(.97); }
+/* F13 pictures open large in the brand's own surface. */
+.brand .pic-open { cursor: zoom-in; padding: 0; border: 0; background: none; }
+.brand dialog.lightbox { margin: auto; padding: 0; width: min(1100px, calc(100% - 32px)); max-height: calc(100dvh - 32px); overflow-y: auto;
+  border: 1px solid var(--b-line); border-radius: var(--b-radius-lg); background: var(--b-surface); color: var(--b-text); }
+.brand dialog.lightbox::backdrop { background: rgb(0 0 0 / .6); -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); }
 .brand .b-toggle { display: inline-flex; border: 1px solid var(--b-line); border-radius: var(--b-radius); overflow: hidden; }
 .brand .b-toggle button { font: inherit; font-size: 13px; padding: 6px 10px; min-height: 32px; background: transparent; border: 0; color: var(--b-muted); cursor: pointer; }
 .brand .b-toggle button[aria-pressed="true"] { background: var(--b-text); color: var(--b-bg); }
@@ -161,3 +166,19 @@ body.commenting [data-comment-section]:hover { outline: 2px solid var(--b-action
   background: var(--surface-2); border: 1px solid var(--line-1); border-radius: var(--r-sm); }
 .comment-text:focus { outline: none; border-color: var(--ink-2); }
 .comment-panel { position: fixed; z-index: 30; right: 16px; top: 72px; bottom: 84px; width: min(380px, calc(100% - 32px)); padding: 16px; overflow-y: auto; }
+
+/* Draw studio: suggestion chips and the drawings of this visit, in the brand's own lines and shape. */
+.brand .draw-chip { font: inherit; font-size: 13px; text-align: left; min-height: 36px; padding: 6px 12px; color: var(--b-text); background: transparent;
+  border: 1px solid var(--b-line); border-radius: var(--b-radius); cursor: pointer; transition: border-color 160ms var(--b-ease), transform var(--dur-press) var(--b-ease); }
+.brand .draw-chip:active { transform: scale(.97); }
+.brand .draw-chip[disabled] { cursor: default; opacity: .5; }
+.brand .draw-thumb { display: block; padding: 0; overflow: hidden; background: var(--b-bg); border: 1px solid var(--b-line); border-radius: var(--b-radius); cursor: pointer; }
+.brand .draw-thumb[aria-pressed="true"] { border-color: var(--b-text); box-shadow: 0 0 0 1px var(--b-text); }
+.brand .draw-chip:focus-visible, .brand .draw-thumb:focus-visible { outline: 2px solid var(--b-text); outline-offset: 2px; }
+@media (hover: hover) { .brand .draw-chip:not([disabled]):hover, .brand .draw-thumb:hover { border-color: var(--b-text); } }
+/* The wait and the error in the brand's light or dark, not the app's: .skeleton, .spinner and --crit follow the OS theme.
+   The error is a red pulled toward the brand's text, so it reads on the brand's surface in both modes. */
+.brand .draw-wait { background: color-mix(in srgb, var(--b-text) 7%, var(--b-surface)); border-radius: var(--b-radius); animation: shimmer 1.4s ease-in-out infinite; }
+.brand .draw-spinner { width: 14px; height: 14px; border-radius: 50%; border: 2px solid color-mix(in srgb, currentColor 30%, transparent); border-top-color: currentColor; animation: spin .8s linear infinite; }
+.brand .draw-error { color: color-mix(in srgb, var(--b-text) 40%, #e5484d); }
+@media (prefers-reduced-motion: reduce) { .brand .draw-chip { transition: none; } .brand .draw-wait { animation: none; } }

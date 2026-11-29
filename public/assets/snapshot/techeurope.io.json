@@ -56,6 +56,7 @@
   "pan-European"
  ],
  "taste": [],
+ "tastePairs": [],
  "mascot": {
   "name": "Bram",
   "concept": "A compact European power plug from the hackathon tables where prototypes are built.",
@@ -145,10 +146,10 @@
   ],
   "register": {
    "between": [
-    "Hacker News",
-    "Vercel"
+    "builder utility",
+    "technical polish"
    ],
-   "explanation": "Takes plain-text builder utility and anti-hype credibility from Hacker News, and dark monochrome precision with high-ambition technical polish from Vercel."
+   "explanation": "Takes the plain-text, anti-hype credibility of a builders' forum and pairs it with dark monochrome precision and high-ambition technical polish."
   },
   "verdict": "The core identity is genuinely distinctive: the Euro-glyph ASCII wordmark, dashed +---+ framing, and disciplined #09090b/#ffffff monochrome canvas signal instant engineering credibility. Current implementation drifts in CSS details\u20144.5% Inter font leakage, an unstyled #000000 sans-serif Subscribe button default, a 48px inherited body line-height, and 10px border-radius fighting the square ASCII boxes. Locking all controls to 0px Kode Mono and enforcing strict restraint on Terminal Green (#22c55e) will make the system bulletproof across sub-brands.",
   "colorJobs": [

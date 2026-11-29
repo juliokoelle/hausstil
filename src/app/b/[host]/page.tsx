@@ -8,6 +8,8 @@ import { isSafeGradient } from "@/lib/brand/schema.ts";
 import { usableFontLinks } from "@/lib/fonts.ts";
 import { ThemeToggle } from "@/components/ThemeToggle.tsx";
 import { Pictures } from "@/components/showroom/Pictures.tsx";
+import { DrawStudio } from "@/components/showroom/DrawStudio.tsx";
+import { drawSuggestions } from "@/lib/draw-request.ts";
 import { RepoBrowser } from "@/components/showroom/RepoBrowser.tsx";
 import { MotionDemo } from "@/components/showroom/MotionDemo.tsx";
 import { CorrectBar } from "@/components/showroom/CorrectBar.tsx";
@@ -37,6 +39,9 @@ import { repoDir } from "@/lib/pipeline.ts";
 import { within } from "@/lib/paths.ts";
 
 export const dynamic = "force-dynamic";
+
+// Type specimens are cut with "…" at the side only: the brand's tight line height must not cut off descenders (y, g, p).
+const SPECIMEN: React.CSSProperties = { whiteSpace: "nowrap", textOverflow: "ellipsis", overflowX: "clip", overflowY: "visible", paddingBlock: "0.08em" };
 
 function Section({ n, title, note, children }: { n: string; title: string; note?: string; children: React.ReactNode }) {
   return (
@@ -211,7 +216,7 @@ export default async function BrandPage({ params }: { params: Promise<{ host: st
                   {t.typography.scale.map((s) => (
                     <div key={s.name} className="flex items-baseline gap-4 border-t b-line pt-3 first:border-t-0 first:pt-0">
                       <span className="mono text-[12px] b-muted w-16 shrink-0">{s.name}</span>
-                      <span className="truncate min-w-0" style={{ fontSize: Math.min(s.sizePx, 56), fontWeight: s.weight, lineHeight: s.lineHeight, letterSpacing: s.letterSpacing, fontFamily: s.name === "body" || s.name === "small" || s.name === "caption" ? "var(--b-font-body)" : "var(--b-font-heading)" }}>
+                      <span className="min-w-0" style={{ ...SPECIMEN, fontSize: Math.min(s.sizePx, 56), fontWeight: s.weight, lineHeight: s.lineHeight, letterSpacing: s.letterSpacing, fontFamily: s.name === "body" || s.name === "small" || s.name === "caption" ? "var(--b-font-body)" : "var(--b-font-heading)" }}>
                         {s.name === "body" || s.name === "small" || s.name === "caption" ? brand.voice.examples[0] ?? brand.identity.oneLine : brand.identity.name}
                       </span>
                       <span className="mono text-[12px] b-muted ml-auto shrink-0">{s.sizePx}/{s.weight}</span>
@@ -278,11 +283,11 @@ export default async function BrandPage({ params }: { params: Promise<{ host: st
             </Section>
           ) : null}
 
-          {pictures.length ? (
-            <Section n="03" title={`${brand.identity.name}, drawn`} note={`${pictures.length} pictures from the context`}>
-              <Pictures host={host} pictures={pictures} version={brand.version} />
-            </Section>
-          ) : null}
+          {/* Always shown: the studio draws live even for a brand without planned pictures. */}
+          <Section n="03" title={`${brand.identity.name}, drawn`} note={pictures.length ? `${pictures.length} pictures from the context` : "Drawn live from the context"}>
+            {pictures.length ? <div className="mb-12"><Pictures host={host} pictures={pictures} version={brand.version} /></div> : null}
+            <DrawStudio host={host} name={brand.identity.name} native={native} suggestions={drawSuggestions(brand, company)} />
+          </Section>
 
           <Section n="04" title="Touchpoints" note="Layout from the tokens, copy in the voice, checked">
             <Touchpoints host={host} version={brand.version} name={brand.identity.name} logoSrc={logoSrc} mascotSrc={mascot?.images[0] ? file(mascot.images[0].path) : undefined} taste={brand.taste} gradient={gradients[0]?.css} glass={material.glass} grain={material.grain} />

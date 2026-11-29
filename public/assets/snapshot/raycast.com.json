@@ -79,6 +79,7 @@
    "label": "Vivid"
   }
  ],
+ "tastePairs": [],
  "mascot": {
   "name": "Kip",
   "concept": "A standalone keyboard keycap that serves as a tactile trigger for instant commands.",
@@ -155,10 +156,10 @@
   ],
   "register": {
    "between": [
-    "Apple",
-    "Linear"
+    "native desktop craft",
+    "dark-mode discipline"
    ],
-   "explanation": "Takes tactile hardware ergonomics and native OS craft from Apple, paired with Linear's obsidian dark-mode discipline and developer-first speed."
+   "explanation": "Takes tactile ergonomics and native operating-system craft and pairs them with obsidian dark-mode discipline and developer-first speed."
   },
   "verdict": "The visual signature is immediately recognizable: grainy diagonal #ff6363 light streaks on pure #07080a, an inverted #e6e6e6 keycap CTA, and unified 200\u2013400ms mechanical motion give Raycast unmistakable shelf presence. However, production CSS has drifted across near-duplicate dark backgrounds, off-token reds, mixed monospace stacks, stray 10\u201311px corner radii, and an inverted h2/h3 heading scale. Tightening every surface, radius, and type level back to the core tokens turns a strong homepage into an airtight system.",
   "colorJobs": [

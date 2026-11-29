@@ -128,7 +128,7 @@ export function GuidelineDeep({ brand, g }: { brand: Brand; g: Guideline }) {
           {g.type.levels.map((l) => (
             <div key={l.name} className="grid grid-cols-[88px_minmax(0,1fr)] md:grid-cols-[88px_minmax(0,1fr)_220px] gap-4 py-4 border-t b-line first:border-t-0 items-baseline">
               <span className="mono text-[12px] b-muted">{l.name}</span>
-              <span className="truncate min-w-0" style={{ fontSize: Math.min(l.sizePx, 64), lineHeight: l.lineHeight, fontWeight: l.weight, fontFamily: l.sizePx >= 20 ? heading : "var(--b-font-body)" }}>
+              <span className="min-w-0" style={{ whiteSpace: "nowrap", textOverflow: "ellipsis", overflowX: "clip", overflowY: "visible", paddingBlock: "0.08em", fontSize: Math.min(l.sizePx, 64), lineHeight: l.lineHeight, fontWeight: l.weight, fontFamily: l.sizePx >= 20 ? heading : "var(--b-font-body)" }}>
                 {l.sizePx >= 20 ? brand.identity.name : g.core.idea}
               </span>
               <span className="text-[12px] b-muted col-span-2 md:col-span-1">

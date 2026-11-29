@@ -7,8 +7,9 @@
 <meta name="description" content="Every agent. Your identity. Paste a company URL. inherit reads the site and what the world writes about it, then builds the brand system and context repository your agents work from.">
 <script>
   (function () {
-    var t = 'system';
-    try { t = localStorage.getItem('hs-theme') || 'system'; } catch (e) {}
+    var t = null;
+    try { t = localStorage.getItem('hs-theme'); } catch (e) {}
+    if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
     document.documentElement.dataset.theme = t;
     document.documentElement.classList.add('js');
   })();
@@ -17,32 +18,32 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/brand/favicon-32.png">
 <link rel="apple-touch-icon" href="/brand/apple-touch-icon.png">
 <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/next.css?v=20261129i">
 </head>
 <body>
 
+<div class="topbar">
 <header class="nav page">
   <a class="brand" href="#top" aria-label="inherit, to the top">
     <span class="mark" aria-hidden="true"></span>
     <span>inherit.</span>
   </a>
   <nav class="nav-links" aria-label="Main">
+    <a href="#showroom">Showroom</a>
     <a href="#why">Why</a>
     <a href="#how">How it works</a>
-    <a href="#showroom">Showroom</a>
     <a href="#characters">Characters</a>
-    <a href="#agents">For agents</a>
+    <a href="#checked">Checked</a>
+    <a href="#repo">For agents</a>
     <a href="#value">Value</a>
   </nav>
   <div class="nav-end">
-    <div class="theme" role="group" aria-label="Appearance">
-      <span class="ind" aria-hidden="true"></span>
-      <button type="button" data-t="system" aria-pressed="true">System</button>
-      <button type="button" data-t="light" aria-pressed="false">Light</button>
-      <button type="button" data-t="dark" aria-pressed="false">Dark</button>
-    </div>
-    <a class="btn-quiet" href="#top" data-focus-url>Try it</a>
+    <button type="button" class="themebtn" aria-label="Switch to dark mode"><svg class="i-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="i-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg></button>
+    <a class="btn-quiet btn-acc" href="#top" data-focus-url>Try it</a>
   </div>
 </header>
+<nav class="mrow" aria-label="Sections" data-slot="mrow"></nav>
+</div>
 
 <main id="top">
   <!-- Hero: inherit's own aura, recolored by each brand it reads -->
@@ -80,110 +81,32 @@
   </section>
 
   <!-- Showroom: live from the app, snapshot as fallback -->
+  <!-- Showroom: pick a brand, walk through what inherit does with it -->
   <section class="sec showroom page" id="showroom" aria-labelledby="showroom-title">
     <header class="sec-head">
       <div class="kicker"><i></i>Showroom</div>
-      <h2 id="showroom-title">Four companies, read today. <span class="quiet">Every card is real output.</span></h2>
+      <h2 id="showroom-title">Pick a company. <span class="quiet">See what inherit does with it.</span></h2>
       <p class="live-line"><span class="live-dot" aria-hidden="true"></span><span data-live-status>Loading the brands from the app.</span></p>
     </header>
-
-    <div class="grid">
-      <a class="card card--feature rv" data-brand-card="starnotch.app" href="#">
-        <div class="thumb thumb--nova">
-          <div class="tint"></div><div class="grain-tex"></div>
-          <div class="feature-stage nova-stage">
-            <div class="nova-top">
-              <span class="logo-chip" data-slot="logo"></span>
-              <div class="nova-grad" data-slot="gradient"><span data-slot="gradient-name">Nova Brand</span></div>
-            </div>
-            <div class="nova-body">
-              <img class="nova-mascot" data-slot="mascot" alt="" loading="lazy">
-              <div class="tokens tokens--live" data-slot="tokens" role="list" aria-label="Color tokens with their source"></div>
-            </div>
-          </div>
-        </div>
-        <div class="meta">
-          <div class="meta-row"><span class="type">Brand system</span><span class="host">starnotch.app</span><time class="num" data-slot="version"></time></div>
-          <h3>Starnotch, read from its own files</h3>
-          <p class="card-sub" data-slot="sub"></p>
-          <span class="view">Open the showroom <span class="arr" aria-hidden="true">→</span></span>
-        </div>
-      </a>
-
-      <a class="card rv" data-brand-card="qontext.ai" href="#">
-        <div class="thumb" data-brand="qx">
-          <div class="tint"></div><div class="grain-tex"></div>
-          <div class="stage brand-stage"><span class="logo-chip" data-slot="logo"></span><img class="figure" data-slot="figure" alt="" loading="lazy"><div class="strip" data-slot="strip"></div></div>
-        </div>
-        <div class="meta">
-          <div class="meta-row"><span class="type">Brand system</span><span class="host">qontext.ai</span><time class="num" data-slot="version"></time></div>
-          <h3 data-slot="name">Qontext</h3>
-          <p class="card-sub" data-slot="sub"></p>
-          <span class="view">Open the showroom <span class="arr" aria-hidden="true">→</span></span>
-        </div>
-      </a>
-
-      <a class="card rv" data-brand-card="raycast.com" href="#">
-        <div class="thumb" data-brand="rc">
-          <div class="tint"></div><div class="grain-tex"></div>
-          <div class="stage brand-stage"><span class="logo-chip" data-slot="logo"></span><img class="figure" data-slot="figure" alt="" loading="lazy"><div class="strip" data-slot="strip"></div></div>
-        </div>
-        <div class="meta">
-          <div class="meta-row"><span class="type">Brand system</span><span class="host">raycast.com</span><time class="num" data-slot="version"></time></div>
-          <h3 data-slot="name">Raycast</h3>
-          <p class="card-sub" data-slot="sub"></p>
-          <span class="view">Open the showroom <span class="arr" aria-hidden="true">→</span></span>
-        </div>
-      </a>
-
-      <a class="card rv" data-brand-card="techeurope.io" href="#">
-        <div class="thumb" data-brand="te">
-          <div class="tint"></div><div class="grain-tex"></div>
-          <div class="stage brand-stage"><span class="logo-chip" data-slot="logo"></span><img class="figure" data-slot="figure" alt="" loading="lazy"><div class="strip" data-slot="strip"></div></div>
-        </div>
-        <div class="meta">
-          <div class="meta-row"><span class="type">Brand system</span><span class="host">techeurope.io</span><time class="num" data-slot="version"></time></div>
-          <h3 data-slot="name">{Tech: Europe}</h3>
-          <p class="card-sub" data-slot="sub"></p>
-          <span class="view">Open the showroom <span class="arr" aria-hidden="true">→</span></span>
-        </div>
-      </a>
-
-      <a class="card rv" data-brand-link="techeurope.io" href="#understand">
-        <div class="thumb" data-brand="te">
-          <div class="tint"></div><div class="grain-tex"></div>
-          <div class="stage">
-            <div class="audit">
-              <div class="finding"><span class="status ok">Intentional</span><span>Disciplined monochrome palette, 92.5% <span class="hex">#09090b</span> backgrounds</span></div>
-              <div class="finding"><span class="status warn">Drift</span><span>Inter leaks into 4.5% of text outside Kode Mono</span></div>
-              <div class="finding"><span class="status crit">Conflict</span><span>10px radius clashes with sharp ASCII geometry</span></div>
-            </div>
-          </div>
-        </div>
-        <div class="meta">
-          <div class="meta-row"><span class="type">Audit</span><span class="host">techeurope.io</span><time datetime="2026-11-28">28 Nov 2026</time></div>
-          <h3>Intentional vs drift, with evidence</h3>
-          <span class="view">View <span class="arr" aria-hidden="true">→</span></span>
-        </div>
-      </a>
-
-      <a class="card rv" href="#pictures">
-        <div class="thumb" data-brand="te">
-          <div class="tint"></div><div class="grain-tex"></div>
-          <div class="stage">
-            <div class="pic" id="pic">
-              <div class="layer raw"><img src="/assets/techeurope.io/visuals/raw/ecosystem-flywheel-flowchart.svg" alt="Flowchart How Tech: Europe works, as F13 drew it in black and yellow" loading="lazy"></div>
-              <div class="layer brand-l"><img src="/assets/techeurope.io/visuals/ecosystem-flywheel-flowchart.svg" alt="The same flowchart recolored in the Tech: Europe brand" loading="lazy"></div>
-            </div>
-            <div class="states" aria-hidden="true"><span class="s-raw">F13</span><span>→</span><span class="s-brand">On brand</span></div>
-          </div>
-        </div>
-        <div class="meta">
-          <div class="meta-row"><span class="type">Picture</span><span class="host">techeurope.io</span><time datetime="2026-11-28">28 Nov 2026</time></div>
-          <h3>Drawn by F13, recolored in the brand</h3>
-          <span class="view">View <span class="arr" aria-hidden="true">→</span></span>
-        </div>
-      </a>
+    <div class="rail-wrap">
+      <div class="brand-rail" role="tablist" aria-label="Companies" data-slot="rail"></div>
+      <div class="rail-nav"><button type="button" class="rail-btn" data-rail="-1" aria-label="Previous companies">&larr;</button><button type="button" class="rail-btn" data-rail="1" aria-label="Next companies">&rarr;</button></div>
+    </div>
+    <div class="tour panel" data-slot="tour">
+      <ol class="tour-steps" role="tablist" aria-label="Steps">
+        <li><button type="button" role="tab" data-step="0"><span>1</span>Look</button></li>
+        <li><button type="button" role="tab" data-step="1"><span>2</span>Read</button></li>
+        <li><button type="button" role="tab" data-step="2"><span>3</span>Understand</button></li>
+        <li><button type="button" role="tab" data-step="3"><span>4</span>Taste</button></li>
+        <li><button type="button" role="tab" data-step="4"><span>5</span>Build</button></li>
+        <li><button type="button" role="tab" data-step="5"><span>6</span>Use</button></li>
+      </ol>
+      <div class="tour-progress" aria-hidden="true"><i data-slot="tour-bar"></i></div>
+      <div class="tour-body" role="tabpanel" aria-live="polite" data-slot="tour-body"></div>
+      <div class="tour-foot">
+        <span class="tour-host" data-slot="tour-host"></span>
+        <div class="tour-btns"><button type="button" class="btn-quiet" data-tour="-1">Back</button><button type="button" class="btn-quiet btn-acc" data-tour="1">Next</button></div>
+      </div>
     </div>
   </section>
 
@@ -338,20 +261,17 @@
   </section>
 
   <!-- Taste -->
+  <!-- Taste -->
   <section class="sec page" id="taste" aria-labelledby="taste-title">
     <header class="sec-head">
       <div class="kicker"><i></i>Taste</div>
       <h2 id="taste-title">Four choices. <span class="quiet">A person only points.</span></h2>
-      <p>Each pair is rendered in the brand, one tap picks a side, and the choice becomes a rule. That gives companies without a design system a direction too.</p>
+      <p>A word alone is hard to picture, so every choice comes as a pair of examples in the brand&rsquo;s own colors and words. One tap picks a side, and the choice becomes a rule. That gives companies without a design system a direction too.</p>
     </header>
-    <div class="panel rv taste-panel">
-      <div class="panel-row"><h3>Chosen so far</h3><div class="bswitch" role="tablist" aria-label="Company" data-switch="taste"></div></div>
-      <div class="taste-grid" data-slot="taste">
-        <div class="taste-row"><span class="axis">Tone</span><span class="opt" data-axis="tone" data-v="Calm">Calm</span><span class="opt" data-axis="tone" data-v="Bold">Bold</span></div>
-        <div class="taste-row"><span class="axis">Density</span><span class="opt" data-axis="density" data-v="Airy">Airy</span><span class="opt" data-axis="density" data-v="Dense">Dense</span></div>
-        <div class="taste-row"><span class="axis">Shape</span><span class="opt" data-axis="shape" data-v="Soft">Soft</span><span class="opt" data-axis="shape" data-v="Crisp">Crisp</span></div>
-        <div class="taste-row"><span class="axis">Color</span><span class="opt" data-axis="color" data-v="Restrained">Restrained</span><span class="opt" data-axis="color" data-v="Vivid">Vivid</span></div>
-      </div>
+    <div class="panel rv taste-panel taste-b">
+      <div class="panel-row"><h3 data-slot="taste-title">Chosen so far</h3><div class="bswitch" role="tablist" aria-label="Company" data-switch="taste"></div></div>
+      <div class="taste-pairs" data-slot="taste-pairs"></div>
+      <p class="taste-note" data-slot="taste-note">These pairs are drawn from the brand&rsquo;s claim and colors to show what each word means.</p>
     </div>
   </section>
 
@@ -420,13 +340,14 @@
       <p>Learned from Starnotch&rsquo;s Tara and Staffel&rsquo;s Der Balken, the yellow bar from Staffel&rsquo;s own logo that stood up. One idea taken from the brand itself: its mark, its name, or the object its product is about. A silhouette that still reads as a 32-pixel avatar. A minimal face chosen for each character, calm and friendly. A style that suits the brand: flat and clean for a flat brand, soft 3D for a playful or premium one, glass or glow only where the brand has them. And the brand&rsquo;s colors, used the way the brand uses them.</p>
     </header>
     <div class="chars rv">
-      <div class="chars-ref">
-        <div class="ref-stage"><img data-slot="tara" alt="Tara, Starnotch's own mascot" loading="lazy"></div>
-        <div class="ref-meta"><b>Tara</b><span>Starnotch&rsquo;s own mascot, one of the two figures the principles come from</span></div>
+      <div class="chars-ref chars-big">
+        <div class="ref-stage big-stage"><img data-slot="big" alt="" loading="lazy"></div>
+        <div class="ref-meta big-meta"><b data-slot="big-name"></b><span data-slot="big-note"></span></div>
+        <div class="big-states" data-slot="big-states" aria-label="States of this figure"></div>
       </div>
       <div class="chars-main">
         <div class="panel-row"><h3>Figures from the mascot studio</h3><div class="bswitch" role="tablist" aria-label="Company" data-switch="chars"></div></div>
-        <div class="char-grid" data-slot="chars"></div>
+        <div class="char-grid char-grid--fixed" data-slot="chars" role="listbox" aria-label="Figures"></div>
         <ul class="studio">
           <li><b>Plan</b>: Gemini 4 Neon plans three ideas that differ in idea and in rendering: one from the logo or name, one from the product&rsquo;s object, one free character. It looks at the real logo, the website screenshot and the taste choices.</li>
           <li><b>Render</b>: Gemini 3 Pro Image draws them. Every figure comes from Gemini.</li>
@@ -438,15 +359,28 @@
   </section>
 
   <!-- Pictures -->
+  <!-- Pictures -->
   <section class="sec page" id="pictures" aria-labelledby="pictures-title">
     <header class="sec-head">
-      <div class="kicker"><i></i>Pictures</div>
+      <div class="kicker"><i></i>Pictures with F13</div>
       <h2 id="pictures-title">F13 draws the facts. <span class="quiet">inherit applies the brand.</span></h2>
-      <p>Positioning maps, flows and pricing, drawn by F13 as SVG from the company context. The brand goes on top as a layer, so when the brand changes, every picture follows.</p>
+      <p>F13 is a Berlin model that draws precise vector graphics. inherit hands it facts from the company context and gets back editable SVG: positioning maps, office maps, pricing charts, flows. Then inherit paints every picture in the brand, and paints it again whenever the brand changes.</p>
     </header>
+    <div class="f13-flow rv">
+      <div class="f13-step"><span class="f13-n">1</span><b>Facts</b><p>From the company context, each with its source: competitors, offices, plans, how the product works.</p></div>
+      <div class="f13-arrow" aria-hidden="true">&rarr;</div>
+      <div class="f13-step"><span class="f13-n">2</span><b>F13 draws</b><p>A clean SVG, every label and number as text, nothing rasterized.</p></div>
+      <div class="f13-arrow" aria-hidden="true">&rarr;</div>
+      <div class="f13-step"><span class="f13-n">3</span><b>inherit paints</b><p>Brand colors and type on top as a layer. A correction to the brand repaints every picture.</p></div>
+    </div>
+    <div class="f13-compare rv">
+      <figure><button type="button" class="zoom" data-zoom="/assets/techeurope.io/visuals/raw/ecosystem-flywheel-flowchart.svg" data-zoom-title="As F13 drew it" data-zoom-bg="#ffffff"><img src="/assets/techeurope.io/visuals/raw/ecosystem-flywheel-flowchart.svg" alt="Flowchart How Tech: Europe works, as F13 drew it" loading="lazy"></button><figcaption>As F13 drew it</figcaption></figure>
+      <figure><button type="button" class="zoom" data-zoom="/assets/techeurope.io/visuals/ecosystem-flywheel-flowchart.svg" data-zoom-title="Painted in the {Tech: Europe} brand" data-zoom-bg="#09090b"><img src="/assets/techeurope.io/visuals/ecosystem-flywheel-flowchart.svg" alt="The same flowchart in the Tech: Europe brand" loading="lazy"></button><figcaption>Painted in the {Tech: Europe} brand</figcaption></figure>
+    </div>
     <div class="panel rv pics-panel">
       <div class="panel-row"><h3 data-slot="pics-title">Pictures</h3><div class="bswitch" role="tablist" aria-label="Company" data-switch="pics"></div></div>
       <div class="pic-rail" data-slot="pics"></div>
+      <p class="taste-note">Click a picture to see it large.</p>
     </div>
   </section>
 
@@ -619,48 +553,43 @@ description: Use before creating anything Qontext shows to the outside
     </div>
   </section>
   <!-- How agents work on it -->
+  <!-- How agents work on it -->
   <section class="sec page" id="agents" aria-labelledby="agents-title">
     <header class="sec-head">
       <div class="kicker"><i></i>How agents work on it</div>
       <h2 id="agents-title">Agents follow it. <span class="quiet">Teams talk to it.</span></h2>
     </header>
-    <div class="two">
+    <div class="agents-b">
       <div class="panel rv">
         <h3>For agents</h3>
         <p>An MCP server with six tools, or the skill file from the repository for agents that read skills.</p>
         <div class="chan"><span class="tag">MCP</span><span class="tag">Skill file</span></div>
 <pre class="code"><span class="c"># inherit MCP server</span>
-list_brands      every brand in the repository
-get_brand        tokens, voice, rules, mascot
-check_output     exact checks, tone and fit
-fix_output       rewrite on-brand, check again
-correct_brand    a correction becomes a rule
-build_brand      a new brand from a URL</pre>
+list_brands      every brand
+get_brand        tokens, voice, rules
+check_output     exact checks, fit
+fix_output       rewrite, check again
+correct_brand    correction to rule
+build_brand      a brand from a URL</pre>
       </div>
-      <div class="panel rv">
-        <div class="panel-head"><img class="plg" src="/assets/partners/slack.png" alt=""><h3>In Slack</h3></div>
-        <p>Mention @inherit with a domain. Progress shows in the thread, the taste takes one tap each, the team picks the mascot, and the thread ends with a link to the showroom.</p>
-        <div class="thread" aria-label="Example Slack thread">
-          <div class="msgrow">
-            <span class="av" aria-hidden="true">JK</span>
-            <div><div class="who">Julio Koelle</div><div class="said"><span class="mention">@inherit</span> qontext.ai</div></div>
-          </div>
-          <div class="msgrow">
-            <span class="av hs" aria-hidden="true"><img src="/brand/inherit-slack-icon-star.png" alt=""></span>
-            <div>
-              <div class="who">inherit.<span>app</span></div>
-              <ul class="prog">
-                <li>Looked at qontext.ai and read 26 sources</li>
-                <li><span>Wrote the brand, <span data-count-of="qontext.ai:rules">12</span> rules and the audit</span></li>
-                <li>F13 drew the pictures in the brand</li>
-              </ul>
-              <div class="said" style="margin-top:10px">Pick the taste:</div>
-              <div class="taps"><span>Calm</span><span>Bold</span><span>Airy</span><span>Dense</span></div>
-              <div class="said" style="margin-top:10px">Pick a mascot:</div>
-              <div class="choose" data-slot="slack-chars"></div>
-              <a class="linkline" data-brand-link="qontext.ai" href="#">Open the showroom →</a>
-            </div>
-          </div>
+      <div class="slackish rv" aria-label="A team channel with the inherit app, as an interactive example">
+        <aside class="sl-side">
+          <div class="sl-ws">Big Berlin Hack</div>
+          <div class="sl-group">Channels</div>
+          <span class="sl-ch"># general</span>
+          <span class="sl-ch on"># hackathon</span>
+          <span class="sl-ch"># random</span>
+          <div class="sl-group">Apps</div>
+          <span class="sl-ch sl-app"><img src="/brand/inherit-slack-icon-star.png" alt="">inherit.</span>
+        </aside>
+        <div class="sl-main">
+          <div class="sl-head"><b># hackathon</b><span>Build brands in the thread with @inherit</span></div>
+          <div class="sl-log" data-slot="sl-log" role="log" aria-live="polite"></div>
+          <form class="sl-compose" data-slot="sl-form" autocomplete="off">
+            <label class="vh" for="sl-input">Message #hackathon</label>
+            <input id="sl-input" type="text" value="@inherit qontext.ai" spellcheck="false" autocapitalize="off">
+            <button type="submit" class="sl-send" aria-label="Send">&uarr;</button>
+          </form>
         </div>
       </div>
     </div>
@@ -738,6 +667,30 @@ build_brand      a new brand from a URL</pre>
   <p>Built at Big Berlin Hack, Berlin, 28 to 29 November 2026, by Julio Koelle and Julien Schömann.</p>
 </footer>
 
-<script src="/main.js" defer></script>
+
+
+<dialog class="build-dlg" data-slot="build-dlg" aria-labelledby="bd-title">
+  <form method="dialog" class="bd-form" data-slot="bd-form" novalidate>
+    <div class="bd-head"><h2 id="bd-title">Build a brand</h2><button type="button" class="bd-x" data-close aria-label="Close">&times;</button></div>
+    <p class="bd-lead">inherit reads the site, builds the brand system and sends you to the run. Your private showroom link is kept in this browser.</p>
+    <label class="bd-field"><span>Company URL</span><input name="url" type="text" inputmode="url" required spellcheck="false" autocapitalize="off"></label>
+    <div class="bd-two">
+      <label class="bd-field"><span>First name</span><input name="firstName" type="text" required autocomplete="given-name"></label>
+      <label class="bd-field"><span>Last name</span><input name="lastName" type="text" required autocomplete="family-name"></label>
+    </div>
+    <label class="bd-field"><span>Email</span><input name="email" type="email" required autocomplete="email"></label>
+    <p class="bd-msg" role="status" aria-live="polite" data-slot="bd-msg"></p>
+    <div class="bd-foot"><button type="button" class="btn-quiet" data-close>Cancel</button><button type="submit" class="btn-primary bd-go">Build the brand</button></div>
+  </form>
+</dialog>
+
+<dialog class="lightbox" data-slot="lightbox" aria-label="Picture">
+  <div class="lb-inner">
+    <div class="lb-stage" data-slot="lb-stage"><img data-slot="lb-img" alt=""></div>
+    <div class="lb-bar"><span data-slot="lb-title"></span><div><button type="button" class="btn-quiet" data-lb="-1" aria-label="Previous picture">&larr;</button><button type="button" class="btn-quiet" data-lb="1" aria-label="Next picture">&rarr;</button><button type="button" class="btn-quiet" data-lb-close>Close</button></div></div>
+  </div>
+</dialog>
+
+<script src="/main-b.js?v=20261129i" defer></script>
 </body>
 </html>
