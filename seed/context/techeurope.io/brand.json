@@ -140,12 +140,12 @@
   "assets": {
     "logos": [],
     "mascot": {
-      "name": "Bram",
-      "personality": "Shows up early with spare adapters, helps strangers debug before the deadline, and cares more about working demos than hype.",
+      "name": "Tove",
+      "personality": "Skips the buzzwords, gets straight to work, and turns raw ambition from Lisbon to Tallinn into shipped infrastructure.",
       "images": [
         {
           "expression": "main",
-          "path": "brand/mascot/candidates/r1-1.png"
+          "path": "brand/mascot/candidates/r1-3.png"
         }
       ]
     },
@@ -312,5 +312,5 @@
   "taste": [],
   "version": "1.0",
   "parentVersion": null,
-  "createdAt": "2026-11-29T07:33:05.431Z"
+  "createdAt": "2026-11-29T10:20:36.423Z"
 }

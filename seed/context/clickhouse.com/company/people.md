@@ -1,6 +1,6 @@
 # People
 
-_ClickHouse · generated from https://clickhouse.com/ on 2026-11-28 · brand v1.0_
+_ClickHouse · generated from https://clickhouse.com/ on 2026-11-29 · brand v1.0_
 
 - **Aaron Katz**, Co-founder and CEO ([youtube.com/watch](https://www.youtube.com/watch?v=b7fGSA9mVYI))
 - **Alexey Milovidov**, Co-founder, Creator of ClickHouse, and Chief Technology Officer ([youtube.com/watch](https://www.youtube.com/watch?v=b7fGSA9mVYI))

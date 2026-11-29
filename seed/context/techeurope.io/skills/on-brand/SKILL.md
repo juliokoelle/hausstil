@@ -31,15 +31,15 @@ Code that uses the tokens follows every correction; a copied hex value does not.
 On the inherit MCP server, `get_assets` returns each of these with its URL.
 
 - Logo: not in this repository. Ask a person for the file; never draw or retype it.
-- Mascot Bram: `brand/mascot/candidates/r1-1.png`.
+- Mascot Tove: `brand/mascot/candidates/r1-3.png`.
   Show the state that fits the moment:
-  - **Ready** `brand/mascot/states/1-ready.png`: Default presence on welcome prompts, confirmation cards, or idle community bot messages.
-  - **Listening** `brand/mascot/states/2-listening.png`: A builder focuses a search bar, opens a hackathon submission form, or pings the community bot.
-  - **Debugging** `brand/mascot/states/3-debugging.png`: A demo URL is validating, a job board query is filtering, or a registration check is running.
-  - **Shipped** `brand/mascot/states/4-shipped.png`: A hackathon build submits before deadline, a newsletter signup confirms, or a Sandbox application lands.
-  - **Stalled** `brand/mascot/states/5-stalled.png`: A route hits 404, a form submission fails validation, or a network request times out.
-  - **Offline** `brand/mascot/states/6-offline.png`: Event capacity closes, registration windows end, or a residency page sits between seasons.
-  How many per view, the smallest size and where Bram never appears: `brand/mascot-concept.md`.
+  - **Idle**: Default resting presence on footer blocks, documentation endcaps, and standby event screens.
+  - **Building** `brand/mascot/states/2-building.png`: Active loading states, live hackathon countdowns, or long-running application submissions.
+  - **Shipped** `brand/mascot/states/3-shipped.png`: Confirmed event registrations, submitted Sandbox residency applications, or successful newsletter signups.
+  - **Scanning** `brand/mascot/states/4-scanning.png`: Filtering the curated jobs board, searching European hubs, or returning zero search matches.
+  - **Blocked** `brand/mascot/states/5-blocked.png`: 404 error routes, failed form validation, or closed hackathon capacities.
+  - **Offline** `brand/mascot/states/6-offline.png`: Archived event pages, post-lock-in wrap-ups, or scheduled maintenance notices.
+  How many per view, the smallest size and where Tove never appears: `brand/mascot-concept.md`.
 - Pictures of {Tech: Europe}, already in the brand; use them as they are:
   - {Tech: Europe} ecosystem core offerings: `brand/visuals/tech-europe-ecosystem-sheet.svg`
   - How {Tech: Europe} partner programs work: `brand/visuals/tech-europe-partnerships-flow.svg`

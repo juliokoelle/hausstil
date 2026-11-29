@@ -1,10 +1,10 @@
 {
   "mascot": {
-    "name": "Col",
-    "concept": "ClickHouse's five-bar logo mark standing up as a dense, upright character made of four vertical bars with the short fifth bar floating beside it like an active query cursor.",
-    "personality": "Fast, composed, and zero-fluff—he returns the answer before you finish the sentence.",
-    "why": "Its silhouette translates the exact geometry of ClickHouse's four-bar-and-tick mark and the subtle columnar background bars on its site into a living figure that reads immediately at 32 pixels. The detached yellow fifth bar echoes both the active highlights in ClickHouse's dark-mode UI and the instant responsiveness of real-time analytical queries.",
-    "chosen": "a",
+    "name": "Bram",
+    "concept": "A compact database cylinder rebuilt vertically out of tightly packed column slabs instead of traditional horizontal rows, with one active column popped above the rim.",
+    "personality": "Built for heavy loads without breaking a sweat, he pulls the exact slice you need at any scale.",
+    "why": "ClickHouse's core engineering advantage is column-oriented storage that reads only the exact columns a query needs rather than scanning entire rows, and Bram makes that architecture instantly recognizable to every data engineer and SRE. Its dense, machined proportions match ClickHouse's pragmatic infrastructure voice and bold, restrained dark-mode visual system.",
+    "chosen": "r1-2",
     "options": [
       {
         "id": "a",

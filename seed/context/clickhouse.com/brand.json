@@ -196,12 +196,12 @@
       }
     ],
     "mascot": {
-      "name": "Col",
-      "personality": "Fast, composed, and zero-fluff—he returns the answer before you finish the sentence.",
+      "name": "Bram",
+      "personality": "Built for heavy loads without breaking a sweat, he pulls the exact slice you need at any scale.",
       "images": [
         {
           "expression": "main",
-          "path": "brand/mascot/candidates/r1-1.png"
+          "path": "brand/mascot/candidates/r1-2.png"
         }
       ]
     },
@@ -435,5 +435,5 @@
   ],
   "version": "1.0",
   "parentVersion": null,
-  "createdAt": "2026-11-29T07:33:01.592Z"
+  "createdAt": "2026-11-29T10:20:36.765Z"
 }

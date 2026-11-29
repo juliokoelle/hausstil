@@ -1,6 +1,6 @@
 # Open questions
 
-_ClickHouse · generated from https://clickhouse.com/ on 2026-11-28 · brand v1.0_
+_ClickHouse · generated from https://clickhouse.com/ on 2026-11-29 · brand v1.0_
 
 Public sources do not answer these. A person at ClickHouse should fill them in.
 

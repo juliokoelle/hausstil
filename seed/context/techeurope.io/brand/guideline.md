@@ -1,109 +1,112 @@
 # {Tech: Europe}: brand guideline
 
-Version 1.6. Follow it for anything {Tech: Europe} shows to the outside world.
+Version 1.1. Follow it for anything {Tech: Europe} shows to the outside world.
 
 ## Core
 
 - Claim: "One ecosystem for the people shipping the future of European tech."
-- Idea: A terminal-native European builder network uniting full-time engineers, technical founders, and AI companies where working code matters more than pitch theater.
-- Register: between builder utility and technical polish. Takes the plain-text, anti-hype credibility of a builders' forum and pairs it with dark monochrome precision and high-ambition technical polish.
+- Idea: An engineering-first command line where Europe's highest-ambition founders, engineers, and AI builders meet mid-build and ship without startup-scene theater.
+- Register: between early command-line manuals and continental civic infrastructure. It takes raw monospace legibility and zero-ornament utility from early command-line manuals, paired with pan-European scale and permanence from continental civic infrastructure.
 
-- **Shipping**: Working demos and production AI outrank slide decks, hype, and theoretical talk. Plain-text ASCII layouts with zero decorative chrome and copy built around concrete build outcomes.
-- **Density**: Putting high-ambition technical founders and engineers (~70% of the community) in the same room mid-build. Tight single-column framing, curated partner strips, and direct numbers like 38 countries and 12,000+ engineers.
-- **European**: Building global champions explicitly from European tech hubs rather than copying generic Valley framing. Euro (€) glyphs compiled into the ASCII wordmark, flanked by EU stars and European city skylines.
-- **Directness**: Zero equity traps, zero corporate buzzwords, and clear statements of what the community is and is not. Flat 14px monospace hierarchy, sharp 0px geometry, and short declarative sentences.
+- **Execution**: Prioritizing working code, production AI, and shipped infrastructure over decks, cohorts, and talk. Flat monospace terminal frames, mid-build documentary photography, and copy anchored in concrete shipping metrics.
+- **Density**: Putting Europe's most ambitious full-time technical builders and investors in the same room. Tight single-column ASCII layouts packed with direct utility, curated engineering roles, and live city events.
+- **Directness**: Stripping away accelerator jargon, equity hooks, and inflated marketing superlatives. Single-weight 400 typography, sharp monochrome contrast, and declarative sentences that state plain facts.
+- **Europe**: Rooting technical ambition across 38 European countries rather than imitating generic global hubs. Euro-glyph ASCII wordmarks, EU star arcs, European skyline silhouettes, and city-specific hubs from Lisbon to Tallinn.
 
-- A dark command-line terminal where signal loads immediately without marketing chrome.
-- The Euro (€) symbol compiled into ASCII typography, fusing European identity directly into source code.
-- Low-contrast ASCII city skylines and EU stars framing the viewport like a continental network map in plain text.
-- An open hardware-and-code workbench where builders show up early with spare adapters to debug before the deadline.
+- A raw command-line terminal where builders execute commands instead of clicking through marketing chrome.
+- A continental network linking European tech hubs from Lisbon to Tallinn through monospace ASCII infrastructure.
+- The Euro glyph (€) forged into structural display type, turning European identity into executable code.
+- An open workshop floor where companies meet engineers mid-build rather than across an interview table.
 
-Verdict: The core identity is genuinely distinctive: the Euro-glyph ASCII wordmark, dashed +---+ framing, and disciplined #09090b/#ffffff monochrome canvas signal instant engineering credibility. Current implementation drifts in CSS details—4.5% Inter font leakage, an unstyled #000000 sans-serif Subscribe button default, a 48px inherited body line-height, and 10px border-radius fighting the square ASCII boxes. Locking all controls to 0px Kode Mono and enforcing strict restraint on Terminal Green (#22c55e) will make the system bulletproof across sub-brands.
+Verdict: The monochrome ASCII terminal identity is unmistakably distinct, disciplined in its palette, and immediately credible to technical builders. However, implementation drift weakens the geometry: 10px CSS border-radii clash with sharp +---+ ASCII frames, 4.5% Inter and default sans-serif leak into form controls, and an anomalous 48px body line-height must be reset to 1.5.
 
 ## Color
 
 | Color | Job | On light | On dark | Never |
 |---|---|---|---|---|
-| Void Canvas `#09090b` | Primary full-bleed viewport background across all pages and text fill on solid #22c55e primary CTAs. |  | #09090b | Never swap for a light or white page canvas.; Never layer drop shadows or gradients over it. |
-| Terminal Surface `#111114` | Subtle recessed backdrop framing the hero Euro-glyph ASCII wordmark block and isolated code-style panels. |  | #111114 | Never use as the primary full-viewport page background.; Never pair with rounded corners or glass blur. |
-| Terminal White `#ffffff` | Primary text, headings, underlined interactive links, ASCII box borders, EU stars, and flat monochrome partner logos. |  | #ffffff | Never use as a full-page or card background.; Never place #ffffff text on solid #22c55e CTA fills. |
-| Muted Ash `#b6b6b7` | Active/current navigation state (composite of #ffffffb3 on #09090b) and secondary metadata labels. |  | #b6b6b7 | Never underline active navigation items set in #b6b6b7.; Never use for primary body paragraphs or primary action links. |
-| Shadow Slate `#27272a` | Low-contrast ambient ASCII European city skylines in outer margins and subtle non-interactive structural dividers. |  | #27272a | Never use for readable body copy, navigation, or form labels.; Never use as a primary frame border where #ffffff dashed ASCII rules belong. |
-| Terminal Green `#22c55e` | Sparing high-priority accent reserved exclusively for primary call-to-action buttons and key action links. |  | #22c55e | Never apply to headings, body copy, ASCII skylines, or decorative borders.; Never pair #22c55e fills with #ffffff text; always use #09090b text on solid #22c55e. |
+| Void Canvas `#09090b` | Serves as the full-bleed primary page background and dark text color on solid Terminal Green buttons. |  | #09090b | Never replace with pure black or light-mode canvases.; Never dilute with translucent overlays or background gradients. |
+| Terminal Surface `#111114` | Provides a subtle elevated backdrop framing the hero Euro-glyph ASCII wordmark and isolated code blocks. |  | #111114 | Never use as the full-viewport page background.; Never pair with drop shadows or rounded card corners. |
+| Terminal White `#ffffff` | Renders all primary copy, headings, underlined interactive links, ASCII box borders, EU stars, and monochrome partner logos. |  | #ffffff | Never use as a full-page canvas or solid content-card fill.; Never reduce opacity on interactive links or ASCII frames. |
+| Muted Ash `#b6b6b7` | Indicates inactive or current navigation states and secondary non-interactive metadata labels. |  | #b6b6b7 | Never apply to clickable underlined links or primary body paragraphs.; Never combine with text-decoration: underline in navigation bars. |
+| Shadow Slate `#27272a` | Draws low-contrast peripheral ASCII European city skylines and subtle secondary structural dividers. |  | #27272a | Never use for readable copy, form placeholders, or navigation labels.; Never fill UI buttons or input backgrounds with this tone. |
+| Terminal Green `#22c55e` | Highlights primary call-to-action buttons and key action links sparingly across the monochrome interface. |  | #22c55e | Never pair solid #22c55e fills with #ffffff text; always pair with #09090b text.; Never apply to headings, ASCII art, borders, or decorative accents.; Never exceed 2% of total screen area. |
 
-Ratio on a typical screen: Void Canvas (#09090b) 78%, Terminal Surface (#111114) 5%, Shadow Slate (#27272a) 7%, Terminal White (#ffffff) 7%, Muted Ash (#b6b6b7) 2%, Terminal Green (#22c55e) 1%.
-- Never: Light-mode or #ffffff page backgrounds on core brand surfaces.
-- Never: Linear or radial gradients, glassmorphism, glow effects, and grain textures.
-- Never: Full-color or multi-tone partner and sponsor logos; all external marks must render in flat #ffffff.
-- Never: Browser-default #000000 text on dark inputs or buttons (measured Subscribe button defect).
-- Never: Decorative #22c55e highlights outside primary conversion CTAs.
+Ratio on a typical screen: Void Canvas (#09090b) 76%, Terminal Surface (#111114) 6%, Shadow Slate (#27272a) 7%, Terminal White (#ffffff) 8%, Muted Ash (#b6b6b7) 2%, Terminal Green (#22c55e) 1%.
+- Never: Light-mode pages or #ffffff backgrounds.
+- Never: Linear or radial color gradients, drop shadows, glassmorphism, or background grain.
+- Never: Full-color or multi-tone partner and sponsor logos.
+- Never: Terminal White (#ffffff) text placed on solid Terminal Green (#22c55e) button fills.
+- Never: Any hues outside the six-color monochrome-plus-green token palette.
 
 ## Type
 
-- Kode Mono (Primary (headings, body, navigation, form controls, buttons, and ASCII art)): Aligns UI text, dashed box-drawing chrome, and Euro-glyph ASCII illustrations on a single strict monospace grid at weight 400.
-- Inter (Deprecated legacy fallback (do not specify in new components)): Measured at 4.5% drift in utility wrappers; override all controls and embeds with Kode Mono, leaving sans-serif solely for unstyled third-party failure states.
+- Kode Mono (Primary & Exclusive UI, Editorial, and ASCII Face): Uniform character widths align ASCII box borders, Euro-glyph wordmarks, and copy onto a single terminal grid.
+- Inter (Deprecated Legacy Body Fallback): Measured at 4.5% drift in legacy wrappers; prohibited in new layouts and scheduled for full replacement by Kode Mono.
 
 | Level | Size | Line height | Weight | Use |
 |---|---|---|---|---|
-| Section Label (H2) | 16px | 1.4 | 400 | Larger secondary headers and emphasized standalone labels. |
-| Primary Heading (H1) | 14px | 1 | 400 | Page titles and lead hero declarations within the flat terminal scale. |
-| Body & Controls | 14px | 1.5 | 400 | Paragraphs, navigation links, inline dashed section titles, email inputs, and Subscribe/action buttons. |
-| Small Meta | 10px | 1.4 | 400 | Micro metadata, timestamps, legal notes, and compact event specs. |
-| ASCII Caption | 8px | 1 | 400 | Dense ASCII art blocks including the Euro-glyph wordmark, EU star arc, and city skyline silhouettes. |
+| Section Heading (H2) | 16px | 1.4 | 400 | Larger section labels, sub-brand titles, and standalone event headings. |
+| Hero Statement (H1) | 14px | 1 | 400 | Primary single-line positioning claims and top-level terminal headings. |
+| Body & Interactive UI | 14px | 1.5 | 400 | Paragraph copy, navigation links, inline ASCII section titles, form inputs, and action buttons. |
+| Compact Metadata | 12px | 1.4 | 400 | Dense list metadata such as city hubs, event dates, and curated role tags. |
+| Small Utility | 10px | 1.4 | 400 | Secondary annotations, fine print, and compact status labels. |
+| ASCII Illustration | 8px | 1 | 400 | Dense Euro-glyph wordmarks, EU star clusters, and European skyline ASCII art. |
 
-- Euro-glyph ASCII wordmark set in 8px/1.0 Kode Mono using € glyphs and slash strokes inside a #111114 surface block.
-- Inline dashed section rules embedding left-aligned 14px titles directly into monospace hyphens (e.g., '---- Upcoming events ----').
-- Navigation state differentiation via #ffffff underlined interactive links versus #b6b6b7 un-underlined active/current routes.
-- Partner logo strips rendered in flat #ffffff separated by monospace vertical pipe (|) characters.
-- Never: Never use bold (500–900), thin (100–300), or italic styles; lock all Kode Mono text to weight 400.
-- Never: Never set core page headings above 16px; rely on ASCII framing and whitespace rather than oversized display scales.
-- Never: Never allow Inter or browser-default sans-serif on buttons, inputs, or embedded forms.
-- Never: Never use inflated line-height (such as the measured 48px body anomaly) for vertical spacing; keep body at 1.5 (21px) and space with margins.
+- Euro-glyph wordmark: Construct {Tech: Europe} from repeated € ASCII characters inside a #111114 dark block on #09090b.
+- Inline dashed rules: Embed left-aligned section labels directly into hyphen dividers (e.g., ---- Upcoming events ----).
+- Underlined navigation hierarchy: Render clickable links in #ffffff with text-decoration: underline and active/current nav items in #b6b6b7 with no underline.
+- Pipe-separated partner strip: Place flat #ffffff monochrome partner logos in a horizontal row divided by monospace pipe (|) characters.
+- Never: Never use weights above 400; establish hierarchy through ASCII framing, underlines, and vertical spacing instead of bold text.
+- Never: Never allow Inter or browser-default sans-serif to leak into buttons, inputs, or embedded forms.
+- Never: Never scale editorial headlines beyond 16px; rely on ASCII art blocks for hero visual weight.
+- Never: Never alter letter-spacing away from normal, which breaks vertical alignment of ASCII box columns.
+- Never: Never inherit oversized container line-heights onto paragraphs; enforce explicit 1.5 line-height (21px) on 14px body text.
 
 ## Form
 
-- Grid: 4px base unit (scale: 4, 8, 12, 16, 20, 24, 32, 48px) governing a centered single-column ASCII-framed layout over a full-bleed #09090b canvas.
-- Radii: Primary ASCII content frame 0px, Form inputs & text fields 0px, Buttons & primary CTAs (resolves 10px CSS drift) 0px, Hero wordmark surface (#111114) 0px
-- Shadow: None; never use drop shadows, glows, or blur layers—separate hierarchy strictly with #111114 tonal contrast and ASCII borders.
-- Focus: 1px solid #ffffff outline (or #22c55e on primary CTAs) with 2px offset and 0px border-radius so keyboard focus remains razor-sharp on #09090b.
-- Enclose all primary page content inside one centered column framed by dashed ASCII box-drawing characters (+, -, |).
-- Divide vertical sections using full-width dashed ASCII horizontal rules with inline left-aligned titles rather than shaded cards.
-- Place decorative ASCII art—EU stars top-left and #27272a European city skylines along lower edges—strictly in outer margins outside the reading frame.
-- Construct form inputs as monospace ASCII boxes (+---+, |) paired inline with underlined text or #22c55e action buttons.
+- Grid: A 4px base unit (4, 8, 12, 16, 20, 24, 32, 48px) anchoring a single centered vertical column enclosed by dashed ASCII box borders (+, -, |).
+- Radii: Primary CTA buttons and interactive links 0px, Form inputs and ASCII input boxes 0px, Content frames and terminal surfaces 0px, Legacy rounded elements (reset from 10px drift) 0px
+- Shadow: Never used; all separation relies on #09090b versus #111114 surface contrast and 1-character ASCII line borders.
+- Focus: 1px solid #22c55e square outline with 2px offset and 0px border-radius on dark surfaces, with no blur or outer glow.
+- Enclose core page content inside a single centered column framed by +, -, and | ASCII borders in #ffffff.
+- Divide vertical sections using full-width dashed ASCII horizontal rules carrying inline left-aligned titles.
+- Anchor peripheral ASCII art (EU star arc top-left, #27272a European skylines along lower outer margins) outside the main column so text legibility is never obstructed.
+- Frame email inputs and forms with open ASCII box borders rather than solid filled boxes or rounded UI chrome.
 
 ## Motion
 
-- default `ease`: All hover, focus, link underline, and CTA state transitions.
-- default 300 ms: Color, border, and opacity transitions on interactive controls.
-- Animate only direct user-triggered states—link hover contrast, focus rings, and CTA fill/border shifts—at 300ms ease.
-- Never animate scroll reveals, parallax skylines, or sliding entrances; render page content immediately like terminal output.
-- Never apply spring physics, bounce curves, typing gimmicks, or continuous loops to ASCII illustrations or logo rows.
+- default `ease`: All hover color shifts, link state changes, and button focus transitions.
+- default 300 ms: Single timing standard for interactive link, button, and input state transitions.
+- Animate only color, border, and text-decoration state changes using the single 300ms ease curve.
+- Never apply spring physics, bounce curves, parallax scrolling, or staged scroll-reveal animations.
+- Keep ASCII wordmarks, structural box borders, EU stars, and city skylines completely static.
 
 ## Voice
 
-A direct European engineer who shows up early with spare adapters, speaks in concrete numbers, and cares about working demos over hype.
+A direct, unpretentious European staff engineer who skips the buzzwords, cites exact community numbers, and gets everyone in the room shipping.
 
-- Website: Direct second person ('you') paired with builder-first 'we' speaking for the {Tech: Europe} team.
-- Newsletter & event drops: Concise peer-to-peer second person anchored in specific cities, dates, and headcounts.
-- Partner & recruiting outreach: Plainspoken B2B second person speaking directly to engineering leaders and founders without sales preamble.
-- Lead with verifiable builder numbers, cities, and formats (e.g., 38 countries, ~70% technical builders, 586 curated roles, Berlin).
-- Write short declarative sentences; delete introductory fluff whenever one line carries the facts.
-- Anchor every offer in hands-on execution—shipping software, applied and agentic AI, working demos—rather than networking talk.
-- State explicit boundaries cleanly when rejecting industry clichés (e.g., 'No equity, no program, no pitch days, no fixed cohort.').
-- Ground framing in Europe and its specific city hubs instead of generic global startup language.
+- Website: Direct second-person ('you') to builders and partners, paired with first-person plural ('we') for the ecosystem.
+- Hackathons & Events: Peer-to-peer second-person addressing engineers and technical founders as active collaborators mid-build.
+- Partnerships & Recruiting: Plainspoken second-person focused on engineering talent density, hiring outcomes, and real product adoption.
+- Newsletter: Crisp first-person plural dispatches rooted in specific European cities, live opportunities, and shipped work.
+- Lead with concrete builder outcomes, numbers, and European cities (e.g., 38 countries, 586 curated roles, 12,000+ engineers, ~70% technical builders).
+- Use crisp, utilitarian sentences focused on shipping products and production technical execution.
+- State explicitly what {Tech: Europe} rejects (no equity, no cohort, no pitch days) rather than softening differentiation.
+- Name specific technologies, cities, and community formats instead of writing in industry abstractions.
+- Cut introductory preambles whenever a single declarative line or bullet point delivers the point.
 - Never say: accelerator, cohort-based, pitch days, part-time, indie hacking, thought leadership, synergy, turnkey, disruptive
 
-- Homepage hero: "One ecosystem for the people shipping the future of European tech."
+- Hero positioning: "One ecosystem for the people shipping the future of European tech."
+- Residency differentiation: "We're not an accelerator. No equity, no program, no pitch days, no fixed cohort. Just a space where the right people show up and build."
 - Partner value proposition: "You meet builders mid-build, not mid-interview."
-- The Sandbox positioning: "We're not an accelerator. No equity, no program, no pitch days, no fixed cohort. Just a space where the right people show up and build."
-- Empty events state: "No upcoming events listed yet. Leave your email above for the next Berlin, Paris, or London build."
-- Input validation error: "Enter a valid email address to receive upcoming hackathon dates and role drops."
-- Newsletter confirmation: "Subscribed. Expect concrete event dates, curated engineering roles, and European build updates."
+- Empty events state: "No upcoming events listed yet. Subscribe for next dates across Berlin, Paris, London, and Stockholm."
+- Form validation error: "Enter a valid email address to subscribe."
+- Newsletter signup prompt: "Get news to your inbox: hackathons, curated engineering roles, and what builders across 38 countries are shipping."
 
 ## Not us
 
-- Not a startup accelerator—no equity takes, fixed cohorts, structured curricula, or demo-day pitch theater.
-- Not a glossy AI SaaS landing page—no purple gradients, glassmorphic cards, 3D blobs, or pill-shaped floating buttons.
-- Not corporate conference filler—no 'thought leadership' panels, buzzword keynotes, or sponsor fluff.
-- Not a part-time hobbyist club—built strictly for full-time, high-ambition technical founders and engineers shipping production systems.
-- Not a generic Silicon Valley copycat—explicitly anchored in Europe's 38-country ecosystem, city hubs, and Euro-glyph visual vernacular.
+- Not a structured startup accelerator with equity takes, fixed cohorts, or choreographed pitch days.
+- Not a gradient-heavy SaaS marketing site with 10px rounded cards, glassmorphism, or bouncy scroll animations.
+- Not a casual part-time or indie-hacking hobby group; built for full-time technical founders and engineers.
+- Not a corporate tech conference wrapped in buzzwords, thought-leadership panels, and full-color sponsor logos.
+- Not a generic global network detached from Europe's 38-country ecosystem and local engineering hubs.

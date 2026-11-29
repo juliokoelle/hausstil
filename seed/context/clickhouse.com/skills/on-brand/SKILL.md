@@ -31,15 +31,15 @@ Code that uses the tokens follows every correction; a copied hex value does not.
 On the inherit MCP server, `get_assets` returns each of these with its URL.
 
 - Logo: `brand/logo.svg`, made for dark backgrounds. Place the file as it is: never redraw, recolor, stretch or retype it.
-- Mascot Col: `brand/mascot/candidates/r1-1.png`.
+- Mascot Bram: `brand/mascot/candidates/r1-2.png`.
   Show the state that fits the moment:
-  - **Calm** `brand/mascot/states/1-calm.png`: Default idle state in documentation headers, ready workspaces, and steady-state dashboards.
-  - **Scanning** `brand/mascot/states/2-scanning.png`: A large SQL query, ingestion job, or agentic analytics workload is actively executing.
-  - **Done** `brand/mascot/states/3-done.png`: A query returns results in milliseconds, a cloud cluster finishes provisioning, or a benchmark check passes.
-  - **Alert** `brand/mascot/states/4-alert.png`: SQL syntax errors, failed cluster connections, ingestion drops, or 404 routes appear.
-  - **Waiting** `brand/mascot/states/5-waiting.png`: A new ClickHouse Cloud service has no tables yet or the SQL editor sits empty awaiting input.
-  - **Benchmark** `brand/mascot/states/6-benchmark.png`: Accompanying verifiable throughput metrics, compression ratios, or 100x faster OLAP comparisons.
-  How many per view, the smallest size and where Col never appears: `brand/mascot-concept.md`.
+  - **Calm** `brand/mascot/states/1-calm.png`: Idle dashboards, fresh SQL tabs, or resting documentation panels awaiting input.
+  - **Querying** `brand/mascot/states/2-querying.png`: A query is executing, scanning partitions, or ingesting a live stream.
+  - **Pulled** `brand/mascot/states/3-pulled.png`: A query returns results, a cluster finishes provisioning, or a benchmark completes.
+  - **Blocked** `brand/mascot/states/4-blocked.png`: A SQL syntax error, connection failure, or permission denial halts execution.
+  - **Heavy** `brand/mascot/states/5-heavy.png`: Sustained high-throughput ingestion, background merges, or petabyte-scale benchmark showcases.
+  - **Alert** `brand/mascot/states/6-alert.png`: Observability threshold breaches, security detections, or sudden latency anomalies fire.
+  How many per view, the smallest size and where Bram never appears: `brand/mascot-concept.md`.
 - Pictures of ClickHouse, already in the brand; use them as they are:
   - ClickHouse Cloud flagship product capabilities: `brand/visuals/clickhouse-cloud-sheet.svg`
   - How ClickHouse processes real-time SQL queries: `brand/visuals/clickhouse-query-flow.svg`

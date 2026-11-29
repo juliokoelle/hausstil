@@ -1,6 +1,6 @@
 # Open questions
 
-_{Tech: Europe} · generated from https://techeurope.io/ on 2026-11-28 · brand v1.0_
+_{Tech: Europe} · generated from https://techeurope.io/ on 2026-11-29 · brand v1.0_
 
 Public sources do not answer these. A person at {Tech: Europe} should fill them in.
 

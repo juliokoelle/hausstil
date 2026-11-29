@@ -1,49 +1,48 @@
-# Bram: mascot concept for {Tech: Europe}
+# Tove: mascot concept for {Tech: Europe}
 
-Bram is built directly from the European Type C Europlug—the shared hardware standard across the 38 countries where {Tech: Europe} builders ship—flipped upright so its two cylindrical prongs read as attentive ears. Named like the dependable engineer who shows up early to Berlin hackathons with spare adapters, the character embodies the ecosystem's utility-first ethos: quiet infrastructure that keeps working demos alive rather than chasing hype.
+Tove draws from the European beaver—native across the continent from Iberia to the Baltics and nature's most relentless infrastructure builder—recast in satin chrome with a recessed terminal visor and twin cursor eyes. That fusion of unglamorous physical construction and {Tech: Europe}'s dark monospace interface makes the character unmistakably theirs: built to ship across 38 countries without ceremony or hype.
 
 ## Anatomy
 
-- Silhouette: A single symmetrical upright Europlug housing with two rounded cylindrical prongs on top, softly squared shoulders, and a tapered U-shaped base—no arms, legs, cords, tails, or clothing.
-- Face: An inset glossy black pill-shaped visor holding two vertical pill-shaped glowing white LED eyes; it never gets a mouth, nose, eyebrows, pupils, eyelids, or blush.
-- Proportions: Overall height-to-width ratio is roughly 3:2, with the two prongs occupying the top quarter, the molded shell filling the lower three-quarters, and the horizontal visor centered across half the body width in the upper torso.
-- Colors: Translucent Terminal Green (#22c55e) exclusively for the molded housing and soft outer halo, Void Canvas (#09090b) and Terminal Surface (#111114) for the recessed glossy visor, and Terminal White (#ffffff) for the glowing pill eyes.
+- Silhouette: A compact, upright capsule torso with two small rounded ears at the crown, short paddle-like arms pressed close to the sides, stubby feet with no ankles, and a broad flat beaver tail curving up behind the lower back. Always framed in a slight three-quarter turn so the paddle tail reads cleanly again
+- Face: A recessed, glossy oval terminal visor displaying only two glowing vertical pill-shaped eyes that echo monospace block cursors. It never gets a mouth, nose, eyebrows, pupils, blush marks, or articulated eyelids.
+- Proportions: Stands roughly 1.4 heads tall with the dark visor occupying the upper-center third of the body, ears sized to one-tenth of head width, limbs kept short and jointless, and the paddle tail extending out to half the torso's width for visual balance.
+- Colors: Void Canvas (#09090b) and Terminal Surface (#111114) form the recessed visor glass; Terminal White (#ffffff) is reserved strictly for the glowing eyes and crisp chrome speculars; Muted Ash (#b6b6b7) and Shadow Slate (#27272a) shape the brushed-metal body and tail shading; Terminal Green (#22c55e) appears only as a razor-thin luminous rim light tracing the outer silhouette.
 
 ## Forms
 
-- **ASCII** (3 to 5 lines tall at 8 to 14 px Kode Mono): Signs plain-text newsletter footers, CLI prompts, and terminal status blocks without breaking the monospace character grid.
-- **Avatar** (16 to 48 px): Identifies Bram as the utility bot in community Discord channels, Slack workspaces, Wi-Fi check-in portals, and browser favicons.
-- **Render** (96 to 240 px): Anchors quiet product states—empty job searches, RSVP confirmations, and 404 pages—with the signature translucent green 3D shell.
-- **Hardware** (30 to 80 mm physical): Marks physical builder gear as die-cut laptop decals, event badge icons, and cable-tie tags at hackathons and The Sandbox.
+- **Cursor Badge** (16 to 32 px): Carries only the dark oval visor and twin white pill eyes as a crisp avatar, favicon, or community status mark where full-body chrome detail would blur.
+- **ASCII Sprite** (48 to 96 px wide (8px Kode Mono)): Renders Tove's silhouette and visor strictly in monospace glyphs for CLI output, documentation headers, newsletter footers, and empty terminal frames.
+- **UI Spot** (96 to 160 px): Anchors quiet product moments such as registration confirmations, empty job-board filters, and 404 panels inside dedicated ASCII boxes.
+- **Hero Render** (240 to 480 px): Presents the full satin-chrome 3D sculpture with its #22c55e rim glow on event announcements, Applied AI Conf stage screens, and physical hackathon badges.
 
 ## States
 
-- **Ready**: Default presence on welcome prompts, confirmation cards, or idle community bot messages.. Body stands upright at 0 degrees with steady Terminal Green translucency; both white pill eyes sit vertical, centered, and level inside the black visor. (mascot/states/1-ready.png)
-- **Listening**: A builder focuses a search bar, opens a hackathon submission form, or pings the community bot.. Body tilts 4 degrees toward the active input field; both white eyes shift slightly toward that edge of the visor and elongate vertically by 10 percent. (mascot/states/2-listening.png)
-- **Debugging**: A demo URL is validating, a job board query is filtering, or a registration check is running.. Body remains strictly level; the left eye compresses into a square white pixel while the right stays a tall pill, alternating cleanly in a steady binary rhythm. (mascot/states/3-debugging.png)
-- **Shipped**: A hackathon build submits before deadline, a newsletter signup confirms, or a Sandbox application lands.. Body rises 2 pixels with a subtle lift in green edge luminance; both white eyes crisp into upward monospace chevrons (^ ^) while keeping the visor strictly mouthless. (mascot/states/4-shipped.png)
-- **Stalled**: A route hits 404, a form submission fails validation, or a network request times out.. Body tilts 6 degrees off-axis and the outer green halo drops to half opacity; both white eyes rotate 90 degrees into flat horizontal bars (- -) like a halted terminal cursor. (mascot/states/5-stalled.png)
-- **Offline**: Event capacity closes, registration windows end, or a residency page sits between seasons.. Body rests upright with the translucent green housing dimmed toward Shadow Slate (#27272a); the eyes shrink to two muted Muted Ash (#b6b6b7) dots resting in the lower third of the visor. (mascot/states/6-offline.png)
+- **Idle**: Default resting presence on footer blocks, documentation endcaps, and standby event screens.. Upright three-quarter stance, arms resting flat at the flanks, paddle tail poised low behind the back, and both white vertical pill eyes centered at full brightness.
+- **Building**: Active loading states, live hackathon countdowns, or long-running application submissions.. Torso leans forward 8 degrees, both stubby arms angle slightly down and inward, tail flattens horizontally for leverage, and the two vertical pill eyes shorten by half while shifting slightly downward inside the visor. (mascot/states/2-building.png)
+- **Shipped**: Confirmed event registrations, submitted Sandbox residency applications, or successful newsletter signups.. Posture stands tall with the crown lifted slightly, paddle tail angled 15 degrees higher, and the two white pill eyes curve cleanly upward into minimal inverted-U arcs without adding a mouth. (mascot/states/3-shipped.png)
+- **Scanning**: Filtering the curated jobs board, searching European hubs, or returning zero search matches.. Body stays planted and still while both pill eyes slide together toward the left or right edge of the dark visor and elongate vertically by 15 percent. (mascot/states/4-scanning.png)
+- **Blocked**: 404 error routes, failed form validation, or closed hackathon capacities.. Arms tuck tighter against the torso, tail drops flat to the baseline, the pill eyes flatten into two crisp horizontal minus bars, and the #22c55e rim glow recedes to Shadow Slate (#27272a). (mascot/states/5-blocked.png)
+- **Offline**: Archived event pages, post-lock-in wrap-ups, or scheduled maintenance notices.. Body settles slightly lower on its stubby feet, tail tucks inward behind the silhouette, eyes compress into two dim Muted Ash (#b6b6b7) hairline slits, and the green rim light turns off completely. (mascot/states/6-offline.png)
 
 ## Rules
 
-- Maximum one Bram per viewport; never tile, mirror, or place multiple instances on the same screen.
-- Never display the 3D Render below 64 px; at 48 px and under switch strictly to the flat two-color Avatar or monospace ASCII form so the visor eyes stay crisp.
-- Never overlap Bram onto body copy, dashed ASCII box borders, or monochrome partner logo rows; isolate it inside its own framed cell or generous #09090b space.
-- Bram owns Terminal Green (#22c55e) outside primary CTAs; never recolor the shell for holidays, sponsor tiers, or sub-brand themes.
-- Render Bram exclusively on Void Canvas (#09090b) or Terminal Surface (#111114); never place the translucent glowing housing on white or light backgrounds.
-- Keep Bram off the main hero ASCII wordmark, legal footers, and sponsor deck tables—Bram shows up for builders mid-workflow, not for corporate pitches.
+- Show at most one Tove per viewport or printed piece; never duplicate, crowd, or stage multiple copies in the same scene.
+- Never render the full-body chrome sculpture smaller than 64 px tall; switch to the visor-only Cursor Badge at 16 to 32 px or the ASCII Sprite inside text-first layouts.
+- Never place Tove behind, behind-opacity, or overlapping Kode Mono copy, ASCII borders, form inputs, or partner logo strips; isolate it in its own clean cell or margin.
+- Display Tove exclusively on Void Canvas (#09090b) or Terminal Surface (#111114) dark surfaces so the chrome falloff and green rim light remain legible; never place it on white or light backgrounds.
+- Keep Terminal Green (#22c55e) restricted to Tove's thin silhouette rim glow—never recolor the body green, and never place Tove immediately adjacent to a solid green primary CTA button.
+- Keep Tove off legal notices, partner recruiting decks, investor materials, and raw documentary event photography so the character stays a precise builder marker rather than decorative clutter.
 
 ## Motion
 
-- Bram spends at least 85 percent of its time completely still, holding an upright grounded stance with no idle floating or bobbing loops.
-- Blinking occurs once every 5 to 8 seconds as a crisp 120 ms vertical collapse of the white pill eyes to 2 px bars and back, never theatrical or asymmetrical.
-- All pose tilts, eye transitions, and luminance shifts use the brand's single 300 ms ease curve.
-- Bram never bounces, squashes, stretches, spins 360 degrees, or drifts on scroll parallax; molded hardware does not behave like rubber.
+- Tove stays completely motionless at least 85% of the time, holding the quiet stillness of an idle command prompt.
+- Blinks occur once every 5 to 8 seconds as a crisp 120ms vertical compression of both pill eyes into thin horizontal bars and back, never winking or fluttering.
+- Every transition between states uses the brand's single 300ms ease timing curve with zero spring, bounce, rubbery overshoot, or squash-and-stretch.
+- Never animate Tove walking, jumping, waving, spinning, or tracking the user's pointer across the screen; limit movement strictly to visor eye changes and subtle state swaps.
 
 ## Scenes
 
-- Hackathon demo submission portal: Sits inside a centered ASCII box beside the repo URL field, moving cleanly from Listening to Debugging to Shipped the second a team's live link verifies before the cutoff.
-- Curated European jobs board empty state: Appears as a 96 px Render in the Stalled state when narrow filters return zero open roles, paired with one declarative Kode Mono sentence offering a one-click reset.
-- The Sandbox Berlin and Applied AI Conf check-in desks: Lives physically as a 45 mm translucent-green die-cut laptop sticker and velcro cable-wrap tag handed out alongside spare European power adapters.
-- Community Discord and weekly newsletter footer: Operates as the 32 px Avatar for the event-reminder and teammate-matching bot in Discord, and signs off the weekly newsletter as a compact 4-line monospace ASCII glyph.
+- Hackathon registration confirmation box: Appears once in the Shipped state at UI Spot scale inside a dashed +---+ ASCII frame beside the builder's city, venue coordinates, and calendar download link.
+- Curated jobs board empty filter state: Sits left-aligned in the Scanning state inside a Terminal Surface (#111114) frame above a single direct Kode Mono line prompting the engineer to widen the city or stack filter.
+- Applied AI Conf and Sandbox intermission screens: Holds the Idle state as a Hero Render on the dark auditorium backdrop beside the live monospace talk schedule, anchoring the room between technical demos without distracting from speakers.

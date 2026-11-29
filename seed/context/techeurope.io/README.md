@@ -1,6 +1,6 @@
 # {Tech: Europe} context repository
 
-_{Tech: Europe} · generated from https://techeurope.io/ on 2026-11-28 · brand v1.0_
+_{Tech: Europe} · generated from https://techeurope.io/ on 2026-11-29 · brand v1.0_
 
 One ecosystem for the people shipping the future of European tech.
 
@@ -9,7 +9,7 @@ Read this before you create anything for {Tech: Europe}: text, slides, pages, im
 | Folder | What it holds |
 |---|---|
 | `company/` | What {Tech: Europe} does, sells, for whom, against whom, and how it talks about itself |
-| `brand/` | Identity tokens, voice, imagery, rules and the brand audit |
+| `brand/` | Identity tokens (ready for code in `tokens.css`, `tailwind.css` and `tokens.json`), voice, imagery, rules and the brand audit |
 | `skills/on-brand/` | A skill file agents load to produce on-brand work |
 | `sources.md` | Every source this repository was built from |
 | `open-questions.md` | What public sources could not answer; a person should fill these in |

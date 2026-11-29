@@ -1,6 +1,6 @@
 # Brand audit
 
-_{Tech: Europe} · generated from https://techeurope.io/ on 2026-11-28 · brand v1.0_
+_{Tech: Europe} · generated from https://techeurope.io/ on 2026-11-29 · brand v1.0_
 
 What looks intentional, what looks like drift, and where the site contradicts itself.
 

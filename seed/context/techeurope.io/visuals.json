@@ -1,11 +1,11 @@
 {
   "mascot": {
-    "name": "Bram",
-    "concept": "A compact European power plug from the hackathon tables where prototypes are built.",
-    "personality": "Shows up early with spare adapters, helps strangers debug before the deadline, and cares more about working demos than hype.",
-    "why": "{Tech: Europe} connects founders and engineers across 38 countries through hackathons and events where every team runs on the same shared outlets. Its silhouette captures the hands-on moment of plugging in together to ship new European technology.",
+    "name": "Tove",
+    "concept": "A round Eurasian beaver that relentlessly constructs and ships alongside Europe's tech builders.",
+    "personality": "Skips the buzzwords, gets straight to work, and turns raw ambition from Lisbon to Tallinn into shipped infrastructure.",
+    "why": "From recruiting services and a curated jobs board to a pan-European newsletter, {Tech: Europe} supports the operators and founders laying the foundations of European tech. As a native European builder creature, it embodies steady, practical execution across all 38 countries.",
     "comment": "pixel art style, more terminal green",
-    "chosen": "r1-1",
+    "chosen": "r1-3",
     "options": [
       {
         "id": "a",
