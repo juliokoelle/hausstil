@@ -6,7 +6,7 @@ import { tmpdir } from "node:os";
 import path from "node:path";
 import type { Brand } from "./brand/schema.ts";
 import type { Answer, Question, runPipeline } from "./pipeline.ts";
-import { ANSWER_TIMEOUT_MS, VISITOR_ANSWER_TIMEOUT_MS, VISITOR_SOURCES_TIMEOUT_MS, answerRun, askerFor, cookieOf, endRun, runCookie, runOpenTo, sourcesOpen, startRun, withAnsweredAt, withDeadline } from "./runs.ts";
+import { ANSWER_TIMEOUT_MS, VISITOR_ANSWER_TIMEOUT_MS, SOURCES_TIMEOUT_MS, answerRun, askerFor, cookieOf, endRun, runCookie, runOpenTo, sourcesOpen, startRun, withAnsweredAt, withDeadline } from "./runs.ts";
 import type { Run } from "./runs.ts";
 import { SOURCES_QUESTION } from "./sources/rules.ts";
 import { runSourcesDir } from "./sources/store.ts";
@@ -80,13 +80,13 @@ test("only the person who started a run, or the admin, may follow and answer it"
   assert.equal(cookieOf(request({ cookie: "a=1" }), "b"), undefined);
 });
 
-test("own sources wait five minutes for a visitor, and letting them pass leaves the run attended", async (t) => {
+test("own sources wait five minutes, and letting them pass leaves the run attended", async (t) => {
   t.mock.timers.enable({ apis: ["setTimeout"] });
   const run = runOf("ab".repeat(32));
   const ask = askerFor(run);
   const sources = ask(SOURCES_QUESTION);
   assert.equal(sourcesOpen(run), true);
-  t.mock.timers.tick(VISITOR_SOURCES_TIMEOUT_MS - 1);
+  t.mock.timers.tick(SOURCES_TIMEOUT_MS - 1);
   assert.equal(await state(sources), waiting);
   t.mock.timers.tick(1);
   assert.equal(await sources, null);
@@ -96,10 +96,10 @@ test("own sources wait five minutes for a visitor, and letting them pass leaves 
   const tone = ask(question("taste-tone"));
   t.mock.timers.tick(VISITOR_ANSWER_TIMEOUT_MS - 1);
   assert.equal(await state(tone), waiting);
-  // The page shows the same five minutes; the admin keeps ten, as for every question.
+  // The page shows the same five minutes, and so does a run without a visitor: the question is optional.
   const asked = { type: "question" as const, question: SOURCES_QUESTION };
-  assert.deepEqual(withDeadline(run, asked, 1_000), { ...asked, closesAt: 1_000 + VISITOR_SOURCES_TIMEOUT_MS, waitMs: VISITOR_SOURCES_TIMEOUT_MS });
-  assert.deepEqual(withDeadline(runOf(), asked, 1_000), { ...asked, closesAt: 1_000 + ANSWER_TIMEOUT_MS, waitMs: ANSWER_TIMEOUT_MS });
+  assert.deepEqual(withDeadline(run, asked, 1_000), { ...asked, closesAt: 1_000 + SOURCES_TIMEOUT_MS, waitMs: SOURCES_TIMEOUT_MS });
+  assert.deepEqual(withDeadline(runOf(), asked, 1_000), { ...asked, closesAt: 1_000 + SOURCES_TIMEOUT_MS, waitMs: SOURCES_TIMEOUT_MS });
 });
 
 test("own sources to use are the run's ready files the page showed, never what the person sent", async (t) => {

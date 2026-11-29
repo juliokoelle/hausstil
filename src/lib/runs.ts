@@ -30,8 +30,9 @@ export type Run = { id: string; url: string; events: RunEvent[]; listeners: Set<
 export const ANSWER_TIMEOUT_MS = 10 * 60_000;
 // A visitor's run holds the only build slot, so it waits for them only briefly.
 export const VISITOR_ANSWER_TIMEOUT_MS = 2 * 60_000;
-// Finding and adding files takes longer than pointing at a card.
-export const VISITOR_SOURCES_TIMEOUT_MS = 5 * 60_000;
+// Finding and adding files takes longer than pointing at a card. The question is optional, so a build started from
+// Slack, an agent or the admin page does not wait its full ten minutes on it either.
+export const SOURCES_TIMEOUT_MS = 5 * 60_000;
 
 const registry = ((globalThis as unknown as { __hausstilRuns?: Map<string, Run> }).__hausstilRuns ??= new Map<string, Run>());
 
@@ -65,7 +66,7 @@ export function runOpenTo(run: Run, request: Request): boolean {
 
 /** How long a run waits for an answer to this question. */
 export const answerWait = (run: Run, question?: Question) =>
-  run.tokenHash ? (question?.kind === "sources" ? VISITOR_SOURCES_TIMEOUT_MS : VISITOR_ANSWER_TIMEOUT_MS) : ANSWER_TIMEOUT_MS;
+  question?.kind === "sources" ? SOURCES_TIMEOUT_MS : run.tokenHash ? VISITOR_ANSWER_TIMEOUT_MS : ANSWER_TIMEOUT_MS;
 
 /** The run asks for the person's own sources right now: only then may files be added or removed. */
 export const sourcesOpen = (run: Run) => !run.finished && run.pending?.question.kind === "sources";
