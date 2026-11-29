@@ -557,10 +557,13 @@ html { scroll-padding-top: 80px; }
   .sd .f13-compare .zoom img { animation: sd-drift linear both; animation-timeline: --f13; animation-range: cover 0% cover 100%; }
 }
 
-/* The choice itself is the call to action, not the button inside the example: the chosen side filled, the other one outlined (Julio, 29 Nov) */
-.tk-two .tp-cap { justify-content: center; gap: 8px; min-height: 44px; margin-top: 10px; padding: 0 16px; border: 1px solid var(--line-2); border-radius: 12px; background: var(--surface-1); }
+/* The choice itself is the call to action: a light glass pill, the chosen side tinted with the accent (Julio, 29 Nov) */
+.tk-two .tp-cap { justify-content: center; gap: 8px; min-height: 38px; margin-top: 10px; padding: 0 14px; border-radius: 999px;
+  background: color-mix(in srgb, var(--surface-1) 40%, transparent);
+  box-shadow: inset 0 0 0 1px var(--line-1), inset 0 1px 0 color-mix(in srgb, #fff 14%, transparent);
+  -webkit-backdrop-filter: blur(12px) saturate(1.6); backdrop-filter: blur(12px) saturate(1.6); }
 .tk-two .tp-cap b,
-.tk-two .tp-side.dim .tp-cap b { font-size: 15px; font-weight: 600; color: var(--ink-1); }
-.tk-two .tp-side.on .tp-cap { border-color: var(--acc); background: var(--acc); }
-.tk-two .tp-side.on .tp-cap b { color: #fff; }
-.tk-two .tp-side.on .tp-chosen { background: rgba(255, 255, 255, 0.22); color: #fff; }
+.tk-two .tp-side.dim .tp-cap b { font-size: 14px; font-weight: 500; color: var(--ink-2); }
+.tk-two .tp-side.on .tp-cap { background: color-mix(in srgb, var(--acc) 14%, transparent);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--acc) 55%, transparent), inset 0 1px 0 color-mix(in srgb, #fff 18%, transparent); }
+.tk-two .tp-side.on .tp-cap b { color: var(--ink-1); }
