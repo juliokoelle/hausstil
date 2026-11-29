@@ -1,0 +1,218 @@
+{
+  "pairs": [
+    {
+      "axis": "tone",
+      "ask": "Which voice feels more like you?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Calm",
+          "description": "Calm, understated copy that states what Qontext does plainly without hype.",
+          "rule": "Use plain, factual phrasing and understated verbs; prohibit exclamation marks, superlatives, and promotional adjectives in all card text.",
+          "preview": {
+            "headline": "Shared context for every AI agent",
+            "sub": "A permission-aware repository that structures, curates, and governs what your company knows.",
+            "cta": "Explore Qontext",
+            "bullets": [],
+            "bg": "#fafafa",
+            "text": "#000000",
+            "accent": "#1f232b",
+            "font": "'Inter', system-ui, sans-serif",
+            "radius": 8,
+            "weight": 500,
+            "size": 28,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        },
+        {
+          "id": "b",
+          "label": "Bold",
+          "description": "Bold, energetic copy that leads with strong action and confident momentum.",
+          "rule": "Lead the headline and CTA with active imperative verbs and confident claims while keeping the subheading concise under 16 words.",
+          "preview": {
+            "headline": "Power every AI agent with live context",
+            "sub": "Unify company knowledge in one self-maintaining repository so every AI agent reuses current context.",
+            "cta": "Start building now",
+            "bullets": [],
+            "bg": "#fafafa",
+            "text": "#000000",
+            "accent": "#1f232b",
+            "font": "'Inter', system-ui, sans-serif",
+            "radius": 8,
+            "weight": 800,
+            "size": 36,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        }
+      ]
+    },
+    {
+      "axis": "density",
+      "ask": "How much should one screen say?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Airy",
+          "description": "Airy composition presenting a single core message with no supporting bullets.",
+          "rule": "Render zero bullet items (`bullets: []`), one headline, one subheading, and one CTA with at least 24px vertical spacing between blocks.",
+          "preview": {
+            "headline": "One repository for agent-ready context",
+            "sub": "Qontext curates and governs company knowledge so AI agents share current business context.",
+            "cta": "Learn more",
+            "bullets": [],
+            "bg": "#fafafa",
+            "text": "#000000",
+            "accent": "#1f232b",
+            "font": "'Inter', system-ui, sans-serif",
+            "radius": 8,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        },
+        {
+          "id": "b",
+          "label": "Dense",
+          "description": "Dense layout pairing a tight summary with three concrete factual bullet points.",
+          "rule": "Render exactly 3 short factual bullets beneath the subheading, keeping each bullet under 8 words and vertical gap between bullets between 8px and 12px.",
+          "preview": {
+            "headline": "Structured, governed context for AI agents",
+            "sub": "One agent-first repository built to keep company knowledge accurate and reusable.",
+            "cta": "View architecture",
+            "bullets": [
+              "Self-maintaining curation keeps business context current",
+              "Permission-aware controls govern every knowledge query",
+              "Agent-first structure enables cross-agent context reuse"
+            ],
+            "bg": "#fafafa",
+            "text": "#000000",
+            "accent": "#1f232b",
+            "font": "'Inter', system-ui, sans-serif",
+            "radius": 8,
+            "weight": 600,
+            "size": 24,
+            "density": "dense",
+            "fill": "restrained"
+          }
+        }
+      ]
+    },
+    {
+      "axis": "shape",
+      "ask": "Which shapes feel like you?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Soft",
+          "description": "Soft geometry using generously rounded corners on the card and button.",
+          "rule": "Apply a card container `border-radius` of 20px to 24px and a pill `border-radius` of 9999px on the CTA button.",
+          "preview": {
+            "headline": "One context layer for every agent",
+            "sub": "Structures, curates, and governs company knowledge in a permission-aware, self-maintaining repository.",
+            "cta": "See how",
+            "bullets": [],
+            "bg": "#fafafa",
+            "text": "#000000",
+            "accent": "#1f232b",
+            "font": "'Inter', system-ui, sans-serif",
+            "radius": 22,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        },
+        {
+          "id": "b",
+          "label": "Crisp",
+          "description": "Crisp architectural geometry defined by sharp, squared corners throughout the card.",
+          "rule": "Apply a `border-radius` of 0px to 2px on the card container, borders, and CTA button.",
+          "preview": {
+            "headline": "One context layer for every agent",
+            "sub": "Structures, curates, and governs company knowledge in a permission-aware, self-maintaining repository.",
+            "cta": "See how",
+            "bullets": [],
+            "bg": "#fafafa",
+            "text": "#000000",
+            "accent": "#1f232b",
+            "font": "'Inter', system-ui, sans-serif",
+            "radius": 2,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        }
+      ]
+    },
+    {
+      "axis": "color",
+      "ask": "How much color do you show?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Restrained",
+          "description": "Restrained neutral palette that limits the brand color strictly to the button.",
+          "rule": "Use a neutral background (`#FFFFFF` or `#F8FAFC`) with dark neutral text (`#0F172A`) and apply the brand accent color only to the CTA button background.",
+          "preview": {
+            "headline": "Governed context built for AI agents",
+            "sub": "Share and reuse current business knowledge across agents from one permission-aware repository.",
+            "cta": "Explore Qontext",
+            "bullets": [],
+            "bg": "#fafafa",
+            "text": "#000000",
+            "accent": "#1f232b",
+            "font": "'Inter', system-ui, sans-serif",
+            "radius": 8,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        },
+        {
+          "id": "b",
+          "label": "Vivid",
+          "description": "Vivid full-bleed card filled completely with the primary brand color.",
+          "rule": "Fill 100% of the card surface with the primary brand color, set text in high-contrast white (`#FFFFFF`), and style the CTA button as an inverted high-contrast surface.",
+          "preview": {
+            "headline": "Governed context built for AI agents",
+            "sub": "Share and reuse current business knowledge across agents from one permission-aware repository.",
+            "cta": "Explore Qontext",
+            "bullets": [],
+            "bg": "#fafafa",
+            "text": "#000000",
+            "accent": "#1f232b",
+            "font": "'Inter', system-ui, sans-serif",
+            "radius": 8,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "vivid"
+          }
+        }
+      ]
+    }
+  ],
+  "picks": [
+    {
+      "axis": "tone",
+      "optionId": "a"
+    },
+    {
+      "axis": "density",
+      "optionId": "a"
+    },
+    {
+      "axis": "shape",
+      "optionId": "a"
+    },
+    {
+      "axis": "color",
+      "optionId": "a"
+    }
+  ]
+}

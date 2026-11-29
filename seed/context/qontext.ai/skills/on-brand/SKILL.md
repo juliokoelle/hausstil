@@ -61,12 +61,12 @@ The voice in full, with words to use and to avoid: `brand/voice.md`. On the inhe
 
 Follow every rule in `brand/rules.md`. Where two disagree, the one a person corrected wins, then one a person chose, then the newer one. The most important:
 
+- Use plain, factual phrasing and understated verbs; prohibit exclamation marks, superlatives, and promotional adjectives in all card text. (chosen by a person in v1.0)
+- Render zero bullet items (`bullets: []`), one headline, one subheading, and one CTA with at least 24px vertical spacing between blocks. (chosen by a person in v1.0)
+- Apply a card container `border-radius` of 20px to 24px and a pill `border-radius` of 9999px on the CTA button. (chosen by a person in v1.0)
+- Use a neutral background (`#FFFFFF` or `#F8FAFC`) with dark neutral text (`#0F172A`) and apply the brand accent color only to the CTA button background. (chosen by a person in v1.0)
 - Use `Inter` exclusively across every heading, paragraph, navigation item, and UI label; never introduce display serifs or secondary sans-serif families.
 - Keep layouts predominantly light and monochrome by using `#fafafa` for the page canvas and `#ffffff` for hero and card surfaces, reserving `#1f232b` for primary CTA buttons.
-- Place the `#000000` geometric Qontext icon and wordmark top-left on `#ffffff` or `#fafafa` light headers with ample clear space and no surrounding container.
-- Write in calm, engineering-grade English backed by concrete operational specifics (Markdown files, folder governance, `<1s` retrieval, GDPR/ISO 27001) and zero AI buzzwords.
-- Keep marketing headlines restrained at `24px` (`line-height: 32px`, `letter-spacing: -0.48px`), differentiating `h1` (`font-weight: 500`) from `h2` (`font-weight: 400`), and set `h3` to `16px` (`line-height: 24px`, `letter-spacing: -0.32px`).
-- Pair `#000000` or `#1f232b` primary headlines directly with `#a4a7ae` secondary sub-headlines (as in the two-line hero statement) and `#717680` for body and navigation text.
 
 ## Before you hand anything over
 

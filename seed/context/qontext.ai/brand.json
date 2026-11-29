@@ -299,6 +299,38 @@
       "source": "extracted",
       "confidence": 0.94,
       "sinceVersion": "1.0"
+    },
+    {
+      "id": "r13",
+      "area": "voice",
+      "text": "Use plain, factual phrasing and understated verbs; prohibit exclamation marks, superlatives, and promotional adjectives in all card text.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r14",
+      "area": "layout",
+      "text": "Render zero bullet items (`bullets: []`), one headline, one subheading, and one CTA with at least 24px vertical spacing between blocks.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r15",
+      "area": "layout",
+      "text": "Apply a card container `border-radius` of 20px to 24px and a pill `border-radius` of 9999px on the CTA button.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r16",
+      "area": "color",
+      "text": "Use a neutral background (`#FFFFFF` or `#F8FAFC`) with dark neutral text (`#0F172A`) and apply the brand accent color only to the CTA button background.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
     }
   ],
   "examples": [],
@@ -339,7 +371,32 @@
       "suggestion": "Preserve the compact 24px editorial scale and crisp tracking as a signature brand differentiator against loud, oversized SaaS hero typography."
     }
   ],
-  "taste": [],
+  "taste": [
+    {
+      "axis": "tone",
+      "choice": "a",
+      "label": "Calm",
+      "rule": "Use plain, factual phrasing and understated verbs; prohibit exclamation marks, superlatives, and promotional adjectives in all card text."
+    },
+    {
+      "axis": "density",
+      "choice": "a",
+      "label": "Airy",
+      "rule": "Render zero bullet items (`bullets: []`), one headline, one subheading, and one CTA with at least 24px vertical spacing between blocks."
+    },
+    {
+      "axis": "shape",
+      "choice": "a",
+      "label": "Soft",
+      "rule": "Apply a card container `border-radius` of 20px to 24px and a pill `border-radius` of 9999px on the CTA button."
+    },
+    {
+      "axis": "color",
+      "choice": "a",
+      "label": "Restrained",
+      "rule": "Use a neutral background (`#FFFFFF` or `#F8FAFC`) with dark neutral text (`#0F172A`) and apply the brand accent color only to the CTA button background."
+    }
+  ],
   "version": "1.0",
   "parentVersion": null,
   "createdAt": "2026-11-29T07:33:03.806Z"
