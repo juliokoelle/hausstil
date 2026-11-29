@@ -143,7 +143,7 @@ export function ReadFound({ read }: { read: Read }) {
  */
 export function SourcesFound({ answered, result, reading }: { answered?: Answered; result?: Sources; reading: boolean }) {
   if (!answered) return null;
-  if (answered.optionId !== "use") return answered.auto ? <p className="rv-meta rv-found">You were away, so the build went on without own sources.</p> : null;
+  if (answered.optionId !== "use") return answered.auto ? <p className="rv-meta rv-found">Time ran out, so the build went on without your sources.</p> : null;
   if (!result) {
     return reading ? (
       <div className="rv-found">
@@ -155,11 +155,17 @@ export function SourcesFound({ answered, result, reading }: { answered?: Answere
   const of = (as: Sources["read"][number]["as"]) => result.read.filter((r) => r.as === as);
   const chips = (items: Sources["read"]) => items.slice(0, 4).map((r, i) => (r.url ? <SourceChip key={i} href={r.url}>{r.name}</SourceChip> : <span key={i} className="rv-tag mono">{r.name}</span>));
   const [files, pages, sites] = [of("file"), of("content"), of("style")];
-  const what = result.again
-    ? "The brand and the company were understood again with them, as shown above."
-    : sites.length
-      ? "The style sites guide the taste choices next."
-      : "Nothing could be read, so the build goes on with the website alone.";
+  // Said from what really happened, so it never contradicts the list of what was left out above it.
+  const { brand, company } = result.again;
+  const redone = brand && company ? "The brand and the company were" : brand ? "The brand was" : company ? "The company was" : null;
+  const what = !result.read.length
+    ? ["Nothing could be read, so the build goes on with the website alone."]
+    : [
+        redone ? `${redone} understood again with them, as shown above.` : null,
+        sites.length ? "The style sites guide the taste choices next." : null,
+        redone || sites.length ? null : "They could not be used this time, so the build goes on with the website alone.",
+        files.length ? "Your files were deleted once they were read." : null,
+      ];
   return (
     <div className="rv-found rv-read">
       {files.length ? row(files.length, files.length === 1 ? "file" : "files", chips(files), files.length - 4) : null}
@@ -170,7 +176,7 @@ export function SourcesFound({ answered, result, reading }: { answered?: Answere
           {result.failed.map((f, i) => <li key={i}><b>{f.name}</b> {f.reason}</li>)}
         </ul>
       ) : null}
-      <p className="rv-meta">{what} The files are deleted when the build ends.</p>
+      <p className="rv-meta">{what.filter(Boolean).join(" ")}</p>
     </div>
   );
 }

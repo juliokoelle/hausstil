@@ -80,18 +80,31 @@ async function readPage(url: string, readers: Readers): Promise<Result> {
   return { doc: { name: pageName(url), text: text.slice(0, MAX_DOC), added: true }, read: { name: pageName(url), as: "content", url } };
 }
 
-/** The files and the content pages, all at once, kept in the order the person gave them. */
-export async function readDocs(files: OwnFile[], pages: SourceUrl[], readers: Readers = READERS): Promise<OwnDocs> {
+/**
+ * The files and the content pages, all at once, kept in the order the person gave them. Each gets a name no other
+ * source holds (`taken` are the company's inside files, which keep theirs), so every citation inside:<name> points at
+ * one source and the name the person is shown is the one the models cite.
+ */
+export async function readDocs(files: OwnFile[], pages: SourceUrl[], readers: Readers = READERS, taken: Iterable<string> = []): Promise<OwnDocs> {
   const results = await Promise.all([
     ...files.map((f) => readFileSource(f, readers).catch((e: unknown): Result => ({ failed: { name: f.name, reason: reason(e, f.kind === "pdf" ? "This PDF could not be read." : "This file could not be read.") } }))),
     ...pages.map(({ url }) => readPage(url, readers).catch((e: unknown): Result => ({ failed: { name: pageName(url), reason: reason(e, "This page could not be read.") } }))),
   ]);
+  const names = new Set(taken);
+  const apart = (name: string) => {
+    let unique = name;
+    for (let n = 2; names.has(unique); n++) unique = name.replace(/(\.[a-z0-9]{1,8})?$/i, (ext) => `-${n}${ext}`);
+    names.add(unique);
+    return unique;
+  };
   const out: OwnDocs = { docs: [], images: [], read: [], failed: [] };
   for (const r of results) {
-    if (r.doc) out.docs.push(r.doc);
-    if (r.image) out.images.push(r.image);
-    if (r.read) out.read.push(r.read);
     if (r.failed) out.failed.push(r.failed);
+    if (!r.read) continue;
+    const name = apart(r.read.name);
+    if (r.doc) out.docs.push({ ...r.doc, name });
+    if (r.image) out.images.push({ ...r.image, name });
+    out.read.push({ ...r.read, name });
   }
   return out;
 }
@@ -111,29 +124,22 @@ export async function readStyles(sites: SourceUrl[], readers: Readers = READERS)
 }
 
 /**
- * The person's sources first, then the company's inside files: earlier ones win, and all win over the website. Names
- * stay unique, so every citation (inside:<name>) points at one source; the company's own files keep theirs. `left`
- * names the person's sources that did not fit under the caps for text and images.
+ * The person's sources first, then the company's inside files: earlier ones win, and all win over the website. Their
+ * names are apart from the company's already (readDocs with `taken`). `left` names the person's sources that did not
+ * fit under the caps for text and images.
  */
 export function mergeInside(own: Pick<OwnDocs, "docs" | "images">, inside: Inside | null): { inside: Inside; left: string[] } {
-  const taken = new Set([...(inside?.docs ?? []), ...(inside?.images ?? [])].map((f) => f.name));
-  const unique = <T extends { name: string }>(f: T): T => {
-    let name = f.name;
-    for (let n = 2; taken.has(name); n++) name = f.name.replace(/(\.[a-z0-9]{1,8})?$/i, (ext) => `-${n}${ext}`);
-    taken.add(name);
-    return { ...f, name };
-  };
   const docs: Inside["docs"] = [];
   const left: string[] = [];
   let total = 0;
   // As readInside does: a document is taken while the total is under the cap.
-  for (const d of [...own.docs.map(unique), ...(inside?.docs ?? [])]) {
+  for (const d of [...own.docs, ...(inside?.docs ?? [])]) {
     if (total < MAX_TEXT) {
       docs.push(d);
       total += d.text.length;
     } else if (d.added) left.push(d.name);
   }
-  const images = [...own.images.map(unique), ...(inside?.images ?? [])];
+  const images = [...own.images, ...(inside?.images ?? [])];
   left.push(...images.slice(MAX_IMAGES).filter((i) => i.added).map((i) => i.name));
   return { inside: { docs, images: images.slice(0, MAX_IMAGES), mascot: inside?.mascot ?? null }, left };
 }

@@ -136,3 +136,26 @@ test("fonts read as names, steps that stopped say so, and pictures match their p
   // Two pictures with one title each get their own drawing; a drawing nobody planned comes last; the mascot is not a picture.
   assert.deepEqual(tiles.map((t) => [t.title, t.visual?.id ?? null]), [["Map", "map-2"], ["Plans", null], ["Map", "map-1"], ["Extra", "extra"]]);
 });
+
+test("after a reload while own sources are read, the estimate counts from the answer the server stamped, not from the step's start", () => {
+  const sources: Question = { id: "sources", kind: "sources", title: "Your own sources", options: [{ id: "use", name: "Use these", concept: "", why: "", personality: "", file: null }] };
+  const events: RunEvent[] = [
+    { type: "stage", stage: "look", status: "start" },
+    { type: "stage", stage: "look", status: "done", ms: 20_000 },
+    { type: "stage", stage: "read", status: "start" },
+    { type: "stage", stage: "read", status: "done", ms: 30_000 },
+    { type: "stage", stage: "brand", status: "start" },
+    { type: "stage", stage: "company", status: "start" },
+    { type: "stage", stage: "company", status: "done", ms: 90_000 },
+    { type: "stage", stage: "brand", status: "done", ms: 150_000 },
+    { type: "stage", stage: "sources", status: "start" },
+    { type: "question", question: sources },
+    // Three minutes of adding files, then "Use these".
+    { type: "answered", questionId: "sources", optionId: "use", auto: false, answeredAt: 380_000 },
+  ];
+  const replayed = play(events);
+  assert.equal(replayed.status.sources.startAt, 200_000);
+  assert.equal(replayed.status.sources.typical, 180 + READ_SOURCES_S);
+  assert.equal(stageLeft("sources", replayed.status.sources, 440_000), 60);
+  assert.equal(runningLate(replayed.status, 440_000), false);
+});

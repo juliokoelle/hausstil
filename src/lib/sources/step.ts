@@ -14,7 +14,7 @@ import { SOURCES_QUESTION } from "./rules.ts";
 export type Understand = { brand: (inside: Inside) => Promise<AnalyzeResult>; company: (inside: Inside) => Promise<CompanyResult> };
 
 export type OwnSources = {
-  /** The internal sources from now on: the person's merged in front of the company's, when any could be read. */
+  /** The internal sources from now on: the person's merged in front of the company's, when a new understanding rests on them. */
   inside: Inside | null;
   /** Understood again with them; null where that was not needed or did not work, and the first result stays. */
   brand: AnalyzeResult | null;
@@ -32,24 +32,35 @@ export async function ownSources(s: {
   inside: Inside | null;
   understand: Understand;
   readers?: Readers;
+  /** The person's files are read, or not wanted: the run lets go of them now instead of when it ends. */
+  release?: () => Promise<void>;
 }): Promise<OwnSources | null> {
   s.emit({ type: "question", question: SOURCES_QUESTION });
   const answer = await s.ask(SOURCES_QUESTION);
   s.emit({ type: "answered", questionId: SOURCES_QUESTION.id, optionId: answer?.optionId ?? "skip", auto: !answer });
-  if (answer?.optionId !== "use") return null;
+  if (answer?.optionId !== "use") {
+    await s.release?.();
+    return null;
+  }
 
   const readers = s.readers ?? READERS;
   const urls = answer.urls ?? [];
   // Style sites open in a browser while the files are read and the brand is understood again.
   const looking = readStyles(urls.filter((u) => u.as === "style"), readers);
-  const own = await readDocs(answer.files ?? [], urls.filter((u) => u.as === "content"), readers);
+  // Named apart from the company's own files, so what the person is shown is what the models cite.
+  const taken = [...(s.inside?.docs ?? []), ...(s.inside?.images ?? [])].map((f) => f.name);
+  const own = await readDocs(answer.files ?? [], urls.filter((u) => u.as === "content"), readers, taken);
+  // Their text and bytes are in memory now; the files themselves are not needed any more.
+  await s.release?.();
   const failed: Failed[] = [...own.failed];
+  let read = own.read;
   let inside = s.inside;
   let brand: AnalyzeResult | null = null;
   let company: CompanyResult | null = null;
   if (own.docs.length || own.images.length) {
     const merged = mergeInside(own, s.inside);
-    inside = merged.inside;
+    // What did not fit under the caps is not used, so it is not shown as read either.
+    read = own.read.filter((r) => !merged.left.includes(r.name));
     failed.push(...merged.left.map((name) => ({ name, reason: LEFT_OUT })));
     const again = <T>(name: string, run: () => Promise<T>) =>
       run().catch((e: unknown) => {
@@ -57,7 +68,12 @@ export async function ownSources(s: {
         failed.push({ name, reason: "Could not be understood again with your sources, so it stays as the website shows it." });
         return null;
       });
-    [brand, company] = await Promise.all([again("The brand", () => s.understand.brand(merged.inside)), again("The company", () => s.understand.company(merged.inside))]);
+    // The company is understood from text alone: images change only the brand.
+    [brand, company] = await Promise.all([
+      again("The brand", () => s.understand.brand(merged.inside)),
+      own.docs.length ? again("The company", () => s.understand.company(merged.inside)) : null,
+    ]);
+    if (brand || company) inside = merged.inside;
   }
   const looked = await looking;
   return {
@@ -65,6 +81,6 @@ export async function ownSources(s: {
     brand,
     company,
     styles: looked.styles,
-    event: { type: "sources", read: [...own.read, ...looked.read], failed: [...failed, ...looked.failed], again: Boolean(brand || company) },
+    event: { type: "sources", read: [...read, ...looked.read], failed: [...failed, ...looked.failed], again: { brand: Boolean(brand), company: Boolean(company) } },
   };
 }

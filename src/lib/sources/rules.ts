@@ -2,15 +2,36 @@
 // build page and the server, so both say the same; the server checks everything again (src/lib/sources/admit.ts).
 import type { Question } from "../pipeline.ts";
 
-/** Files per build, and how large one may be. Images are smaller still (MAX_IMAGE_BYTES in src/lib/inside.ts). */
+/** Files per build, and how large one may be. Images are smaller still: as large as an inside image may be (src/lib/inside.ts, a test keeps them equal). */
 export const MAX_FILES = 8;
 export const MAX_FILE_BYTES = 8 * 1024 * 1024;
+export const MAX_IMAGE_BYTES = 4 * 1024 * 1024;
 /** Reference pages per build. */
 export const MAX_URLS = 3;
 export const MAX_URL_LENGTH = 300;
 
 /** What the file picker offers. The server goes by a file's bytes, not by its name. */
 export const ACCEPT = [".pdf", ".docx", ".png", ".jpg", ".jpeg", ".webp", ".md", ".txt", ".css", ".json", ".yaml", ".yml"];
+const IMAGES = [".png", ".jpg", ".jpeg", ".webp"];
+
+/** Why a file is not let in, in the same words on the page and from the server. */
+export const REFUSED = {
+  type: "This type of file is not supported. Use PDF, Word (.docx), PNG, JPEG, WebP or a text file.",
+  size: "Files can be at most 8 MB.",
+  image: "Images can be at most 4 MB.",
+  count: `At most ${MAX_FILES} files per build.`,
+};
+
+/**
+ * What the page refuses before a file goes up, by its name and size, so nobody waits for an upload that cannot
+ * pass (a dropped file skips the picker's list). Null when it may go up; the server still decides by the bytes.
+ */
+export function refusedBefore(file: { name: string; size: number }): string | null {
+  const ext = /\.[^./\\]+$/.exec(file.name)?.[0].toLowerCase() ?? "";
+  if (!ACCEPT.includes(ext)) return REFUSED.type;
+  if (file.size > MAX_FILE_BYTES) return REFUSED.size;
+  return IMAGES.includes(ext) && file.size > MAX_IMAGE_BYTES ? REFUSED.image : null;
+}
 
 /** A reference page: a site whose look the person likes, or a page with facts about the company. */
 export type SourceUrl = { url: string; as: "style" | "content" };

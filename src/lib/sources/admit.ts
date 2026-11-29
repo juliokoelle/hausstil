@@ -3,8 +3,9 @@
 import path from "node:path";
 import { MAX_IMAGE_BYTES } from "../inside.ts";
 import { assertPublicUrl } from "../safe-url.ts";
-import { MAX_FILE_BYTES, MAX_URLS, MAX_URL_LENGTH, OTHER_SCHEME } from "./rules.ts";
+import { MAX_FILES, MAX_FILE_BYTES, MAX_URLS, MAX_URL_LENGTH, OTHER_SCHEME, REFUSED } from "./rules.ts";
 import type { SourceUrl } from "./rules.ts";
+import { FILE_ID } from "./store.ts";
 import { ZipError, assertDocx } from "./zip.ts";
 
 export type FileKind = "pdf" | "docx" | "image" | "text";
@@ -33,7 +34,7 @@ export function sniff(bytes: Buffer, name: string): Admitted | { error: string }
     }
   }
   const ext = path.extname(name).toLowerCase();
-  if (!TEXT[ext]) return { error: "This type of file is not supported. Use PDF, Word, PNG, JPEG, WebP or a text file." };
+  if (!TEXT[ext]) return { error: REFUSED.type };
   try {
     new TextDecoder("utf-8", { fatal: true }).decode(bytes);
   } catch {
@@ -45,11 +46,18 @@ export function sniff(bytes: Buffer, name: string): Admitted | { error: string }
 /** Whether a file may be stored, with the status to refuse it with. */
 export function admitFile(bytes: Buffer, name: string): { ok: true; file: Admitted } | { ok: false; status: 400 | 413 | 415; error: string } {
   if (bytes.length === 0) return { ok: false, status: 400, error: "This file is empty." };
-  if (bytes.length > MAX_FILE_BYTES) return { ok: false, status: 413, error: "Files can be at most 8 MB." };
+  if (bytes.length > MAX_FILE_BYTES) return { ok: false, status: 413, error: REFUSED.size };
   const file = sniff(bytes, name);
   if ("error" in file) return { ok: false, status: 415, error: file.error };
-  if (file.kind === "image" && bytes.length > MAX_IMAGE_BYTES) return { ok: false, status: 413, error: "Images can be at most 4 MB." };
+  if (file.kind === "image" && bytes.length > MAX_IMAGE_BYTES) return { ok: false, status: 413, error: REFUSED.image };
   return { ok: true, file };
+}
+
+/** The files to use with an answer, by the ids the page showed as ready: a list of our own ids, at most MAX_FILES. Null when it is not one. */
+export function admitFileIds(raw: unknown): string[] | null {
+  if (raw === undefined || raw === null) return [];
+  if (!Array.isArray(raw) || raw.length > MAX_FILES) return null;
+  return raw.every((id) => typeof id === "string" && FILE_ID.test(id)) ? (raw as string[]) : null;
 }
 
 /**

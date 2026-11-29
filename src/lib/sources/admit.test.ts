@@ -2,6 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { admitFile, admitUrls, cleanName, sniff } from "./admit.ts";
 import { MAX_FILE_BYTES, webAddress } from "./rules.ts";
+import * as rules from "./rules.ts";
 import { docxOf, zipOf } from "./fixture.ts";
 
 const PNG = Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a, 0, 0, 0, 13]);
@@ -97,4 +98,20 @@ test("the build page takes an address once it looks like one; the server checks 
   assert.equal(webAddress(" http://acme.com "), "http://acme.com/");
   for (const text of ["", "acme", "acme .com", "ftp://acme.com", "javascript:alert(1)", "https://", "mailto:ada@acme.com", "https://ada:pw@acme.com"]) assert.equal(webAddress(text), null, text);
   assert.equal(webAddress("acme.com:443/kit"), "https://acme.com/kit");
+});
+
+test("the build page refuses by name and size what the server would refuse anyway, in the server's words", async () => {
+  const { MAX_IMAGE_BYTES: insideImages } = await import("../inside.ts");
+  assert.equal(rules.MAX_IMAGE_BYTES, insideImages);
+  const mb = 1024 * 1024;
+  assert.equal(rules.refusedBefore({ name: "Brand Book.PDF", size: 7 * mb }), null);
+  assert.equal(rules.refusedBefore({ name: "notes", size: 10 }), rules.REFUSED.type);
+  // An old Word file, a vector or an iPhone photo would only fail after a long upload.
+  for (const name of ["brief.doc", "logo.svg", "IMG_0001.HEIC", "page.html"]) assert.equal(rules.refusedBefore({ name, size: 10 }), rules.REFUSED.type, name);
+  assert.equal(rules.refusedBefore({ name: "guide.pdf", size: MAX_FILE_BYTES + 1 }), rules.REFUSED.size);
+  assert.equal(rules.refusedBefore({ name: "hero.JPG", size: 6 * mb }), rules.REFUSED.image);
+  assert.equal(rules.refusedBefore({ name: "hero.webp", size: 4 * mb }), null);
+  // The server says the same.
+  assert.deepEqual(admitFile(Buffer.concat([PNG, Buffer.alloc(4 * mb)]), "hero.png"), { ok: false, status: 413, error: rules.REFUSED.image });
+  assert.equal((sniff(Buffer.from("x"), "brief.doc") as { error: string }).error, rules.REFUSED.type);
 });

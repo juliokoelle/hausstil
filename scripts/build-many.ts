@@ -7,7 +7,7 @@ import { generate } from "../src/lib/gemini.ts";
 const BASE = new URL(process.env.INHERIT_URL ?? "http://localhost:3010").origin;
 
 type Option = { id: string; name: string; why: string; file: string | null };
-type Question = { id: string; kind: "taste" | "mascot"; title: string; options: Option[] };
+type Question = { id: string; kind: "taste" | "mascot" | "sources"; title: string; options: Option[] };
 type Event = { type: string; [k: string]: unknown };
 
 async function start(url: string): Promise<string> {
@@ -70,6 +70,9 @@ async function follow(id: string): Promise<Event> {
         if (q.kind === "taste") {
           shot ??= await screenshot(host);
           await answer(id, q.id, await judge(q, brand, shot).catch(() => q.options[0].id));
+        } else if (q.kind === "sources") {
+          // Demo brands are built from their websites alone; "use" without files or pages is refused.
+          await answer(id, q.id, "skip");
         } else {
           await answer(id, q.id, (q.options.find((o) => o.file) ?? q.options[0]).id);
         }

@@ -7,16 +7,18 @@ import type { OwnFile } from "./sources/store.ts";
 
 /**
  * Answer the run's open question, from the web page or from Slack. Returns false if nothing is waiting.
- * Own sources to use come with the files this run holds, never with names or paths the person sent.
+ * Own sources to use are the files of this run that the page showed as ready (`fileIds`), never names or paths the
+ * person sent; a file the page did not show is not used, and goes when the run lets go of its files.
  */
-export function answerRun(id: string, questionId: string, answer: Answer): boolean {
+export function answerRun(id: string, questionId: string, answer: Answer, fileIds: string[] = []): boolean {
   const run = registry.get(id);
   const pending = run?.pending;
   if (!pending || pending.question.id !== questionId) return false;
   if (!pending.question.options.some((o) => o.id === answer.optionId)) return false;
   clearTimeout(pending.timer);
   run.pending = undefined;
-  const sources = pending.question.kind === "sources" && answer.optionId === "use" ? { urls: answer.urls ?? [], files: (run.files ?? []).filter((f) => f.ready) } : {};
+  const files = () => [...new Set(fileIds)].flatMap((fileId) => run.files?.find((f) => f.id === fileId && f.ready) ?? []);
+  const sources = pending.question.kind === "sources" && answer.optionId === "use" ? { urls: answer.urls ?? [], files: files() } : {};
   pending.resolve({ optionId: answer.optionId, comment: answer.comment?.slice(0, 500), ...sources });
   return true;
 }
@@ -79,6 +81,11 @@ export function withDeadline(run: Run, e: RunEvent, now = Date.now()): RunEvent 
   return { ...e, closesAt: now - run.startedAt + waitMs, waitMs };
 }
 
+/** An answer as the run sends it: with its moment in run time, which a page that replays the past cannot know. */
+export function withAnsweredAt(run: Run, e: RunEvent, now = Date.now()): RunEvent {
+  return e.type === "answered" ? { ...e, answeredAt: now - run.startedAt } : e;
+}
+
 /**
  * How a run asks a person. A visitor gets a short while per question; once they let one pass, nobody is
  * watching, so every later question takes its default at once and the build slot frees soon. The question for
@@ -101,14 +108,20 @@ export function askerFor(run: Run): (question: Question) => Promise<Answer | nul
     });
 }
 
-/** The end of a run, finished or failed: the person's own files go with it. */
-export async function endRun(run: Run): Promise<void> {
-  run.finished = true;
+/** The person's own files go: as soon as the build has read them or goes on without them, at the latest when it ends. */
+export async function releaseSources(run: Run): Promise<void> {
   run.files = undefined;
   await removeRunSources(run.id).catch((e: unknown) => console.error("own sources not removed:", e instanceof Error ? e.message : e));
 }
 
-export function startRun(url: string, opts: PipelineOptions = {}, tokenHash?: string): Run {
+/** The end of a run, finished or failed: whatever is left of the person's own files goes with it. */
+export async function endRun(run: Run): Promise<void> {
+  run.finished = true;
+  await releaseSources(run);
+}
+
+/** `pipeline` is the real one; a test stands in for it to see what a run does when it finishes or fails. */
+export function startRun(url: string, opts: PipelineOptions = {}, tokenHash?: string, pipeline: typeof runPipeline = runPipeline): Run {
   const busy = activeRun();
   if (busy) throw new Error("A run is already in progress");
   const run: Run = { id: randomUUID(), url, events: [], listeners: new Set(), finished: false, startedAt: Date.now(), tokenHash };
@@ -116,11 +129,11 @@ export function startRun(url: string, opts: PipelineOptions = {}, tokenHash?: st
   // Files a run stopped mid-way by a restart left behind belong to no one any more.
   sweepRunSources(run.id).catch((e: unknown) => console.error("old own sources not removed:", e instanceof Error ? e.message : e));
   const emit = (event: RunEvent) => {
-    const e = withDeadline(run, event);
+    const e = withAnsweredAt(run, withDeadline(run, event));
     run.events.push(e);
     for (const l of run.listeners) l(e);
   };
-  runPipeline(url, emit, { ...opts, ask: askerFor(run) })
+  pipeline(url, emit, { ...opts, ask: askerFor(run), releaseSources: () => releaseSources(run) })
     .catch((err: Error) => emit({ type: "error", message: err.message }))
     .finally(() => endRun(run));
   return run;

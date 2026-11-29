@@ -102,12 +102,13 @@ function unescapeXml(text: string): string {
 /**
  * word/document.xml as text: the runs of text (<w:t>) in order, tabs and breaks as they are, a new paragraph where a
  * <w:p> starts or ends, so a text box inside a paragraph comes out on its own. Deleted text and field codes live in
- * other elements and stay out.
+ * other elements and stay out. Attributes stop at the next '<' too: a tag that never closes would otherwise send every
+ * later tag's scan to the end of the file and back, and a few KB of such tags would block the server for hours.
  */
 export function wordText(xml: string): string {
   const paragraphs: string[] = [];
   let line = "";
-  for (const m of xml.matchAll(/<w:t(?:\s[^>]*)?>([^<]*)<\/w:t>|<w:(tab|br|cr)\b[^>]*\/>|<\/?w:p(?:\s[^>]*)?>/g)) {
+  for (const m of xml.matchAll(/<w:t(?:\s[^<>]*)?>([^<]*)<\/w:t>|<w:(tab|br|cr)\b[^<>]*\/>|<\/?w:p(?:\s[^<>]*)?>/g)) {
     if (m[1] !== undefined) line += unescapeXml(m[1]);
     else if (m[2] === "tab") line += "\t";
     else if (m[2]) line += "\n";

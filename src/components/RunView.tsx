@@ -735,7 +735,7 @@ export function RunView({ id, elapsedMs, hasLink = false, feed: given, autoOpen 
                     <div className="rv-step-body">
                       <div className="rv-step-head">
                         <span className="rv-step-title">{s.label}</span>
-                        {s.asks ? <span className="rv-tag rv-tag-you">You choose</span> : null}
+                        {s.asks ? <span className="rv-tag rv-tag-you">{s.optional ? "Optional" : "You choose"}</span> : null}
                       </div>
                     </div>
                   </li>

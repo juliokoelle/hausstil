@@ -94,17 +94,22 @@ test("style sites are looked at one at a time, and a site that will not open is 
   assert.equal(looked.styles.length, 2);
 });
 
-test("the person's sources come before the company's own files, with names of their own, as far as the caps reach", () => {
+test("the person's sources come before the company's own files, with names of their own, as far as the caps reach", async () => {
   const inside: Inside = {
     docs: [{ name: "guideline.md", text: "Inside guideline" }],
     images: [{ name: "logo.png", mimeType: "image/png", data: "AA==" }],
     mascot: { name: "mascot.png", file: "/data/inside/acme.com/mascot.png", mimeType: "image/png" },
   };
-  const { inside: merged, left } = mergeInside(
-    { docs: [{ name: "guideline.md", text: "Mine", added: true }, { name: "guideline.md", text: "Mine too", added: true }], images: [{ name: "logo.png", mimeType: "image/png", data: "BB==", added: true }] },
-    inside,
+  const named = async (name: string, ...args: Parameters<typeof file>) => ({ ...(await file(...args)), name });
+  const own = await readDocs(
+    [await named("guideline.md", "g1", "text", "Mine"), await named("guideline.md", "g2", "text", "Mine too"), await named("logo.png", "l1", "image", "BB", "image/png")],
+    [],
+    readers(),
+    [...inside.docs, ...inside.images].map((f) => f.name),
   );
-  // The company's files keep their names, so their citations stay right; the person's give way.
+  // The company's files keep their names, so their citations stay right; the person's give way, and they are shown as cited.
+  assert.deepEqual(own.read.map((r) => r.name), ["guideline-2.md", "guideline-3.md", "logo-2.png"]);
+  const { inside: merged, left } = mergeInside(own, inside);
   assert.deepEqual(merged.docs.map((d) => [d.name, d.text]), [["guideline-2.md", "Mine"], ["guideline-3.md", "Mine too"], ["guideline.md", "Inside guideline"]]);
   assert.deepEqual(merged.images.map((i) => i.name), ["logo-2.png", "logo.png"]);
   assert.equal(merged.mascot, inside.mascot);

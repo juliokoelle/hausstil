@@ -13,7 +13,7 @@ import type { Run } from "../../../../../lib/runs.ts";
 const src = pathToFileURL(`${path.resolve(import.meta.dirname, "../../../../..")}/`);
 registerHooks({ resolve: (specifier, context, next) => next(specifier.startsWith("@/") ? new URL(specifier.slice(2), src).href : specifier, context) });
 process.chdir(await mkdtemp(path.join(tmpdir(), "inherit-sources-route-")));
-const { DELETE, POST } = await import("./route.ts");
+const { DELETE, GET, POST } = await import("./route.ts");
 const { runCookie } = await import("@/lib/runs.ts");
 const { SOURCES_QUESTION } = await import("@/lib/sources/rules.ts");
 const { MAX_FILES, MAX_FILE_BYTES } = await import("@/lib/sources/rules.ts");
@@ -39,6 +39,7 @@ function upload(run: Run, files: { name: string; bytes: Buffer | string }[], hea
 }
 const remove = (run: Run, file: string, headers: Record<string, string> = mine(run)) =>
   DELETE(new Request(`http://inherit.test/api/runs/${run.id}/sources?file=${encodeURIComponent(file)}`, { method: "DELETE", headers }), params(run));
+const list = (run: Run, headers: Record<string, string> = mine(run)) => GET(new Request(`http://inherit.test/api/runs/${run.id}/sources`, { headers }), params(run));
 const said = async (res: Response): Promise<[number, string]> => [res.status, ((await res.json()) as { error?: string }).error ?? "ok"];
 const PNG = Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a, 0, 0, 0, 13]);
 
@@ -107,7 +108,7 @@ test("what the person added reaches the build from the run's own folder, and goe
   const run = runWaitingFor(null);
   const asked = askerFor(run)(SOURCES_QUESTION);
   const { file } = (await (await upload(run, [{ name: "voice.md", bytes: "# Voice\nCalm and exact." }])).json()) as { file: { id: string } };
-  const res = await answer(new Request(`http://inherit.test/api/runs/${run.id}/answer`, { method: "POST", headers: { ...mine(run), "content-type": "application/json" }, body: JSON.stringify({ questionId: "sources", optionId: "use" }) }), params(run));
+  const res = await answer(new Request(`http://inherit.test/api/runs/${run.id}/answer`, { method: "POST", headers: { ...mine(run), "content-type": "application/json" }, body: JSON.stringify({ questionId: "sources", optionId: "use", files: [file.id] }) }), params(run));
   assert.equal(res.status, 200);
   const got = await asked;
   assert.deepEqual(got?.files?.map((f) => [f.id, f.name, path.dirname(f.path)]), [[file.id, "voice.md", path.join(process.cwd(), "data", "run-sources", run.id)]]);
@@ -117,4 +118,15 @@ test("what the person added reaches the build from the run's own folder, and goe
   assert.equal((await upload(run, [{ name: "late.md", bytes: "late" }])).status, 409);
   await endRun(run);
   await assert.rejects(readdir(path.join("data", "run-sources", run.id)), { code: "ENOENT" });
+});
+
+test("a page that comes back sees the files it added before, and only its owner sees them", async () => {
+  const run = runWaitingFor(SOURCES_QUESTION);
+  const { file } = (await (await upload(run, [{ name: "brand.md", bytes: "# Brand" }])).json()) as { file: { id: string } };
+  const res = await list(run);
+  assert.equal(res.status, 200);
+  // Names and sizes for the chips, never a path on the server.
+  assert.deepEqual(await res.json(), { files: [{ id: file.id, name: "brand.md", size: 7, kind: "text" }] });
+  assert.deepEqual(await said(await list(run, { cookie: `${runCookie(run.id)}=someone-else` })), [401, "This build belongs to someone else."]);
+  assert.deepEqual(await said(await list(runWaitingFor(null))), [409, "Files can be added only while the build asks for them."]);
 });

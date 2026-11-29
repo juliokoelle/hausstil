@@ -47,10 +47,11 @@ export type RunEvent =
   | { type: "plan"; mascots: string[]; pictures: string[] }
   /** closesAt: run time (ms since the run started) when inherit decides by itself; waitMs: how long the question waits in all. */
   | { type: "question"; question: Question; closesAt?: number; waitMs?: number }
-  | { type: "answered"; questionId: string; optionId: string; comment?: string; auto: boolean }
+  /** answeredAt: run time (ms) of the answer as the run took it, so a page that replays the past knows when it came. */
+  | { type: "answered"; questionId: string; optionId: string; comment?: string; auto: boolean; answeredAt?: number }
   | { type: "visual"; id: string; title: string; kind: string; file: string | null; checkScore: number | null; error?: string }
-  /** What the person's own sources gave: what was read, what was left out and why, and whether the brand and the company were understood again. */
-  | { type: "sources"; read: { name: string; as: "file" | "content" | "style"; url?: string }[]; failed: { name: string; reason: string }[]; again: boolean }
+  /** What the person's own sources gave: what was read (by the names the models cite), what was left out and why, and which of the brand and the company were understood again. */
+  | { type: "sources"; read: { name: string; as: "file" | "content" | "style"; url?: string }[]; failed: { name: string; reason: string }[]; again: { brand: boolean; company: boolean } }
   | { type: "done"; host: string; version: string; ms: number }
   | { type: "error"; message: string };
 
@@ -61,6 +62,8 @@ export type PipelineOptions = {
   visuals?: boolean;
   /** Ask a person. Resolves with their answer; without one, the pipeline takes the first option. */
   ask?: (q: Question) => Promise<Answer | null>;
+  /** The person's own files are read, or not wanted: the run lets go of them then, not only when it ends. */
+  releaseSources?: () => Promise<void>;
 };
 
 export const DATA_DIR = path.join(process.cwd(), "data");
@@ -172,7 +175,7 @@ async function buildBrand(rawUrl: string, emit: (e: RunEvent) => void, opts: Pip
   if (opts.ask) {
     const ask = opts.ask;
     await timed("sources", async () => {
-      const own = await ownSources({ ask, emit, inside, understand: { brand: understandBrand, company: understandCompany } });
+      const own = await ownSources({ ask, emit, inside, understand: { brand: understandBrand, company: understandCompany }, release: opts.releaseSources });
       if (!own) return;
       if (own.brand) {
         brandResult = own.brand;
@@ -183,7 +186,7 @@ async function buildBrand(rawUrl: string, emit: (e: RunEvent) => void, opts: Pip
         emit(companyEvent(companyResult.context));
       }
       emit(own.event);
-      // The person's files come first in the index; their names stay, the files themselves go when the run ends.
+      // The person's files come first in the index once a new understanding rests on them; their names stay, the files are gone.
       if (own.inside !== inside && own.inside) await writeFile(within(outDir, "inside.md"), insideIndex(own.inside));
       inside = own.inside;
       styles = own.styles;

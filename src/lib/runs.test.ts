@@ -1,11 +1,12 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
-import { mkdir, mkdtemp, readdir, writeFile } from "node:fs/promises";
+import { access, mkdir, mkdtemp, readdir, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import path from "node:path";
-import type { Answer, Question } from "./pipeline.ts";
-import { ANSWER_TIMEOUT_MS, VISITOR_ANSWER_TIMEOUT_MS, VISITOR_SOURCES_TIMEOUT_MS, answerRun, askerFor, cookieOf, endRun, runCookie, runOpenTo, sourcesOpen, withDeadline } from "./runs.ts";
+import type { Brand } from "./brand/schema.ts";
+import type { Answer, Question, runPipeline } from "./pipeline.ts";
+import { ANSWER_TIMEOUT_MS, VISITOR_ANSWER_TIMEOUT_MS, VISITOR_SOURCES_TIMEOUT_MS, answerRun, askerFor, cookieOf, endRun, runCookie, runOpenTo, sourcesOpen, startRun, withAnsweredAt, withDeadline } from "./runs.ts";
 import type { Run } from "./runs.ts";
 import { SOURCES_QUESTION } from "./sources/rules.ts";
 import { runSourcesDir } from "./sources/store.ts";
@@ -101,20 +102,67 @@ test("own sources wait five minutes for a visitor, and letting them pass leaves 
   assert.deepEqual(withDeadline(runOf(), asked, 1_000), { ...asked, closesAt: 1_000 + ANSWER_TIMEOUT_MS, waitMs: ANSWER_TIMEOUT_MS });
 });
 
-test("own sources to use come with the files the run holds and are ready, never with what the person sent", async (t) => {
+test("own sources to use are the run's ready files the page showed, never what the person sent", async (t) => {
   t.mock.timers.enable({ apis: ["setTimeout"] });
   const file = (id: string, ready: boolean): OwnFile => ({ id, name: `${id}.md`, kind: "text", mimeType: "text/markdown", size: 3, path: `/x/${id}.md`, ready });
-  const run = { ...runOf("ab".repeat(32)), id: "7d444840-9dc0-11d1-b245-5ffdce74fad2", files: [file("a", true), file("b", false)] };
+  const run = { ...runOf("ab".repeat(32)), id: "7d444840-9dc0-11d1-b245-5ffdce74fad2", files: [file("a", true), file("b", false), file("c", true)] };
   registry().set(run.id, run);
   const answered = askerFor(run)(SOURCES_QUESTION);
   const sent = { optionId: "use", urls: [{ url: "https://acme.com/press", as: "content" as const }], files: [file("forged", true)] } as Answer;
-  assert.equal(answerRun(run.id, "sources", sent), true);
+  // c is ready but the page did not show it (another tab, or a page from before a reload that did not see it): not used.
+  assert.equal(answerRun(run.id, "sources", sent, ["a", "b", "forged", "a"]), true);
   assert.deepEqual(await answered, { optionId: "use", comment: undefined, urls: sent.urls, files: [run.files[0]] });
   // Skipping carries nothing along.
   const skipped = askerFor(run)(SOURCES_QUESTION);
-  assert.equal(answerRun(run.id, "sources", { optionId: "skip", urls: sent.urls }), true);
+  assert.equal(answerRun(run.id, "sources", { optionId: "skip", urls: sent.urls }, ["a"]), true);
   assert.deepEqual(await skipped, { optionId: "skip", comment: undefined });
   registry().delete(run.id);
+});
+
+test("an answer says when it came, in run time, so a page that replays the past can count from it", () => {
+  const run = { ...runOf(), startedAt: 1_000 };
+  const answered = { type: "answered" as const, questionId: "sources", optionId: "use", auto: false };
+  assert.deepEqual(withAnsweredAt(run, answered, 381_000), { ...answered, answeredAt: 380_000 });
+  const other = { type: "stage" as const, stage: "sources" as const, status: "start" as const };
+  assert.equal(withAnsweredAt(run, other, 381_000), other);
+});
+
+test("a run lets go of the person's files once they are read, and when it finishes or fails at the latest", async () => {
+  const exists = (dir: string) => access(dir).then(() => true, () => false);
+  const until = async (done: () => Promise<boolean>) => {
+    for (let i = 0; i < 400 && !(await done()); i++) await new Promise((r) => setTimeout(r, 5));
+    assert.ok(await done(), "the run did not end");
+  };
+  const withFiles = async (run: Run) => {
+    const where = path.join(runSourcesDir(run.id), "f.pdf");
+    await mkdir(runSourcesDir(run.id), { recursive: true });
+    await writeFile(where, "%PDF-");
+    run.files = [{ id: "f", name: "f.pdf", kind: "pdf", mimeType: "application/pdf", size: 5, path: where, ready: true }];
+  };
+  // The real pipeline needs a browser and paid models; this one only ends the way it is told to.
+  for (const end of ["finishes", "fails", "reads first"] as const) {
+    let release: (() => Promise<void>) | undefined;
+    let go!: () => void;
+    const pipeline: typeof runPipeline = async (_url, _emit, opts) => {
+      release = opts?.releaseSources;
+      await new Promise<void>((r) => (go = r));
+      if (end === "fails") throw new Error("The model did not answer in time.");
+      return {} as Brand;
+    };
+    const run = startRun("https://acme.com/", {}, "ab".repeat(32), pipeline);
+    await withFiles(run);
+    if (end === "reads first") {
+      // The step for own sources has read them: they go now, while the build goes on.
+      await release?.();
+      assert.equal(run.files, undefined);
+      assert.equal(await exists(runSourcesDir(run.id)), false);
+      assert.equal(run.finished, false);
+    }
+    go();
+    await until(async () => run.finished && !(await exists(runSourcesDir(run.id))));
+    assert.equal(run.files, undefined, end);
+    assert.deepEqual(run.events.map((e) => e.type), end === "fails" ? ["error"] : [], end);
+  }
 });
 
 test("the end of a run, finished or failed, removes the files of that run and only those", async () => {

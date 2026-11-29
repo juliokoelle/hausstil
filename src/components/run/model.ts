@@ -6,7 +6,8 @@ import type { SourceUrl } from "../../lib/sources/rules.ts";
 export type Answered = Extract<RunEvent, { type: "answered" }>;
 type Visual = Extract<RunEvent, { type: "visual" }>;
 
-export type StageInfo = { id: Stage; label: string; doing: string; done: string; detail: string; skipped: string; asks?: boolean };
+/** `asks`: the step waits for the person; `optional`: and nothing is decided for them when they let it pass. */
+export type StageInfo = { id: Stage; label: string; doing: string; done: string; detail: string; skipped: string; asks?: boolean; optional?: boolean };
 
 /** label is the step's name (as in Slack), doing while it runs, done once it finished, skipped when the build ended without it. */
 export const STAGES: StageInfo[] = [
@@ -14,7 +15,7 @@ export const STAGES: StageInfo[] = [
   { id: "read", label: "Read inside and outside", doing: "Reading inside and outside", done: "Read inside and outside", skipped: "Did not read the sources", detail: "Own pages, press, competitors, reviews" },
   { id: "brand", label: "Understand the brand", doing: "Understanding the brand", done: "Understood the brand", skipped: "Did not finish the brand", detail: "Colors, type, motion, voice, rules, audit" },
   { id: "company", label: "Understand the company", doing: "Understanding the company", done: "Understood the company", skipped: "Did not finish the company", detail: "Products, pricing, customers, positioning" },
-  { id: "sources", label: "Your own sources", doing: "Reading your own sources", done: "Read your own sources", skipped: "Skipped your own sources", detail: "Files and reference sites, if you have them", asks: true },
+  { id: "sources", label: "Your own sources", doing: "Reading your own sources", done: "Read your own sources", skipped: "Skipped your own sources", detail: "Files and reference sites, if you have them", asks: true, optional: true },
   { id: "taste", label: "Calibrate the taste", doing: "Calibrating the taste", done: "Calibrated the taste", skipped: "Skipped the taste", detail: "Four A/B choices in your brand", asks: true },
   { id: "plan", label: "Plan the pictures", doing: "Planning the pictures", done: "Planned the pictures", skipped: "Skipped the plan", detail: "Three mascot ideas and pictures of the company" },
   { id: "choose", label: "Choose the mascot", doing: "Drawing three characters", done: "Chose the mascot", skipped: "Skipped the mascot", detail: "You pick one of three, with a note if you like", asks: true },
@@ -47,12 +48,17 @@ export type RunFeed = {
   /** The run's clock; a replay runs it faster. */
   now(): number;
   connect(h: FeedHandlers): () => void;
-  /** null when the answer arrived, otherwise what went wrong. `urls` are the reference pages of the sources question. */
-  answer(questionId: string, optionId: string, comment?: string, urls?: SourceUrl[]): Promise<string | null>;
+  /**
+   * null when the answer arrived, otherwise what went wrong. For the sources question, `urls` are the reference pages
+   * and `files` the ids of the files the card shows as ready: only those are used.
+   */
+  answer(questionId: string, optionId: string, comment?: string, urls?: SourceUrl[], files?: string[]): Promise<string | null>;
   /** Add one file to the run's own sources: as the server stored it, or what went wrong. */
   upload(file: File): Promise<UploadedFile | { error: string }>;
   /** Take one file back out; null when it is gone, otherwise what went wrong. */
   remove(fileId: string): Promise<string | null>;
+  /** The files the run already holds for its own sources, so a card that comes back (a reload) shows them again. */
+  files(): Promise<UploadedFile[]>;
 };
 
 export type UploadedFile = { id: string; name: string; size: number };
@@ -145,10 +151,12 @@ export function reduce(s: RunState, e: RunEvent, at: number | null = null): RunS
     case "answered": {
       if (e.questionId.startsWith("taste-")) return { ...s, tasteAnswers: { ...s.tasteAnswers, [e.questionId]: e } };
       if (e.questionId !== "sources") return { ...s, answered: e };
-      // With own sources the step goes on for a while after the answer: its time counts from there.
+      // With own sources the step goes on for a while after the answer: its time counts from there. Replayed, the
+      // answer's moment comes with the event, so the minutes spent adding files do not count as reading time.
       const st = s.status.sources;
       if (e.optionId !== "use" || st.state !== "running") return { ...s, sourcesAnswer: e };
-      const asked = at !== null && st.startAt !== undefined ? Math.max(0, at - st.startAt) / 1000 : 0;
+      const when = at ?? e.answeredAt ?? null;
+      const asked = when !== null && st.startAt !== undefined ? Math.max(0, when - st.startAt) / 1000 : 0;
       return { ...s, sourcesAnswer: e, status: { ...s.status, sources: { ...st, typical: asked + READ_SOURCES_S } } };
     }
     default:

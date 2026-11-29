@@ -8,9 +8,9 @@ import type { RunFeed, UploadedFile } from "./model.ts";
 export const SEND_FAILED = "Could not send the choice. Check the connection and try again.";
 const UPLOAD_FAILED = "Could not upload. Check the connection and try again.";
 
-async function sendAnswer(runId: string, questionId: string, optionId: string, comment?: string, urls?: SourceUrl[]): Promise<string | null> {
+async function sendAnswer(runId: string, questionId: string, optionId: string, comment?: string, urls?: SourceUrl[], files?: string[]): Promise<string | null> {
   try {
-    const res = await postJson(`/api/runs/${runId}/answer`, { questionId, optionId, comment, urls });
+    const res = await postJson(`/api/runs/${runId}/answer`, { questionId, optionId, comment, urls, files });
     if (res.ok) return null;
     return ((await res.json().catch(() => ({}))) as { error?: string }).error ?? "Could not send the choice.";
   } catch {
@@ -39,6 +39,17 @@ async function removeFile(runId: string, fileId: string): Promise<string | null>
     return ((await res.json().catch(() => ({}))) as { error?: string }).error ?? "Could not remove this file.";
   } catch {
     return "Could not remove this file. Check the connection and try again.";
+  }
+}
+
+/** The files the run holds so far. Unknown is none: the card then sends only what it shows, so nothing hidden is used. */
+async function listFiles(runId: string): Promise<UploadedFile[]> {
+  try {
+    const res = await fetch(`/api/runs/${runId}/sources`);
+    const body = (await res.json().catch(() => ({}))) as { files?: UploadedFile[] };
+    return res.ok && Array.isArray(body.files) ? body.files : [];
+  } catch {
+    return [];
   }
 }
 
@@ -103,8 +114,9 @@ export function liveFeed(id: string, elapsedMs: number | undefined): RunFeed {
         source.close();
       };
     },
-    answer: (questionId, optionId, comment, urls) => sendAnswer(id, questionId, optionId, comment, urls),
+    answer: (questionId, optionId, comment, urls, files) => sendAnswer(id, questionId, optionId, comment, urls, files),
     upload: (file) => sendFile(id, file),
     remove: (fileId) => removeFile(id, fileId),
+    files: () => listFiles(id),
   };
 }

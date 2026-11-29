@@ -135,14 +135,16 @@ test("own sources the person adds are read, and the brand and the company come a
   await advance(600);
   const stored = await uploading;
   assert.ok("id" in stored && stored.name === "brand-book.md");
-  const answering = feed.answer("sources", "use", undefined, [{ url: "https://linear.app/", as: "style" }]);
+  // A card that comes back lists what is already there.
+  assert.deepEqual(await feed.files(), [stored]);
+  const answering = feed.answer("sources", "use", undefined, [{ url: "https://linear.app/", as: "style" }], [stored.id]);
   await advance(200);
   assert.equal(await answering, null);
   await advance(4_200);
   assert.deepEqual(seen.slice(2, 5), [
     brandAgain,
     companyAgain,
-    { type: "sources", read: [{ name: "brand-book.md", as: "file" }, { name: "linear.app", as: "style", url: "https://linear.app/" }], failed: [], again: true },
+    { type: "sources", read: [{ name: "brand-book.md", as: "file" }, { name: "linear.app", as: "style", url: "https://linear.app/" }], failed: [], again: { brand: true, company: true } },
   ]);
   stop();
 });

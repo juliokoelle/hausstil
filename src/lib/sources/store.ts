@@ -1,6 +1,7 @@
 // The files a person adds to one build. They belong to that run alone: kept in data/run-sources/<runId>/ under ids
 // of our own, never next to the company's inside sources (data/inside/<host>/), which every later build of that host
-// reads, and removed when the run ends, whether it finished or failed.
+// reads, and removed as soon as the build has read them or goes on without them; at the latest when the run ends,
+// whether it finished or failed, and at the next server start after a restart (scripts/seed.ts).
 import { randomUUID } from "node:crypto";
 import { mkdir, readdir, rm, writeFile } from "node:fs/promises";
 import path from "node:path";

@@ -1,16 +1,17 @@
 "use client";
 // The question for the person's own sources: files and reference pages only they have, for this build alone.
 // Files go up one by one as they are added; the pages go with the answer. Everything is optional.
-import { useCallback, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import type { Question } from "@/lib/pipeline.ts";
-import { ACCEPT, MAX_FILES, MAX_FILE_BYTES, MAX_URLS, webAddress } from "@/lib/sources/rules.ts";
+import { ACCEPT, MAX_FILES, MAX_URLS, REFUSED, refusedBefore, webAddress } from "@/lib/sources/rules.ts";
 import type { SourceUrl } from "@/lib/sources/rules.ts";
 import { SEND_FAILED } from "./live-feed.ts";
 import type { Deadline, RunFeed, UploadedFile } from "./model.ts";
 import { TimeBar, TimeLine } from "./TimeLeft.tsx";
 
 type Chip = { key: string; name: string; size: number; state: "uploading" | "ready" | "failed"; reason?: string; id?: string };
-type Row = { key: string; url: string; as: SourceUrl["as"] };
+/** `as` stays empty until the person says what the page is for: a style site read as facts would win over the website. */
+type Row = { key: string; url: string; as: SourceUrl["as"] | null };
 
 const UPLOAD_FAILED = "Could not upload. Check the connection and try again.";
 const INTEGRATIONS = ["Notion", "Figma"];
@@ -36,7 +37,7 @@ export function SourcesChoice({ feed, question, deadline, runMs, questionRef }: 
   feed: RunFeed; question: Question; deadline?: Deadline; runMs: number; questionRef: (el: HTMLElement | null) => void;
 }) {
   const [chips, setChips] = useState<Chip[]>([]);
-  const [rows, setRows] = useState<Row[]>([{ key: "u0", url: "", as: "content" }]);
+  const [rows, setRows] = useState<Row[]>([{ key: "u0", url: "", as: null }]);
   const [over, setOver] = useState(false);
   const [sending, setSending] = useState<"use" | "skip" | null>(null);
   // Sent and taken, until the answer comes back on the stream.
@@ -62,32 +63,81 @@ export function SourcesChoice({ feed, question, deadline, runMs, questionRef }: 
   const ready = chips.filter((c) => c.state === "ready");
   const pages = rows.flatMap((r) => {
     const url = webAddress(r.url);
-    return url ? [{ url, as: r.as }] : [];
+    return url && r.as ? [{ url, as: r.as }] : [];
   });
-  const canUse = !locked && !uploading && (ready.length > 0 || pages.length > 0);
+  // "Use these" is ready once a file is ready or an address is valid; a page not marked yet is asked about then.
+  const canUse = !locked && !uploading && (ready.length > 0 || rows.some((r) => webAddress(r.url)));
   const left = deadline ? Math.max(0, deadline.closesAt - runMs) : null;
+
+  // A card that comes back (a reload, a second tab) shows what this build already holds: the list is the server's.
+  useEffect(() => {
+    let on = true;
+    void safely(() => feed.files(), []).then((held) => {
+      if (!on || !held.length) return;
+      setChips((cs) => [...held.filter((f) => !cs.some((c) => c.id === f.id)).map((f): Chip => ({ key: `s-${f.id}`, name: f.name, size: f.size, state: "ready", id: f.id })), ...cs]);
+    });
+    return () => {
+      on = false;
+    };
+  }, [feed]);
 
   async function upload(key: string, file: File) {
     const result = await safely<UploadedFile | { error: string }>(() => feed.upload(file), { error: UPLOAD_FAILED });
-    setChips((cs) => cs.map((c) => (c.key !== key ? c : "error" in result ? { ...c, state: "failed", reason: result.error } : { ...c, state: "ready", id: result.id })));
+    setChips((cs) => {
+      if ("error" in result) return cs.map((c) => (c.key === key ? { ...c, state: "failed", reason: result.error } : c));
+      // The server's list may have brought this very file in already.
+      if (cs.some((c) => c.id === result.id)) return cs.filter((c) => c.key !== key);
+      return cs.map((c) => (c.key === key ? { ...c, state: "ready", id: result.id } : c));
+    });
     setSaid("error" in result ? `${file.name} was not added. ${result.error}` : `${file.name} is ready.`);
   }
 
-  // Too large or one too many is told at once; everything else goes up and the server decides by its bytes.
+  // What cannot pass is told at once, by name and size: the wrong type, too large, one too many. Everything else goes
+  // up and the server decides by its bytes.
   function add(files: File[]) {
     if (locked || !files.length) return;
     let room = MAX_FILES - chips.filter((c) => c.state !== "failed").length;
+    const refused: Chip[] = [];
     const added = files.map((file): Chip => {
       const chip: Chip = { key: `f${next.current++}`, name: file.name, size: file.size, state: "failed" };
-      if (file.size > MAX_FILE_BYTES) return { ...chip, reason: "Files can be at most 8 MB." };
-      if (room <= 0) return { ...chip, reason: `At most ${MAX_FILES} files per build.` };
+      const reason = refusedBefore(file) ?? (room <= 0 ? REFUSED.count : null);
+      if (reason) {
+        refused.push({ ...chip, reason });
+        return { ...chip, reason };
+      }
       room--;
       void upload(chip.key, file);
       return { ...chip, state: "uploading" };
     });
     setChips((cs) => [...cs, ...added]);
     setError(null);
+    // The list is no live region: what is refused here is said out loud, like what the server refuses.
+    if (refused.length === 1) setSaid(`${refused[0].name} was not added. ${refused[0].reason}`);
+    else if (refused.length > 1) setSaid(`${refused.length} files were not added. ${[...new Set(refused.map((c) => c.reason))].join(" ")}`);
   }
+  // A file dropped beside the drop zone would open in the tab and take the build page with it: the page takes it too.
+  const addLatest = useRef(add);
+  useEffect(() => {
+    addLatest.current = add;
+  });
+  useEffect(() => {
+    const files = (e: DragEvent) => Boolean(e.dataTransfer?.types.includes("Files"));
+    const over = (e: DragEvent) => {
+      if (files(e)) e.preventDefault();
+    };
+    const dropped = (e: DragEvent) => {
+      // The drop zone handled it already.
+      if (e.defaultPrevented || !files(e)) return;
+      e.preventDefault();
+      addLatest.current([...(e.dataTransfer?.files ?? [])]);
+    };
+    window.addEventListener("dragover", over);
+    window.addEventListener("drop", dropped);
+    return () => {
+      window.removeEventListener("dragover", over);
+      window.removeEventListener("drop", dropped);
+    };
+  }, []);
 
   // Taken out at once; should the server not let go of it, it comes back with the reason.
   async function drop(chip: Chip) {
@@ -108,10 +158,11 @@ export function SourcesChoice({ feed, question, deadline, runMs, questionRef }: 
     setError(failed);
   }
 
-  async function answer(optionId: "use" | "skip", urls?: SourceUrl[]) {
+  // With "use", the files are the ones this card shows as ready: the build reads those and no others.
+  async function answer(optionId: "use" | "skip", urls?: SourceUrl[], files?: string[]) {
     setSending(optionId);
     setError(null);
-    const failed = await safely(() => feed.answer(question.id, optionId, undefined, urls), SEND_FAILED);
+    const failed = await safely(() => feed.answer(question.id, optionId, undefined, urls, files), SEND_FAILED);
     setSending(null);
     if (failed) setError(failed);
     else setSent(true);
@@ -122,15 +173,38 @@ export function SourcesChoice({ feed, question, deadline, runMs, questionRef }: 
     if (locked) return;
     setTried(true);
     const bad = rows.findIndex((r) => r.url.trim() && !webAddress(r.url));
+    const unmarked = rows.findIndex((r) => webAddress(r.url) && !r.as);
     if (uploading) setError("Wait until the files are uploaded.");
     else if (bad >= 0) {
       setError(null);
-      box.current?.querySelectorAll<HTMLInputElement>(".rv-url-input")[bad]?.focus();
+      urlInputs()[bad]?.focus();
+    } else if (unmarked >= 0) {
+      setError(null);
+      box.current?.querySelectorAll<HTMLElement>(".rv-seg")[unmarked]?.querySelector<HTMLInputElement>(".rv-seg-input")?.focus();
     } else if (!canUse) setError("Add a file or a page first, or skip.");
-    else void answer("use", pages);
+    else void answer("use", pages, ready.flatMap((c) => (c.id ? [c.id] : [])));
   }
 
   const setRow = (key: string, change: Partial<Row>) => setRows((rs) => rs.map((r) => (r.key === key ? { ...r, ...change } : r)));
+  const urlInputs = () => [...(box.current?.querySelectorAll<HTMLInputElement>(".rv-url-input") ?? [])];
+  // A row that comes or goes takes the focus along, so it never drops to the page.
+  const focusUrl = (i: number) => requestAnimationFrame(() => urlInputs()[i]?.focus());
+  function addRow() {
+    setRows((rs) => [...rs, { key: `u${next.current++}`, url: "", as: null }]);
+    focusUrl(rows.length);
+  }
+  function removeRow(key: string, i: number) {
+    setRows((rs) => rs.filter((x) => x.key !== key));
+    setSaid(`Page ${i + 1} removed.`);
+    focusUrl(Math.max(0, i - 1));
+  }
+  // Enter in a page field goes on, to what the page is for or to the next field: only the button answers.
+  function onUrlKey(e: React.KeyboardEvent<HTMLInputElement>, row: Row, i: number) {
+    if (e.key !== "Enter" || e.nativeEvent.isComposing) return;
+    e.preventDefault();
+    const own = row.as ? null : e.currentTarget.closest(".rv-url-row")?.querySelector<HTMLInputElement>(".rv-seg-input");
+    (own ?? urlInputs()[i + 1] ?? box.current?.querySelector<HTMLElement>(".rv-url-add") ?? box.current?.querySelector<HTMLElement>(".rv-src-use"))?.focus();
+  }
 
   return (
     <div className="rv-found">
@@ -194,7 +268,7 @@ export function SourcesChoice({ feed, question, deadline, runMs, questionRef }: 
             <span className="rv-hint-fine">Drop files here or <u>choose them</u></span>
             <span className="rv-hint-touch"><u>Choose files</u></span>
           </span>
-          <span id="rv-drop-hint" className="rv-drop-hint">PDF, Word, images, Markdown, text, CSS, JSON or YAML. Up to {MAX_FILES} files, 8 MB each, images 4 MB. Used for this build only, then deleted.</span>
+          <span id="rv-drop-hint" className="rv-drop-hint">PDF, Word (.docx), images, Markdown, text, CSS, JSON or YAML. Up to {MAX_FILES} files, 8 MB each, images 4 MB. Used for this build only, then deleted.</span>
         </label>
 
         {chips.length ? (
@@ -226,6 +300,7 @@ export function SourcesChoice({ feed, question, deadline, runMs, questionRef }: 
           <p className="rv-urls-hint" id="rv-urls-hint"><b>Style:</b> a site whose look you like. <b>Content:</b> a page with facts about the company, like a guideline or a press kit.</p>
           {rows.map((r, i) => {
             const bad = tried && r.url.trim() !== "" && !webAddress(r.url);
+            const unmarked = tried && !bad && webAddress(r.url) !== null && !r.as;
             return (
               <div key={r.key} className="rv-url">
                 <div className="rv-url-row">
@@ -243,50 +318,59 @@ export function SourcesChoice({ feed, question, deadline, runMs, questionRef }: 
                       aria-invalid={bad || undefined}
                       aria-describedby={bad ? `rv-url-bad-${r.key}` : "rv-urls-hint"}
                       onChange={(e) => setRow(r.key, { url: e.target.value })}
+                      onKeyDown={(e) => onUrlKey(e, r, i)}
                     />
                   </label>
                   <fieldset className="rv-seg">
                     <legend className="vh">Page {i + 1} is for</legend>
                     {(["style", "content"] as const).map((as) => (
                       <label key={as} className="rv-seg-opt" data-on={r.as === as ? "" : undefined}>
-                        <input type="radio" className="rv-seg-input" name={`rv-as-${r.key}`} value={as} checked={r.as === as} onChange={() => setRow(r.key, { as })} />
+                        <input
+                          type="radio"
+                          className="rv-seg-input"
+                          name={`rv-as-${r.key}`}
+                          value={as}
+                          checked={r.as === as}
+                          aria-describedby={unmarked ? `rv-url-as-${r.key}` : undefined}
+                          onChange={() => setRow(r.key, { as })}
+                        />
                         {as === "style" ? "Style" : "Content"}
                       </label>
                     ))}
                   </fieldset>
                   {rows.length > 1 ? (
-                    <button type="button" className="rv-btn rv-btn-ghost rv-btn-icon" aria-label={`Remove page ${i + 1}`} onClick={() => setRows((rs) => rs.filter((x) => x.key !== r.key))}>
+                    <button type="button" className="rv-btn rv-btn-ghost rv-btn-icon" aria-label={`Remove page ${i + 1}`} onClick={() => removeRow(r.key, i)}>
                       <Cross />
                     </button>
                   ) : null}
                 </div>
                 {bad ? <p id={`rv-url-bad-${r.key}`} className="rv-error-line">Enter a web address, like acme.com/press.</p> : null}
+                {unmarked ? <p id={`rv-url-as-${r.key}`} className="rv-error-line">Choose Style or Content for this page.</p> : null}
               </div>
             );
           })}
           {rows.length < MAX_URLS ? (
-            <button type="button" className="rv-btn rv-btn-ghost rv-btn-sm rv-url-add" onClick={() => setRows((rs) => [...rs, { key: `u${next.current++}`, url: "", as: "content" }])}>
+            <button type="button" className="rv-btn rv-btn-ghost rv-btn-sm rv-url-add" onClick={addRow}>
               Add a page
             </button>
           ) : null}
         </fieldset>
 
+        {/* Coming later, so nothing to press: a line of text, not buttons that do nothing. */}
         <div className="rv-int">
           <span className="rv-src-label" id="rv-int-title">Integrations</span>
           <ul className="rv-int-list" aria-labelledby="rv-int-title">
             {INTEGRATIONS.map((name) => (
-              <li key={name}>
-                <button type="button" className="rv-int-item" disabled>
-                  {name}
-                  <span className="rv-tag rv-int-soon">Soon</span>
-                </button>
+              <li key={name} className="rv-int-item">
+                {name}
+                <span className="rv-tag rv-int-soon">Soon</span>
               </li>
             ))}
           </ul>
         </div>
 
         <div className="rv-src-actions">
-          <button type="submit" className="rv-btn rv-btn-primary" aria-disabled={!canUse || undefined}>
+          <button type="submit" className="rv-btn rv-btn-primary rv-src-use" aria-disabled={!canUse || undefined}>
             {sending === "use" ? <span className="rv-spinner" aria-hidden /> : null}
             Use these
           </button>
@@ -295,7 +379,7 @@ export function SourcesChoice({ feed, question, deadline, runMs, questionRef }: 
             Skip
           </button>
         </div>
-        {left !== null ? <TimeLine left={left} act="to add them" then="the build goes on without them" /> : <p className="rv-meta">If you step away, the build goes on without them.</p>}
+        {left !== null ? <TimeLine left={left} act="to add them" then="the build goes on without them" ended="The build goes on now" /> : <p className="rv-meta">If you step away, the build goes on without them.</p>}
         {error ? <p role="alert" className="rv-error-line">{error}</p> : null}
         <p className="vh" role="status" aria-live="polite">{said}</p>
       </form>

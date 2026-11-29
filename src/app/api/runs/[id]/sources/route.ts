@@ -1,6 +1,7 @@
 import { admitFile, cleanName } from "@/lib/sources/admit.ts";
-import { MAX_FILES, MAX_FILE_BYTES } from "@/lib/sources/rules.ts";
+import { MAX_FILES, MAX_FILE_BYTES, REFUSED } from "@/lib/sources/rules.ts";
 import { FILE_ID, newRunFile, removeRunFile, writeRunFile } from "@/lib/sources/store.ts";
+import type { OwnFile } from "@/lib/sources/store.ts";
 import { getRun, runOpenTo, sourcesOpen } from "@/lib/runs.ts";
 import type { Run } from "@/lib/runs.ts";
 
@@ -11,8 +12,10 @@ export const runtime = "nodejs";
 const MAX_BODY = MAX_FILE_BYTES + 64 * 1024;
 
 const refuse = (status: number, error: string) => Response.json({ error }, { status });
+/** A file as the page sees it: never its path. */
+const fileOf = (f: OwnFile) => ({ id: f.id, name: f.name, size: f.size, kind: f.kind });
 
-/** The run, if this request may change its own sources right now; otherwise the answer to send. */
+/** The run, if this request may see or change its own sources right now; otherwise the answer to send. */
 async function openRun(request: Request, params: Promise<{ id: string }>): Promise<Run | Response> {
   const run = getRun((await params).id);
   if (!run) return refuse(404, "No such run.");
@@ -44,7 +47,7 @@ export async function POST(request: Request, { params }: { params: Promise<{ id:
   const run = await openRun(request, params);
   if (run instanceof Response) return run;
   const body = await readBody(request, MAX_BODY);
-  if (!body) return refuse(413, "Files can be at most 8 MB.");
+  if (!body) return refuse(413, REFUSED.size);
   let files: File[];
   try {
     const form = await new Response(body, { headers: { "content-type": request.headers.get("content-type") ?? "" } }).formData();
@@ -61,16 +64,19 @@ export async function POST(request: Request, { params }: { params: Promise<{ id:
   // From the check to the push nothing waits, so uploads sent at the same time cannot pass on the same count.
   if (!sourcesOpen(run)) return refuse(409, "Files can be added only while the build asks for them.");
   const list = (run.files ??= []);
-  if (list.length >= MAX_FILES) return refuse(409, `At most ${MAX_FILES} files per build.`);
+  if (list.length >= MAX_FILES) return refuse(409, REFUSED.count);
   const file = newRunFile(run.id, cleanName(sent.name, admitted.file.ext), bytes.length, admitted.file);
   list.push(file);
   const drop = () => {
     run.files = run.files?.filter((f) => f !== file);
   };
+  const late = () => refuse(409, "The build went on before this file arrived, so it was not used.");
   try {
     await writeRunFile(file, bytes);
   } catch (e) {
     drop();
+    // The question closed meanwhile and the run let go of its folder: that is why, not the disk.
+    if (!sourcesOpen(run)) return late();
     console.error("own source not stored:", e instanceof Error ? e.message : e);
     return refuse(500, "The file could not be stored. Please try again.");
   }
@@ -78,10 +84,17 @@ export async function POST(request: Request, { params }: { params: Promise<{ id:
   if (!sourcesOpen(run)) {
     drop();
     await removeRunFile(file);
-    return refuse(409, "The build went on before this file arrived, so it was not used.");
+    return late();
   }
   file.ready = true;
-  return Response.json({ file: { id: file.id, name: file.name, size: file.size, kind: file.kind } }, { status: 201 });
+  return Response.json({ file: fileOf(file) }, { status: 201 });
+}
+
+/** The files this build holds for the person so far, for a page that comes back (a reload, a second tab). */
+export async function GET(request: Request, { params }: { params: Promise<{ id: string }> }) {
+  const run = await openRun(request, params);
+  if (run instanceof Response) return run;
+  return Response.json({ files: (run.files ?? []).filter((f) => f.ready).map(fileOf) });
 }
 
 /** Take one file back out: ?file=<id>. */

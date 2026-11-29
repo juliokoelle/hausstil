@@ -497,6 +497,8 @@
 .rv-url-field { flex: 1 1 220px; min-width: 0; }
 .rv-url-input { width: 100%; box-sizing: border-box; }
 .rv-url-input[aria-invalid="true"] { box-shadow: inset 0 0 0 1.5px var(--crit); }
+/* focused, an invalid field still looks focused: a thicker red line and the usual outline */
+.rv-url-input[aria-invalid="true"]:focus-visible { box-shadow: inset 0 0 0 2px var(--crit); outline: 2px solid var(--ink-1); outline-offset: 2px; }
 /* style or content: a quiet pill for the chosen one, as in the theme switch; 44 px tall to hit */
 .rv-seg { display: inline-flex; flex: none; gap: 0; min-width: 0; margin: 0; padding: 3px; border: 0; border-radius: 999px; background: var(--surface-2); box-shadow: inset 0 0 0 1px var(--line-1); }
 .rv-seg-opt { position: relative; display: inline-flex; align-items: center; min-height: 38px; padding: 0 14px; border-radius: 999px; font-size: 13.5px; font-weight: 500; color: var(--ink-2); cursor: pointer;
@@ -509,21 +511,23 @@
 .rv-urls:disabled .rv-seg-opt { cursor: default; }
 .rv-url-add { margin-top: 10px; }
 
-.rv-int { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-top: 18px; }
-.rv-int-list { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
-.rv-int-item { display: inline-flex; align-items: center; gap: 8px; min-height: var(--hit); padding: 0 8px 0 14px; border: 0; border-radius: 999px; font: inherit; font-size: 14px; font-weight: 500;
-  color: var(--ink-2); background: var(--surface-2); box-shadow: inset 0 0 0 1px var(--line-2); cursor: not-allowed; }
-.rv-int-soon { height: 22px; border-radius: 999px; font-size: 11.5px; color: var(--rv-ink-quiet); background: var(--surface-1); }
+/* integrations to come: names with a tag, nothing shaped like something to press */
+.rv-int { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin-top: 18px; }
+.rv-int-list { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 0; padding: 0; list-style: none; }
+.rv-int-item { display: inline-flex; align-items: center; gap: 6px; font-size: 13.5px; color: var(--ink-2); }
+.rv-int-soon { height: 22px; border-radius: 999px; font-size: 11.5px; color: var(--rv-ink-quiet); }
 
 .rv-src-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line-1); }
 .rv-src-actions .rv-spinner { margin-right: -2px; }
 @media (max-width: 560px) {
   .rv-drop { padding: 16px 12px; }
   .rv-src-actions .rv-btn { flex: 1 1 auto; }
+  /* the toggle wraps under its field here: rows stand clearly further apart than a field and its own toggle */
+  .rv-url + .rv-url { margin-top: 20px; }
 }
-/* what the sources gave, under the step: what was left out, with the reason */
+/* what the sources gave, under the step: what was left out, with the reason; long file names break anywhere */
 .rv-src-left { display: grid; gap: 4px; padding: 0; list-style: none; font-size: 13px; line-height: 1.45; color: var(--ink-2); }
-.rv-src-left li { position: relative; padding-left: 14px; }
+.rv-src-left li { position: relative; padding-left: 14px; overflow-wrap: anywhere; }
 .rv-src-left li::before { content: ""; position: absolute; left: 2px; top: 0.6em; width: 6px; height: 6px; border-radius: 50%; background: var(--warn); }
 .rv-src-left b { font-weight: 600; color: var(--ink-1); }
 

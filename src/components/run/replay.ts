@@ -25,9 +25,10 @@ export function replayFeed(script: ReplayScript, opts: ReplayOptions): RunFeed {
   const startedAt = Date.now();
   const now = () => startedAt + (Date.now() - startedAt) * speed;
   let pending: { question: Question; resolve: (a: Answer | null) => void } | null = null;
-  // Files "uploaded" to the preview: kept by name only, so the replay can say it read them.
+  // Files "uploaded" to the preview: kept by name only, so the replay can say it read them; `chosen` went with "Use these".
   const uploads = new Map<string, UploadedFile>();
   let uploaded = 0;
+  let chosen: UploadedFile[] = [];
 
   return {
     startedAt,
@@ -134,10 +135,11 @@ export function replayFeed(script: ReplayScript, opts: ReplayOptions): RunFeed {
               emit(beat.brand);
               emit(beat.company);
               const read = [
-                ...[...uploads.values()].map((f) => ({ name: f.name, as: "file" as const })),
+                ...chosen.map((f) => ({ name: f.name, as: "file" as const })),
                 ...(answer.urls ?? []).map((u) => ({ name: u.url.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, ""), as: u.as, url: u.url })),
               ];
-              emit({ type: "sources", read, failed: [], again: read.some((r) => r.as !== "style") });
+              const again = read.some((r) => r.as !== "style");
+              emit({ type: "sources", read, failed: [], again: { brand: again, company: again } });
               break;
             }
             case "fork":
@@ -156,12 +158,14 @@ export function replayFeed(script: ReplayScript, opts: ReplayOptions): RunFeed {
       void play(script.beats);
       return stop;
     },
-    async answer(questionId, optionId, comment, urls) {
+    async answer(questionId, optionId, comment, urls, files) {
       // About one network round trip, so the page shows that the answer is on its way.
       await new Promise((r) => setTimeout(r, 160));
       const p = pending;
       if (!p || p.question.id !== questionId || !p.question.options.some((o) => o.id === optionId)) return "Nothing is waiting for this answer.";
       pending = null;
+      // As the server does: only the files the card showed are used.
+      if (p.question.kind === "sources" && optionId === "use") chosen = (files ?? []).flatMap((id) => uploads.get(id) ?? []);
       p.resolve({ optionId, comment: comment?.slice(0, 500), urls });
       return null;
     },
@@ -176,6 +180,9 @@ export function replayFeed(script: ReplayScript, opts: ReplayOptions): RunFeed {
     async remove(fileId) {
       await new Promise((r) => setTimeout(r, 160));
       return uploads.delete(fileId) ? null : "No such file.";
+    },
+    async files() {
+      return [...uploads.values()];
     },
   };
 }

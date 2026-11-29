@@ -16,6 +16,17 @@ test("a Word document comes out as its paragraphs, runs joined, entities and tab
   assert.equal(wordText('<w:p w:rsidR="1"><w:pPr/><w:r><w:t>Outer</w:t><w:txbxContent><w:p><w:r><w:t>Inner</w:t></w:r></w:p></w:txbxContent></w:r></w:p><w:p/>'), "Outer\n\nInner");
 });
 
+test("tags that never close are read in one pass, not one pass per tag", () => {
+  // Each of these took about nine seconds with the event loop blocked before; 10 MB of them would take hours.
+  for (const tag of ["<w:t ", "<w:p ", "<w:tab "]) {
+    const doc = zipOf([{ name: "word/document.xml", data: Buffer.from(tag.repeat(48_000)) }]);
+    assert.ok(doc.length < 5_000, `packed to ${doc.length} bytes`);
+    const t = performance.now();
+    assert.equal(docxText(doc), "");
+    assert.ok(performance.now() - t < 1_000, `${tag.trim()} took ${Math.round(performance.now() - t)} ms`);
+  }
+});
+
 test("a zip that is not a Word document, or no zip at all, is refused with a reason", () => {
   const notes = zipOf([{ name: "notes/readme.md", data: Buffer.from("# Notes") }]);
   assert.throws(() => assertDocx(notes), { message: "This zip file is not a Word document." });

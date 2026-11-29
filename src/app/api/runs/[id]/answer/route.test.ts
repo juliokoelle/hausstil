@@ -30,8 +30,9 @@ function waiting(question: Question, files: OwnFile[] = []) {
 const answer = (run: Run, body: unknown, cookie = `${runCookie(run.id)}=${TOKEN}`) =>
   POST(new Request(`http://inherit.test/api/runs/${run.id}/answer`, { method: "POST", headers: { "content-type": "application/json", cookie }, body: JSON.stringify(body) }), { params: Promise.resolve({ id: run.id }) });
 const said = async (res: Response): Promise<[number, string]> => [res.status, ((await res.json()) as { error?: string }).error ?? "ok"];
-const notes: OwnFile = { id: "a", name: "notes.md", kind: "text", mimeType: "text/markdown", size: 3, path: "/nowhere/a.md", ready: true };
-const use = (urls: unknown) => ({ questionId: "sources", optionId: "use", urls });
+const notes: OwnFile = { id: "0f8fad5b-d9cb-469f-a165-70867728950e", name: "notes.md", kind: "text", mimeType: "text/markdown", size: 3, path: "/nowhere/a.md", ready: true };
+/** "Use these" as the page sends it: the pages, and the ids of the files it shows as ready. */
+const use = (urls: unknown, files: unknown = [notes.id]) => ({ questionId: "sources", optionId: "use", urls, files });
 
 test("pages to read are checked before the run hears of them: how many, which scheme, where they point", async () => {
   const { run, answers } = waiting(SOURCES_QUESTION, [notes]);
@@ -62,4 +63,18 @@ test("using nothing is refused, skipping always works, and only the run's owner 
   // Files alone are enough; a page sent after the question closed is not even looked up.
   assert.deepEqual(await said(await answer(other.run, use(undefined))), [200, "ok"]);
   assert.deepEqual(await said(await answer(other.run, use([{ url: "http://127.0.0.1/", as: "style" }]))), [409, "Nothing is waiting for this answer."]);
+});
+
+test("the files to use are the ones the page showed: ids of this run's ready files, never more than the cap", async () => {
+  const hidden: OwnFile = { ...notes, id: "6fa459ea-ee8a-3ca4-894e-db77e160355e", name: "old-draft.md" };
+  const { run, answers } = waiting(SOURCES_QUESTION, [notes, hidden]);
+  for (const files of ["a", [1], ["../../etc/passwd"], Array.from({ length: 9 }, () => notes.id)]) {
+    assert.deepEqual(await said(await answer(run, use([], files))), [400, "Say which files to use."], JSON.stringify(files));
+  }
+  // An id this run does not hold is no file to use.
+  assert.deepEqual(await said(await answer(run, use([], ["1b4e28ba-2fa1-11d2-883f-0016d3cca427"]))), [400, "Add a file or a page first, or skip."]);
+  assert.equal(answers.length, 0);
+  assert.deepEqual(await said(await answer(run, use([], [notes.id]))), [200, "ok"]);
+  // A file from before a reload that the page did not show is not read.
+  assert.deepEqual(answers, [{ optionId: "use", comment: undefined, urls: [], files: [notes] }]);
 });
