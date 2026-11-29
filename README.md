@@ -15,7 +15,7 @@ Built at Big Berlin Hack, Berlin, 28 to 29 November 2026, by Julio Koelle and Ju
 | Qontext asked for | inherit |
 |---|---|
 | A home for the brand | One showroom per company. The guideline at agency depth, tokens, voice, rules, mascot, pictures and touchpoints, each color and rule with its source and the version it came in. Behind it a context repository in Markdown and JSON in which every fact is cited. |
-| Onboarding driven by agents | One URL is enough. Agents measure the site, read it and write the brand. A person only answers four taste questions and picks one of three characters, on the build page or in Slack. |
+| Onboarding driven by agents | One URL is enough. Agents measure the site, read it and write the brand. A person only answers four taste questions and picks one of three characters, on the build page or in Slack. On the build page they can also add the company's own files and reference sites. |
 | The brand in action through MCP, APIs and skills | An MCP server with ten tools, a skill file for every brand, tokens as CSS, a Tailwind v4 theme and W3C design tokens, the logo as a cleaned SVG. |
 | Checks | Exact checks for palette, fonts and contrast, a judgment of tone and fit, a rewrite, and a second check of the rewrite. |
 | Corrections | A correction in plain words becomes a rule and a new version. Pictures, touchpoints and agent files follow at once. |
@@ -44,7 +44,9 @@ flowchart LR
   Read --> Brand
   Read --> Company[Understand the company<br/>Gemini 4 Neon, cited facts only]
   Inside --> Company
-  Brand --> Taste[Taste<br/>four A/B choices,<br/>a person points]
+  Brand --> Own[Own sources, optional<br/>files and reference sites<br/>a person adds]
+  Company --> Own
+  Own --> Taste[Taste<br/>four A/B choices,<br/>a person points]
   Taste --> Plan[Plan pictures<br/>and three characters<br/>Gemini 4 Neon]
   Plan --> Draw[Draw<br/>F13 SVGs, inherit applies the brand]
   Plan --> Mascot[Characters<br/>Gemini 3 Pro Image,<br/>a person chooses]
@@ -55,12 +57,13 @@ flowchart LR
 1. **Look.** A headless Chrome opens the site and measures what is really there. Colors weighted by area, fonts by text length, radii, shadows, easing curves, buttons, the logo.
 2. **Read.** Tavily crawls the company's own pages and searches what others write about it.
 3. **Understand.** Gemini 4 Neon turns measurements, screenshots and texts into a brand (tokens, voice, rules, an audit of intentional choices versus drift) and a company context in which every fact carries its source. Facts without a source are dropped.
-4. **Taste.** Four A/B pairs rendered in the brand. Calm or bold, airy or dense, soft or crisp, restrained or vivid. A person only points, and each choice becomes a rule. This works for companies without any design system.
-5. **Draw.** Gemini plans pictures from the company context. A product sheet, how it works, where the company stands, who uses it, a timeline or a map. Prices are left out on purpose. F13 draws the pictures as SVG and inherit applies the brand on top, so the vectors stay alive. When the brand changes, every picture follows.
-6. **Characters.** Gemini 4 Neon plans three mascot ideas that differ in idea and in rendering (one from the logo or name, one from the product's object, one free character), looking at the real logo, the website and the person's taste. Gemini 3 Pro Image renders them from principles we learned from Starnotch's Tara and Staffel's mascot. One idea from the brand itself, a silhouette that reads as an avatar, a minimal face chosen per character, a rendering that suits the brand. A person picks one and can refine it with a note.
-7. **Guideline and mascot concept.** Gemini 4 Neon writes the full guideline at the depth of an agency guideline. A brand core (claim, values, register between two known brands, an honest verdict), one job per color with its light and dark variant and what it must never do, the color ratio on a screen, type levels with numbers, radii per part, motion curves with their use, the voice with address, rules, banned words and example lines, and what the brand is not. For the chosen mascot it writes a concept with six states, and Gemini 3 Pro Image draws each state from the same character. Both land in the repository as `brand/guideline.md` and `brand/mascot-concept.md` and are rewritten when the brand changes.
+4. **Own sources.** Optional. The person can add the company's own files (PDF, Word, images, text) and up to three reference pages, each marked as style or content. Gemini 4 Hydrogen reads the PDFs, Tavily extracts the content pages, and the brand and the company are understood once more, with these sources winning over the website. Style pages are captured in Chrome and shape the taste pairs, which stay in the brand's own colors and type and never copy. The files serve this build only and are deleted when it ends. Skipping costs nothing.
+5. **Taste.** Four A/B pairs rendered in the brand. Calm or bold, airy or dense, soft or crisp, restrained or vivid. A person only points, and each choice becomes a rule. This works for companies without any design system.
+6. **Draw.** Gemini plans pictures from the company context. A product sheet, how it works, where the company stands, who uses it, a timeline or a map. Prices are left out on purpose. F13 draws the pictures as SVG and inherit applies the brand on top, so the vectors stay alive. When the brand changes, every picture follows.
+7. **Characters.** Gemini 4 Neon plans three mascot ideas that differ in idea and in rendering (one from the logo or name, one from the product's object, one free character), looking at the real logo, the website and the person's taste. Gemini 3 Pro Image renders them from principles we learned from Starnotch's Tara and Staffel's mascot. One idea from the brand itself, a silhouette that reads as an avatar, a minimal face chosen per character, a rendering that suits the brand. A person picks one and can refine it with a note.
+8. **Guideline and mascot concept.** Gemini 4 Neon writes the full guideline at the depth of an agency guideline. A brand core (claim, values, register between two known brands, an honest verdict), one job per color with its light and dark variant and what it must never do, the color ratio on a screen, type levels with numbers, radii per part, motion curves with their use, the voice with address, rules, banned words and example lines, and what the brand is not. For the chosen mascot it writes a concept with six states, and Gemini 3 Pro Image draws each state from the same character. Both land in the repository as `brand/guideline.md` and `brand/mascot-concept.md` and are rewritten when the brand changes.
 
-The build page shows the run as a thread. What the agents do, what they found, how long it will take. The taste questions and the choice of character appear right there, next to a liquid glass object that sits on the brand's own type and changes shape on a click. Everything a person decides can also be done in Slack. Both reach the same run.
+The build page shows the run as a thread. What the agents do, what they found, how long it will take. The taste questions and the choice of character appear right there, next to a liquid glass object that sits on the brand's own type and changes shape on a click. Every choice can also be made in Slack, and both reach the same run. Files and reference sites are added on the build page. Slack links to it and offers to go on without them.
 
 ## What keeps it alive
 
@@ -150,6 +153,7 @@ inherit fetches URLs people type, reads and writes files, renders model output, 
 - **Server-side requests** go only to public addresses. DNS is resolved first, private, loopback and link-local ranges are refused, and the headless Chrome is held to the same rule.
 - **Paths** are confined. Hostnames must look like hostnames, and every joined path must stay inside its folder. Found by Aikido, the URL `http://..` has the hostname `..`, which would have pointed a run at `data/` itself. Fixed in `src/lib/paths.ts`, with tests.
 - **Slack payloads** are accepted only in the shape the bot sent. Request URLs are built from checked segments (Aikido flagged a possible SSRF, fixed).
+- **Own files** a person adds during a build are checked by their bytes (PDF, PNG, JPEG, WebP, a Word file's zip structure, strict UTF-8 text) and capped at 8 files of 8 MB. They are stored under random names that only the server can read, passed to the models as data rather than instructions, and deleted when the build ends. Word files are unpacked by a small reader with zip-bomb limits.
 - **Model output is data.** Drafts and rewrites render in a sandboxed frame without scripts. Rewrites lose scripts, event handlers and `javascript:` links. Brand gradients pass only as plain CSS gradients. SVGs from F13 and the logo pass an allowlist and are shown as images.
 - **Secrets** live in `.env`, never in the repository. A gitleaks pre-commit hook scans every commit.
 - **Dependencies.** `npm audit` reports none. Aikido flags `nanoid` 3.3.20, used by `postcss` at build time where no user input reaches it. No patched 3.x release exists and `postcss` requires 3.x.
@@ -188,7 +192,7 @@ Mention the bot with a company website and it builds the brand in the thread. It
 
 ```bash
 git config core.hooksPath .githooks   # secret scan before every commit
-npm test                              # 241 tests
+npm test                              # 284 tests
 npm run typecheck
 ```
 
