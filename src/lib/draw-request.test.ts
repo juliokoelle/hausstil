@@ -76,7 +76,8 @@ test("five suggestions, each on a named fact, short enough to send, never about 
     "Where Lumen Coffee is based",
     "Launch card: Morning Drop",
   ]);
-  assert.match(s[0].request, /^Illustrate Lumen Daily on a laptop screen as a simple product sheet in Lumen Coffee's design system, with Morning Drop, Roast Tracker, Pause Anytime and Grind Picker labelled/);
+  assert.match(s[0].request, /^Product sheet diagram of Lumen Daily on a laptop screen in Lumen Coffee's design system, with Morning Drop, Roast Tracker, Pause Anytime and Grind Picker labelled/);
+  assert.match(s[1].request, /^Flowchart of how Lumen Cold Brew works/, "the wording F13 draws as a diagram, not as an object");
   assert.match(s[3].request, /map focused on Lisbon, Portugal\.$/);
   for (const x of s) {
     assert.ok(x.request.length <= MAX_WORDS && x.label.length <= 60);

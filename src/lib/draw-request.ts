@@ -187,15 +187,16 @@ export function drawSuggestions(brand: Brand, company: CompanyContext): DrawSugg
   // F13's product sheet is a picture of a physical product: asked for a launcher it drew a car. Software goes on a screen.
   const onScreen = lead && /\b(software|saas|apps?|platform|api|cloud|ai|models?|launcher|digital|online|web|data|database|security|developers?|agents?)\b/i.test(`${company.overview.category.text} ${lead.description}`);
   const all: (DrawSuggestion | null)[] = [
-    lead ? { label: `Product sheet: ${short(lead.name)}`, request: `Illustrate ${short(lead.name)}${onScreen ? " on a laptop screen" : ""} as a simple product sheet in ${name}'s design system${parts(lead).length ? `, with ${list(parts(lead))} labelled as feature callouts` : ", with four feature callouts"}.` } : null,
-    explained ? { label: `How ${short(explained.name)} works`, request: `Explain how ${short(explained.name)} works with a labelled diagram${parts(explained).length ? ` of its parts: ${list(parts(explained))}` : ""}.` } : null,
+    // Worded like the pipeline's pictures (src/lib/visuals/plan.ts): "Explain how ... with a labelled diagram" came back as a car.
+    lead ? { label: `Product sheet: ${short(lead.name)}`, request: `Product sheet diagram of ${short(lead.name)}${onScreen ? " on a laptop screen" : ""} in ${name}'s design system${parts(lead).length ? `, with ${list(parts(lead))} labelled as feature callouts` : ", with four feature callouts"}.` } : null,
+    explained ? { label: `How ${short(explained.name)} works`, request: `Flowchart of how ${short(explained.name)} works${parts(explained).length ? `, one labelled step each for ${list(parts(explained))}` : ", step by step"}.` } : null,
     rivals.length === 2 ? { label: `${name} vs ${rivals[0]} and ${rivals[1]}`, request: `Compare ${name} with ${rivals[0]} and ${rivals[1]} in an infographic: what each one is and what sets ${name} apart.` } : null,
     hq ? { label: `Where ${name} is based`, request: `Design a card showing where ${name} is based, with a map focused on ${hq}.` } : null,
     feature ? { label: `Launch card: ${feature.f}`, request: `Design a launch card announcing ${feature.f} in ${short(feature.p.name)}, with a short headline and three benefits.` } : null,
     // For a thin context, ending with what every company context and brand has, so there are always five.
     pillars.length >= 2 ? { label: `What ${name} stands for`, request: `Visualize what ${name} stands for as a mind map with its ${pillars.length} messaging pillars as branches.` } : null,
     company.overview.founded ? { label: `${name}'s story`, request: `Create a timeline of ${name}'s story, from its founding to today.` } : null,
-    { label: `What ${name} does`, request: `Explain what ${name} does with a labelled diagram.` },
+    { label: `What ${name} does`, request: `Flowchart of what ${name} does, from the problem it solves to the result.` },
     { label: `Who ${name} is for`, request: `Break down who ${name} is for with an infographic.` },
     { label: `${name}'s style sheet`, request: `Design a one-page style sheet of ${name}'s design system: its colors, type and shapes.` },
     { label: `Poster: ${name}`, request: `Design a poster with ${name}'s promise as the headline.` },
