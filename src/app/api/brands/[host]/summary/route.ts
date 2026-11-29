@@ -39,6 +39,8 @@ export async function GET(request: Request, { params }: { params: Promise<{ host
       gradients: brand.tokens.gradients.filter((g) => isSafeGradient(g.css)),
       fonts: [...new Set(brand.tokens.typography.families.map((f) => f.name.split(",")[0].replace(/["']/g, "").trim()))],
       voice: brand.voice.traits,
+      // What looks intentional, what drifts and what conflicts, for the start page's audit panel.
+      audit: brand.audit.map((a) => ({ kind: a.kind, finding: a.finding })),
       taste: brand.taste.map((t) => ({ axis: t.axis, label: t.label })),
       // Each taste question as it was asked: both options with the preview a person saw, and the side they chose.
       tastePairs: (repo.tastePairs ?? []).map((p) => {
