@@ -14,6 +14,8 @@ type Brand = Extract<RunEvent, { type: "brand" }>;
 type Company = Extract<RunEvent, { type: "company" }>;
 type Plan = Extract<RunEvent, { type: "plan" }>;
 type Visual = Extract<RunEvent, { type: "visual" }>;
+type Sources = Extract<RunEvent, { type: "sources" }>;
+type Answered = Extract<RunEvent, { type: "answered" }>;
 
 /** Open pictures large, starting at one of them. */
 export type Open = (items: LightItem[], index: number) => void;
@@ -107,10 +109,9 @@ function SourceChip({ href, children }: { href: string; children: string }) {
   );
 }
 
-export function ReadFound({ read }: { read: Read }) {
-  const pages = [...new Map(read.pages.map((u) => [pathOf(u), u])).entries()];
-  const domains = [...new Map(read.outside.map((o) => [hostOf(o.url), o.url])).entries()];
-  const row = (n: number, what: string, tags: React.ReactNode[], more: number) => (
+/** A count, what it counts, and the first few of them as chips. */
+function row(n: number, what: string, tags: React.ReactNode[], more: number) {
+  return (
     <div className="rv-read-row">
       <span className="rv-read-n num">{n}</span>
       <span className="rv-read-what">{what}</span>
@@ -120,6 +121,11 @@ export function ReadFound({ read }: { read: Read }) {
       </span>
     </div>
   );
+}
+
+export function ReadFound({ read }: { read: Read }) {
+  const pages = [...new Map(read.pages.map((u) => [pathOf(u), u])).entries()];
+  const domains = [...new Map(read.outside.map((o) => [hostOf(o.url), o.url])).entries()];
   return (
     <div className="rv-found rv-read">
       {row(read.pages.length, read.pages.length === 1 ? "page of the site" : "pages of the site", pages.slice(0, 4).map(([path, url]) => <SourceChip key={path} href={url}>{path}</SourceChip>), pages.length - 4)}
@@ -127,6 +133,50 @@ export function ReadFound({ read }: { read: Read }) {
       {read.inside?.length
         ? row(read.inside.length, read.inside.length === 1 ? "own file (it wins over the site)" : "own files (they win over the site)", read.inside.slice(0, 3).map((name) => <span key={name} className="rv-tag mono">{name}</span>), read.inside.length - 3)
         : null}
+    </div>
+  );
+}
+
+/**
+ * What the person's own sources gave: what was read, what was left out and why, and what came of it. While they are
+ * read, a line that says what takes the time.
+ */
+export function SourcesFound({ answered, result, reading }: { answered?: Answered; result?: Sources; reading: boolean }) {
+  if (!answered) return null;
+  if (answered.optionId !== "use") return answered.auto ? <p className="rv-meta rv-found">Time ran out, so the build went on without your sources.</p> : null;
+  if (!result) {
+    return reading ? (
+      <div className="rv-found">
+        <p className="rv-meta">Reading what you added, then understanding the brand and the company once more.</p>
+        <Skeleton kind="chips" />
+      </div>
+    ) : null;
+  }
+  const of = (as: Sources["read"][number]["as"]) => result.read.filter((r) => r.as === as);
+  const chips = (items: Sources["read"]) => items.slice(0, 4).map((r, i) => (r.url ? <SourceChip key={i} href={r.url}>{r.name}</SourceChip> : <span key={i} className="rv-tag mono">{r.name}</span>));
+  const [files, pages, sites] = [of("file"), of("content"), of("style")];
+  // Said from what really happened, so it never contradicts the list of what was left out above it.
+  const { brand, company } = result.again;
+  const redone = brand && company ? "The brand and the company were" : brand ? "The brand was" : company ? "The company was" : null;
+  const what = !result.read.length
+    ? ["Nothing could be read, so the build goes on with the website alone."]
+    : [
+        redone ? `${redone} understood again with them, as shown above.` : null,
+        sites.length ? "The style sites guide the taste choices next." : null,
+        redone || sites.length ? null : "They could not be used this time, so the build goes on with the website alone.",
+        files.length ? "Your files were deleted once they were read." : null,
+      ];
+  return (
+    <div className="rv-found rv-read">
+      {files.length ? row(files.length, files.length === 1 ? "file" : "files", chips(files), files.length - 4) : null}
+      {pages.length ? row(pages.length, pages.length === 1 ? "page for content" : "pages for content", chips(pages), pages.length - 4) : null}
+      {sites.length ? row(sites.length, sites.length === 1 ? "site for style" : "sites for style", chips(sites), sites.length - 4) : null}
+      {result.failed.length ? (
+        <ul className="rv-src-left" aria-label="Left out">
+          {result.failed.map((f, i) => <li key={i}><b>{f.name}</b> {f.reason}</li>)}
+        </ul>
+      ) : null}
+      <p className="rv-meta">{what.filter(Boolean).join(" ")}</p>
     </div>
   );
 }

@@ -41,3 +41,12 @@ test("anyone may start a build or answer their own run; other writes need the co
   assert.deepEqual(gate({ path: "/api/runs/x/answer", method: "POST", admin: false, brand: null }), { kind: "deny", status: 401 });
   assert.deepEqual(gate({ path: "/api/anything", method: "DELETE", admin: false, brand: null }), { kind: "deny", status: 401 });
 });
+
+test("anyone may add files to their own run and take them out again; the route checks whose run it is", () => {
+  const sources = "/api/runs/0f8fad5b-d9cb-469f-a165-70867728950e/sources";
+  assert.equal(gate({ path: sources, method: "POST", admin: false, brand: null }).kind, "next");
+  assert.equal(gate({ path: sources, method: "DELETE", admin: false, brand: null }).kind, "next");
+  for (const path of ["/api/runs/x/sources", `${sources}/extra`, "/api/runs/0f8fad5b-d9cb-469f-a165-70867728950e/sourcesx", "/api/brands/acme.com/sources"]) {
+    assert.deepEqual(gate({ path, method: "POST", admin: false, brand: null }), { kind: "deny", status: 401 }, path);
+  }
+});

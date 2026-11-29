@@ -18,18 +18,25 @@ import { writeGuideline } from "./guideline.ts";
 import { planIdeas, refineCandidate, renderIdeas } from "./mascot-studio.ts";
 import type { Idea } from "./mascot-studio.ts";
 import { svgToPng } from "./svg-png.ts";
-import { readInside } from "./inside.ts";
+import { insideIndex, readInside } from "./inside.ts";
+import type { Inside } from "./inside.ts";
+import { ownSources } from "./sources/step.ts";
+import type { SourceUrl } from "./sources/rules.ts";
+import type { StyleRef } from "./sources/read.ts";
+import type { OwnFile } from "./sources/store.ts";
+import type { CompanyContext } from "./context/schema.ts";
 import { hostDir, within } from "./paths.ts";
 import { dropPrevious, restorePrevious, setAside } from "./previous.ts";
 import { writeAgentFiles } from "./repo-write.ts";
 import type { Axis, TastePreview } from "./taste.ts";
 
-export type Stage = "look" | "read" | "brand" | "company" | "taste" | "plan" | "choose" | "draw" | "guide";
+export type Stage = "look" | "read" | "brand" | "company" | "sources" | "taste" | "plan" | "choose" | "draw" | "guide";
 
 export type ChoiceOption = { id: string; name: string; concept: string; why: string; personality: string; file: string | null; preview?: TastePreview };
 type StudioOption = ChoiceOption & { candidateId?: string };
-export type Question = { id: string; kind: "mascot" | "taste"; title: string; options: ChoiceOption[]; step?: { index: number; total: number } };
-export type Answer = { optionId: string; comment?: string };
+export type Question = { id: string; kind: "mascot" | "taste" | "sources"; title: string; options: ChoiceOption[]; step?: { index: number; total: number } };
+/** For the sources question: the pages the person named, and the files the run holds for it (never sent by the person). */
+export type Answer = { optionId: string; comment?: string; urls?: SourceUrl[]; files?: OwnFile[] };
 
 export type RunEvent =
   | { type: "stage"; stage: Stage; status: "start" | "done"; ms?: number }
@@ -40,8 +47,11 @@ export type RunEvent =
   | { type: "plan"; mascots: string[]; pictures: string[] }
   /** closesAt: run time (ms since the run started) when inherit decides by itself; waitMs: how long the question waits in all. */
   | { type: "question"; question: Question; closesAt?: number; waitMs?: number }
-  | { type: "answered"; questionId: string; optionId: string; comment?: string; auto: boolean }
+  /** answeredAt: run time (ms) of the answer as the run took it, so a page that replays the past knows when it came. */
+  | { type: "answered"; questionId: string; optionId: string; comment?: string; auto: boolean; answeredAt?: number }
   | { type: "visual"; id: string; title: string; kind: string; file: string | null; checkScore: number | null; error?: string }
+  /** What the person's own sources gave: what was read (by the names the models cite), what was left out and why, and which of the brand and the company were understood again. */
+  | { type: "sources"; read: { name: string; as: "file" | "content" | "style"; url?: string }[]; failed: { name: string; reason: string }[]; again: { brand: boolean; company: boolean } }
   | { type: "done"; host: string; version: string; ms: number }
   | { type: "error"; message: string };
 
@@ -52,6 +62,8 @@ export type PipelineOptions = {
   visuals?: boolean;
   /** Ask a person. Resolves with their answer; without one, the pipeline takes the first option. */
   ask?: (q: Question) => Promise<Answer | null>;
+  /** The person's own files are read, or not wanted: the run lets go of them then, not only when it ends. */
+  releaseSources?: () => Promise<void>;
 };
 
 export const DATA_DIR = path.join(process.cwd(), "data");
@@ -59,6 +71,18 @@ export const repoDir = (host: string) => hostDir(path.join(DATA_DIR, "context"),
 export const hostOf = (url: string) => new URL(normalizeUrl(url)).hostname.replace(/^www\./, "");
 
 const exists = (p: string) => access(p).then(() => true, () => false);
+
+const brandEvent = (b: Brand): RunEvent => ({
+  type: "brand",
+  name: b.identity.name,
+  oneLine: b.identity.oneLine,
+  colors: b.tokens.colors.map((c) => ({ hex: c.hex, name: c.name, role: c.role })),
+  fonts: [...new Set(b.tokens.typography.families.map((f) => f.name))],
+  traits: b.voice.traits,
+  rules: b.rules.length,
+  audit: b.audit.length,
+});
+const companyEvent = (c: CompanyContext): RunEvent => ({ type: "company", whatTheyDo: c.overview.whatTheyDo.text, products: c.products.length, competitors: c.positioning.competitors.length, customers: c.customers.named.length, openQuestions: c.openQuestions.length });
 
 export async function runPipeline(rawUrl: string, emit: (e: RunEvent) => void, opts: PipelineOptions = {}): Promise<Brand> {
   try {
@@ -127,32 +151,47 @@ async function buildBrand(rawUrl: string, emit: (e: RunEvent) => void, opts: Pip
     return { pages, outside };
   });
   // The company's own files, if a person put them in data/inside/<host>/. They win over the website.
-  const inside = await readInside(host);
-  if (inside) await writeFile(within(outDir, "inside.md"), `# Internal sources\n\nThe company's own files. Where they disagree with the website, they win.\n\n${[...inside.docs.map((d) => d.name), ...inside.images.map((i) => i.name)].map((n) => `- inside:${n}`).join("\n")}\n`);
+  let inside: Inside | null = await readInside(host);
+  if (inside) await writeFile(within(outDir, "inside.md"), insideIndex(inside));
   emit({ type: "read", pages: pages.map((p) => p.url), outside: outside.map((o) => ({ title: o.title, url: o.url })), inside: inside ? [...inside.docs.map((d) => d.name), ...inside.images.map((i) => i.name)] : undefined });
 
   // 3. Understand the brand and the company in parallel.
-  const [brandResult, companyResult] = await Promise.all([
-    timed("brand", () => analyzeBrand({ url, signals, screenshot, fullPage, pages, mentions: outside, inside }, brandModel)).then((r) => {
-      const b = r.brand;
-      emit({
-        type: "brand",
-        name: b.identity.name,
-        oneLine: b.identity.oneLine,
-        colors: b.tokens.colors.map((c) => ({ hex: c.hex, name: c.name, role: c.role })),
-        fonts: [...new Set(b.tokens.typography.families.map((f) => f.name))],
-        traits: b.voice.traits,
-        rules: b.rules.length,
-        audit: b.audit.length,
-      });
+  const understandBrand = (internal: Inside | null) => analyzeBrand({ url, signals, screenshot, fullPage, pages, mentions: outside, inside: internal }, brandModel);
+  const understandCompany = (internal: Inside | null) => analyzeCompany({ url, pages, outside, inside: internal }, contextModel);
+  let [brandResult, companyResult] = await Promise.all([
+    timed("brand", () => understandBrand(inside)).then((r) => {
+      emit(brandEvent(r.brand));
       return r;
     }),
-    timed("company", () => analyzeCompany({ url, pages, outside, inside }, contextModel)).then((r) => {
-      const c = r.context;
-      emit({ type: "company", whatTheyDo: c.overview.whatTheyDo.text, products: c.products.length, competitors: c.positioning.competitors.length, customers: c.customers.named.length, openQuestions: c.openQuestions.length });
+    timed("company", () => understandCompany(inside)).then((r) => {
+      emit(companyEvent(r.context));
       return r;
     }),
   ]);
+
+  // 3b. The person's own files and reference sites, for this run alone (src/lib/sources/). With them the brand and
+  // the company are understood once more; skipped, nothing changes and no model is asked.
+  let styles: StyleRef[] = [];
+  if (opts.ask) {
+    const ask = opts.ask;
+    await timed("sources", async () => {
+      const own = await ownSources({ ask, emit, inside, understand: { brand: understandBrand, company: understandCompany }, release: opts.releaseSources });
+      if (!own) return;
+      if (own.brand) {
+        brandResult = own.brand;
+        emit(brandEvent(brandResult.brand));
+      }
+      if (own.company) {
+        companyResult = own.company;
+        emit(companyEvent(companyResult.context));
+      }
+      emit(own.event);
+      // The person's files come first in the index once a new understanding rests on them; their names stay, the files are gone.
+      if (own.inside !== inside && own.inside) await writeFile(within(outDir, "inside.md"), insideIndex(own.inside));
+      inside = own.inside;
+      styles = own.styles;
+    });
+  }
 
   // 4. Write the repository. Its versions go under a slug no other host holds, so no one sees or restores another's.
   const store = new BrandStore(path.join(DATA_DIR, "hausstil.sqlite"));
@@ -170,7 +209,7 @@ async function buildBrand(rawUrl: string, emit: (e: RunEvent) => void, opts: Pip
   if (opts.ask) {
     const tasted = await timed("taste", async () => {
       // Taste is a bonus: if the model fails, the run goes on without it.
-      const pairs = await planTaste(brand, companyResult.context).catch((err: unknown) => {
+      const pairs = await planTaste(brand, companyResult.context, styles).catch((err: unknown) => {
         console.error("taste skipped:", err instanceof Error ? err.message : err);
         return [];
       });

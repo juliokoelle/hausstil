@@ -1,28 +1,34 @@
 // The preview's stand-in for a live run: plays a fixture script on the run's clock, `speed` times faster.
 // Questions wait for an answer like a visitor's run does: a while each, and once one passes without an
-// answer nobody is watching, so every later one takes its default at once. Answering only moves the replay on.
+// answer nobody is watching, so every later one takes its default at once. The optional question for own
+// sources is the exception, as in a real run. Answering only moves the replay on; files stay in this page.
 import type { Answer, Question, RunEvent, Stage } from "../../lib/pipeline.ts";
 import type { Beat, ReplayScript } from "../../lib/run-fixture.ts";
-import type { RunFeed } from "./model.ts";
+import type { RunFeed, UploadedFile } from "./model.ts";
 
 export type ReplayOptions = {
   speed: number;
   /** End the replay with an error once this step has started, or with a lost connection. */
   fail?: Stage | "lost";
-  /** Run time a question waits before inherit decides by itself; a visitor's run waits two minutes. */
+  /** Run time every question waits before inherit decides by itself; by default as long as in a visitor's run. */
   waitMs?: number;
 };
 
 export const FAIL_MESSAGE = "The model did not answer in time. Nothing was saved, and a brand from before stays as it was.";
-/** As long as a visitor's run waits for an answer (src/lib/runs.ts). */
+/** As long as a visitor's run waits for an answer (src/lib/runs.ts), and for their own sources. */
 export const VISITOR_WAIT_MS = 2 * 60_000;
+export const VISITOR_SOURCES_WAIT_MS = 5 * 60_000;
 
 export function replayFeed(script: ReplayScript, opts: ReplayOptions): RunFeed {
   const speed = Math.min(100, Math.max(0.1, opts.speed));
-  const waitMs = opts.waitMs ?? VISITOR_WAIT_MS;
+  const waitFor = (q: Question) => opts.waitMs ?? (q.kind === "sources" ? VISITOR_SOURCES_WAIT_MS : VISITOR_WAIT_MS);
   const startedAt = Date.now();
   const now = () => startedAt + (Date.now() - startedAt) * speed;
   let pending: { question: Question; resolve: (a: Answer | null) => void } | null = null;
+  // Files "uploaded" to the preview: kept by name only, so the replay can say it read them; `chosen` went with "Use these".
+  const uploads = new Map<string, UploadedFile>();
+  let uploaded = 0;
+  let chosen: UploadedFile[] = [];
 
   return {
     startedAt,
@@ -61,10 +67,10 @@ export function replayFeed(script: ReplayScript, opts: ReplayOptions): RunFeed {
             return;
           }
           pending = { question, resolve };
-          later(waitMs, () => {
+          later(waitFor(question), () => {
             if (pending?.question.id !== question.id) return;
             pending = null;
-            unattended = true;
+            if (question.kind !== "sources") unattended = true;
             resolve(null);
           });
         });
@@ -100,12 +106,13 @@ export function replayFeed(script: ReplayScript, opts: ReplayOptions): RunFeed {
               const q = beat.question;
               asked.set(q.id, q);
               // As the run sends it: with the moment inherit decides, unless nobody is watching any more.
-              emit(unattended ? { type: "question", question: q } : { type: "question", question: q, closesAt: Math.round(now() - startedAt) + waitMs, waitMs });
+              emit(unattended ? { type: "question", question: q } : { type: "question", question: q, closesAt: Math.round(now() - startedAt) + waitFor(q), waitMs: waitFor(q) });
               const answer = await ask(q);
               if (stopped) return;
               answers.set(q.id, answer);
-              // As in the pipeline: an unanswered taste pair is skipped, an unanswered mascot is the first one drawn.
-              const optionId = q.kind === "taste" ? (answer?.optionId ?? "") : (q.options.find((o) => o.id === answer?.optionId && o.file) ?? q.options.find((o) => o.file) ?? q.options[0]).id;
+              // As in the pipeline: an unanswered taste pair is skipped, unanswered own sources too, an unanswered mascot is the first one drawn.
+              const optionId =
+                q.kind === "taste" ? (answer?.optionId ?? "") : q.kind === "sources" ? (answer?.optionId ?? "skip") : (q.options.find((o) => o.id === answer?.optionId && o.file) ?? q.options.find((o) => o.file) ?? q.options[0]).id;
               emit({ type: "answered", questionId: q.id, optionId, comment: answer?.comment, auto: !answer });
               break;
             }
@@ -117,6 +124,22 @@ export function replayFeed(script: ReplayScript, opts: ReplayOptions): RunFeed {
               if (answer?.comment) await sleep(20_000);
               if (stopped || !chosen) break;
               emit({ type: "visual", id: "mascot", title: chosen.name, kind: "mascot", file: chosen.file, checkScore: null });
+              break;
+            }
+            case "sources": {
+              // As in the pipeline: what the person added is read, and the brand and the company are understood once more.
+              const answer = answers.get("sources");
+              if (answer?.optionId !== "use") break;
+              await sleep(40_000);
+              if (stopped) return;
+              emit(beat.brand);
+              emit(beat.company);
+              const read = [
+                ...chosen.map((f) => ({ name: f.name, as: "file" as const })),
+                ...(answer.urls ?? []).map((u) => ({ name: u.url.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, ""), as: u.as, url: u.url })),
+              ];
+              const again = read.some((r) => r.as !== "style");
+              emit({ type: "sources", read, failed: [], again: { brand: again, company: again } });
               break;
             }
             case "fork":
@@ -135,14 +158,31 @@ export function replayFeed(script: ReplayScript, opts: ReplayOptions): RunFeed {
       void play(script.beats);
       return stop;
     },
-    async answer(questionId, optionId, comment) {
+    async answer(questionId, optionId, comment, urls, files) {
       // About one network round trip, so the page shows that the answer is on its way.
       await new Promise((r) => setTimeout(r, 160));
       const p = pending;
       if (!p || p.question.id !== questionId || !p.question.options.some((o) => o.id === optionId)) return "Nothing is waiting for this answer.";
       pending = null;
-      p.resolve({ optionId, comment: comment?.slice(0, 500) });
+      // As the server does: only the files the card showed are used.
+      if (p.question.kind === "sources" && optionId === "use") chosen = (files ?? []).flatMap((id) => uploads.get(id) ?? []);
+      p.resolve({ optionId, comment: comment?.slice(0, 500), urls });
       return null;
+    },
+    async upload(file) {
+      // An upload takes a moment; nothing leaves the page.
+      await new Promise((r) => setTimeout(r, 500));
+      if (pending?.question.kind !== "sources") return { error: "Files can be added only while the build asks for them." };
+      const stored = { id: `preview-${++uploaded}`, name: file.name, size: file.size };
+      uploads.set(stored.id, stored);
+      return stored;
+    },
+    async remove(fileId) {
+      await new Promise((r) => setTimeout(r, 160));
+      return uploads.delete(fileId) ? null : "No such file.";
+    },
+    async files() {
+      return [...uploads.values()];
     },
   };
 }

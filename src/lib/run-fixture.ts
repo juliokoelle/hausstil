@@ -8,6 +8,7 @@ import type { Brand } from "./brand/schema.ts";
 import { CompanyContextSchema } from "./context/schema.ts";
 import type { CompanyContext } from "./context/schema.ts";
 import type { Question, RunEvent, Stage } from "./pipeline.ts";
+import { SOURCES_QUESTION } from "./sources/rules.ts";
 import type { VisualsIndex } from "./repo.ts";
 import { AXES, previewFor } from "./taste.ts";
 import type { Axis, TasteCopy, TastePair } from "./taste.ts";
@@ -20,6 +21,8 @@ export type Beat =
   | { kind: "ask"; wait: number; question: Question }
   /** The chosen mascot as the pipeline sends it once the choice is made. */
   | { kind: "mascot"; wait: number }
+  /** If the person added own sources: reading them, then the brand and the company once more. */
+  | { kind: "sources"; wait: number; brand: RunEvent; company: RunEvent }
   /** Beats that run alongside the rest, like the pictures that draw while the person chooses. */
   | { kind: "fork"; wait: number; beats: Beat[] }
   /** Wait for every fork. */
@@ -145,6 +148,7 @@ export function fixtureScript(input: FixtureInput): ReplayScript {
       start(300, "brand"), start(10, "company"),
       end(86_000, "company"), ev(150, companyEvent),
       end(13_000, "brand"), ev(150, brandEvent),
+      start(300, "sources"), { kind: "ask", wait: 200, question: SOURCES_QUESTION }, { kind: "sources", wait: 0, brand: brandEvent, company: companyEvent }, end(150, "sources"),
       start(400, "taste"), ...tasteAsks, end(900, "taste"),
       start(300, "plan"), end(25_000, "plan"),
       ev(8_000, { type: "plan", mascots: options.map((o) => o.name), pictures: pictures.map((v) => v.title) }),

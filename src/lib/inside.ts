@@ -5,18 +5,19 @@ import { readdir, readFile, stat } from "node:fs/promises";
 import path from "node:path";
 import { hostDir, validHost, within } from "./paths.ts";
 
+/** `added` marks a person's own sources for one build (src/lib/sources/): they come first and win over the other files. */
 export type Inside = {
-  docs: { name: string; text: string }[];
-  images: { name: string; mimeType: string; data: string }[];
+  docs: { name: string; text: string; added?: boolean }[];
+  images: { name: string; mimeType: string; data: string; added?: boolean }[];
   mascot: { name: string; file: string; mimeType: string } | null;
 };
 
 const TEXT = new Set([".md", ".txt", ".css", ".json", ".html", ".svg", ".yaml", ".yml"]);
 const IMAGE: Record<string, string> = { ".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".webp": "image/webp" };
-const MAX_DOC = 20_000;
-const MAX_TEXT = 80_000;
-const MAX_IMAGES = 6;
-const MAX_IMAGE_BYTES = 4 * 1024 * 1024;
+export const MAX_DOC = 20_000;
+export const MAX_TEXT = 80_000;
+export const MAX_IMAGES = 6;
+export const MAX_IMAGE_BYTES = 4 * 1024 * 1024;
 
 export const insideDir = (host: string) => hostDir(path.join(process.cwd(), "data", "inside"), host);
 
@@ -44,10 +45,21 @@ export async function readInside(host: string): Promise<Inside | null> {
   return inside.docs.length || inside.images.length ? inside : null;
 }
 
+/** How a prompt names a person's own source, so the model lets it win over the company's other files. */
+export const ADDED = "added by a person for this build; where it disagrees with other sources, it wins";
+
 /** For the prompts: every internal file with its name, so facts can cite inside:<name>. */
 export function insideText(inside: Inside | null): string {
   if (!inside) return "none";
-  return inside.docs.map((d) => `### inside:${d.name}\n${d.text}`).join("\n\n");
+  return inside.docs.map((d) => `### inside:${d.name}${d.added ? ` (${ADDED})` : ""}\n${d.text}`).join("\n\n");
+}
+
+/** inside.md in the repository: every internal file by name, the ones a person added for this build first. */
+export function insideIndex(inside: Inside): string {
+  const all = [...inside.docs, ...inside.images];
+  const names = [...all.filter((f) => f.added), ...all.filter((f) => !f.added)].map((f) => `- inside:${f.name}`).join("\n");
+  const added = all.some((f) => f.added) ? " Files added for one build come first and win over the others; the files themselves are not kept." : "";
+  return `# Internal sources\n\nThe company's own files. Where they disagree with the website, they win.${added}\n\n${names}\n`;
 }
 
 async function walk(dir: string, depth: number, prefix = ""): Promise<string[]> {

@@ -6,6 +6,7 @@ export const STAGE_LABELS: Record<Stage, string> = {
   read: "Read inside and outside",
   brand: "Understand the brand",
   company: "Understand the company",
+  sources: "Your own sources",
   taste: "Calibrate the taste",
   plan: "Plan the pictures",
   choose: "Choose the mascot",
@@ -52,7 +53,7 @@ export function parseChoice(raw: string): ChoiceValue | null {
   try {
     const v = JSON.parse(raw) as Partial<ChoiceValue>;
     if (typeof v.runId !== "string" || !/^[0-9a-f-]{36}$/.test(v.runId)) return null;
-    if (typeof v.questionId !== "string" || !/^(mascot|taste-[a-z]+)$/.test(v.questionId)) return null;
+    if (typeof v.questionId !== "string" || !/^(mascot|sources|taste-[a-z]+)$/.test(v.questionId)) return null;
     if (typeof v.optionId !== "string" || !/^[a-z0-9-]{1,40}$/i.test(v.optionId)) return null;
     return { runId: v.runId, questionId: v.questionId, optionId: v.optionId, name: String(v.name ?? "").slice(0, 60) };
   } catch {
@@ -89,6 +90,27 @@ export function tasteBlocks(runId: string, q: Question): { text: string; blocks:
     });
   }
   return { text: q.title, blocks };
+}
+
+/**
+ * Files and reference sites are added on the build page, not here: Slack only points there and offers to go on
+ * without them. The button answers "skip" like the page's own.
+ */
+export function sourcesBlocks(runId: string, q: Question, runLink: string): { text: string; blocks: unknown[] } {
+  const value: ChoiceValue = { runId, questionId: q.id, optionId: "skip", name: "Skip" };
+  const text = `Files and reference sites only you have can be added on the build page: ${runLink}`;
+  return {
+    text,
+    blocks: [
+      { type: "section", text: { type: "mrkdwn", text: `*${q.title}*\nFiles and reference sites only you have can be added on the <${runLink}|build page>. They win over the website.` } },
+      { type: "actions", elements: [{ type: "button", action_id: "sources_skip", text: { type: "plain_text", text: "Continue without" }, value: JSON.stringify(value) }] },
+    ],
+  };
+}
+
+export function sourcesAnsweredBlocks(q: Question, optionId: string, auto: boolean): { text: string; blocks: unknown[] } {
+  const text = optionId === "use" ? "Using the files and sites added on the build page." : auto ? "Nothing was added in time, so the build goes on without own sources." : "Going on without own sources.";
+  return { text, blocks: [{ type: "section", text: { type: "mrkdwn", text: `*${q.title}*\n${text}` } }] };
 }
 
 export function chosenBlocks(q: Question, optionId: string, comment: string | undefined, auto: boolean): { text: string; blocks: unknown[] } {

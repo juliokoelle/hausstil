@@ -3,7 +3,7 @@
 // posts progress in the thread, asks for the mascot with buttons, and ends with the showroom link.
 import { SocketModeClient } from "@slack/socket-mode";
 import { WebClient } from "@slack/web-api";
-import { choiceBlocks, chosenBlocks, extractUrl, noteModal, parseChoice, statusBlocks, tasteBlocks } from "../src/lib/slack/blocks.ts";
+import { choiceBlocks, chosenBlocks, extractUrl, noteModal, parseChoice, sourcesAnsweredBlocks, sourcesBlocks, statusBlocks, tasteBlocks } from "../src/lib/slack/blocks.ts";
 import type { ChoiceValue, StatusState } from "../src/lib/slack/blocks.ts";
 import type { Question, RunEvent } from "../src/lib/pipeline.ts";
 import { closePngRenderer, svgToPng } from "../src/lib/svg-png.ts";
@@ -55,8 +55,8 @@ socket.on("interactive", async ({ body, ack }) => {
   if (body.type === "block_actions") {
     await ack();
     const action = body.actions?.[0];
-    // A taste button answers right away.
-    if (action?.action_id?.startsWith("taste_")) {
+    // A taste button answers right away, and so does going on without own sources.
+    if (action?.action_id?.startsWith("taste_") || action?.action_id === "sources_skip") {
       const value = parseChoice(action.value);
       if (!value) return;
       await fetch(api("runs", value.runId, "answer"), {
@@ -124,6 +124,12 @@ async function follow(runId: string, host: string, where: Thread): Promise<void>
         break;
       case "question": {
         const question = e.question;
+        // Own sources are added on the build page; here there is only the way on without them.
+        if (question.kind === "sources") {
+          const msg = await web.chat.postMessage({ channel: where.channel, thread_ts: where.threadTs, unfurl_links: false, ...sourcesBlocks(runId, question, `${PUBLIC}/run/${runId}`) } as never);
+          asked.set(question.id, { question, ts: msg.ts });
+          break;
+        }
         if (question.kind === "taste") {
           const msg = await web.chat.postMessage({ channel: where.channel, thread_ts: where.threadTs, ...tasteBlocks(runId, question) } as never);
           asked.set(question.id, { question, ts: msg.ts });
@@ -143,7 +149,9 @@ async function follow(runId: string, host: string, where: Thread): Promise<void>
       }
       case "answered": {
         const q = asked.get(e.questionId);
-        if (q?.ts) await web.chat.update({ channel: where.channel, ts: q.ts, ...chosenBlocks(q.question, e.optionId, e.comment, e.auto) } as never).catch(() => {});
+        if (!q?.ts) break;
+        const blocks = q.question.kind === "sources" ? sourcesAnsweredBlocks(q.question, e.optionId, e.auto) : chosenBlocks(q.question, e.optionId, e.comment, e.auto);
+        await web.chat.update({ channel: where.channel, ts: q.ts, ...blocks } as never).catch(() => {});
         break;
       }
       case "visual":

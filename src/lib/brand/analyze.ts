@@ -6,7 +6,7 @@ import type { Mention, Page } from "../extract/tavily.ts";
 import { deltaE, parseColor } from "../check/color.ts";
 import { generate, imagePart, parseJson } from "../gemini.ts";
 import type { GeminiResult } from "../gemini.ts";
-import { insideText } from "../inside.ts";
+import { ADDED, insideText } from "../inside.ts";
 import type { Inside } from "../inside.ts";
 
 export type AnalyzeInput = {
@@ -60,7 +60,7 @@ export async function analyzeBrand(input: AnalyzeInput, model = DEFAULT_BRAND_MO
     { text: prompt },
     imagePart(input.screenshot),
     ...(input.fullPage ? [{ text: "Full page, top 5000px:" }, imagePart(input.fullPage)] : []),
-    ...(input.inside?.images ?? []).flatMap((img) => [{ text: `Internal image inside:${img.name}:` }, { inlineData: { mimeType: img.mimeType, data: img.data } }]),
+    ...(input.inside?.images ?? []).flatMap((img) => [{ text: `Internal image inside:${img.name}${img.added ? ` (${ADDED})` : ""}:` }, { inlineData: { mimeType: img.mimeType, data: img.data } }]),
   ];
   const calls: GeminiResult[] = [];
 

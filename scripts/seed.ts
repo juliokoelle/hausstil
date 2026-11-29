@@ -67,3 +67,7 @@ if (existsSync(previous)) {
     }
   }
 }
+
+// A person's own files from a build that a restart cut short (src/lib/sources/store.ts). No run is active before the
+// server starts, so they belong to no one and go now, not when someone starts the next build.
+await rm(path.join(data, "run-sources"), { recursive: true, force: true });
