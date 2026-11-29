@@ -17,7 +17,8 @@
 /* 1. the bar stays on top over the whole page; solid, it does not turn to glass on scroll */
 .topbar { position: sticky; top: 0; z-index: 40; background: var(--canvas); box-shadow: 0 1px 0 var(--line-1); }
 .topbar .nav { height: 64px; }
-.nav-links a { position: relative; }
+.nav-links a { position: relative; white-space: nowrap; }
+.nav-end .btn-quiet { white-space: nowrap; }
 .nav-links a::after { content: ""; position: absolute; left: 11px; right: 11px; bottom: 8px; height: 2px; border-radius: 2px; background: var(--acc-grad); transform: scaleX(0); transform-origin: left; transition: transform 240ms var(--ease); }
 .nav-links a.on { color: var(--ink-1); }
 .nav-links a.on::after { transform: scaleX(1); }
@@ -401,23 +402,22 @@ html { scroll-padding-top: 80px; }
 .tp-cap { justify-content: flex-start; flex-wrap: wrap; gap: 6px 8px; min-width: 0; }
 
 
-/* ---------- The bar as liquid glass (Julio 29 Nov): see-through, blurred, a faint sheen in inherit's colors ---------- */
-.topbar {
-  background: linear-gradient(180deg, color-mix(in srgb, var(--canvas) 74%, transparent), color-mix(in srgb, var(--canvas) 56%, transparent));
-  -webkit-backdrop-filter: blur(22px) saturate(1.8); backdrop-filter: blur(22px) saturate(1.8);
-  box-shadow: inset 0 1px 0 rgba(255,255,255,.10), 0 10px 30px -22px rgba(0,0,0,.45);
-}
-.topbar::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
-  background: linear-gradient(100deg, rgba(90,75,255,.10), rgba(170,100,255,.07) 45%, rgba(255,122,89,.06) 85%, transparent); }
-.topbar::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; pointer-events: none;
-  background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--acc) 55%, transparent) 30%, rgba(255,122,89,.45) 70%, transparent); opacity: .7; }
-:root:not([data-theme="dark"]) .topbar { box-shadow: inset 0 1px 0 rgba(255,255,255,.7), 0 10px 30px -24px rgba(20,20,40,.35); }
-.topbar .themebtn { background: color-mix(in srgb, var(--surface-hi) 60%, transparent); }
-@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) { .topbar { background: var(--canvas); } }
+/* ---------- The bar, almost clear (Julio 29 Nov, draft 3 "soft fade-out"): no edge; blur and a hint of surface fade out just below it.
+   The fade lives on its own layer, so the links, the underline and the phone row stay fully sharp. ---------- */
+.topbar { background: none; box-shadow: none; }
+.topbar::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: calc(100% + 28px); z-index: -1; pointer-events: none;
+  background: linear-gradient(180deg, color-mix(in srgb, var(--canvas) 30%, transparent), transparent);
+  -webkit-backdrop-filter: blur(14px) saturate(1.6); backdrop-filter: blur(14px) saturate(1.6);
+  -webkit-mask-image: linear-gradient(180deg, #000 calc(100% - 28px), transparent); mask-image: linear-gradient(180deg, #000 calc(100% - 28px), transparent); }
+.topbar .nav-links a, .topbar .mrow a, .topbar .brand { text-shadow: 0 1px 10px color-mix(in srgb, var(--canvas) 70%, transparent); }
+.topbar .themebtn { background: color-mix(in srgb, var(--surface-hi) 45%, transparent); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) { .topbar::before { background: linear-gradient(180deg, var(--canvas) 70%, transparent); } }
 
 /* the phone row of sections, like ibip, sentence case */
 .mrow { display: none; }
-@media (max-width: 860px) {
+/* the row takes over before seven items get tight (Julio 29 Nov: seven items since "Checked") */
+@media (max-width: 960px) {
+  .nav-links { display: none; }
   .mrow { display: flex; gap: 20px; overflow-x: auto; padding: 0 32px 0 16px; scrollbar-width: none;
     -webkit-mask-image: linear-gradient(90deg, #000 84%, transparent); mask-image: linear-gradient(90deg, #000 84%, transparent); }
   .mrow::-webkit-scrollbar { display: none; }
@@ -442,3 +442,36 @@ html { scroll-padding-top: 80px; }
 }
 :root[data-theme="dark"] :is(.tb-figs, .sl-figs, .big-states) img[data-fig-dark="lift"] { background: radial-gradient(46% 44% at 50% 56%, rgba(235,235,250,.30), transparent 72%), linear-gradient(180deg, var(--stage-top), var(--stage-base)); }
 :root:not([data-theme="dark"]) :is(.tb-figs, .sl-figs, .big-states) img[data-fig-light="deepen"] { background: radial-gradient(46% 44% at 50% 56%, rgba(22,22,40,.30), transparent 72%), linear-gradient(180deg, #e9e9ef, #dcdce5); }
+
+/* ---------- The rail: where am I on the page (Julio 29 Nov). One segment per section, read ones tinted, the current one full.
+   Hover or keyboard focus opens every name; a new section names itself for a moment. Stays in the page margin, so the width stays. ---------- */
+.rail { position: fixed; z-index: 35; right: 8px; top: 50%; transform: translateY(-50%); padding: 44px 10px 14px 0;
+  opacity: 0; visibility: hidden; transition: opacity 240ms var(--ease), visibility 0s linear 240ms; }
+.rail.shown { opacity: 1; visibility: visible; transition: opacity 240ms var(--ease), visibility 0s; }
+.rail-panel { position: absolute; top: 0; right: 0; bottom: 0; width: 248px; border-radius: 14px; pointer-events: none; opacity: 0;
+  background: color-mix(in srgb, var(--canvas) 84%, transparent); -webkit-backdrop-filter: blur(18px) saturate(1.6); backdrop-filter: blur(18px) saturate(1.6);
+  box-shadow: 0 0 0 1px var(--line-1), 0 22px 44px -24px rgba(0,0,0,.4); transition: opacity 200ms var(--ease); }
+.rail-head { position: absolute; top: 14px; right: 10px; width: 222px; display: flex; justify-content: space-between; font-size: 12px; color: var(--ink-3);
+  white-space: nowrap; pointer-events: none; opacity: 0; transition: opacity 200ms var(--ease); }
+.rail-count { font-variant-numeric: tabular-nums; color: var(--acc-ink); }
+.rail ol { position: relative; list-style: none; margin: 0; padding: 0; }
+.rail li[hidden] { display: none; }
+.rail li.grp:not(:first-child) { margin-top: 8px; }
+.rail a { position: relative; display: block; width: 18px; height: 22px; text-decoration: none; }
+.rail a i { position: absolute; right: 2px; top: 3px; width: 3px; height: 16px; border-radius: 3px; background: color-mix(in srgb, var(--ink-1) 18%, transparent);
+  transition: background-color 200ms var(--ease), transform 200ms var(--ease); }
+.rail li.read a i { background: color-mix(in srgb, var(--acc) 48%, transparent); }
+.rail li.on a i { background: var(--acc-grad); transform: scaleX(1.6); }
+.rail .rl { position: absolute; right: 28px; top: 50%; padding: 2px 9px; border-radius: 999px; white-space: nowrap; font-size: 12.5px; line-height: 1.4; color: var(--ink-3);
+  pointer-events: none; opacity: 0; transform: translate(6px, -50%); transition: opacity 200ms var(--ease), transform 200ms var(--ease); }
+.rail li.grp .rl { color: var(--ink-2); font-size: 13px; }
+.rail li.on .rl { color: var(--ink-1); font-weight: 500; }
+.rail:hover .rail-panel, .rail:focus-within .rail-panel, .rail:hover .rail-head, .rail:focus-within .rail-head { opacity: 1; }
+.rail:hover .rl, .rail:focus-within .rl { opacity: 1; transform: translate(0, -50%); pointer-events: auto; }
+@media (hover: hover) { .rail a:hover .rl { color: var(--ink-1); } .rail a:hover i { background: color-mix(in srgb, var(--acc) 70%, transparent); } }
+.rail a:focus-visible { outline: none; }
+.rail a:focus-visible .rl { box-shadow: 0 0 0 2px var(--acc); }
+.rail.peek:not(:hover):not(:focus-within) li.on .rl { opacity: 1; transform: translate(0, -50%);
+  background: color-mix(in srgb, var(--canvas) 84%, transparent); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); box-shadow: 0 0 0 1px var(--line-1); }
+@media (max-width: 860px), (max-height: 560px) { .rail { display: none; } }
+@media (prefers-reduced-motion: reduce) { .rail, .rail-panel, .rail-head, .rail .rl, .rail a i { transition: none; } }

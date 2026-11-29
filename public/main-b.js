@@ -31,20 +31,62 @@
   applyTheme(root.dataset.theme === 'dark' ? 'dark' : 'light', false);
   themeBtn.addEventListener('click', () => applyTheme(root.dataset.theme === 'dark' ? 'light' : 'dark', true));
 
-  /* ---------- The bar marks the section in view ---------- */
+  /* ---------- Where am I: the top row marks the group in view, the rail on the right marks every section (Julio 29 Nov) ---------- */
   const navLinks = $$('.nav-links a[href^="#"]');
-  const navTargets = navLinks.map((a) => document.querySelector(a.getAttribute('href'))).filter(Boolean);
-  if ('IntersectionObserver' in window && navTargets.length) {
-    const seen = new Map();
-    const nio = new IntersectionObserver((entries) => {
-      entries.forEach((e) => seen.set(e.target.id, e.isIntersecting ? e.intersectionRatio : 0));
-      let best = null, bestR = 0;
-      seen.forEach((r, id) => { if (r > bestR) { bestR = r; best = id; } });
-      navLinks.forEach((a) => a.classList.toggle('on', best && a.getAttribute('href') === `#${best}`));
-      if (best) document.dispatchEvent(new CustomEvent('section', { detail: best }));
-    }, { rootMargin: '-80px 0px -45% 0px', threshold: [0, 0.15, 0.4, 0.7] });
-    navTargets.forEach((t) => nio.observe(t));
+  const navIds = new Set(navLinks.map((a) => a.getAttribute('href').slice(1)));
+  const secs = $$('section.sec[id]');
+  // every section belongs to the last top-row item above it, so the row never goes blank between items
+  const groupOf = {};
+  { let g = null; secs.forEach((sec) => { if (navIds.has(sec.id)) g = sec.id; groupOf[sec.id] = g; }); }
+  const secName = (sec) => { const k = sec.querySelector('.kicker'); return (k ? k.textContent : sec.id).trim(); };
+
+  const rail = h('nav', { class: 'rail', 'aria-label': 'On this page' });
+  const railCount = h('span', { class: 'rail-count' });
+  rail.append(h('div', { class: 'rail-panel', 'aria-hidden': 'true' }), h('div', { class: 'rail-head', 'aria-hidden': 'true' }, h('span', {}, 'On this page'), railCount));
+  const railList = h('ol', {});
+  const railItems = secs.map((sec) => {
+    const a = h('a', { href: `#${sec.id}` }, h('span', { class: 'rl' }, secName(sec)), h('i', { 'aria-hidden': 'true' }));
+    a.addEventListener('click', (e) => { e.preventDefault(); sec.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' }); });
+    const li = h('li', { class: navIds.has(sec.id) ? 'grp' : null }, a);
+    railList.append(li);
+    return { sec, li, a };
+  });
+  rail.append(railList);
+  document.body.append(rail);
+
+  let cur, peekT = 0;
+  function track() {
+    const shown = railItems.filter((r) => !r.sec.hidden);
+    const line = innerHeight * 0.35;
+    let now = null;
+    for (const r of shown) if (r.sec.getBoundingClientRect().top <= line) now = r;
+    if (shown.length && innerHeight + scrollY >= document.documentElement.scrollHeight - 4) now = shown[shown.length - 1];
+    rail.classList.toggle('shown', !!now);
+    if (now === cur) return;
+    cur = now;
+    const idx = now ? shown.indexOf(now) : -1;
+    shown.forEach((r, i) => {
+      r.li.classList.toggle('read', i < idx);
+      r.li.classList.toggle('on', i === idx);
+      if (i === idx) r.a.setAttribute('aria-current', 'location'); else r.a.removeAttribute('aria-current');
+    });
+    railCount.textContent = now ? `${String(idx + 1).padStart(2, '0')} / ${String(shown.length).padStart(2, '0')}` : '';
+    const g = now ? groupOf[now.sec.id] : null;
+    navLinks.forEach((a) => a.classList.toggle('on', !!g && a.getAttribute('href') === `#${g}`));
+    document.dispatchEvent(new CustomEvent('section', { detail: g }));
+    // a new section names itself for a moment next to the rail
+    clearTimeout(peekT);
+    if (now) { rail.classList.add('peek'); peekT = setTimeout(() => rail.classList.remove('peek'), 1600); } else rail.classList.remove('peek');
   }
+  let trackRaf = 0;
+  const onScrollTrack = () => { if (!trackRaf) trackRaf = requestAnimationFrame(() => { trackRaf = 0; track(); }); };
+  addEventListener('scroll', onScrollTrack, { passive: true });
+  addEventListener('resize', onScrollTrack);
+  addEventListener('load', onScrollTrack);
+  // guideline and mascot concept appear once a brand has them
+  const hidMo = new MutationObserver(() => { railItems.forEach((r) => { r.li.hidden = r.sec.hidden; }); cur = undefined; onScrollTrack(); });
+  railItems.forEach((r) => { r.li.hidden = r.sec.hidden; hidMo.observe(r.sec, { attributes: true, attributeFilter: ['hidden'] }); });
+  track();
 
   /* ---------- Brand data: live from the app, snapshot from 28 Nov as fallback ---------- */
   const BR = {};
