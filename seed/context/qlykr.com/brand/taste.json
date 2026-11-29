@@ -1,0 +1,218 @@
+{
+  "pairs": [
+    {
+      "axis": "tone",
+      "ask": "Which voice feels more like you?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Calm",
+          "description": "Understated and plain: the facts speak without a push.",
+          "rule": "Headlines state the outcome in plain words at weight 500 and at most 28px; no exclamation marks, no superlatives.",
+          "preview": {
+            "headline": "A launch video from your website",
+            "sub": "Type your domain and watch a free preview, usually within an hour.",
+            "cta": "Try it free",
+            "bullets": [],
+            "bg": "#f8f9ff",
+            "text": "#2630e0",
+            "accent": "#2630e0",
+            "font": "'Chakra Petch', system-ui, sans-serif",
+            "radius": 8,
+            "weight": 500,
+            "size": 28,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        },
+        {
+          "id": "b",
+          "label": "Bold",
+          "description": "Short two-beat lines that sound sure of themselves.",
+          "rule": "Headlines are two beats of at most 4 words each, each ending in a period, set in Chakra Petch 700 at 36px or larger.",
+          "preview": {
+            "headline": "Domain in. Video out.",
+            "sub": "Your launch video, built from your website. Free preview in under an hour.",
+            "cta": "Build video",
+            "bullets": [],
+            "bg": "#f8f9ff",
+            "text": "#2630e0",
+            "accent": "#2630e0",
+            "font": "'Chakra Petch', system-ui, sans-serif",
+            "radius": 8,
+            "weight": 800,
+            "size": 36,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        }
+      ]
+    },
+    {
+      "axis": "density",
+      "ask": "How much should one screen say?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Airy",
+          "description": "One message per card with room around it.",
+          "rule": "One message per card: a headline, one sentence and one button, no bullets, at least 32px padding.",
+          "preview": {
+            "headline": "Your domain is all it takes",
+            "sub": "Qlykr reads your site and builds the video. You pay only to download.",
+            "cta": "Build my video",
+            "bullets": [],
+            "bg": "#f8f9ff",
+            "text": "#2630e0",
+            "accent": "#2630e0",
+            "font": "'Chakra Petch', system-ui, sans-serif",
+            "radius": 8,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        },
+        {
+          "id": "b",
+          "label": "Dense",
+          "description": "Three concrete facts at a glance: time, price and what is included.",
+          "rule": "Cards list exactly three facts as bullets, each with a number (time, price or format), at 16px padding and 8px between items.",
+          "preview": {
+            "headline": "Launch video or ad, in 4K",
+            "sub": "Built from your website, with every price written upfront.",
+            "cta": "See prices",
+            "bullets": [
+              "Free 720p preview, usually within an hour",
+              "Ad €19, launch video €49, both in 4K",
+              "Voiceover, music and one round of changes included"
+            ],
+            "bg": "#f8f9ff",
+            "text": "#2630e0",
+            "accent": "#2630e0",
+            "font": "'Chakra Petch', system-ui, sans-serif",
+            "radius": 8,
+            "weight": 600,
+            "size": 24,
+            "density": "dense",
+            "fill": "restrained"
+          }
+        }
+      ]
+    },
+    {
+      "axis": "shape",
+      "ask": "Which shapes feel like you?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Soft",
+          "description": "Rounded, friendly corners.",
+          "rule": "Cards use 22px corners and buttons 12px; no sharp corners on interactive elements.",
+          "preview": {
+            "headline": "Watch it free, pay to download",
+            "sub": "The preview is 720p with a watermark. The clean 4K file is yours to use.",
+            "cta": "Build video",
+            "bullets": [],
+            "bg": "#f8f9ff",
+            "text": "#2630e0",
+            "accent": "#2630e0",
+            "font": "'Chakra Petch', system-ui, sans-serif",
+            "radius": 22,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        },
+        {
+          "id": "b",
+          "label": "Crisp",
+          "description": "Sharp, technical corners that match the pixel blocks.",
+          "rule": "Cards use 2px corners, buttons and inputs at most 3px; no pills and no corners above 3px.",
+          "preview": {
+            "headline": "Watch it free, pay to download",
+            "sub": "The preview is 720p with a watermark. The clean 4K file is yours to use.",
+            "cta": "Build video",
+            "bullets": [],
+            "bg": "#f8f9ff",
+            "text": "#2630e0",
+            "accent": "#2630e0",
+            "font": "'Chakra Petch', system-ui, sans-serif",
+            "radius": 2,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        }
+      ]
+    },
+    {
+      "axis": "color",
+      "ask": "How much color do you show?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Restrained",
+          "description": "Mostly Paper White, with Signal Blue only on the button.",
+          "rule": "Card grounds are #f8f9ff with #2630e0 text; #2630e0 fills only the button, never an area larger than a button.",
+          "preview": {
+            "headline": "Credits for your whole team",
+            "sub": "One balance for your company. Every colleague builds and pays from it.",
+            "cta": "See credits",
+            "bullets": [],
+            "bg": "#f8f9ff",
+            "text": "#2630e0",
+            "accent": "#2630e0",
+            "font": "'Chakra Petch', system-ui, sans-serif",
+            "radius": 8,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        },
+        {
+          "id": "b",
+          "label": "Vivid",
+          "description": "Signal Blue fills the whole card.",
+          "rule": "Key cards are filled #2630e0 edge to edge with #f8f9ff text and a #f8f9ff button with a #2630e0 label.",
+          "preview": {
+            "headline": "Credits for your whole team",
+            "sub": "One balance for your company. Every colleague builds and pays from it.",
+            "cta": "See credits",
+            "bullets": [],
+            "bg": "#f8f9ff",
+            "text": "#2630e0",
+            "accent": "#2630e0",
+            "font": "'Chakra Petch', system-ui, sans-serif",
+            "radius": 8,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "vivid"
+          }
+        }
+      ]
+    }
+  ],
+  "picks": [
+    {
+      "axis": "tone",
+      "optionId": "b"
+    },
+    {
+      "axis": "density",
+      "optionId": "b"
+    },
+    {
+      "axis": "shape",
+      "optionId": "b"
+    },
+    {
+      "axis": "color",
+      "optionId": "b"
+    }
+  ]
+}

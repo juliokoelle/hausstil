@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Tick",
+    "concept": "The hourglass from Qlykr's mark, stood up on two feet.",
+    "why": "Qlykr's logo is a blue hourglass, and the same hourglass marks every promise on the site, from the free preview to 4K. Its promise is time, a preview usually within an hour, so the mark itself becomes the character that counts the build down.",
+    "personality": "Your video, usually within the hour.",
+    "form": "Two solid triangles meeting point to point at a narrow waist, an upright hourglass about as tall as two heads, standing on two short square feet; a few square grains collected in the lower half.",
+    "rendering": "Flat pixel art on a coarse square grid: hard-edged square pixels, no outlines, no gradients and no shading, as crisp as the pixel blocks in the corners of the site.",
+    "face": "Two small square pixel eyes, side by side in the upper triangle; no mouth.",
+    "colors": "Body #2630e0, waist and grains #1f28cc, eyes #f8f9ff, on a #f8f9ff background.",
+    "id": "r1-1",
+    "round": 1,
+    "createdAt": "2026-11-29T19:07:55.829Z",
+    "file": "brand/mascot/candidates/r1-1.png",
+    "raw": "brand/mascot/candidates/r1-1.raw.png"
+  },
+  {
+    "name": "Clip",
+    "concept": "A small 16:9 screen on two legs: the video Qlykr makes, as a character.",
+    "why": "Everything Qlykr sells ends on one screen: a 20-second launch video in 16:9 or an ad in 9:16. The site shows it in a framed player with a mono address bar and a Midnight stage, and Clip is that player come to life.",
+    "personality": "Type your domain. I will show you the rest.",
+    "form": "A wide 16:9 screen with a thin frame and a slim address bar on top, standing on two short straight legs; one small round dot at the left of the address bar.",
+    "rendering": "Clean flat vector with crisp 2px corners and even 4px strokes, flat color only, no shadows, no gloss, like an interface element of the site.",
+    "face": "Two tall Paper White bars on the dark screen, like a blinking text cursor; no mouth.",
+    "colors": "Frame #e9ebff with a #2630e0 edge, screen #0b0f5c, eyes #f8f9ff, address-bar dot #2630e0, on a #f8f9ff background.",
+    "id": "r1-2",
+    "round": 1,
+    "createdAt": "2026-11-29T19:07:55.830Z",
+    "file": "brand/mascot/candidates/r1-2.png",
+    "raw": "brand/mascot/candidates/r1-2.raw.png"
+  },
+  {
+    "name": "Blok",
+    "concept": "A little figure built from the square pixel blocks that decorate Qlykr's site.",
+    "why": "Square blue blocks stacked in the corners are the only decoration Qlykr allows, and its type and pixels are crisp and technical. Blok carries that plain, building-block character: it builds the scenes of your video one piece at a time.",
+    "personality": "One block at a time. Done in under an hour.",
+    "form": "A compact figure of stacked cubes: a two-by-two block body, one block for the head set a step to the side, and two single-block feet; it still reads as a 32-pixel avatar.",
+    "rendering": "Isometric voxel figure of matte cubes with flat-shaded faces in three tones of the brand blue, sharp edges, no texture, no reflections, no outline.",
+    "face": "Two square Paper White eyes on the front face of the head block, one slightly higher than the other.",
+    "colors": "Top faces #2630e0, left faces #1f28cc, right faces #0b0f5c, eyes #f8f9ff, on a #f8f9ff background.",
+    "id": "r1-3",
+    "round": 1,
+    "createdAt": "2026-11-29T19:07:55.830Z",
+    "file": "brand/mascot/candidates/r1-3.png",
+    "raw": "brand/mascot/candidates/r1-3.raw.png"
+  }
+]

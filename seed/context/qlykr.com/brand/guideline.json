@@ -1,0 +1,480 @@
+{
+  "key": "aa25acba8afd6b3b",
+  "version": "1.2",
+  "generatedAt": "2026-11-29T19:15:56.900Z",
+  "guideline": {
+    "core": {
+      "claim": "Domain in. Video out.",
+      "claimIsTheirs": true,
+      "idea": "Your website already holds your brand; Qlykr turns it into a launch video or ad, usually within an hour.",
+      "values": [
+        {
+          "name": "Speed",
+          "meaning": "A free preview, usually within an hour, from nothing but a domain.",
+          "showsAs": "The hourglass beside every time promise; motion that settles in 150 to 250 ms."
+        },
+        {
+          "name": "Clarity",
+          "meaning": "Every price says what it includes, before anyone pays.",
+          "showsAs": "Prices written with format and inclusions; numbers set in mono."
+        },
+        {
+          "name": "Fairness",
+          "meaning": "You see the result before you pay for it.",
+          "showsAs": "'Watch it free, pay only to download' next to every offer."
+        },
+        {
+          "name": "Craft",
+          "meaning": "4K, composed music and scenes built around the product.",
+          "showsAs": "Crisp pixel details and one blue used with discipline."
+        }
+      ],
+      "metaphors": [
+        "The hourglass: the video is ready while the sand runs.",
+        "The raster of 0s and 1s: your website as data, turned into film.",
+        "Domain in, video out: a machine with one slot and one output.",
+        "Pixel blocks: the video is built scene by scene, block by block."
+      ],
+      "register": {
+        "between": [
+          "engineering precision",
+          "launch-day energy"
+        ],
+        "explanation": "From precision it takes exact numbers, mono labels and one disciplined blue; from launch energy it takes bold two-beat headlines and full blue bands."
+      },
+      "verdict": "Strong: one disciplined blue, an hourglass mark that doubles as the time promise, and a headline that says the whole offer in four words. Weak spots: two near-identical blues with CSS names that contradict their values, one unstyled browser link, and corners that waver between 6 and 8px although the chosen taste is crisp."
+    },
+    "color": {
+      "roles": [
+        {
+          "hex": "#2630e0",
+          "name": "Signal Blue",
+          "job": "Carries everything that speaks or acts: headlines, text on light grounds, buttons, links and the mark.",
+          "onLight": "#2630e0",
+          "onDark": "#f8f9ff",
+          "never": [
+            "Never next to a second hue",
+            "Never as text on Midnight #0b0f5c",
+            "Never in a gradient"
+          ]
+        },
+        {
+          "hex": "#1f28cc",
+          "name": "Deep Blue",
+          "job": "Fills large blue bands and the domain bar, and marks a pressed button.",
+          "onLight": "#1f28cc",
+          "onDark": null,
+          "never": [
+            "Never for text",
+            "Never as a second accent beside Signal Blue"
+          ]
+        },
+        {
+          "hex": "#f8f9ff",
+          "name": "Paper White",
+          "job": "The ground of light sections and every word and button on blue.",
+          "onLight": "#f8f9ff",
+          "onDark": "#f8f9ff",
+          "never": [
+            "Never replaced by pure #ffffff",
+            "Never under grey text"
+          ]
+        },
+        {
+          "hex": "#e9ebff",
+          "name": "Ice",
+          "job": "Panels and tabs one step above the light ground.",
+          "onLight": "#e9ebff",
+          "onDark": null,
+          "never": [
+            "Never as a text color",
+            "Never on blue grounds"
+          ]
+        },
+        {
+          "hex": "#0b0f5c",
+          "name": "Midnight",
+          "job": "The stage behind videos and previews.",
+          "onLight": null,
+          "onDark": "#0b0f5c",
+          "never": [
+            "Never a text color",
+            "Never for buttons"
+          ]
+        },
+        {
+          "hex": "#ffd6db",
+          "name": "Blush",
+          "job": "Marks errors and failed states, nothing else.",
+          "onLight": "#ffd6db",
+          "onDark": "#ffd6db",
+          "never": [
+            "Never decorative",
+            "Never near prices or offers"
+          ]
+        }
+      ],
+      "ratio": [
+        {
+          "label": "Paper White",
+          "percent": 42
+        },
+        {
+          "label": "Deep Blue",
+          "percent": 29
+        },
+        {
+          "label": "Signal Blue",
+          "percent": 15
+        },
+        {
+          "label": "Ice",
+          "percent": 9
+        },
+        {
+          "label": "Midnight",
+          "percent": 5
+        }
+      ],
+      "gradients": [],
+      "forbidden": [
+        "Gradients of any kind",
+        "A second hue beside Signal Blue: no green, orange or purple accents",
+        "Black or grey body text",
+        "Drop shadows on text",
+        "Pill-shaped buttons",
+        "Stock photos or illustrations as decoration"
+      ]
+    },
+    "type": {
+      "families": [
+        {
+          "name": "Chakra Petch",
+          "role": "display and headings",
+          "why": "Its cut corners match the pixel blocks and the hourglass; bold with tight tracking it gives the two-beat headlines their weight."
+        },
+        {
+          "name": "Geist",
+          "role": "body",
+          "why": "A neutral, readable sans for all running text, so the headlines can be loud."
+        },
+        {
+          "name": "ui-monospace",
+          "role": "numbers and code",
+          "why": "Formats, prices, domains and step numbers read like the product's interface."
+        }
+      ],
+      "levels": [
+        {
+          "name": "Display",
+          "sizePx": 92,
+          "lineHeight": 0.96,
+          "weight": 700,
+          "use": "The hero's two-beat headline, Chakra Petch at -2.3px."
+        },
+        {
+          "name": "Section",
+          "sizePx": 52,
+          "lineHeight": 1.05,
+          "weight": 700,
+          "use": "Section headlines, Chakra Petch at -1.04px."
+        },
+        {
+          "name": "Card",
+          "sizePx": 28,
+          "lineHeight": 1.1,
+          "weight": 700,
+          "use": "Card and step titles, Chakra Petch at -0.84px."
+        },
+        {
+          "name": "Body",
+          "sizePx": 17,
+          "lineHeight": 1.5,
+          "weight": 400,
+          "use": "Running text in Geist."
+        },
+        {
+          "name": "Small",
+          "sizePx": 14,
+          "lineHeight": 1.45,
+          "weight": 400,
+          "use": "Notes, captions and fine print in Geist."
+        },
+        {
+          "name": "Mono label",
+          "sizePx": 12,
+          "lineHeight": 1.3,
+          "weight": 500,
+          "use": "Formats, prices, domains and step numbers in ui-monospace."
+        }
+      ],
+      "treatments": [
+        "Two-beat headline: two short sentences, each ending in a period, like 'Domain in. Video out.'",
+        "Format tag: a mono label such as '16:9' set beside the format name",
+        "Numbered steps: mono indexes 01 to 05 before each step name",
+        "NEW badge: mono 'NEW' in #f8f9ff on #2630e0 with 2px corners"
+      ],
+      "limits": [
+        "Never set running text in Chakra Petch",
+        "Never track out body text",
+        "No italics",
+        "Nothing smaller than 11px",
+        "At most two sizes in one card"
+      ]
+    },
+    "form": {
+      "grid": "An 8px base unit inside a 72rem frame, with text columns at most 46rem wide.",
+      "radii": [
+        {
+          "part": "Cards and panels",
+          "px": 2
+        },
+        {
+          "part": "Buttons and inputs",
+          "px": 3
+        },
+        {
+          "part": "Badges and tags",
+          "px": 2
+        }
+      ],
+      "shadow": "Only on the primary button and floating panels: a 1px inner white highlight and a soft blue shadow below; never on text or cards.",
+      "focus": "A 2px #2630e0 outline with a 2px offset; #f8f9ff on blue grounds.",
+      "layout": [
+        "Open every section with a two-beat headline, then the facts",
+        "Give facts in threes, each with a number",
+        "Center the hero on the domain input, the one action of the page",
+        "Place pixel blocks only in the outer corners of a section"
+      ]
+    },
+    "motion": {
+      "curves": [
+        {
+          "name": "Soft",
+          "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+          "use": "Everything that settles: hovers, tabs and small reveals."
+        },
+        {
+          "name": "Out",
+          "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+          "use": "Panels and dialogs that open or leave."
+        }
+      ],
+      "durations": [
+        {
+          "name": "Instant",
+          "ms": 150,
+          "use": "Hover and press."
+        },
+        {
+          "name": "Base",
+          "ms": 200,
+          "use": "Tabs and toggles."
+        },
+        {
+          "name": "Settle",
+          "ms": 250,
+          "use": "Small reveals."
+        },
+        {
+          "name": "Panel",
+          "ms": 350,
+          "use": "Panels and dialogs."
+        }
+      ],
+      "behaviors": [
+        "Nothing bounces or overshoots",
+        "The digit raster stays still; only the build preview animates",
+        "Buttons answer a press within 150 ms",
+        "With reduced motion, only opacity changes"
+      ]
+    },
+    "voice": {
+      "character": "A precise producer who tells you what you get, what it costs and when it is ready, and then stops talking.",
+      "address": [
+        {
+          "channel": "Website",
+          "form": "'you', direct and in the second person"
+        },
+        {
+          "channel": "Email",
+          "form": "'you', with the first line saying what happened"
+        },
+        {
+          "channel": "Agencies",
+          "form": "'your agency' and 'your client'"
+        }
+      ],
+      "rules": [
+        "Lead with the outcome in two beats",
+        "Give price, format and what is included together",
+        "One idea per sentence, at most 15 words",
+        "Say what is free and when the reader pays",
+        "Explain a term when it first appears",
+        "No exclamation marks"
+      ],
+      "banned": [
+        "revolutionary",
+        "magic",
+        "seamless",
+        "cutting-edge",
+        "game-changing",
+        "AI-powered",
+        "unlock",
+        "supercharge"
+      ],
+      "examples": [
+        {
+          "situation": "Hero",
+          "line": "Domain in. Video out."
+        },
+        {
+          "situation": "Pricing",
+          "line": "Ad, 15 seconds, 9:16: €19, voiceover and music included."
+        },
+        {
+          "situation": "While building",
+          "line": "Your preview is building. Usually under an hour."
+        },
+        {
+          "situation": "Error message",
+          "line": "We could not read that site. Check the domain and try again."
+        },
+        {
+          "situation": "Email",
+          "line": "Your preview is ready. Watch it free, pay only to download."
+        }
+      ]
+    },
+    "not": [
+      "Not a hype-driven AI tool: it never says AI-powered or magic",
+      "Not cartoonish: characters are pixel-crisp, with no mouths and no limbs",
+      "Not the gradient-and-glass startup look",
+      "Not vague about money: standard videos never hide behind 'contact us'",
+      "Not a stock-photo brand"
+    ]
+  },
+  "concept": {
+    "derivation": "Tick is the hourglass from Qlykr's mark, the same hourglass that marks every time promise on the site. It stands for the one promise customers check first: a preview, usually within the hour.",
+    "anatomy": {
+      "silhouette": "An upright hourglass of square pixels: two triangles meeting at a narrow waist, standing on two square feet.",
+      "face": "Two small square Paper White pixel eyes in the upper triangle; it never gets a mouth, eyebrows, arms or hands.",
+      "proportions": "Sixteen pixels wide and eighteen tall: the hourglass takes sixteen rows, the feet two.",
+      "colors": "Body #2630e0, waist and grains #1f28cc, eyes #f8f9ff; on blue grounds the body turns #f8f9ff with #2630e0 eyes."
+    },
+    "forms": [
+      {
+        "name": "Avatar",
+        "job": "Marks Qlykr in chats, emails and app icons.",
+        "size": "16 to 32 px"
+      },
+      {
+        "name": "Progress",
+        "job": "Shows a build in progress, with sand running while the video renders.",
+        "size": "32 to 64 px"
+      },
+      {
+        "name": "Spot",
+        "job": "Fills empty states and confirmation screens.",
+        "size": "96 to 160 px"
+      },
+      {
+        "name": "Corner block",
+        "job": "Stands in a section corner among the pixel blocks.",
+        "size": "48 px"
+      }
+    ],
+    "states": [
+      {
+        "name": "Calm",
+        "when": "At rest on a page.",
+        "expression": "Upright, both eyes level in the upper triangle, a few grains resting at the bottom."
+      },
+      {
+        "name": "Building",
+        "when": "While a preview renders.",
+        "expression": "Eyes drop one pixel to look down; a line of grains runs through the waist into a pile at the bottom."
+      },
+      {
+        "name": "Ready",
+        "when": "When the preview is done.",
+        "expression": "Each eye becomes a small upward pixel arc, three pixels wide, like smiling eyes; all grains sit at the bottom."
+      },
+      {
+        "name": "Waiting",
+        "when": "While the person is asked something, such as a style.",
+        "expression": "Both eyes move one pixel up and one to the left; the left foot is lifted by one pixel."
+      },
+      {
+        "name": "Error",
+        "when": "When a site cannot be read or a payment fails.",
+        "expression": "Each eye becomes a small pixel cross, three by three; the grains at the bottom turn Blush #ffd6db."
+      },
+      {
+        "name": "Rest",
+        "when": "When nothing has happened for a while.",
+        "expression": "Eyes closed as two short flat pixel lines; all grains at the bottom."
+      }
+    ],
+    "rules": [
+      "At most one Tick per view",
+      "Never smaller than 16px; below that, use the logo",
+      "Never over text or images",
+      "Tick owns Signal Blue; never recolor it in other hues",
+      "Never give it a mouth, arms or props",
+      "Keep it away from prices and legal text",
+      "On blue grounds, use the white body"
+    ],
+    "motion": [
+      "At rest 90% of the time; it moves only to report a state",
+      "During a build, grains fall one pixel per frame at a steady pace, never faster",
+      "State changes use cubic-bezier(0.16, 1, 0.3, 1) in 350 ms",
+      "Blinks every 6 to 8 seconds by hiding its eyes for one frame",
+      "It never bounces, spins or wobbles"
+    ],
+    "scenes": [
+      {
+        "place": "Build page",
+        "what": "Tick runs its sand while the preview renders and turns to Ready when it is done."
+      },
+      {
+        "place": "Email when the preview is ready",
+        "what": "Ready Tick next to the line 'Your preview is ready.'"
+      },
+      {
+        "place": "Error page",
+        "what": "Error Tick beside the message and the button to try again."
+      },
+      {
+        "place": "Favicon and avatar",
+        "what": "Calm Tick at 16 to 32px."
+      }
+    ]
+  },
+  "states": [
+    {
+      "name": "Calm",
+      "file": "brand/mascot/states/1-calm.png"
+    },
+    {
+      "name": "Building",
+      "file": "brand/mascot/states/2-building.png"
+    },
+    {
+      "name": "Ready",
+      "file": "brand/mascot/states/3-ready.png"
+    },
+    {
+      "name": "Waiting",
+      "file": "brand/mascot/states/4-waiting.png"
+    },
+    {
+      "name": "Error",
+      "file": "brand/mascot/states/5-error.png"
+    },
+    {
+      "name": "Rest",
+      "file": "brand/mascot/states/6-rest.png"
+    }
+  ]
+}

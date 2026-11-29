@@ -1,0 +1,27 @@
+{
+  "hero": {
+    "eyebrow": "Launch videos and ads",
+    "headline": "Domain in. Video out.",
+    "sub": "Type your domain and get a launch video or ad built from your website. Watch the preview free, pay only to download.",
+    "cta": "Build video"
+  },
+  "social": {
+    "headline": "Your launch video. Built from your website.",
+    "body": "Type your domain. Qlykr reads your logo, colours and copy and builds the video, usually within an hour. Free preview, 4K ads from €19.",
+    "tag": "Launch videos"
+  },
+  "email": {
+    "subject": "Your website, now a launch video",
+    "preheader": "Type your domain. Watch the preview free, usually within an hour.",
+    "headline": "Domain in. Video out.",
+    "body": "Qlykr reads your logo, colours, fonts and copy and builds a 20-second launch video. The 720p preview is free. The clean 4K file is €49, voiceover and music included.",
+    "cta": "Build my video"
+  },
+  "key": "a1a4358436972861",
+  "version": "1.1",
+  "check": {
+    "verdict": "on-brand",
+    "fit": 90,
+    "summary": "Verdict: on-brand. The exact checks pass, and tone and fit score 90 of 100. Exact checks 100/100. Tone and fit 90/100 (confidence 0.80): The social post names a price without what it includes: 'Free preview, 4K ads from €19.' The brand states format and inclusions with every price. Fix: Write 'Ad, 15 seconds, 9:16, from €19, voiceover and music included' or leave the price out of the post. The email body runs 29 words in three sentences and stacks two facts in the first one; the brand keeps one idea per sentence. Fix: Split the first sentence: 'Qlykr reads your logo, colours, fonts and copy. Then it builds a 20-second launch video.'"
+  }
+}

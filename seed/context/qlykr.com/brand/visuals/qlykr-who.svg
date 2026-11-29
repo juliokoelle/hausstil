@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 285" width="640" height="285" role="img" aria-labelledby="dv59dd17-t dv59dd17-d" font-family="'Geist', system-ui, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dv59dd17-t">Who uses Qlykr for what</title>
+<desc id="dv59dd17-d">Network diagram: Who uses Qlykr for what. 6 nodes, 5 links. Startups a launch video for their launch Qlykr; B2B companies ads for Reels, TikTok and Shorts Qlykr; LinkedIn marketers 4:5 ads for the feed Qlykr; Agencies client videos under one agreement Qlykr; Teams one shared balance for every colleague Qlykr.</desc>
+<rect width="640" height="285" fill="#f8f9ff" data-role="background"/>
+<!--Title--><g data-part="title" data-role="title"><title>Title</title>
+<text x="320" y="31.4" font-size="15" font-weight="500" fill="#2630e0" text-anchor="middle" data-role="title">Who uses Qlykr for what</text>
+</g>
+<g transform="translate(96.61 49.16)"><g><!--Startups a launch video for their launch Qlykr--><g data-part="startups.qlykr"><title>Startups a launch video for their launch Qlykr</title>
+<path d="M389.08 183.68L330.2 129.12" fill="none" stroke="#2630e0" stroke-width="1.5"/>
+</g><!--B2B companies ads for Reels, TikTok and Shorts Qlykr--><g data-part="b2b-companies.qlykr"><title>B2B companies ads for Reels, TikTok and Shorts Qlykr</title>
+<path d="M266.87 178.33L274.15 166.8M292.47 137.8L297.51 129.81" fill="none" stroke="#2630e0" stroke-width="1.5"/>
+</g><!--LinkedIn marketers 4:5 ads for the feed Qlykr--><g data-part="linkedin-marketers.qlykr"><title>LinkedIn marketers 4:5 ads for the feed Qlykr</title>
+<path d="M115 102.24L149.43 103.65M251.43 107.86L281.66 109.1" fill="none" stroke="#2630e0" stroke-width="1.5"/>
+</g><!--Agencies client videos under one agreement Qlykr--><g data-part="agencies.qlykr"><title>Agencies client videos under one agreement Qlykr</title>
+<path d="M271.9 38.18L299.47 90.55" fill="none" stroke="#2630e0" stroke-width="1.5"/>
+</g><!--Teams one shared balance for every colleague Qlykr--><g data-part="teams.qlykr"><title>Teams one shared balance for every colleague Qlykr</title>
+<path d="M401.53 32L389.66 42.13M340.46 84.13L331.79 91.54" fill="none" stroke="#2630e0" stroke-width="1.5"/>
+</g></g><!--Qlykr--><g data-part="qlykr"><title>Qlykr</title><rect x="285.85" y="94.26" width="48" height="32" fill="#2630e0" stroke="#2630e0" stroke-width="1.5"/><text x="309.85" y="114.23" font-size="11" fill="#f8f9ff" text-anchor="middle" data-role="label">Qlykr</text></g><!--Startups--><g data-part="startups"><title>Startups</title><rect x="375.34" y="183.68" width="62" height="32" fill="#f8f9ff" stroke="#2630e0" stroke-width="1.5"/><text x="406.34" y="203.64" font-size="11" fill="#2630e0" text-anchor="middle" data-role="label">Startups</text></g><!--B2B companies--><g data-part="b2b-companies"><title>B2B companies</title><rect x="207.77" y="178.33" width="98" height="32" fill="#f8f9ff" stroke="#2630e0" stroke-width="1.5"/><text x="256.77" y="198.29" font-size="11" fill="#2630e0" text-anchor="middle" data-role="label">B2B companies</text></g><!--LinkedIn marketers--><g data-part="linkedin-marketers"><title>LinkedIn marketers</title><rect x="0" y="83.87" width="115" height="32" fill="#f8f9ff" stroke="#2630e0" stroke-width="1.5"/><text x="57.5" y="103.83" font-size="11" fill="#2630e0" text-anchor="middle" data-role="label">LinkedIn marketers</text></g><!--Agencies--><g data-part="agencies"><title>Agencies</title><rect x="230.47" y="6.18" width="66" height="32" fill="#f8f9ff" stroke="#2630e0" stroke-width="1.5"/><text x="263.47" y="26.14" font-size="11" fill="#2630e0" text-anchor="middle" data-role="label">Agencies</text></g><!--Teams--><g data-part="teams"><title>Teams</title><rect x="393.77" y="0" width="53" height="32" fill="#f8f9ff" stroke="#2630e0" stroke-width="1.5"/><text x="420.27" y="19.97" font-size="11" fill="#2630e0" text-anchor="middle" data-role="label">Teams</text></g><!--Startups a launch video for their launch Qlykr--><g data-part="startups.qlykr"><title>Startups a launch video for their launch Qlykr</title>
+<path d="M327.12 126.26L334.12 129L330.38 133.04Z" fill="#2630e0"/>
+</g><!--B2B companies ads for Reels, TikTok and Shorts Qlykr--><g data-part="b2b-companies.qlykr"><title>B2B companies ads for Reels, TikTok and Shorts Qlykr</title>
+<path d="M299.75 126.26L298.34 133.65L293.69 130.71Z" fill="#2630e0"/>
+</g><!--LinkedIn marketers 4:5 ads for the feed Qlykr--><g data-part="linkedin-marketers.qlykr"><title>LinkedIn marketers 4:5 ads for the feed Qlykr</title>
+<path d="M285.85 109.27L278.74 111.73L278.97 106.24Z" fill="#2630e0"/>
+</g><!--Agencies client videos under one agreement Qlykr--><g data-part="agencies.qlykr"><title>Agencies client videos under one agreement Qlykr</title>
+<path d="M301.43 94.26L295.73 89.35L300.6 86.79Z" fill="#2630e0"/>
+</g><!--Teams one shared balance for every colleague Qlykr--><g data-part="teams.qlykr"><title>Teams one shared balance for every colleague Qlykr</title>
+<path d="M328.59 94.26L332.13 87.63L335.7 91.81Z" fill="#2630e0"/>
+</g><!--Startups a launch video for their launch Qlykr--><g data-part="startups.qlykr" data-role="label"><title>Startups a launch video for their launch Qlykr</title>
+<text x="384.83" y="123.58" font-size="11" fill="#2630e0" text-anchor="middle" stroke="#f8f9ff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">a launch video</text>
+<text x="384.83" y="136.58" font-size="11" fill="#2630e0" text-anchor="middle" stroke="#f8f9ff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">for their launch</text>
+</g><!--B2B companies ads for Reels, TikTok and Shorts Qlykr--><g data-part="b2b-companies.qlykr" data-role="label"><title>B2B companies ads for Reels, TikTok and Shorts Qlykr</title>
+<text x="283.31" y="149.76" font-size="11" fill="#2630e0" text-anchor="middle" stroke="#f8f9ff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">ads for Reels,</text>
+<text x="283.31" y="162.76" font-size="11" fill="#2630e0" text-anchor="middle" stroke="#f8f9ff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">TikTok and Shorts</text>
+</g><!--LinkedIn marketers 4:5 ads for the feed Qlykr--><g data-part="linkedin-marketers.qlykr" data-role="label"><title>LinkedIn marketers 4:5 ads for the feed Qlykr</title>
+<text x="200.43" y="109.72" font-size="11" fill="#2630e0" text-anchor="middle" stroke="#f8f9ff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">4:5 ads for the feed</text>
+</g><!--Agencies client videos under one agreement Qlykr--><g data-part="agencies.qlykr" data-role="label"><title>Agencies client videos under one agreement Qlykr</title>
+<text x="233.69" y="74.38" font-size="11" fill="#2630e0" text-anchor="middle" stroke="#f8f9ff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">client videos under</text>
+<text x="233.69" y="87.38" font-size="11" fill="#2630e0" text-anchor="middle" stroke="#f8f9ff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">one agreement</text>
+</g><!--Teams one shared balance for every colleague Qlykr--><g data-part="teams.qlykr" data-role="label"><title>Teams one shared balance for every colleague Qlykr</title>
+<text x="365.06" y="54.1" font-size="11" fill="#2630e0" text-anchor="middle" stroke="#f8f9ff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">one shared</text>
+<text x="365.06" y="67.1" font-size="11" fill="#2630e0" text-anchor="middle" stroke="#f8f9ff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">balance for</text>
+<text x="365.06" y="80.1" font-size="11" fill="#2630e0" text-anchor="middle" stroke="#f8f9ff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">every colleague</text>
+</g></g>
+</svg>

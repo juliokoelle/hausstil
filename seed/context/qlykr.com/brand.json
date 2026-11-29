@@ -1,0 +1,453 @@
+{
+  "identity": {
+    "slug": "qlykr",
+    "name": "Qlykr",
+    "oneLine": "Launch videos and ads for startups, built from your website in under an hour.",
+    "audience": "Founders and marketers at startups and small B2B companies who need a launch video or social ads fast, plus agencies ordering for confirmed clients.",
+    "sourceUrl": "https://qlykr.com/",
+    "extends": null
+  },
+  "tokens": {
+    "colors": [
+      {
+        "hex": "#2630e0",
+        "name": "Signal Blue",
+        "role": "primary",
+        "usage": "The one brand color: headlines and text on light grounds, filled buttons, links, borders, the pixel blocks and the logo.",
+        "source": "site"
+      },
+      {
+        "hex": "#1f28cc",
+        "name": "Deep Blue",
+        "role": "secondary",
+        "usage": "Filled blue bands and the domain bar; the pressed state of Signal Blue buttons.",
+        "source": "site"
+      },
+      {
+        "hex": "#f8f9ff",
+        "name": "Paper White",
+        "role": "background",
+        "usage": "Page ground of light sections, and all text and buttons on blue (secondary text on blue at 64% opacity).",
+        "source": "site"
+      },
+      {
+        "hex": "#e9ebff",
+        "name": "Ice",
+        "role": "surface",
+        "usage": "Panels, the step list of the demo frame and tab fills on the light ground.",
+        "source": "site"
+      },
+      {
+        "hex": "#0b0f5c",
+        "name": "Midnight",
+        "role": "surface",
+        "usage": "The dark stage behind videos and previews; never a text color.",
+        "source": "site"
+      },
+      {
+        "hex": "#ffd6db",
+        "name": "Blush",
+        "role": "danger",
+        "usage": "Error messages and failed states only (defined as --fehler).",
+        "source": "site"
+      }
+    ],
+    "typography": {
+      "families": [
+        {
+          "name": "Chakra Petch",
+          "role": "display",
+          "fallback": "Geist, system-ui, sans-serif"
+        },
+        {
+          "name": "Chakra Petch",
+          "role": "heading",
+          "fallback": "Geist, system-ui, sans-serif"
+        },
+        {
+          "name": "Geist",
+          "role": "body",
+          "fallback": "system-ui, sans-serif"
+        },
+        {
+          "name": "ui-monospace",
+          "role": "mono",
+          "fallback": "\"SF Mono\", Menlo, monospace"
+        }
+      ],
+      "scale": [
+        {
+          "name": "display",
+          "sizePx": 92,
+          "weight": 700,
+          "lineHeight": 0.96,
+          "letterSpacing": "-2.3px"
+        },
+        {
+          "name": "h1",
+          "sizePx": 52,
+          "weight": 700,
+          "lineHeight": 1.05,
+          "letterSpacing": "-1.04px"
+        },
+        {
+          "name": "h2",
+          "sizePx": 28,
+          "weight": 700,
+          "lineHeight": 1.1,
+          "letterSpacing": "-0.84px"
+        },
+        {
+          "name": "h3",
+          "sizePx": 24,
+          "weight": 700,
+          "lineHeight": 1.15,
+          "letterSpacing": "-0.5px"
+        },
+        {
+          "name": "body",
+          "sizePx": 17,
+          "weight": 400,
+          "lineHeight": 1.5,
+          "letterSpacing": "0"
+        },
+        {
+          "name": "small",
+          "sizePx": 14,
+          "weight": 400,
+          "lineHeight": 1.45,
+          "letterSpacing": "0"
+        },
+        {
+          "name": "caption",
+          "sizePx": 11,
+          "weight": 600,
+          "lineHeight": 1.3,
+          "letterSpacing": "0"
+        }
+      ]
+    },
+    "spacing": {
+      "basePx": 8,
+      "scale": [
+        4,
+        8,
+        12,
+        16,
+        24,
+        32,
+        48,
+        64,
+        96
+      ]
+    },
+    "radii": {
+      "smallPx": 6,
+      "mediumPx": 8,
+      "largePx": 12,
+      "pill": false
+    },
+    "gradients": [],
+    "material": {
+      "glass": false,
+      "grain": false
+    },
+    "motion": {
+      "easing": [
+        {
+          "name": "Soft (--weich)",
+          "value": "cubic-bezier(0.22, 1, 0.36, 1)"
+        },
+        {
+          "name": "Out (--raus)",
+          "value": "cubic-bezier(0.16, 1, 0.3, 1)"
+        }
+      ],
+      "durationsMs": [
+        {
+          "name": "Instant",
+          "ms": 150
+        },
+        {
+          "name": "Base",
+          "ms": 200
+        },
+        {
+          "name": "Settle",
+          "ms": 250
+        },
+        {
+          "name": "Panel",
+          "ms": 350
+        }
+      ],
+      "principle": "Things settle fast and softly: short ease-out moves of 150 to 250 ms on the soft curve, panels up to 350 ms, nothing bounces."
+    }
+  },
+  "assets": {
+    "logos": [
+      {
+        "kind": "img",
+        "src": "https://www.qlykr.com/brand/qlykr-crt-blau.png",
+        "onBackground": "light"
+      }
+    ],
+    "mascot": {
+      "name": "Tick",
+      "personality": "Your video, usually within the hour.",
+      "images": [
+        {
+          "expression": "main",
+          "path": "brand/mascot/candidates/r1-1.png"
+        }
+      ]
+    },
+    "imagery": [
+      "A faint raster of 0s and 1s fills the background of light sections: pale blue digits on Paper White, kept at about 10% strength so text above it stays readable.",
+      "Square pixel blocks in Signal Blue, stacked in the corners like 8-bit sprites, are the only decoration; no illustrations, gradients or photos as ornament.",
+      "Videos and product screens sit in a browser-like frame: a mono address bar, numbered mono steps (01 to 05) and a Midnight #0b0f5c stage.",
+      "Examples are real videos built from startups' websites, labelled with the company and what was made (for example 'Launch + 2 ads'); no stock photography."
+    ]
+  },
+  "voice": {
+    "traits": [
+      "direct",
+      "concrete",
+      "transparent",
+      "plain-spoken"
+    ],
+    "do": [
+      "Lead with the outcome in two short beats, like 'Domain in. Video out.'",
+      "Name the real price, format and time: €19, 9:16, 4K, under an hour",
+      "Say what is free and exactly when the reader pays",
+      "Write short declarative sentences addressed to 'you'",
+      "Explain a term the moment it appears: credits, rounds of changes, hooks"
+    ],
+    "dont": [
+      "No hype or AI buzzwords such as revolutionary, magic or cutting-edge",
+      "Never give a price without what it includes",
+      "No exclamation marks or emoji",
+      "Do not promise more speed than 'usually under an hour'",
+      "No long paragraphs; one idea per sentence"
+    ],
+    "examples": [
+      "Domain in. Video out.",
+      "The preview is always free. You only pay for the clean 4K file.",
+      "One price per video, paid when you order. No bundles, no credits, no surprises.",
+      "Your domain is all it takes."
+    ]
+  },
+  "rules": [
+    {
+      "id": "r1",
+      "area": "color",
+      "text": "Use Signal Blue #2630e0 as the only brand hue: headlines, text on Paper White #f8f9ff, buttons, links and borders. Never add a second hue.",
+      "source": "extracted",
+      "confidence": 0.9,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r2",
+      "area": "color",
+      "text": "Primary buttons are #2630e0 with #f8f9ff text and 8px radius; on blue grounds invert them to #f8f9ff with #2630e0 text.",
+      "source": "extracted",
+      "confidence": 0.9,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r3",
+      "area": "color",
+      "text": "Use Deep Blue #1f28cc only for filled blue bands, the domain bar and the pressed state of #2630e0 buttons.",
+      "source": "extracted",
+      "confidence": 0.7,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r4",
+      "area": "color",
+      "text": "Secondary text on blue is #f8f9ff at 64% opacity; secondary text on Paper White is #2630e0 at 78% opacity, never grey.",
+      "source": "extracted",
+      "confidence": 0.7,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r5",
+      "area": "typography",
+      "text": "Set headlines in Chakra Petch 700 with negative tracking: 92px/0.96 at -2.3px for the hero, 52px/1.05 at -1.04px for sections, 28px/1.1 at -0.84px for cards.",
+      "source": "extracted",
+      "confidence": 0.9,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r6",
+      "area": "typography",
+      "text": "Set body copy in Geist 400 at 16 to 17px with line-height 1.5; never set running text in Chakra Petch.",
+      "source": "extracted",
+      "confidence": 0.85,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r7",
+      "area": "typography",
+      "text": "Set numbers, formats, domains and step indexes (16:9, 4K, 01 to 05) in ui-monospace at 11 to 14px.",
+      "source": "extracted",
+      "confidence": 0.85,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r8",
+      "area": "layout",
+      "text": "Keep content inside a 72rem frame and text columns at most 46rem wide.",
+      "source": "extracted",
+      "confidence": 0.8,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r9",
+      "area": "layout",
+      "text": "Corners: 6px for inputs and tabs, 8px for buttons, 12px for panels, 3px for small badges; no pill shapes except round status dots.",
+      "source": "extracted",
+      "confidence": 0.8,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r10",
+      "area": "imagery",
+      "text": "Use the 0/1 digit raster only as a faint background texture of at most 10% strength, and keep body text on a calm area of it.",
+      "source": "extracted",
+      "confidence": 0.7,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r11",
+      "area": "imagery",
+      "text": "Decorate only with square #2630e0 pixel blocks stacked in corners; no illustrations, gradients or photos as ornament.",
+      "source": "extracted",
+      "confidence": 0.75,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r12",
+      "area": "motion",
+      "text": "Animate with cubic-bezier(0.22, 1, 0.36, 1) at 150 to 250 ms; use cubic-bezier(0.16, 1, 0.3, 1) for panels that open or leave, at most 350 ms; nothing bounces.",
+      "source": "extracted",
+      "confidence": 0.8,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r13",
+      "area": "voice",
+      "text": "Every price states format and what is included, for example 'Ad, 15 seconds, 9:16, €19, voiceover and music included'.",
+      "source": "extracted",
+      "confidence": 0.85,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r14",
+      "area": "voice",
+      "text": "Write sentences of at most 15 words, addressed to 'you', with no exclamation marks.",
+      "source": "extracted",
+      "confidence": 0.75,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r15",
+      "area": "voice",
+      "text": "Headlines are two beats of at most 4 words each, each ending in a period, set in Chakra Petch 700 at 36px or larger.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r16",
+      "area": "layout",
+      "text": "Cards list exactly three facts as bullets, each with a number (time, price or format), at 16px padding and 8px between items.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r17",
+      "area": "layout",
+      "text": "Cards use 2px corners, buttons and inputs at most 3px; no pills and no corners above 3px.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r18",
+      "area": "color",
+      "text": "Key cards are filled #2630e0 edge to edge with #f8f9ff text and a #f8f9ff button with a #2630e0 label.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    }
+  ],
+  "examples": [],
+  "audit": [
+    {
+      "kind": "intentional",
+      "area": "color",
+      "finding": "The two blues are one color in two steps, not drift.",
+      "evidence": "Clustered as #2630e0 (0.298) and #1f28cc (0.287); defined as --blau and --blau-tief in the CSS.",
+      "suggestion": "Keep both and reserve #1f28cc for filled bands and pressed states."
+    },
+    {
+      "kind": "drift",
+      "area": "color",
+      "finding": "One link still shows the browser's default blue.",
+      "evidence": "Text color #0000ee (0.004) next to the brand's #2630e0 links.",
+      "suggestion": "Style every link #2630e0 on light grounds and #f8f9ff on blue."
+    },
+    {
+      "kind": "conflict",
+      "area": "color",
+      "finding": "CSS variable names contradict their values, so an agent can pick the wrong blue.",
+      "evidence": "--akzent-hell holds #1f28cc, the same deep blue as --blau-tief, while --akzent holds the white #f8f9ff.",
+      "suggestion": "Name colors by what they are (--blau, --blau-tief, --weiss) and drop the akzent aliases."
+    },
+    {
+      "kind": "drift",
+      "area": "layout",
+      "finding": "Two default radii compete.",
+      "evidence": "6px (0.433) and 8px (0.417) are about equally common; --radius is 6px while buttons use --r-m 8px.",
+      "suggestion": "Keep 8px for buttons and 6px for inputs and tabs, and write that down."
+    },
+    {
+      "kind": "intentional",
+      "area": "typography",
+      "finding": "Three families with clear jobs.",
+      "evidence": "Geist 0.904 of text, ui-monospace 0.062, Chakra Petch 0.034 on h1 to h3 only.",
+      "suggestion": "Keep Chakra Petch for headlines and never stretch it into body text."
+    }
+  ],
+  "taste": [
+    {
+      "axis": "tone",
+      "choice": "b",
+      "label": "Bold",
+      "rule": "Headlines are two beats of at most 4 words each, each ending in a period, set in Chakra Petch 700 at 36px or larger."
+    },
+    {
+      "axis": "density",
+      "choice": "b",
+      "label": "Dense",
+      "rule": "Cards list exactly three facts as bullets, each with a number (time, price or format), at 16px padding and 8px between items."
+    },
+    {
+      "axis": "shape",
+      "choice": "b",
+      "label": "Crisp",
+      "rule": "Cards use 2px corners, buttons and inputs at most 3px; no pills and no corners above 3px."
+    },
+    {
+      "axis": "color",
+      "choice": "b",
+      "label": "Vivid",
+      "rule": "Key cards are filled #2630e0 edge to edge with #f8f9ff text and a #f8f9ff button with a #2630e0 label."
+    }
+  ],
+  "version": "1.2",
+  "parentVersion": "1.1",
+  "createdAt": "2026-11-29T19:12:39.616Z"
+}

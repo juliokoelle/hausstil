@@ -1,0 +1,250 @@
+{
+  "overview": {
+    "whatTheyDo": {
+      "text": "Qlykr builds launch videos and short ads for startups from their public website: you type your domain, watch a free preview, usually within an hour, and pay only for the clean 4K file.",
+      "source": "https://www.qlykr.com/",
+      "confidence": 0.95
+    },
+    "category": {
+      "text": "Automated video production: launch videos and social ads generated from a company's website",
+      "source": "https://www.qlykr.com/",
+      "confidence": 0.85
+    },
+    "mission": null,
+    "founded": null,
+    "headquarters": {
+      "text": "Germany, as a small business under § 19 UStG that charges no German VAT",
+      "source": "https://www.qlykr.com/agency",
+      "confidence": 0.6
+    },
+    "stage": {
+      "text": "Small business under § 19 UStG; credits are new and in beta",
+      "source": "https://www.qlykr.com/agency",
+      "confidence": 0.6
+    }
+  },
+  "products": [
+    {
+      "name": "Ad",
+      "description": "A 15-second ad in 9:16 for Reels, TikTok and Shorts, or LinkedIn 4:5, built from your website.",
+      "features": [
+        "4K download",
+        "Voiceover, music and sound included",
+        "One round of changes included",
+        "Use it anywhere, including paid ads",
+        "Free 720p preview with watermark"
+      ],
+      "source": "https://www.qlykr.com/"
+    },
+    {
+      "name": "Launch video",
+      "description": "A 20-second launch video in 16:9, built from your website.",
+      "features": [
+        "4K download",
+        "Voiceover, music and sound included",
+        "One round of changes included",
+        "Free 720p preview with watermark"
+      ],
+      "source": "https://www.qlykr.com/"
+    },
+    {
+      "name": "Credits",
+      "description": "One balance for a company instead of paying per video; every colleague builds and pays from it. New, in beta.",
+      "features": [
+        "An ad is 1 credit, a launch video 3",
+        "Monthly plans or a one-time pack",
+        "Plan credits stay valid one more month",
+        "Pay with credits at checkout, no card each time"
+      ],
+      "source": "https://qlykr.com/credits"
+    },
+    {
+      "name": "Qlykr for agencies",
+      "description": "Agencies order ads and launch videos for the companies they work for, under one agreement and at agency rates.",
+      "features": [
+        "One signed agreement",
+        "Up to 25 clients per agreement",
+        "Each client confirms by email at its own domain",
+        "Built straight in 4K and paid upfront",
+        "Invisible watermark linked to the agency"
+      ],
+      "source": "https://www.qlykr.com/agency"
+    }
+  ],
+  "pricing": {
+    "model": {
+      "text": "The preview is free; you pay per video for the clean 4K file, or with credits from a monthly plan or a pack",
+      "source": "https://www.qlykr.com/",
+      "confidence": 0.95
+    },
+    "plans": [
+      {
+        "name": "Ad",
+        "price": "€19",
+        "includes": "15 s ad in 4K, 9:16 or LinkedIn 4:5, voiceover, music and sound, one round of changes",
+        "source": "https://www.qlykr.com/"
+      },
+      {
+        "name": "Launch video",
+        "price": "€49",
+        "includes": "20 s launch video in 4K, 16:9, one round of changes",
+        "source": "https://www.qlykr.com/"
+      },
+      {
+        "name": "3 ads",
+        "price": "€55",
+        "includes": "Three ads, paid upfront",
+        "source": "https://www.qlykr.com/"
+      },
+      {
+        "name": "5 ads",
+        "price": "€85",
+        "includes": "Five ads, paid upfront",
+        "source": "https://www.qlykr.com/"
+      },
+      {
+        "name": "Starter",
+        "price": "€59 / month",
+        "includes": "3 credits every month",
+        "source": "https://qlykr.com/credits"
+      },
+      {
+        "name": "Pro",
+        "price": "€165 / month",
+        "includes": "10 credits every month",
+        "source": "https://qlykr.com/credits"
+      },
+      {
+        "name": "Credit pack",
+        "price": "€165 once",
+        "includes": "10 credits, no subscription, valid for 12 months",
+        "source": "https://qlykr.com/credits"
+      },
+      {
+        "name": "Agency ad",
+        "price": "€29",
+        "includes": "15 s, 9:16, built straight in 4K",
+        "source": "https://www.qlykr.com/agency"
+      },
+      {
+        "name": "Agency launch video",
+        "price": "€74",
+        "includes": "20 s, 16:9, built straight in 4K",
+        "source": "https://www.qlykr.com/agency"
+      }
+    ]
+  },
+  "customers": {
+    "idealCustomer": {
+      "text": "Startups and B2B companies with their own live website that need a launch video or ads, ordering with a work email at that domain",
+      "source": "https://qlykr.com/",
+      "confidence": 0.85
+    },
+    "named": [],
+    "proofPoints": [
+      {
+        "text": "The free preview is usually ready in under an hour",
+        "source": "https://www.qlykr.com/",
+        "confidence": 0.9
+      },
+      {
+        "text": "Delivered in 4K, with voiceover, music and sound included",
+        "source": "https://www.qlykr.com/",
+        "confidence": 0.9
+      }
+    ]
+  },
+  "positioning": {
+    "differentiators": [
+      {
+        "text": "A domain is all it takes: Qlykr reads the public website for logo, colours, fonts, copy and product screens",
+        "source": "https://www.qlykr.com/",
+        "confidence": 0.9
+      },
+      {
+        "text": "You can watch the build live and the 720p preview is free; you pay only to download the clean 4K file",
+        "source": "https://www.qlykr.com/",
+        "confidence": 0.9
+      },
+      {
+        "text": "Each video takes its style from a library of analysed launch videos and gets music composed for it",
+        "source": "https://www.qlykr.com/",
+        "confidence": 0.8
+      },
+      {
+        "text": "Agency orders need each client's confirmation by email at its own domain and carry an invisible watermark",
+        "source": "https://www.qlykr.com/agency",
+        "confidence": 0.85
+      }
+    ],
+    "competitors": [],
+    "outsideView": []
+  },
+  "people": [],
+  "messaging": {
+    "pillars": [
+      {
+        "title": "Your domain is all it takes",
+        "message": "Type your domain; Qlykr reads your site and builds the video.",
+        "source": "https://qlykr.com/"
+      },
+      {
+        "title": "Free until you download",
+        "message": "The preview is always free; you only pay for the clean 4K file.",
+        "source": "https://www.qlykr.com/"
+      },
+      {
+        "title": "Prices you can read",
+        "message": "One price per video, paid when you order, with what is included written next to it.",
+        "source": "https://www.qlykr.com/agency"
+      },
+      {
+        "title": "One balance for the team",
+        "message": "Credits let every colleague build and pay from one company balance.",
+        "source": "https://qlykr.com/credits"
+      }
+    ],
+    "wordsTheyUse": [
+      "domain",
+      "preview",
+      "launch video",
+      "ad",
+      "4K",
+      "free",
+      "under an hour",
+      "credits",
+      "round of changes",
+      "hook versions",
+      "build",
+      "pay upfront",
+      "watermark"
+    ],
+    "wordsTheyAvoid": [
+      "AI-powered",
+      "revolutionary",
+      "magic",
+      "seamless",
+      "cutting-edge",
+      "game-changing"
+    ],
+    "claims": [
+      {
+        "text": "Your free preview is ready in under an hour.",
+        "source": "https://qlykr.com/",
+        "confidence": 0.9
+      },
+      {
+        "text": "The delivered video is yours to use for your business, including paid advertising.",
+        "source": "https://qlykr.com/",
+        "confidence": 0.9
+      }
+    ]
+  },
+  "openQuestions": [
+    "Who founded Qlykr and when?",
+    "Where exactly is the company based?",
+    "Which companies have paid for videos so far? The examples on the site are spec work.",
+    "Which languages can a video be made in?",
+    "How is the style library of analysed launch videos built?"
+  ]
+}
