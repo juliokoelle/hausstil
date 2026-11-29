@@ -1,0 +1,426 @@
+{
+  "key": "7b9441daacf88f57",
+  "version": "1.4",
+  "generatedAt": "2026-11-29T01:30:54.744Z",
+  "guideline": {
+    "core": {
+      "claim": "50 % Secco. 50 % Mate. 100 % SATE.",
+      "claimIsTheirs": true,
+      "idea": "A student-built Karlsruhe drink that strips nightlife refreshment down to two honest ingredients—regional Chardonnay-Secco and real Mate tea—framed in raw dark monochrome so the golden bottle does all the talking.",
+      "values": [
+        {
+          "name": "Honest",
+          "meaning": "Real Chardonnay-Secco and brewed Mate tea with natural caffeine, zero artificial flavors, and full transparency about alcohol and origin.",
+          "showsAs": "Plain ingredient facts in copy and unretouched photography of clear bottles without color filters or hype adjectives."
+        },
+        {
+          "name": "Local",
+          "meaning": "Created by four Karlsruhe students, regionally bottled, and distributed through neighborhood bars, clubs, and Spätis.",
+          "showsAs": "City lists on the homepage and marquee, documentary portraits of the founders, and local nightlife culture ties."
+        },
+        {
+          "name": "Direct",
+          "meaning": "No small talk, no beverage-industry posturing, and no barriers between the makers and the people drinking it.",
+          "showsAs": "Informal German 'du' copy, short declarative sentences under 25 words per card, and high-contrast pill CTAs."
+        },
+        {
+          "name": "Unpretentious",
+          "meaning": "Built for long nights and loud music with everyone invited, never gated as a VIP or luxury status symbol.",
+          "showsAs": "Hand-drawn white stick-figure bottle art paired with a stripped-back four-color monochrome interface."
+        }
+      ],
+      "metaphors": [
+        "Chilled 0.33 L glass bottles packed in translucent ice cubes, where golden liquid cuts through a dark bar counter.",
+        "Two white chalk stick figures clinking bottles on matte black paper, like a quick doodle left on a club flyer.",
+        "A continuous late-night ticker strip announcing cities and ratios like a venue marquee outside a techno club.",
+        "A clean 50/50 split where sparkling regional wine meets caffeinated street tea without hiding either half."
+      ],
+      "register": {
+        "between": [
+          "late-night club flyer",
+          "honest regional bottle label"
+        ],
+        "explanation": "It takes the dark, high-contrast urgency and ticker rhythm of underground music posters and pairs them with the plain-spoken ingredient clarity of a small regional bottler."
+      },
+      "verdict": "The strict dark monochrome interface is the identity's strongest move: keeping all chrome in #0a0a0b, #141416, #ffffff, and #e5e5e5 turns the chilled golden bottle photography into the only color on screen, while the stick-figure duo prevents the layout from feeling cold. The main drift is technical sprawl—pure #000000 button ink sitting beside #0a0a0b, four competing non-pill corner radii, unused type sizes (24px and 36px), and an orphaned red CSS token. Tightening those tokens and keeping the copy calm and declarative will keep the dark-pill UI from sliding into generic tech-template territo"
+    },
+    "color": {
+      "roles": [
+        {
+          "hex": "#0a0a0b",
+          "name": "Night Base",
+          "job": "Serves as the primary page canvas, header backdrop, and high-contrast dark ink on Chalk White pills and inverted cards.",
+          "onLight": "#0a0a0b",
+          "onDark": null,
+          "never": [
+            "Replace with pure #000000 for dark ink or backgrounds",
+            "Tint with colored overlays or subtle blue shifts"
+          ]
+        },
+        {
+          "hex": "#141416",
+          "name": "Club Surface",
+          "job": "Elevates secondary dark containers, cards, active navigation pills, and horizontal marquee bands above Night Base.",
+          "onLight": null,
+          "onDark": "#141416",
+          "never": [
+            "Use as the full-page default canvas",
+            "Place directly on Chalk White grounds"
+          ]
+        },
+        {
+          "hex": "#ffffff",
+          "name": "Chalk White",
+          "job": "Carries maximum contrast for headlines, the stick-figure logo mark, primary CTA pill fills, and vivid inverted feature cards.",
+          "onLight": null,
+          "onDark": "#ffffff",
+          "never": [
+            "Use for long multi-line body paragraphs when Silver Mist is required",
+            "Pair with low-contrast gray ink on inverted fills"
+          ]
+        },
+        {
+          "hex": "#e5e5e5",
+          "name": "Silver Mist",
+          "job": "Provides subdued monochrome hierarchy for body copy, inactive navigation links, marquee text, and hairline container borders on dark grounds.",
+          "onLight": null,
+          "onDark": "#e5e5e5",
+          "never": [
+            "Set on Chalk White backgrounds",
+            "Use as a primary CTA button fill"
+          ]
+        }
+      ],
+      "ratio": [],
+      "gradients": [],
+      "forbidden": [
+        "Pure black #000000 in button ink or backgrounds; consolidate all darkest tones on Night Base (#0a0a0b)",
+        "Chromatic UI accents, neon club highlights, or yellow/gold UI buttons that compete with the bottle liquid",
+        "Colored overlays, duotone tints, or dark vignettes applied over product or documentary photography",
+        "Gradients, glassmorphism backdrop blurs, and synthetic noise or grain textures",
+        "Undocumented status colors such as orphaned red tokens outside explicit form validation states"
+      ]
+    },
+    "type": {
+      "families": [
+        {
+          "name": "Space Grotesk",
+          "role": "display",
+          "why": "Tight-tracked geometric strokes give headlines and card titles a bold poster weight that matches the uppercase SATE wordmark."
+        },
+        {
+          "name": "Inter",
+          "role": "body",
+          "why": "Neutral, open letterforms keep 18px copy, 14px pill labels, and 12px uppercase marquee strips crisp and effortless to scan on dark grounds."
+        }
+      ],
+      "levels": [
+        {
+          "name": "Display",
+          "sizePx": 96,
+          "lineHeight": 1.02,
+          "weight": 700,
+          "use": "Hero page titles in Space Grotesk with -0.025em tracking and Chalk White ink."
+        },
+        {
+          "name": "Section Heading",
+          "sizePx": 48,
+          "lineHeight": 1,
+          "weight": 700,
+          "use": "Primary section headers in Space Grotesk with -0.025em tracking."
+        },
+        {
+          "name": "Card Heading",
+          "sizePx": 20,
+          "lineHeight": 1.4,
+          "weight": 600,
+          "use": "Feature card titles, city headings, and B2B block titles in Space Grotesk with 0em tracking."
+        },
+        {
+          "name": "Body",
+          "sizePx": 18,
+          "lineHeight": 1.625,
+          "weight": 400,
+          "use": "Introductory copy and short descriptive paragraphs in Inter set in Silver Mist on dark grounds."
+        },
+        {
+          "name": "Control",
+          "sizePx": 14,
+          "lineHeight": 1.43,
+          "weight": 600,
+          "use": "Primary and secondary pill button labels, navigation links, and compact metadata in Inter."
+        },
+        {
+          "name": "Eyebrow",
+          "sizePx": 12,
+          "lineHeight": 1.33,
+          "weight": 500,
+          "use": "Uppercase section kickers, legal 16+ disclaimers, and marquee ticker copy in Inter with 0.025em tracking."
+        }
+      ],
+      "treatments": [
+        "Inline phrase highlight: set key brand phrases such as 'Secco Mate für Alle.' in bold Chalk White inside Silver Mist body paragraphs.",
+        "Club marquee strip: uppercase Inter at 12px to 14px with 0.025em letter-spacing, separated by minimal four-point star glyphs.",
+        "Tight poster display: apply -0.025em letter-spacing strictly to 96px Display and 48px Section Heading levels in Space Grotesk.",
+        "City ledger: pair a Chalk White lead label ('In 4 Städten') with evenly spaced Silver Mist city names on one baseline."
+      ],
+      "limits": [
+        "Never set body paragraphs, form fields, or navigation controls in Space Grotesk.",
+        "Never introduce off-scale intermediate sizes such as 24px or 36px; collapse all type onto the six defined levels.",
+        "Never use exclamation marks, decorative italics, or underlined text for non-link emphasis.",
+        "Never exceed 25 words inside a feature card or stack bullet lists inside marketing blocks."
+      ]
+    },
+    "form": {
+      "grid": "Built on a 4px base unit with a ten-step spacing scale (4, 8, 12, 16, 20, 24, 32, 48, 64, 96px) across a 12-column responsive layout separated by 64px to 96px vertical section breaks.",
+      "radii": [
+        {
+          "part": "Buttons and navigation pills",
+          "px": 9999
+        },
+        {
+          "part": "Feature cards and hero photography frames",
+          "px": 24
+        },
+        {
+          "part": "Standard dark cards and utility containers",
+          "px": 16
+        }
+      ],
+      "shadow": "Never use drop shadows or glow effects; separate containers solely through Night Base (#0a0a0b) vs. Club Surface (#141416) contrast and 1px Silver Mist hairlines at low opacity.",
+      "focus": "Apply a crisp 2px solid Chalk White (#ffffff) outline with a 2px Night Base (#0a0a0b) offset on dark grounds, inverting to a 2px Night Base outline on Chalk White cards and pills.",
+      "layout": [
+        "Pair solid Chalk White primary pill buttons (#0a0a0b ink) with transparent hairline-bordered secondary pills (#ffffff ink), using 12px 24px padding in sections and 8px 20px padding in the top bar.",
+        "Keep feature cards airy with at least 32px internal padding, 24px corner radius, zero bullet points, and under 25 words of copy.",
+        "For vivid campaign or CTA feature cards, fill 100% of the 24px container with Chalk White (#ffffff), set copy in Night Base (#0a0a0b), and invert the CTA pill to Night Base fill with Chalk White text.",
+        "Place unedited chilled-bottle photography in 24px rounded frames directly on Night Base or Club Surface, and separate major vertical sections with full-width Club Surface marquee bands."
+      ]
+    },
+    "motion": {
+      "curves": [
+        {
+          "name": "standard",
+          "value": "cubic-bezier(0.4, 0, 0.2, 1)",
+          "use": "Button hovers, pill state swaps, focus rings, and navigation transitions."
+        },
+        {
+          "name": "marquee",
+          "value": "linear",
+          "use": "Continuous horizontal marquee ticker bands between page sections."
+        }
+      ],
+      "durations": [
+        {
+          "name": "fast",
+          "ms": 150,
+          "use": "Interactive hover, active press, and navigation pill snaps."
+        },
+        {
+          "name": "base",
+          "ms": 200,
+          "use": "Card state shifts, drawer openings, and subtle opacity reveals."
+        },
+        {
+          "name": "marquee",
+          "ms": 28000,
+          "use": "One continuous seamless loop of the horizontal brand marquee."
+        }
+      ],
+      "behaviors": [
+        "Interactive pills and links snap cleanly in 150ms without spring bounce, overshoot, or scale distortion.",
+        "Reserve the 28-second linear infinite scroll exclusively for horizontal marquee strips so the page carries one steady club-ticker pulse.",
+        "Bottle photography, display headlines, and the stick-figure logo mark remain completely still—never apply parallax, floating, or tilt effects.",
+        "Honor prefers-reduced-motion by pausing the marquee strip and reducing UI transitions to instant state changes."
+      ]
+    },
+    "voice": {
+      "character": "A student friend working the bar who slides you a cold bottle, skips the sales talk, and tells you straight what is inside.",
+      "address": [
+        {
+          "channel": "Website and Online Shop",
+          "form": "Informal German 'du', direct and peer-to-peer."
+        },
+        {
+          "channel": "B2B Gastronomy and Späti Outreach",
+          "form": "Informal German 'du' as fellow people from the local bar and club scene."
+        },
+        {
+          "channel": "Legal, Alcohol, and Caffeine Notices",
+          "form": "Neutral, factual German statement without softening or jokes."
+        }
+      ],
+      "rules": [
+        "Address every reader with informal German 'du' and speak from the perspective of four Karlsruhe students rooted in local bar and music culture.",
+        "Write plain, declarative sentences with zero exclamation marks and no hype adjectives.",
+        "Lead with concrete facts—50 % Chardonnay-Secco, 50 % real Mate tea, 5,4 % vol, natural caffeine, regional bottling, and real city names.",
+        "Keep card copy under 25 words with zero bullet points so every block reads in a single breath.",
+        "Include 'Genuss ab 16 Jahren · Bitte verantwortungsvoll genießen.' on every product surface, checkout step, and page footer."
+      ],
+      "banned": [
+        "Sie (formal corporate German)",
+        "Disruptive",
+        "Ultra-luxury",
+        "Exclusive / VIP",
+        "Biohacking",
+        "Guilt-free",
+        "Corporate synergy",
+        "Artisanal bespoke",
+        "Synthetic energy-boost formula"
+      ],
+      "examples": [
+        {
+          "situation": "Homepage intro",
+          "line": "Wir sind vier Studenten aus Karlsruhe mit einer simplen Mission: Secco Mate für Alle."
+        },
+        {
+          "situation": "Product feature card",
+          "line": "50 % Chardonnay-Secco vom regionalen Weingut, 50 % echter Mate-Tee. Natürliches Koffein, 5,4 % vol, abgefüllt in 0,33 L Glas."
+        },
+        {
+          "situation": "Store finder empty state",
+          "line": "In deiner Stadt stehen wir noch nicht im Regal. Schreib uns deine Lieblingsbar oder deinen Späti."
+        },
+        {
+          "situation": "B2B partner card",
+          "line": "Du betreibst eine Bar, einen Club oder einen Späti. Hol dir SATE direkt aus Karlsruhe in den Kühlschrank."
+        },
+        {
+          "situation": "Checkout error message",
+          "line": "Die Bestellung konnte nicht gesendet werden. Prüfe deine Adresse und versuche es noch einmal."
+        },
+        {
+          "situation": "Product footer notice",
+          "line": "Genuss ab 16 Jahren · Bitte verantwortungsvoll genießen. Enthält 5,4 % vol Alkohol und natürliches Koffein aus Mate-Tee."
+        }
+      ]
+    },
+    "not": [
+      "Not a neon-accented energy drink brand relying on glowing gradients, loud colors, or synthetic caffeine claims.",
+      "Not a formal winery or luxury aperitif addressing customers with corporate 'Sie' and velvet-rope clichés.",
+      "Not a stock-photo lifestyle beverage using tinted duotones, staged models, or disconnected club stereotypes.",
+      "Not a breathless hype machine filled with exclamation marks, superlatives, or functional wellness promises.",
+      "Not a glossy dark-mode glassmorphism template cluttered with drop shadows, grain filters, and dense bulleted specs."
+    ]
+  },
+  "concept": {
+    "derivation": "Sami steps straight off SATE's matte-black 0.33 L bottle labels, turning the brand's raw white stick-figure logo mark into a sculptural matte companion while echoing the sound of Secco and Mate in one clipped name. Built from zero ornament and maximum contrast, the figure belongs to four Karlsruhe students running a scene-first drink rather than a polished beverage conglomerate.",
+    "anatomy": {
+      "silhouette": "An oversized smooth spherical head set directly onto a slim, tubular stick-figure torso with gently curved arms and splayed inverted-V legs ending in rounded hemispherical tips; no neck joint, fingers, feet, or garments.",
+      "face": "Strictly two parallel vertical pill-shaped capsules embossed slightly off the matte sphere at mid-face; never gets a mouth, nose, eyebrows, pupils, blush, or tears.",
+      "proportions": "Head height equals roughly half of the figure's full standing height (1:1 head-to-body ratio), with uniform limb thickness at roughly one-sixth of the head diameter so the posture stays legible from map pins up to club posters.",
+      "colors": "Rendered in matte Chalk White (#ffffff) with soft Silver Mist (#e5e5e5) volumetric falloff and Night Base (#0a0a0b) to Club Surface (#141416) eye capsules, placed exclusively on #0a0a0b or #141416 grounds so golden bottle photography remains the only chromatic accent."
+    },
+    "forms": [
+      {
+        "name": "Pin",
+        "job": "Marks stocked bars, clubs, and Spätis on the Store Finder map and anchors tiny UI badges using only the flat 2D head-and-eyes mark.",
+        "size": "16 to 32 px"
+      },
+      {
+        "name": "Sticker",
+        "job": "Stamps full-body 2D white line art onto physical bottle labels, fridge decals, packaging tape, and compact inline empty states.",
+        "size": "48 to 96 px"
+      },
+      {
+        "name": "Counterpart",
+        "job": "Delivers a single tactile 3D matte render inside high-contrast UI cards for age checks, store-finder misses, and B2B confirmation screens.",
+        "size": "120 to 240 px"
+      },
+      {
+        "name": "Stage",
+        "job": "Holds the spotlight on city launch announcements, weekly club-list posters, and festival banners where product photography is absent.",
+        "size": "280 to 480 px"
+      }
+    ],
+    "states": [
+      {
+        "name": "Standby",
+        "when": "Default resting state on footer sign-offs, idle cards, and secondary informational pages.",
+        "expression": "Head level and centered, eyes vertical and evenly spaced, both arms hanging smoothly along a relaxed downward arc, and legs planted in a narrow inverted V."
+      },
+      {
+        "name": "Arrive",
+        "when": "Greeting visitors on city launch visuals, new stockist announcements, or first-time Store Finder loads.",
+        "expression": "Head tilted 6 degrees toward the raised arm, eyes upright and calm, left arm curving smoothly upward in a single casual wave while the right arm hangs loose."
+      },
+      {
+        "name": "Pour",
+        "when": "Confirming a completed shop order, cart addition, or submitted hospitality partner inquiry.",
+        "expression": "Head dipped 6 degrees forward, eyes positioned slightly lower on the sphere, and both tubular arms angled inward at torso height to cradle one chilled 0.33 L SATE bottle."
+      },
+      {
+        "name": "Scan",
+        "when": "Waiting on geolocation or displaying a no-stockist-yet postcode inside the Store Finder.",
+        "expression": "Head rotated 12 degrees to one side, eyes shifted toward the leading edge of the sphere, right arm arched flat across the upper brow line in a crisp lookout gesture while legs stay steady."
+      },
+      {
+        "name": "Pause",
+        "when": "Appearing on the 16+ age-verification prompt, sold-out stock notices, or temporary service stops.",
+        "expression": "Head perfectly upright with zero tilt, eyes compressed vertically by 20 percent for quiet composure, and both arms angled calmly downward and slightly clear of the torso."
+      },
+      {
+        "name": "Bounce",
+        "when": "Flagging fresh weekend techno and culture calendar drops or a newly added club partner.",
+        "expression": "Figure lifted subtly off baseline with legs angled 10 degrees tighter beneath the torso, head cocked 10 degrees sideways, and one arm raised cleanly in an understated nod."
+      }
+    ],
+    "rules": [
+      "Show at most one Sami per viewport or printed spread; never tile, duplicate, or build crowds out of the character.",
+      "Respect minimum legibility thresholds: 16 px for the 2D Pin, 48 px for the 2D Sticker, and 120 px for 3D renders so the capsule eyes never merge.",
+      "Never place Sami behind text, overlapping headlines, inside pill buttons, or touching mandatory 16+ alcohol and caffeine disclosures; maintain clear padding of at least half a head width on all sides.",
+      "Keep Sami strictly monochrome in Chalk White (#ffffff) and Silver Mist (#e5e5e5) on dark #0a0a0b or #141416 surfaces—never apply neon glows, colored fills, duotone tints, or drop shadows.",
+      "Keep Sami completely away from hero chilled-bottle photography, checkout payment fields, and formal B2B wholesale pricing or invoice documents.",
+      "Never add clothing, seasonal costumes, sunglasses, DJ gear, or speech bubbles; the single permitted prop across the entire system is an unstyled 0.33 L SATE bottle in the Pour state."
+    ],
+    "motion": [
+      "Keep Sami completely still at least 85% of the time, animating only to mark a real UI state transition or quiet initial entrance.",
+      "Drive all head tilts, arm raises, and state switches with the brand's standard cubic-bezier(0.4, 0, 0.2, 1) easing at 150 to 200 ms so movement matches the crisp snap of interface controls.",
+      "Blink sparingly once every 6 to 9 seconds by scaling both capsule eyes symmetrically down to 15% height and back over 150 ms; never wink or animate one eye independently.",
+      "Never loop idle bouncing, continuous waving, rubbery squash-and-stretch physics, or horizontal scrolling—the 28-second linear marquee belongs exclusively to uppercase type and four-point stars."
+    ],
+    "scenes": [
+      {
+        "place": "Store Finder Map & Empty Postcode Card",
+        "what": "Pin marks verified bars, clubs, and Spätis across Karlsruhe, Heilbronn, Munich, and Berlin; when a searched area has no stockist yet, a 3D Counterpart in the Scan state sits inside a #141416 24px-rounded card inviting users to nominate their local spot."
+      },
+      {
+        "place": "B2B 'Partner werden' Confirmation",
+        "what": "Once a bar, Späti, or club submits a wholesale inquiry, Counterpart switches to the Pour state beside a single plain sentence confirming the Karlsruhe founders received the request."
+      },
+      {
+        "place": "Weekly Techno & Club Culture Drop",
+        "what": "On the curated weekend event poster and social drop, Stage appears in the Arrive or Bounce state anchored cleanly on Night Base (#0a0a0b) next to tight Space Grotesk dates with zero promotional clutter."
+      },
+      {
+        "place": "16+ Age Verification Modal",
+        "what": "Counterpart stands calmly in the Pause state above the plain German confirmation copy and inverted Chalk White pill button, keeping the legal checkpoint direct and unpretentious."
+      }
+    ]
+  },
+  "states": [
+    {
+      "name": "Standby",
+      "file": "brand/mascot/states/1-standby.png"
+    },
+    {
+      "name": "Arrive",
+      "file": "brand/mascot/states/2-arrive.png"
+    },
+    {
+      "name": "Pour",
+      "file": "brand/mascot/states/3-pour.png"
+    },
+    {
+      "name": "Scan",
+      "file": "brand/mascot/states/4-scan.png"
+    },
+    {
+      "name": "Pause",
+      "file": "brand/mascot/states/5-pause.png"
+    },
+    {
+      "name": "Bounce",
+      "file": "brand/mascot/states/6-bounce.png"
+    }
+  ]
+}

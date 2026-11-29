@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Lio",
+    "concept": "A buoyant, forward-leaning wave sprite shaped directly from the three stepped organic lobes of Almedia's brand mark.",
+    "why": "It brings Almedia's slanted three-stroke logo mark and oversized hero backdrop waves to life as a recognizable guide across Freecash and Link touchpoints. Because it reduces cleanly to a single bold silhouette, it holds its clarity from 32-pixel publisher dashboard avatars to B2B performance campaign decks.",
+    "personality": "Always leaning into the next conversion, turning every user interaction into measurable growth without wasting a frame.",
+    "form": "A compact, forward-leaning figure built from two fused soft teardrop lobes—a plump, rounded front torso and a taller swept-back crest rising behind it—balanced on a smooth curved base with no limbs. Its one distinctive detail is a small detached round orb hovering neatly behind its lower hip.",
+    "rendering": "Pure lineless flat vector illustration with crisp precision curves, completely solid matte color fills, even unshaded studio flatness, and zero outlines, gradients, glass, or grain, echoing the oversized graphic waves on Almedia's website.",
+    "face": "Two clean vertical pill-shaped eyes set high on the front lobe and angled subtly forward with its lean, with no mouth.",
+    "colors": "Main fused torso and swept-back crest in Electric Blue #0021f3, hovering trailing orb in Steel Blue #739ac2, and vertical pill eyes in Pure White #ffffff.",
+    "id": "r1-1",
+    "round": 1,
+    "createdAt": "2026-11-28T23:30:50.742Z",
+    "file": "brand/mascot/candidates/r1-1.png",
+    "raw": "brand/mascot/candidates/r1-1.raw.jpg"
+  },
+  {
+    "name": "Kip",
+    "concept": "A sturdy, softly beveled reward token standing on two compact legs to embody the tangible payouts powering Almedia's ecosystem.",
+    "why": "Rewards are the engine behind Almedia's 95M+ user network on Freecash and its non-cannibalizing Link monetization widget, connecting player engagement directly to high-ROAS advertiser returns. Translating the reward coin into a restrained architectural form removes mobile-ad clichés while matching the sleek dimensional craft of Almedia's device mockups.",
+    "personality": "Built to deliver real value on every milestone, calm under scale and engineered so both players and publishers win.",
+    "form": "A thick, softly chamfered circular disc angled at a confident three-quarter stance, balanced on two short, rounded pill-shaped legs with no arms. Its one distinctive detail is a recessed continuous ring groove running cleanly around the center of its thick outer rim.",
+    "rendering": "Soft-touch 3D designer-toy rendering with smooth matte silicone and satin-ceramic surfaces, lit by gentle diffused overhead studio daylight with subtle natural form shading and zero gloss, chrome, glass, or grain.",
+    "face": "Two calm, wide-set upward-curved crescent arc eyes placed cleanly on its flat front face, with no mouth.",
+    "colors": "Front and back disc faces in Warm Alabaster #f0efe9, thick chamfered rim, short legs, and crescent eyes in Deep Navy #0c2a4b, and recessed edge groove in Electric Blue #0021f3.",
+    "id": "r1-2",
+    "round": 1,
+    "createdAt": "2026-11-28T23:30:50.743Z",
+    "file": "brand/mascot/candidates/r1-2.png",
+    "raw": "brand/mascot/candidates/r1-2.raw.jpg"
+  },
+  {
+    "name": "Bram",
+    "concept": "A calm, broad-shouldered Berlin bear built from soft geometric volumes who embodies Almedia's grounded, builder-minded adtech culture.",
+    "why": "As a subtle nod to Almedia's Berlin headquarters, a composed bear projects the steady engineering reliability that mobile game studios and performance marketers trust when scaling global user acquisition. Its collar borrows the clean pill geometry of Almedia's floating navigation bar and primary CTAs, anchoring the character directly in the brand's interface language.",
+    "personality": "Direct, composed, and relentlessly focused on building systems that turn player attention into durable revenue.",
+    "form": "A compact, broad-shouldered standing bear composed of generous soft rounded volumes—a wide domed head set directly onto a sturdy tapered torso, short rounded arms resting calmly at its sides, two short solid legs, and small half-circle ears placed wide on its crown. Its one distinctive detail is a smooth, rounded pill-shaped collar band resting neatly around its neck.",
+    "rendering": "Crisp editorial vector illustration pairing flat solid color blocks with uniform fine hairline ink contours, even flat daylight illumination, and a smooth matte finish with zero gradients, grain, or drop shadows.",
+    "face": "Two steady, wide-set circular dot eyes flanking a compact soft-rounded triangular nose, paired with a minimal, composed slight smile line.",
+    "colors": "Coat across head, torso, arms, and legs in Steel Blue #739ac2, broad muzzle and chest patch in Pure White #ffffff, hairline contours, eyes, nose, and mouth line in Deep Navy #0c2a4b, and signature pill collar in Electric Blue #0021f3.",
+    "id": "r1-3",
+    "round": 1,
+    "createdAt": "2026-11-28T23:30:50.743Z",
+    "file": "brand/mascot/candidates/r1-3.png",
+    "raw": "brand/mascot/candidates/r1-3.raw.jpg"
+  }
+]

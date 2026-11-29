@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 379" width="640" height="379" role="img" aria-labelledby="dv81bbfd-t dv81bbfd-d" font-family="'GeistSans', 'GeistSans Fallback', ui-sans-serif, system-ui, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dv81bbfd-t">Reonic product features</title>
+<desc id="dv81bbfd-d">Network diagram: Reonic product features. 5 nodes, 4 links, 2 groups. Reonic includes 3D Solar Design; Reonic includes Native AI Agents; Reonic includes CRM and Proposals; Reonic includes Operational Services.</desc>
+<rect width="640" height="379" fill="#fdfdfb" data-role="background"/>
+<!--Title--><g data-part="title" data-role="title"><title>Title</title>
+<text x="320" y="31.4" font-size="15" font-weight="500" fill="#1b1d20" text-anchor="middle" data-role="title">Reonic product features</text>
+</g>
+<!--Legend--><g data-part="legend" data-role="legend"><title>Legend</title>
+<!--Legend: Product--><g data-part="group-product" data-role="legend"><title>Legend: Product</title>
+<rect x="222.81" y="49.5" width="9" height="9" fill="#e6e7e5" stroke="#1b1d20" stroke-width="1"/>
+<text x="237.31" y="57.96" font-size="11" fill="#1b1d20" data-role="legend">Product</text>
+</g>
+<!--Legend: Feature--><g data-part="group-feature" data-role="legend"><title>Legend: Feature</title>
+<rect x="291.36" y="49.5" width="9" height="9" fill="#dbdbda" stroke="#1b1d20" stroke-width="1"/>
+<text x="305.86" y="57.96" font-size="11" fill="#1b1d20" data-role="legend">Feature</text>
+</g>
+<!--Legend: includes--><g data-part="legend-3" data-role="legend"><title>Legend: includes</title>
+<line x1="357.78" y1="54" x2="371.78" y2="54" stroke="#1b1d20" stroke-width="1.5"/>
+<text x="376.78" y="57.96" font-size="11" fill="#1b1d20" data-role="legend">includes</text>
+</g>
+</g>
+<g transform="translate(133.22 73.3)"><g><!--Reonic includes 3D Solar Design--><g data-part="reonic.3d-solar-design"><title>Reonic includes 3D Solar Design</title>
+<path d="M211 142.76L246.36 142.79" fill="none" stroke="#1b1d20" stroke-width="1.5"/>
+</g><!--Reonic includes Native AI Agents--><g data-part="reonic.native-ai-agents"><title>Reonic includes Native AI Agents</title>
+<path d="M184.12 126.73L184.62 63.2" fill="none" stroke="#1b1d20" stroke-width="1.5"/>
+</g><!--Reonic includes CRM and Proposals--><g data-part="reonic.crm-and-proposals"><title>Reonic includes CRM and Proposals</title>
+<path d="M157 142.75L121.2 142.76" fill="none" stroke="#1b1d20" stroke-width="1.5"/>
+</g><!--Reonic includes Operational Services--><g data-part="reonic.operational-services"><title>Reonic includes Operational Services</title>
+<path d="M184.12 158.73L184.57 222.19" fill="none" stroke="#1b1d20" stroke-width="1.5"/>
+</g></g><!--Reonic, Product--><g data-part="reonic"><title>Reonic, Product</title><rect x="157" y="126.73" width="54" height="32" fill="#e6e7e5" stroke="#1b1d20" stroke-width="1.5"/><text x="184" y="146.7" font-size="11" fill="#1b1d20" text-anchor="middle" data-role="label">Reonic</text></g><!--3D Solar Design (Plan roof layouts and energy simulation), Feature--><g data-part="3d-solar-design"><title>3D Solar Design (Plan roof layouts and energy simulation), Feature</title><rect x="250.56" y="113.36" width="123" height="59" fill="#dbdbda" stroke="#1b1d20" stroke-width="1.5"/><text x="312.06" y="133.83" font-size="11" fill="#1b1d20" text-anchor="middle" data-role="label">3D Solar Design</text><text x="312.06" y="146.83" font-size="11" fill="#1b1d20" text-anchor="middle" data-role="caption">Plan roof layouts and</text><text x="312.06" y="159.83" font-size="11" fill="#1b1d20" text-anchor="middle" data-role="caption">energy simulation</text></g><!--Native AI Agents (Automate lead follow-ups and WhatsApp tasks), Feature--><g data-part="native-ai-agents"><title>Native AI Agents (Automate lead follow-ups and WhatsApp tasks), Feature</title><rect x="111.88" y="0" width="146" height="59" fill="#dbdbda" stroke="#1b1d20" stroke-width="1.5"/><text x="184.88" y="20.47" font-size="11" fill="#1b1d20" text-anchor="middle" data-role="label">Native AI Agents</text><text x="184.88" y="33.47" font-size="11" fill="#1b1d20" text-anchor="middle" data-role="caption">Automate lead follow-ups</text><text x="184.88" y="46.47" font-size="11" fill="#1b1d20" text-anchor="middle" data-role="caption">and WhatsApp tasks</text></g><!--CRM and Proposals (Track deals and send digital offers), Feature--><g data-part="crm-and-proposals"><title>CRM and Proposals (Track deals and send digital offers), Feature</title><rect x="0" y="113.3" width="117" height="59" fill="#dbdbda" stroke="#1b1d20" stroke-width="1.5"/><text x="58.5" y="133.76" font-size="11" fill="#1b1d20" text-anchor="middle" data-role="label">CRM and Proposals</text><text x="58.5" y="146.76" font-size="11" fill="#1b1d20" text-anchor="middle" data-role="caption">Track deals and</text><text x="58.5" y="159.76" font-size="11" fill="#1b1d20" text-anchor="middle" data-role="caption">send digital offers</text></g><!--Operational Services (Handle drone surveys and grid registration), Feature--><g data-part="operational-services"><title>Operational Services (Handle drone surveys and grid registration), Feature</title><rect x="121.32" y="226.39" width="127" height="59" fill="#dbdbda" stroke="#1b1d20" stroke-width="1.5"/><text x="184.82" y="246.86" font-size="11" fill="#1b1d20" text-anchor="middle" data-role="label">Operational Services</text><text x="184.82" y="259.86" font-size="11" fill="#1b1d20" text-anchor="middle" data-role="caption">Handle drone surveys</text><text x="184.82" y="272.86" font-size="11" fill="#1b1d20" text-anchor="middle" data-role="caption">and grid registration</text></g><!--Reonic includes 3D Solar Design--><g data-part="reonic.3d-solar-design"><title>Reonic includes 3D Solar Design</title>
+<path d="M250.56 142.8L243.56 145.54L243.57 140.04Z" fill="#1b1d20"/>
+</g><!--Reonic includes Native AI Agents--><g data-part="reonic.native-ai-agents"><title>Reonic includes Native AI Agents</title>
+<path d="M184.65 59L187.34 66.02L181.84 65.98Z" fill="#1b1d20"/>
+</g><!--Reonic includes CRM and Proposals--><g data-part="reonic.crm-and-proposals"><title>Reonic includes CRM and Proposals</title>
+<path d="M117 142.77L124 140.01L124 145.51Z" fill="#1b1d20"/>
+</g><!--Reonic includes Operational Services--><g data-part="reonic.operational-services"><title>Reonic includes Operational Services</title>
+<path d="M184.6 226.39L181.8 219.41L187.3 219.37Z" fill="#1b1d20"/>
+</g></g>
+</svg>

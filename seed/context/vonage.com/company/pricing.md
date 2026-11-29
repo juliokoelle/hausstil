@@ -1,0 +1,26 @@
+# Pricing
+
+_Vonage · generated from https://vonage.com/ on 2026-11-28 · brand v1.0_
+
+Model: Communications APIs are priced by usage (pay-as-you-go per minute, per message/conversation, per request, or per CDR), with free trials/free credit to start and automated or tiered volume discounts on select APIs such as Email and Reports. ([vonage.com/communications-apis/pricing](https://vonage.com/communications-apis/pricing))
+
+| Plan | Price | Includes | Source |
+|---|---|---|---|
+| Messages API - Messenger | $0.0011/€0.0011 per delivered message | Facebook Messenger delivery via Messages API | [vonage.com/communications-apis/messages/pricing](https://vonage.com/communications-apis/messages/pricing) |
+| Messages API - Audit API Add-on | $550 per month | Audit API advanced messaging feature | [vonage.com/communications-apis/messages/pricing](https://vonage.com/communications-apis/messages/pricing) |
+| Messages API - Auto-redact Add-on | $1100 per month | Auto-redact advanced messaging feature | [vonage.com/communications-apis/messages/pricing](https://vonage.com/communications-apis/messages/pricing) |
+| Email API - 100K Tier | $50/month ($0.00070 per email overage) | 100K inbound/outbound emails per calendar/billing month; $30 non-recurring charge per Dedicated IP | [vonage.com/communications-apis/email/pricing](https://vonage.com/communications-apis/email/pricing) |
+| Email API - 250K Tier | $130/month ($0.00060 per email overage) | 250K inbound/outbound emails per calendar/billing month; $30 non-recurring charge per Dedicated IP | [vonage.com/communications-apis/email/pricing](https://vonage.com/communications-apis/email/pricing) |
+| Email API - 500K Tier | $250/month ($0.00057 per email overage) | 500K inbound/outbound emails per calendar/billing month; $30 non-recurring charge per Dedicated IP | [vonage.com/communications-apis/email/pricing](https://vonage.com/communications-apis/email/pricing) |
+| Email API - 750K Tier | $350/month ($0.00053 per email overage) | 750K inbound/outbound emails per calendar/billing month; $30 non-recurring charge per Dedicated IP | [vonage.com/communications-apis/email/pricing](https://vonage.com/communications-apis/email/pricing) |
+| Email API - 1M Tier | $425/month ($0.00033 per email overage) | 1M inbound/outbound emails per calendar/billing month; $30 non-recurring charge per Dedicated IP | [vonage.com/communications-apis/email/pricing](https://vonage.com/communications-apis/email/pricing) |
+| Email API - 2.5M Tier | $750/month ($0.00025 per email overage) | 2.5M inbound/outbound emails per calendar/billing month; $30 non-recurring charge per Dedicated IP | [vonage.com/communications-apis/email/pricing](https://vonage.com/communications-apis/email/pricing) |
+| Reports API - 0 to 2,500,000 CDRs/Month | €0.00044 / $0.00052 per CDR (0% discount) | Record retrieval for SMS, Messages, Voice, Video, Verify, and Identity Insights APIs | [vonage.com/communications-apis/reports/pricing](https://vonage.com/communications-apis/reports/pricing) |
+| Reports API - 2,500,001 to 5,000,000 CDRs/Month | €0.00041 / $0.00048 per CDR (7% discount) | Automated volume discount for monthly CDR retrieval | [vonage.com/communications-apis/reports/pricing](https://vonage.com/communications-apis/reports/pricing) |
+| Reports API - 5,000,001+ CDRs/Month | €0.00037 / $0.00044 per CDR (15% discount) | Automated volume discount for monthly CDR retrieval | [vonage.com/communications-apis/reports/pricing](https://vonage.com/communications-apis/reports/pricing) |
+| Identity Insights API - Number Format | No Cost | Pay-per-request number format insight | [vonage.com/communications-apis/identity-insights/pricing](https://vonage.com/communications-apis/identity-insights/pricing) |
+| Identity Insights API - Original Carrier | €0.001 / $0.00117 per request | Pay-per-request original carrier insight | [vonage.com/communications-apis/identity-insights/pricing](https://vonage.com/communications-apis/identity-insights/pricing) |
+| Identity Insights API - Current Carrier | €0.007 / $0.00819 per request | Pay-per-request current carrier insight | [vonage.com/communications-apis/identity-insights/pricing](https://vonage.com/communications-apis/identity-insights/pricing) |
+| Identity Insights API - SIM Swap & Subscriber Match | Price varies per country | Pay-per-request SIM Swap and Subscriber Match insights | [vonage.com/communications-apis/identity-insights/pricing](https://vonage.com/communications-apis/identity-insights/pricing) |
+| Verify API - Verify Conversion | Pay only for successful verifications + messaging & voice rates | Automated verification with PIN code management and auto-failover, plus option to manage own PIN code and workflow failover sequence; Fraud Defender Advanced included | [vonage.com/communications-apis/verify/pricing](https://vonage.com/communications-apis/verify/pricing) |
+| Verify API - Verify Success | Pay ONLY for successful verifications (all-in, no charge for unsuccessful attempts) | Automated end-to-end verification including PIN code management, auto-failover, and Fraud Defender Advanced | [vonage.com/communications-apis/verify/pricing](https://vonage.com/communications-apis/verify/pricing) |

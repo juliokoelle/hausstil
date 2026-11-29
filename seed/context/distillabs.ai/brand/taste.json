@@ -1,0 +1,218 @@
+{
+  "pairs": [
+    {
+      "axis": "tone",
+      "ask": "Which voice feels more like you?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Calm",
+          "description": "Calm, understated engineering copy that states what the platform does plainly.",
+          "rule": "Use declarative, plain-spoken copy with zero exclamation marks, zero hype adjectives, and literal technical phrasing.",
+          "preview": {
+            "headline": "Small models for bounded tasks.",
+            "sub": "Fine-tune specialist models automatically from production traces, task descriptions, or a few examples.",
+            "cta": "Explore platform",
+            "bullets": [],
+            "bg": "#10131b",
+            "text": "#ffffff",
+            "accent": "#99c7ff",
+            "font": "'PP Neue Machina-dd47409f0955f9fa', system-ui, sans-serif",
+            "radius": 14,
+            "weight": 500,
+            "size": 28,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        },
+        {
+          "id": "b",
+          "label": "Bold",
+          "description": "Bold, confident copy that leads directly with speed, cost, and accuracy gains.",
+          "rule": "Lead headlines with strong action verbs and explicitly highlight replacing frontier LLMs with faster, cheaper specialists.",
+          "preview": {
+            "headline": "Replace frontier LLMs with faster specialists.",
+            "sub": "Turn production traces or a few examples into smaller, cheaper models matching frontier accuracy.",
+            "cta": "Start fine-tuning",
+            "bullets": [],
+            "bg": "#10131b",
+            "text": "#ffffff",
+            "accent": "#99c7ff",
+            "font": "'PP Neue Machina-dd47409f0955f9fa', system-ui, sans-serif",
+            "radius": 14,
+            "weight": 800,
+            "size": 36,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        }
+      ]
+    },
+    {
+      "axis": "density",
+      "ask": "How much should one screen say?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Airy",
+          "description": "Airy, single-message card focusing on one core statement with generous breathing room.",
+          "rule": "Render 0 bullet points, keep total card copy under 25 words, and apply at least 32px internal card padding.",
+          "preview": {
+            "headline": "Specialists built for bounded tasks.",
+            "sub": "Automatically fine-tune small language models directly from your production traces or a brief description.",
+            "cta": "Learn more",
+            "bullets": [],
+            "bg": "#10131b",
+            "text": "#ffffff",
+            "accent": "#99c7ff",
+            "font": "'PP Neue Machina-dd47409f0955f9fa', system-ui, sans-serif",
+            "radius": 14,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        },
+        {
+          "id": "b",
+          "label": "Dense",
+          "description": "Dense, fact-packed card presenting three concrete platform capabilities as bullets.",
+          "rule": "Include exactly 3 concise factual bullet points covering inputs, efficiency, and accuracy, with compact 16px to 20px card padding.",
+          "preview": {
+            "headline": "Automated SLM fine-tuning for production teams.",
+            "sub": "Swap general-purpose LLMs on bounded tasks for smaller, faster specialist models.",
+            "cta": "See how",
+            "bullets": [
+              "Train from production traces, descriptions, or examples",
+              "Smaller, faster, and cheaper than frontier LLMs",
+              "Equal or better accuracy on bounded tasks"
+            ],
+            "bg": "#10131b",
+            "text": "#ffffff",
+            "accent": "#99c7ff",
+            "font": "'PP Neue Machina-dd47409f0955f9fa', system-ui, sans-serif",
+            "radius": 14,
+            "weight": 600,
+            "size": 24,
+            "density": "dense",
+            "fill": "restrained"
+          }
+        }
+      ]
+    },
+    {
+      "axis": "shape",
+      "ask": "Which shapes feel like you?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Soft",
+          "description": "Soft, approachable card silhouette defined by generously rounded corners.",
+          "rule": "Set card container border-radius to 20px-24px and CTA button border-radius to 12px or 9999px.",
+          "preview": {
+            "headline": "Small models trained on your traces.",
+            "sub": "Fine-tune task-specific SLMs automatically from production traces, a short description, or a handful of examples.",
+            "cta": "Try distil labs",
+            "bullets": [],
+            "bg": "#10131b",
+            "text": "#ffffff",
+            "accent": "#99c7ff",
+            "font": "'PP Neue Machina-dd47409f0955f9fa', system-ui, sans-serif",
+            "radius": 22,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        },
+        {
+          "id": "b",
+          "label": "Crisp",
+          "description": "Crisp, technical card geometry using sharp corners across all containers.",
+          "rule": "Set card container border-radius to 0px-2px and CTA button border-radius to 0px-2px.",
+          "preview": {
+            "headline": "Small models trained on your traces.",
+            "sub": "Fine-tune task-specific SLMs automatically from production traces, a short description, or a handful of examples.",
+            "cta": "Try distil labs",
+            "bullets": [],
+            "bg": "#10131b",
+            "text": "#ffffff",
+            "accent": "#99c7ff",
+            "font": "'PP Neue Machina-dd47409f0955f9fa', system-ui, sans-serif",
+            "radius": 2,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        }
+      ]
+    },
+    {
+      "axis": "color",
+      "ask": "How much color do you show?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Restrained",
+          "description": "Restrained neutral card surface that isolates the brand color to the CTA button.",
+          "rule": "Set card background to neutral (#FFFFFF or #F8FAFC) with dark neutral text and apply the brand color exclusively to the CTA button fill.",
+          "preview": {
+            "headline": "Specialist SLMs that match frontier accuracy.",
+            "sub": "Replace general-purpose LLMs on bounded tasks with smaller, cheaper, faster fine-tuned models.",
+            "cta": "Get started",
+            "bullets": [],
+            "bg": "#10131b",
+            "text": "#ffffff",
+            "accent": "#99c7ff",
+            "font": "'PP Neue Machina-dd47409f0955f9fa', system-ui, sans-serif",
+            "radius": 14,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        },
+        {
+          "id": "b",
+          "label": "Vivid",
+          "description": "Vivid, full-bleed card where the brand color fills the entire container.",
+          "rule": "Fill 100% of the card background with the primary brand color, paired with high-contrast text and an inverted high-contrast CTA button.",
+          "preview": {
+            "headline": "Specialist SLMs that match frontier accuracy.",
+            "sub": "Replace general-purpose LLMs on bounded tasks with smaller, cheaper, faster fine-tuned models.",
+            "cta": "Get started",
+            "bullets": [],
+            "bg": "#10131b",
+            "text": "#ffffff",
+            "accent": "#99c7ff",
+            "font": "'PP Neue Machina-dd47409f0955f9fa', system-ui, sans-serif",
+            "radius": 14,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "vivid"
+          }
+        }
+      ]
+    }
+  ],
+  "picks": [
+    {
+      "axis": "tone",
+      "optionId": "b"
+    },
+    {
+      "axis": "density",
+      "optionId": "a"
+    },
+    {
+      "axis": "shape",
+      "optionId": "a"
+    },
+    {
+      "axis": "color",
+      "optionId": "a"
+    }
+  ]
+}

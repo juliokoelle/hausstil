@@ -1,0 +1,418 @@
+{
+  "key": "40c6257229355604",
+  "version": "1.2",
+  "generatedAt": "2026-11-28T23:09:06.022Z",
+  "guideline": {
+    "core": {
+      "claim": "Big value. No surprises.",
+      "claimIsTheirs": true,
+      "idea": "Vonage unifies programmable communications APIs, unified communications, contact centers, and mobile network intelligence into one transparent enterprise platform.",
+      "values": [
+        {
+          "name": "Clarity",
+          "meaning": "Complex omnichannel and network capabilities are reduced to direct choices and readable documentation.",
+          "showsAs": "High-contrast #313131 typography on #ffffff surfaces, one headline per card, and subheadlines under 16 words."
+        },
+        {
+          "name": "Transparency",
+          "meaning": "Buyers and builders see exact usage-based pricing, supported channels, and carrier terms upfront.",
+          "showsAs": "Plain declarative pricing tables with explicit currency units, volume tiers, and zero hidden fee language."
+        },
+        {
+          "name": "Reliability",
+          "meaning": "Enterprise voice, messaging, video, and fraud prevention run on carrier-grade infrastructure backed by mobile network intelligence.",
+          "showsAs": "Crisp 0px geometric framing, utilitarian interfaces, and verifiable proof points such as Gartner CPaaS rankings."
+        },
+        {
+          "name": "Directness",
+          "meaning": "Developers and IT leaders reach working code and business outcomes without marketing friction.",
+          "showsAs": "Second-person copy paired directly with authentic API Developer Center code frames and flat functional pictograms."
+        }
+      ],
+      "metaphors": [
+        "The split black V monogram suggests two independent paths converging cleanly into a single verified connection.",
+        "The monochrome grid and 1px hairline borders evoke a precision circuit schematic where every route is visible and intentional.",
+        "Flat channel illustrations pairing phones with speech bubbles depict programmable APIs bridging business logic directly to human conversation.",
+        "Vea, the brand mascot, embodies a composed conduit linking two sides of an exchange with zero noise."
+      ],
+      "register": {
+        "between": [
+          "carrier-grade engineering",
+          "plainspoken developer utility"
+        ],
+        "explanation": "It draws structural precision and verifiable reliability from telecommunications engineering while keeping copy, pricing, and interfaces direct and immediately usable for software builders."
+      },
+      "verdict": "Vonage has a disciplined four-tier visual asset system, a sharp monochrome V monogram, and a clear developer-oriented voice grounded in transparent usage pricing. However, the live homepage capture is intercepted by an unbranded security interstitial that leaks browser-default #0000ee link blue and blocks measurement of production brand tokens. Across crawled pages, semantic H1 misuse in pricing tables, unhydrated template variables, empty blog author avatars, and conflicting developer counts undermine enterprise credibility."
+    },
+    "color": {
+      "roles": [
+        {
+          "hex": "#000000",
+          "name": "Vonage Black",
+          "job": "Renders the primary Vonage V monogram logo mark and fills the sole primary CTA button.",
+          "onLight": "#000000",
+          "onDark": "#ffffff",
+          "never": [
+            "Never use #000000 as a default page background on light editorial or pricing pages.",
+            "Never apply #000000 fill to secondary buttons, badges, or decorative card blocks.",
+            "Never pair #000000 text or marks with low-contrast dark surfaces without inverting to #ffffff."
+          ]
+        },
+        {
+          "hex": "#ffffff",
+          "name": "Pure White",
+          "job": "Provides the primary page canvas, card surface, and inverted text color inside #000000 CTA buttons.",
+          "onLight": null,
+          "onDark": "#ffffff",
+          "never": [
+            "Never layer translucent overlays, glass effects, or surface grain over #ffffff.",
+            "Never rely on drop shadows instead of #d9d9d9 borders to separate #ffffff containers."
+          ]
+        },
+        {
+          "hex": "#313131",
+          "name": "Charcoal Ink",
+          "job": "Sets all primary headings, body copy, table data, code text, and inline text links on light surfaces.",
+          "onLight": "#313131",
+          "onDark": "#ffffff",
+          "never": [
+            "Never replace #313131 inline link text with browser-default #0000ee.",
+            "Never set #313131 text on #000000 backgrounds."
+          ]
+        },
+        {
+          "hex": "#d9d9d9",
+          "name": "Hairline Gray",
+          "job": "Draws 1px horizontal rules, table gridlines, input outlines, and card container borders.",
+          "onLight": "#d9d9d9",
+          "onDark": "#313131",
+          "never": [
+            "Never use #d9d9d9 for body copy, captions, or essential UI labels.",
+            "Never thicken #d9d9d9 dividers beyond 1px for structural framing."
+          ]
+        }
+      ],
+      "ratio": [],
+      "gradients": [],
+      "forbidden": [
+        "Unstyled browser-default link blue (#0000ee) on marketing, pricing, or security interstitial pages.",
+        "Any color gradient, color wash, glassmorphism, or textured surface grain.",
+        "Off-palette accent fills on cards, banners, or secondary buttons.",
+        "Colored drop shadows or soft-tinted elevation behind #ffffff containers."
+      ]
+    },
+    "type": {
+      "families": [
+        {
+          "name": "system-ui",
+          "role": "heading",
+          "why": "Measured heading font stack delivering crisp geometric legibility and fast rendering across enterprise devices until production webfonts are verified past the WAF."
+        },
+        {
+          "name": "system-ui",
+          "role": "body",
+          "why": "Measured body stack ensuring uniform readability across long-form pricing tables, documentation, and security notices."
+        },
+        {
+          "name": "monospace",
+          "role": "mono",
+          "why": "Distinguishes copyable API snippets, endpoints, verification codes, and system reference IDs from prose."
+        }
+      ],
+      "levels": [
+        {
+          "name": "H1 / Page Title",
+          "sizePx": 40,
+          "lineHeight": 1.25,
+          "weight": 600,
+          "use": "Single primary page title per document."
+        },
+        {
+          "name": "H2 / Section Heading",
+          "sizePx": 24,
+          "lineHeight": 1.25,
+          "weight": 600,
+          "use": "Major page sections, pricing block titles, and card headlines."
+        },
+        {
+          "name": "H3 / Table & Subsection Header",
+          "sizePx": 18,
+          "lineHeight": 1.33,
+          "weight": 600,
+          "use": "Semantic pricing table column headers (<th>) and secondary component headings."
+        },
+        {
+          "name": "Body",
+          "sizePx": 16,
+          "lineHeight": 1.5,
+          "weight": 400,
+          "use": "Standard paragraphs, card subheadlines under 16 words, and feature descriptions."
+        },
+        {
+          "name": "Code / Monospace",
+          "sizePx": 14,
+          "lineHeight": 1.5,
+          "weight": 400,
+          "use": "Inline technical identifiers, Ray IDs, and copyable API Developer Center snippets in monospace."
+        },
+        {
+          "name": "Small / Legal",
+          "sizePx": 12,
+          "lineHeight": 1.5,
+          "weight": 400,
+          "use": "Registered trademark footers (VONAGE® and the V logo®), billing footnotes, and metadata."
+        }
+      ],
+      "treatments": [
+        "Parallel two-clause headlines separated by a period (for example, 'Big value. No surprises.') set in 600-weight system-ui with normal letter-spacing.",
+        "Inline technical IDs, API parameters, and currency-per-request tokens set in 14px monospace to separate machine data from prose.",
+        "Text links styled in #313131 with a crisp 1px underline rather than browser-default blue."
+      ],
+      "limits": [
+        "Render strictly one H1 (40px) per page; never use H1 elements for pricing table headers or newsletter confirmations.",
+        "Never use exclamation marks, all-caps emphasis, or promotional superlatives in headlines or body text.",
+        "Keep card subheadlines strictly under 16 words with zero bulleted lists inside cards.",
+        "Never mix font weights outside 400 and 600 or apply tight negative tracking that crowds system-ui numerals."
+      ]
+    },
+    "form": {
+      "grid": "Built on an 8px base unit following the measured spacing scale (4, 8, 12, 16, 24, 32, 48, 64px) with at least 24px vertical spacing between stacked card elements.",
+      "radii": [
+        {
+          "part": "Card containers",
+          "px": 0
+        },
+        {
+          "part": "CTA buttons",
+          "px": 0
+        },
+        {
+          "part": "Form inputs and pricing tables",
+          "px": 0
+        },
+        {
+          "part": "Maximum hairline tolerance on utility frames",
+          "px": 2
+        }
+      ],
+      "shadow": "No drop shadows; define all visual boundaries with flat 1px #d9d9d9 Hairline Gray borders on a #ffffff canvas.",
+      "focus": "2px solid #000000 outline with a 2px #ffffff offset and 0px corner radius on all interactive elements.",
+      "layout": [
+        "Restrict promotional and feature cards to 1 headline, 1 subheadline under 16 words, 1 primary #000000 CTA button, and 0 bullets with at least 24px vertical spacing.",
+        "Structure API pricing pages in a fixed sequence: H1 title and value summary, usage pricing table with explicit currency units or contact form, feature comparison matrix, developer 'Try it free' code-preview block, and four-section footer (Q",
+        "Maintain strict visual asset separation: flat single-weight Pictograms_2019_* SVGs for feature grids, stylized flat SVGs for workflow concepts, real API Developer Center code frames beside developer CTAs, and 500px-wide cover-cropped portra",
+        "Keep all surfaces flat and square with 0px button radii, zero pill shapes, and generous whitespace matching the 78% #ffffff canvas ratio."
+      ]
+    },
+    "motion": {
+      "curves": [
+        {
+          "name": "Utilitarian linear",
+          "value": "linear",
+          "use": "Minimal hover and focus state shifts on links, borders, and CTA buttons; custom easing curves are prohibited until live marketing CSS is captured."
+        }
+      ],
+      "durations": [
+        {
+          "name": "Instant",
+          "ms": 0,
+          "use": "Section reveals, table updates, and security verification state swaps."
+        },
+        {
+          "name": "State shift",
+          "ms": 120,
+          "use": "Subtle border-color or fill transitions on buttons and form controls."
+        }
+      ],
+      "behaviors": [
+        "Animate only interactive state properties such as color, background-color, and border-color; never choreograph entrance animations or parallax scroll effects.",
+        "Cards, pricing tables, and code blocks appear statically without sliding, scaling, or bouncing.",
+        "Honor prefers-reduced-motion by setting all transition durations to 0ms."
+      ]
+    },
+    "voice": {
+      "character": "A calm, direct enterprise solutions architect who states capabilities and pricing plainly and backs every claim with verifiable evidence.",
+      "address": [
+        {
+          "channel": "Website & pricing pages",
+          "form": "Direct second person ('you', 'your business', 'your customers') in plain declarative sentences."
+        },
+        {
+          "channel": "Developer portal & code blocks",
+          "form": "Concise second-person technical guidance focused on working code, endpoints, and channel outcomes."
+        },
+        {
+          "channel": "Security & system notices",
+          "form": "Neutral declarative statements explaining the verification step and reference ID without alarmism."
+        }
+      ],
+      "rules": [
+        "Write headlines and body copy in plain declarative sentences with zero exclamation marks, superlatives, or action-heavy hype verbs.",
+        "Pair concise two-part headlines (such as 'Big value. No surprises.') with a single clarifying sentence naming specific channels like RCS, SMS, WhatsApp, Voice, Video, or Email.",
+        "Explain usage-based pricing, currency units, volume tiers, and separate carrier fees transparently with server-rendered defaults so raw template syntax never leaks.",
+        "Connect every API capability directly to concrete business outcomes such as customer engagement, silent authentication, or fraud protection.",
+        "Validate all company scale metrics, Gartner CPaaS rankings, and Ericsson network intelligence references against one centralized source of truth."
+      ],
+      "banned": [
+        "disruptive",
+        "revolutionary",
+        "game-changing",
+        "cutting-edge",
+        "synergy",
+        "cheap",
+        "hype",
+        "best-in-class"
+      ],
+      "examples": [
+        {
+          "situation": "Pricing hero",
+          "line": "Big value. No surprises. Pay only for the SMS, RCS, WhatsApp, voice, and video traffic you use."
+        },
+        {
+          "situation": "Developer CTA",
+          "line": "Start with copyable Verify API code and pay only for successful verifications."
+        },
+        {
+          "situation": "Enterprise positioning",
+          "line": "As part of Ericsson, Vonage combines communications APIs, unified communications, contact centers, and mobile network intelligence on one platform."
+        },
+        {
+          "situation": "Error message",
+          "line": "Verification failed for this number. Confirm the country code and submit the request again."
+        },
+        {
+          "situation": "Security interstitial",
+          "line": "Vonage is verifying this connection before loading the page. Reference ID: a61d01698b979227."
+        }
+      ]
+    },
+    "not": [
+      "Not an unbranded security screen: never expose browser-default #0000ee links or unstyled verification pages.",
+      "Not hype-driven SaaS marketing: never use exclamation marks, superlatives, or buzzwords like 'disruptive' or 'game-changing'.",
+      "Not a soft or decorative consumer interface: never use pill buttons, drop shadows, gradients, glassmorphism, or heavy 3D renders.",
+      "Not a crowded feature card: never place bullet lists, multiple CTAs, or subheadlines over 16 words inside a card.",
+      "Not careless technical publishing: never ship multiple H1s in pricing tables, unhydrated template variables, broken author avatars, or conflicting company statistics."
+    ]
+  },
+  "concept": {
+    "derivation": "Vea grows directly from the Vonage V monogram, splitting the mark into two angled halves separated by a crisp white channel—a taller black receiver pillar and a shorter charcoal sender wing scored with a single signal stripe—under a name that echoes 'via.' Because the silhouette itself is two distinct sides meeting cleanly at a single bridge, it belongs solely to an enterprise platform built to connect businesses and customers across APIs, unified communications, and contact centers without nois",
+    "anatomy": {
+      "silhouette": "An asymmetric flat split-V formed by two rounded geometric pillars leaning right toward a shared lower vertex without touching, separated by a sharp diagonal white channel; the taller right pillar is a uniform rounded-cap bar, while the shorter left wing tapers downward to a clean point and carries ",
+      "face": "Strictly two upright white pill-shaped eyes placed side by side in the upper third of the black right pillar; Vea never gets a mouth, eyebrows, pupils, nose, blush, limbs, props, or clothing.",
+      "proportions": "Framed within an approximate 4:5 vertical footprint, the charcoal left wing stands at roughly 72% of the black right pillar's height, the white dividing gap stays uniform at about one-twelfth of the right pillar's width, and each pill eye holds a crisp 1:2.2 width-to-height ratio.",
+      "colors": "Built exclusively from Vonage's measured four-token monochrome system: Vonage Black (#000000) for the primary right pillar, Charcoal Ink (#313131) for the secondary left wing, Hairline Gray (#d9d9d9) for the diagonal signal stripe across the left wing, and Pure White (#ffffff) for the two eyes, central dividing gap, and surrounding canvas."
+    },
+    "forms": [
+      {
+        "name": "Micro Mark",
+        "job": "Act as a compact live-connection anchor inside developer console headers, sandbox tabs, and support widget triggers.",
+        "size": "24 to 32 px"
+      },
+      {
+        "name": "UI Companion",
+        "job": "Guide developers inside API quickstart cards, Verify test panels, and empty dashboard states without competing with monospace code.",
+        "size": "48 to 96 px"
+      },
+      {
+        "name": "Editorial Anchor",
+        "job": "Pair with flat channel diagrams on documentation covers, onboarding headers, and transparent pricing introductions.",
+        "size": "120 to 200 px"
+      },
+      {
+        "name": "System Emblem",
+        "job": "Hold calm brand presence on full-page security verification interstitials, release notes, and developer keynote title slides.",
+        "size": "240 to 360 px"
+      }
+    ],
+    "states": [
+      {
+        "name": "Calm",
+        "when": "Default resting state on documentation covers, developer onboarding panels, and quiet product headers.",
+        "expression": "Both white pill eyes sit centered and upright at full 1:2.2 height in the upper third of the black pillar, while the charcoal left wing holds its standard parallel diagonal gap and steady gray stripe."
+      },
+      {
+        "name": "Attentive",
+        "when": "A developer focuses an API sandbox field, edits a channel parameter, or opens a configuration drawer.",
+        "expression": "Both pill eyes shift 10% toward the left charcoal wing and elongate slightly by 8%, while the left wing pivots 2 degrees closer to tighten the central white channel."
+      },
+      {
+        "name": "Routing",
+        "when": "An SMS, WhatsApp, Voice, Video, or Verify API request is actively in flight or awaiting a webhook callback.",
+        "expression": "Both pill eyes shorten by 25% and alternate a subtle single-step vertical pulse while the Hairline Gray diagonal stripe shifts smoothly upward along the left wing and resets."
+      },
+      {
+        "name": "Verified",
+        "when": "An API call returns HTTP 200, Silent Authentication completes, or free developer trial credit activates.",
+        "expression": "Both pill eyes rise 8% higher in the black pillar and hold slightly taller for a beat before settling back to neutral, with both V halves aligned cleanly across an even white gap."
+      },
+      {
+        "name": "Blocked",
+        "when": "Fraud Defender flags a SIM swap or suspicious request, an API key fails validation, or a rate limit triggers.",
+        "expression": "Both pill eyes compress vertically into two level horizontal white bars across the black pillar, and the charcoal left wing pulls outward by 3 degrees to visibly widen the separating gap."
+      },
+      {
+        "name": "Idle",
+        "when": "A workspace has no active channels configured yet, a session sits quiet, or a missing content slot needs a calm fallback.",
+        "expression": "Both pill eyes sit 10% lower in the black pillar and shorten into compact rounded squares, keeping the full V silhouette quiet and stationary."
+      }
+    ],
+    "rules": [
+      "Show at most one Vea per viewport or screen; treat the character as a deliberate anchor rather than a repeating list icon or badge.",
+      "Never render Vea below 24px tall so the two white pill eyes, central white channel, and gray signal stripe stay crisp without optical blur.",
+      "Never place Vea behind text, over code blocks, inside pricing comparison cells, or touching a button; maintain at least 24px of clean Pure White (#ffffff) or #F8F9FA margin on all sides.",
+      "Lock Vea strictly to its four monochrome brand tokens (#000000, #313131, #d9d9d9, #ffffff); never recolor it with gradients, drop shadows, campaign accents, or default link blue (#0000ee).",
+      "Keep Vea away from registered Vonage V logo lockups, legal footers, and formal Gartner or Ericsson proof blocks so it never competes with the primary corporate mark.",
+      "Never pair Vea inside the same card with Pictograms_2019_* icons or photographic headshots, and never add speech bubbles, seasonal outfits, or decorative props."
+    ],
+    "motion": [
+      "Vea stays completely still at least 90% of its time on screen, moving only when reflecting a real system state or user action.",
+      "In live interactive consoles, perform a single quiet blink—flattening both white pill eyes to 2px horizontal lines for 120ms—once every 7 to 11 seconds; keep Vea static on editorial and pricing pages.",
+      "Restrict all state changes to minimal, utilitarian transitions of 120ms to 200ms with standard ease-out and zero overshoot until live brand motion tokens are formally defined.",
+      "Never bounce, squash-and-stretch, spin, float continuously, or wave the left charcoal wing like a limb; structural angle shifts between the two halves never exceed 3 degrees."
+    ],
+    "scenes": [
+      {
+        "place": "API Developer Center Try-It-Free Sandbox",
+        "what": "Sits at 64px beside the copyable code-preview panel, shifting from Attentive while credentials are entered, to Routing when a test message fires, to Verified once the 200 OK payload lands."
+      },
+      {
+        "place": "Security Verification and Silent Authentication Screens",
+        "what": "Replaces generic third-party bot-check visuals on a Pure White (#ffffff) canvas framed by Hairline Gray (#d9d9d9) rules, holding a composed Routing state so even verification pauses look unmistakably Vonage."
+      },
+      {
+        "place": "Fraud Defender Alert Panel",
+        "what": "Appears once in its Blocked state beside a plain declarative summary when a suspicious verification or SIM swap is stopped, communicating firm separation without loud warning graphics."
+      },
+      {
+        "place": "Empty Workspace and Onboarding Cards",
+        "what": "Rests in its Idle or Calm state above one plain headline, one subheadline under 16 words, and a single 0px-radius black CTA button separated by 24px vertical spacing."
+      }
+    ]
+  },
+  "states": [
+    {
+      "name": "Calm",
+      "file": "brand/mascot/states/1-calm.png"
+    },
+    {
+      "name": "Attentive",
+      "file": "brand/mascot/states/2-attentive.png"
+    },
+    {
+      "name": "Routing",
+      "file": "brand/mascot/states/3-routing.png"
+    },
+    {
+      "name": "Verified",
+      "file": "brand/mascot/states/4-verified.png"
+    },
+    {
+      "name": "Blocked",
+      "file": "brand/mascot/states/5-blocked.png"
+    },
+    {
+      "name": "Idle",
+      "file": "brand/mascot/states/6-idle.png"
+    }
+  ]
+}

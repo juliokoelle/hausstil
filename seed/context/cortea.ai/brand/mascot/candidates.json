@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Teo",
+    "concept": "A poised geometric balance-disc character born from Cortea's bisected circular mark, held in calm alignment by a straight horizontal datum bar.",
+    "why": "Cortea's brand mark pairs an open ring with a horizontal dividing rule and a clean left-side notch, directly evoking precision alignment across lines of financial data. Turning that geometry into a quiet standing figure anchors the mascot in the firm's own identity while reflecting the clear, standards-driven quality layer auditors rely on.",
+    "personality": "Measured, impartial, and quietly thorough, keeping every figure aligned without ever taking judgment away from the auditor.",
+    "form": "A compact circular body divided horizontally across its center by a thin straight bar that extends slightly beyond both edges, resting on a subtly leveled bottom curve, with a single small square notch interrupting the left intersection of the ring and bar.",
+    "rendering": "Crisp flat geometric editorial vector with razor-sharp edges, solid matte color fills, uniform architectural line weights, and even shadowless light with no gradients, gloss, or grain.",
+    "face": "Two slender vertical pill eyes set cleanly above the horizontal datum bar in calm focus, with no mouth.",
+    "colors": "Charcoal Ink #151514 for the open circular ring and vertical pill eyes, Paper Ivory #fdfcf8 for the clean interior face plane, Warm Stone #f1f0ed subtly filling the lower semicircle, and Audit Forest #193c24 as the restrained accent on the horizontal datum bar.",
+    "id": "r1-1",
+    "round": 1,
+    "createdAt": "2026-11-28T23:18:43.525Z",
+    "file": "brand/mascot/candidates/r1-1.png",
+    "raw": "brand/mascot/candidates/r1-1.raw.jpg"
+  },
+  {
+    "name": "Nora",
+    "concept": "An upright, neatly bound archival working-paper folio with a single raised index tab, embodying the financial reports and trial balances reviewed inside Cortea.",
+    "why": "Cortea's AI quality agents inspect real annual reports, notes checklists, and tabbed trial balance workbooks like TB 25.xlsx to surface discrepancies with traceable evidence. Translating that tabbed audit dossier into a composed desk companion turns the core artifact of financial and IT engagements into an approachable, trustworthy guide.",
+    "personality": "Orderly, transparent, and calmly accountable, presenting every verification in its exact place with complete traceability.",
+    "form": "An upright, slightly thick rectangular folio with clean ninety-degree corners and balanced vertical proportions, distinguished by a single small rectangular index tab rising from its top-right edge.",
+    "rendering": "Refined sculptural 3D object finished like smooth unglazed stoneware and heavy archival paperboard, lit by soft, even north-window daylight with subtle matte modeling and zero gloss, glass, or grain.",
+    "face": "Two small, solid circular dot eyes spaced calmly in the upper third of the front plane, with no mouth.",
+    "colors": "Parchment Beige #f6f1e0 for the front folio face and layered paper edges, Ledger Navy #163449 for the structured vertical spine and back edge, Audit Forest #193c24 for the single top-right index tab accent, and Charcoal Ink #151514 for the two crisp dot eyes.",
+    "id": "r1-2",
+    "round": 1,
+    "createdAt": "2026-11-28T23:18:43.526Z",
+    "file": "brand/mascot/candidates/r1-2.png",
+    "raw": "brand/mascot/candidates/r1-2.raw.jpg"
+  },
+  {
+    "name": "Bram",
+    "concept": "A still, upright European hare seated in quiet vigilance, carrying the composed, sharp-eyed judgment of an experienced audit partner.",
+    "why": "Cortea serves European and UK audit firms that value calm authority, editorial restraint, and human oversight over loud sci-fi AI tropes. A seated hare remains poised and alert across wide ground, catching subtle irregularities early without haste—mirroring how Cortea's agents monitor audit quality in the background.",
+    "personality": "Unhurried, perceptive, and grounded, catching the smallest discrepancy across the full engagement without ever raising its voice.",
+    "form": "A compact, upright seated hare with a smooth tapered oval torso, neatly tucked haunches forming a steady rounded base, and two slender parallel vertical ears rising straight from the crown.",
+    "rendering": "Editorial ink-and-plate illustration built from crisp uniform contour lines, flat matte fills, and fine horizontal parallel line hatching across the lower torso that echoes Cortea's horizontal-lined circular watermark, in clean daylight clarity with no gradients or grain.",
+    "face": "Two calm, slightly tapered horizontal almond eyes set above a minimal pinpoint triangular nose, with no mouth.",
+    "colors": "Paper Ivory #fdfcf8 for the clean head and upper body, Warm Stone #f1f0ed for the inner ear planes, Charcoal Ink #151514 for the crisp contour lines, almond eyes, and pinpoint nose, and Ledger Navy #163449 for the restrained horizontal line hatching along the seated lower body.",
+    "id": "r1-3",
+    "round": 1,
+    "createdAt": "2026-11-28T23:18:43.526Z",
+    "file": "brand/mascot/candidates/r1-3.png",
+    "raw": "brand/mascot/candidates/r1-3.raw.jpg"
+  }
+]

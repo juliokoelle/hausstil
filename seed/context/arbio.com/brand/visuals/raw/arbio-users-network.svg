@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 466" width="640" height="466" role="img" aria-labelledby="dv5176fb-t dv5176fb-d" font-family="Saans, 'Helvetica Neue', Helvetica, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dv5176fb-t">Who uses Arbio and for what</title>
+<desc id="dv5176fb-d">Network diagram: Who uses Arbio and for what. 10 nodes, 9 links, 3 groups. Property owners use Arbio to delegate Operations; Property owners use Arbio to boost Yield; Property managers use Arbio to scale Portfolio scaling; Property managers use Arbio to plan Succession planning; Leisure and business travelers stay in Equipped European apartments; Arbio serves Property owners; Arbio serves Property managers; Arbio serves Leisure and business travelers; Arbio has named customers Named customers.</desc>
+<rect width="640" height="466" fill="#ffffff" data-role="background"/>
+<!--Title--><g data-part="title" data-role="title"><title>Title</title>
+<text x="320" y="31.4" font-size="15" font-weight="500" fill="#000000" text-anchor="middle" data-role="title">Who uses Arbio and for what</text>
+</g>
+<!--Legend--><g data-part="legend" data-role="legend"><title>Legend</title>
+<!--Legend: Audience--><g data-part="group-audience" data-role="legend"><title>Legend: Audience</title>
+<rect x="224.08" y="49.5" width="9" height="9" fill="#ebebeb" stroke="#000000" stroke-width="1"/>
+<text x="238.58" y="57.96" font-size="11" fill="#000000" data-role="legend">Audience</text>
+</g>
+<!--Legend: Customers--><g data-part="group-customers" data-role="legend"><title>Legend: Customers</title>
+<rect x="300.02" y="49.5" width="9" height="9" fill="#d9d9d9" stroke="#000000" stroke-width="1"/>
+<text x="314.52" y="57.96" font-size="11" fill="#000000" data-role="legend">Customers</text>
+</g>
+<!--Legend: Use--><g data-part="group-use" data-role="legend"><title>Legend: Use</title>
+<rect x="383.25" y="49.5" width="9" height="9" fill="#a6a6a6" stroke="#000000" stroke-width="1"/>
+<text x="397.75" y="57.96" font-size="11" fill="#000000" data-role="legend">Use</text>
+</g>
+</g>
+<g transform="translate(20 73.03)"><g><!--Property owners use Arbio to delegate Operations--><g data-part="property-owners.operations"><title>Property owners use Arbio to delegate Operations</title>
+<path d="M198.32 278.93L197 295.44M194.69 324.44L193.71 336.76" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Property owners use Arbio to boost Yield--><g data-part="property-owners.yield"><title>Property owners use Arbio to boost Yield</title>
+<path d="M148.59 276.1L78.09 294.3" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Property managers use Arbio to scale Portfolio scaling--><g data-part="property-managers.portfolio-scaling"><title>Property managers use Arbio to scale Portfolio scaling</title>
+<path d="M447.03 225.46L470.47 212.2M498.77 196.2L518.55 185.01" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Property managers use Arbio to plan Succession planning--><g data-part="property-managers.succession-planning"><title>Property managers use Arbio to plan Succession planning</title>
+<path d="M428.08 257.46L439.6 277.2M448.94 293.2L458.34 309.3" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Leisure and business travelers stay in Equipped European apartments--><g data-part="leisure-and-business-travelers.equipped-european-apartments"><title>Leisure and business travelers stay in Equipped European apartments</title>
+<path d="M259.72 91.01L262.07 76.51M264.66 60.51L266.33 50.15" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Arbio serves Property owners--><g data-part="arbio.property-owners"><title>Arbio serves Property owners</title>
+<path d="M236.06 211.35L231.15 218.3M219.84 234.3L213.33 243.5" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Arbio serves Property managers--><g data-part="arbio.property-managers"><title>Arbio serves Property managers</title>
+<path d="M271.37 201.81L297.3 208.79M335.3 219.01L357.18 224.9" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Arbio serves Leisure and business travelers--><g data-part="arbio.leisure-and-business-travelers"><title>Arbio serves Leisure and business travelers</title>
+<path d="M249.07 179.35L250.47 166.18M252.17 150.18L253.12 141.19" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Arbio has named customers Named customers--><g data-part="arbio.named-customers"><title>Arbio has named customers Named customers</title>
+<path d="M226.84 179.35L186.86 148.19M149.66 119.19L112.99 90.6" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g></g><!--Arbio--><g data-part="arbio"><title>Arbio</title><rect x="223.37" y="179.35" width="48" height="32" fill="#ddf299" stroke="#000000" stroke-width="1.5"/><text x="247.37" y="199.32" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Arbio</text></g><!--Property owners, Audience--><g data-part="property-owners"><title>Property owners, Audience</title><rect x="148.59" y="246.93" width="102" height="32" fill="#ebebeb" stroke="#000000" stroke-width="1.5"/><text x="199.59" y="266.9" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Property owners</text></g><!--Property managers, Audience--><g data-part="property-managers"><title>Property managers, Audience</title><rect x="361.24" y="225.46" width="115" height="32" fill="#ebebeb" stroke="#000000" stroke-width="1.5"/><text x="418.74" y="245.43" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Property managers</text></g><!--Leisure and business travelers, Audience--><g data-part="leisure-and-business-travelers"><title>Leisure and business travelers, Audience</title><rect x="202.01" y="91.01" width="108" height="46" fill="#ebebeb" stroke="#000000" stroke-width="1.5"/><text x="256.01" y="110.98" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Leisure and</text><text x="256.01" y="124.98" font-size="11" fill="#000000" text-anchor="middle" data-role="label">business travelers</text></g><!--Named customers (Andrea K., Markus W., Hendrik Kuhlmann, Rebecca, Maria), Customers--><g data-part="named-customers"><title>Named customers (Andrea K., Markus W., Hendrik Kuhlmann, Rebecca, Maria), Customers</title><rect x="0" y="16.02" width="127" height="72" fill="#d9d9d9" stroke="#000000" stroke-width="1.5"/><text x="63.5" y="36.49" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Named customers</text><text x="63.5" y="49.49" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">Andrea K., Markus W.,</text><text x="63.5" y="62.49" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">Hendrik Kuhlmann,</text><text x="63.5" y="75.49" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">Rebecca, Maria</text></g><!--Operations, Use--><g data-part="operations"><title>Operations, Use</title><rect x="154.61" y="340.94" width="75" height="32" fill="#a6a6a6" stroke="#000000" stroke-width="1.5"/><text x="192.11" y="360.91" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Operations</text></g><!--Yield, Use--><g data-part="yield"><title>Yield, Use</title><rect x="26.03" y="285.54" width="48" height="32" fill="#a6a6a6" stroke="#000000" stroke-width="1.5"/><text x="50.03" y="305.51" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Yield</text></g><!--Portfolio scaling, Use--><g data-part="portfolio-scaling"><title>Portfolio scaling, Use</title><rect x="501" y="150.95" width="99" height="32" fill="#a6a6a6" stroke="#000000" stroke-width="1.5"/><text x="550.5" y="170.91" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Portfolio scaling</text></g><!--Succession planning, Use--><g data-part="succession-planning"><title>Succession planning, Use</title><rect x="409.3" y="312.93" width="121" height="32" fill="#a6a6a6" stroke="#000000" stroke-width="1.5"/><text x="469.8" y="332.89" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Succession planning</text></g><!--Equipped European apartments, Use--><g data-part="equipped-european-apartments"><title>Equipped European apartments, Use</title><rect x="211.72" y="0" width="118" height="46" fill="#a6a6a6" stroke="#000000" stroke-width="1.5"/><text x="270.72" y="19.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Equipped European</text><text x="270.72" y="33.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">apartments</text></g><!--Property owners use Arbio to delegate Operations--><g data-part="property-owners.operations"><title>Property owners use Arbio to delegate Operations</title>
+<path d="M193.38 340.94L191.2 333.75L196.68 334.18Z" fill="#000000"/>
+</g><!--Property owners use Arbio to boost Yield--><g data-part="property-owners.yield"><title>Property owners use Arbio to boost Yield</title>
+<path d="M74.03 295.35L80.12 290.93L81.49 296.26Z" fill="#000000"/>
+</g><!--Property managers use Arbio to scale Portfolio scaling--><g data-part="property-managers.portfolio-scaling"><title>Property managers use Arbio to scale Portfolio scaling</title>
+<path d="M522.21 182.95L517.47 188.78L514.76 184Z" fill="#000000"/>
+</g><!--Property managers use Arbio to plan Succession planning--><g data-part="property-managers.succession-planning"><title>Property managers use Arbio to plan Succession planning</title>
+<path d="M460.46 312.93L454.55 308.27L459.3 305.5Z" fill="#000000"/>
+</g><!--Leisure and business travelers stay in Equipped European apartments--><g data-part="leisure-and-business-travelers.equipped-european-apartments"><title>Leisure and business travelers stay in Equipped European apartments</title>
+<path d="M267 46L268.6 53.35L263.17 52.47Z" fill="#000000"/>
+</g><!--Arbio serves Property owners--><g data-part="arbio.property-owners"><title>Arbio serves Property owners</title>
+<path d="M210.9 246.93L212.7 239.63L217.19 242.8Z" fill="#000000"/>
+</g><!--Arbio serves Property managers--><g data-part="arbio.property-managers"><title>Arbio serves Property managers</title>
+<path d="M361.24 225.99L353.77 226.83L355.19 221.52Z" fill="#000000"/>
+</g><!--Arbio serves Leisure and business travelers--><g data-part="arbio.leisure-and-business-travelers"><title>Arbio serves Leisure and business travelers</title>
+<path d="M253.56 137.01L255.56 144.26L250.09 143.68Z" fill="#000000"/>
+</g><!--Arbio has named customers Named customers--><g data-part="arbio.named-customers"><title>Arbio has named customers Named customers</title>
+<path d="M109.68 88.02L116.89 90.15L113.51 94.49Z" fill="#000000"/>
+</g><!--Property owners use Arbio to delegate Operations--><g data-part="property-owners.operations" data-role="label"><title>Property owners use Arbio to delegate Operations</title>
+<text x="195.85" y="307.4" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use Arbio</text>
+<text x="195.85" y="320.4" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">to delegate</text>
+</g><!--Property owners use Arbio to boost Yield--><g data-part="property-owners.yield" data-role="label"><title>Property owners use Arbio to boost Yield</title>
+<text x="97.03" y="271.37" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use Arbio to boost</text>
+</g><!--Property managers use Arbio to scale Portfolio scaling--><g data-part="property-managers.portfolio-scaling" data-role="label"><title>Property managers use Arbio to scale Portfolio scaling</title>
+<text x="484.62" y="208.17" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use Arbio to scale</text>
+</g><!--Property managers use Arbio to plan Succession planning--><g data-part="property-managers.succession-planning" data-role="label"><title>Property managers use Arbio to plan Succession planning</title>
+<text x="444.27" y="289.16" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use Arbio to plan</text>
+</g><!--Leisure and business travelers stay in Equipped European apartments--><g data-part="leisure-and-business-travelers.equipped-european-apartments" data-role="label"><title>Leisure and business travelers stay in Equipped European apartments</title>
+<text x="263.36" y="72.47" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">stay in</text>
+</g><!--Arbio serves Property owners--><g data-part="arbio.property-owners" data-role="label"><title>Arbio serves Property owners</title>
+<text x="225.49" y="230.26" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">serves</text>
+</g><!--Arbio serves Property managers--><g data-part="arbio.property-managers" data-role="label"><title>Arbio serves Property managers</title>
+<text x="316.3" y="217.87" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">serves</text>
+</g><!--Arbio serves Leisure and business travelers--><g data-part="arbio.leisure-and-business-travelers" data-role="label"><title>Arbio serves Leisure and business travelers</title>
+<text x="251.32" y="162.15" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">serves</text>
+</g><!--Arbio has named customers Named customers--><g data-part="arbio.named-customers" data-role="label"><title>Arbio has named customers Named customers</title>
+<text x="168.26" y="131.15" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">has named</text>
+<text x="168.26" y="144.15" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">customers</text>
+</g></g>
+</svg>

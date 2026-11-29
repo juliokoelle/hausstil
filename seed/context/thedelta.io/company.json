@@ -1,0 +1,389 @@
+{
+  "overview": {
+    "whatTheyDo": {
+      "text": "The Delta is a Berlin-based startup campus and founder ecosystem that brings coworking, private offices, events, a venture studio, talent matching, community, and investment together under one roof in Berlin-Neukölln.",
+      "source": "https://thedelta.io/",
+      "confidence": 0.98
+    },
+    "category": {
+      "text": "Startup campus, venture studio, and founder ecosystem (classified externally under Venture Capital and Private Equity Principals / Coworking Spaces and Startup Campus Operations).",
+      "source": "https://thedelta.io/about",
+      "confidence": 0.95
+    },
+    "mission": {
+      "text": "Our mission is to take ambitious entrepreneurs to the next level by creating startup campuses designed to transform founders and their ventures.",
+      "source": "https://thedelta.io/about",
+      "confidence": 1
+    },
+    "founded": null,
+    "headquarters": {
+      "text": "Berlin, BE, Germany (first campus located in Berlin-Neukölln).",
+      "source": "https://tavily.com/knowledge/company/ptn4FMgIg6yC",
+      "confidence": 0.98
+    },
+    "stage": {
+      "text": "Privately held company that has raised €4.5 million to scale Europe's venture ecosystem, operating a Berlin campus with 800+ members from 200+ companies.",
+      "source": "https://thedelta.io/blog/category/press",
+      "confidence": 0.92
+    }
+  },
+  "products": [
+    {
+      "name": "Coworking & day pass",
+      "description": "Flexible hot desk access in The Delta's Berlin-Neukölln startup campus with 24/7 access, bookable meeting rooms, and full community membership.",
+      "features": [
+        "Hot desks with 24/7 access",
+        "Bookable meeting rooms",
+        "Full community access",
+        "Day passes and monthly coworking memberships"
+      ],
+      "source": "https://thedelta.io/"
+    },
+    {
+      "name": "Dedicated desk",
+      "description": "A fixed personal desk in the workspace that members can set up to their preference while staying integrated in the campus community.",
+      "features": [
+        "Fixed personal desk",
+        "Custom desk setup",
+        "Priority on meeting rooms"
+      ],
+      "source": "https://thedelta.io/"
+    },
+    {
+      "name": "Private offices",
+      "description": "Move-in-ready, furnished, lockable, and quiet private offices for startup teams of 2–12, located steps from the broader campus community.",
+      "features": [
+        "Capacity for teams of 2–12",
+        "Move-in-ready and furnished",
+        "Lockable and quiet",
+        "All amenities included"
+      ],
+      "source": "https://thedelta.io/"
+    },
+    {
+      "name": "Custom offices",
+      "description": "Large team office spaces with rows of desks for scaling teams of 12+ within the same campus building.",
+      "features": [
+        "Capacity for teams of 12+",
+        "Large team office layout",
+        "Seamless expansion within the same building with no change of address"
+      ],
+      "source": "https://thedelta.io/"
+    },
+    {
+      "name": "The Delta Studio",
+      "description": "Venture studio that originates and incubates startups alongside founders from early validation and business model refinement through MVP development and customer onboarding.",
+      "features": [
+        "Early validation and business model refinement",
+        "Hands-on product, design, and engineering support",
+        "MVP development and onboarding first paying customers",
+        "Ongoing support on growth, fundraising, and talent strategy"
+      ],
+      "source": "https://thedelta.io/blog/handly-secures-3-75m-to-empower-home-service-professionals"
+    },
+    {
+      "name": "The Delta Talent Network",
+      "description": "A curated ecosystem of operators, builders, creatives, and specialists connecting mission-driven professionals with startups rather than operating as a traditional recruitment platform or job board.",
+      "features": [
+        "Curated matching based on values, energy, and ambition",
+        "Transparent expectation-setting between founders and talent from day one",
+        "Integration with The Delta Founder network"
+      ],
+      "source": "https://thedelta.io/blog/how-startups-find-and-grow-great-people"
+    },
+    {
+      "name": "Events & Founder Education",
+      "description": "Founder talks, operator-led masterclasses, hands-on build nights, and startup community events hosted at The Delta Campus in Berlin.",
+      "features": [
+        "Gründerszene x The Delta founder speaker series",
+        "unfair_hardware Build Nights in Berlin (AI tools and hardware prototyping)",
+        "High-quality startup event environments"
+      ],
+      "source": "https://thedelta.io/blog/category/events"
+    },
+    {
+      "name": "The Delta Network (Founders, Mentors & Investors)",
+      "description": "Curated community network enabling peer exchange, mentorship, and trust-based investor relationships prior to fundraising rounds.",
+      "features": [
+        "Peer learning and exchange between founders",
+        "Trust-based investor connections before fundraising rounds",
+        "Transformational mentorship partnerships"
+      ],
+      "source": "https://thedelta.io/blog/category/network"
+    }
+  ],
+  "pricing": {
+    "model": {
+      "text": "Flexible workspace pricing ranging from single-day passes to monthly coworking memberships, fixed dedicated desks, and private or custom team offices.",
+      "source": "https://thedelta.io/",
+      "confidence": 0.96
+    },
+    "plans": [
+      {
+        "name": "Day pass",
+        "price": "From €25 a day (€25 for a full day)",
+        "includes": "Full-day coworking hot desk access to work on campus, test assumptions, and meet the community",
+        "source": "https://thedelta.io/"
+      },
+      {
+        "name": "Coworking monthly membership",
+        "price": "From €99",
+        "includes": "Hot desks with 24/7 access, bookable meeting rooms, and full community access",
+        "source": "https://thedelta.io/"
+      },
+      {
+        "name": "Pre-seed workspace (Coworking, dedicated desks or offices)",
+        "price": "From €259 a month",
+        "includes": "Stage 02 pre-seed workspace options for founders building their first version alongside other startup teams",
+        "source": "https://thedelta.io/"
+      },
+      {
+        "name": "Dedicated desk",
+        "price": "€399 a month",
+        "includes": "Fixed personal desk set up to your preference, with priority on meeting rooms",
+        "source": "https://thedelta.io/"
+      },
+      {
+        "name": "Private offices",
+        "price": "Not publicly listed (Teams of 2–12)",
+        "includes": "Move-in-ready, furnished, lockable, quiet private office with every amenity included",
+        "source": "https://thedelta.io/"
+      },
+      {
+        "name": "Custom offices",
+        "price": "Not publicly listed (Teams of 12+)",
+        "includes": "Large team office with rows of desks inside the campus building",
+        "source": "https://thedelta.io/"
+      }
+    ]
+  },
+  "customers": {
+    "idealCustomer": {
+      "text": "Ambitious founders and startup teams across stages—from idea-stage and pre-seed builders to scaling teams of 12+—as well as mission-driven operators, mentors, and investors.",
+      "source": "https://thedelta.io/about",
+      "confidence": 0.95
+    },
+    "named": [
+      {
+        "name": "Handly",
+        "detail": "Business management platform for home service professionals originated out of The Delta's studio; secured a €3.75M seed round led by 20VC and Stride VC with participation from Base10 Partners.",
+        "source": "https://thedelta.io/blog/handly-secures-3-75m-to-empower-home-service-professionals"
+      },
+      {
+        "name": "Attuned",
+        "detail": "Company launched by Rebecca Godfrey, Thomas Hübl, and The Delta to scale human co-regulation.",
+        "source": "https://thedelta.io/blog/category/studio"
+      },
+      {
+        "name": "HalloTheo",
+        "detail": "Berlin-based property management venture featured in The Delta's press section upon raising €10M.",
+        "source": "https://thedelta.io/blog/category/press"
+      }
+    ],
+    "proofPoints": [
+      {
+        "text": "800+ members working on campus.",
+        "source": "https://thedelta.io/",
+        "confidence": 1
+      },
+      {
+        "text": "200+ companies working on campus.",
+        "source": "https://thedelta.io/",
+        "confidence": 1
+      },
+      {
+        "text": "75+ private offices on campus.",
+        "source": "https://thedelta.io/",
+        "confidence": 1
+      },
+      {
+        "text": "20k+ members in The Delta's broader community.",
+        "source": "https://thedelta.io/",
+        "confidence": 1
+      },
+      {
+        "text": "The Delta raised €4.5 million to scale Europe's venture ecosystem.",
+        "source": "https://thedelta.io/blog/category/press",
+        "confidence": 0.95
+      },
+      {
+        "text": "Studio-incubated venture Handly raised a €3.75 million seed round led by 20VC and Stride VC.",
+        "source": "https://thedelta.io/blog/handly-secures-3-75m-to-empower-home-service-professionals",
+        "confidence": 0.98
+      },
+      {
+        "text": "22,330 followers on The Delta's LinkedIn company page.",
+        "source": "https://tavily.com/knowledge/company/ptn4FMgIg6yC",
+        "confidence": 0.9
+      }
+    ]
+  },
+  "positioning": {
+    "differentiators": [
+      {
+        "text": "Permanent home for every stage rather than a short-term program: 'Accelerators end after three months. The Delta is somewhere you can stay, with the next step already in the building.'",
+        "source": "https://thedelta.io/",
+        "confidence": 0.98
+      },
+      {
+        "text": "Seamless physical scaling from a day pass to a dedicated desk, private office, and custom 12+ office in the same building with no change of address.",
+        "source": "https://thedelta.io/",
+        "confidence": 0.98
+      },
+      {
+        "text": "Integrated all-in-one founder ecosystem combining workspace, venture studio, services, events, community, talent network, and capital under one roof.",
+        "source": "https://thedelta.io/about",
+        "confidence": 0.96
+      },
+      {
+        "text": "Hospitality-inspired workspace designed as performance infrastructure for focus, collaboration, and recovery rather than gimmicky perks or 'office theatre'.",
+        "source": "https://thedelta.io/blog/amenities-that-actually-matter-in-2026-what-high-performing-teams-expect-from-their-workspace",
+        "confidence": 0.95
+      },
+      {
+        "text": "Rigorous selection philosophy focused on backing only the strongest ideas, exceptional talent, and the right partners.",
+        "source": "https://thedelta.io/about",
+        "confidence": 0.95
+      },
+      {
+        "text": "Curated, expectation-aligned talent matching focused on mission and transparency rather than overselling startup life or running a transactional job board.",
+        "source": "https://thedelta.io/blog/how-startups-find-and-grow-great-people",
+        "confidence": 0.95
+      }
+    ],
+    "competitors": [
+      {
+        "name": "Traditional startup accelerators",
+        "detail": "Accelerators end after three months, whereas The Delta offers a permanent campus where founders can stay and access the next stage inside the same building.",
+        "source": "https://thedelta.io/"
+      },
+      {
+        "name": "Recruitment platforms and job boards",
+        "detail": "Unlike transactional recruitment platforms or job boards, The Delta Talent Network is a curated ecosystem focused on values alignment and clear expectations from day one.",
+        "source": "https://thedelta.io/blog/how-startups-find-and-grow-great-people"
+      }
+    ],
+    "outsideView": [
+      {
+        "text": "Tavily profiles The Delta as a privately held B2B organization in the Venture Capital and Private Equity Principals industry, describing it as 'a coworking and office space in Berlin that offers flexible desks, private offices for teams, event venues, and 800+ founders.'",
+        "source": "https://tavily.com/knowledge/company/ptn4FMgIg6yC",
+        "confidence": 0.95
+      },
+      {
+        "text": "Tavily categorizes its offerings across Coworking Spaces, Startup Campus Operations, Venture Studio Services, Event Venue Services, and Startup Ecosystem Services.",
+        "source": "https://tavily.com/knowledge/company/ptn4FMgIg6yC",
+        "confidence": 0.95
+      },
+      {
+        "text": "Across its social channels, The Delta highlights campus amenities beyond basic desks, including a private gym, showers, soundproof phone booths, fully stocked kitchens, outdoor terraces/rooftop, and event spaces (with an earlier pre-opening LinkedIn post also referencing a rooftop pool, jazz bar, and wellness workshops).",
+        "source": "https://www.instagram.com/thedelta.ecosystem",
+        "confidence": 0.85
+      }
+    ]
+  },
+  "people": [
+    {
+      "name": "Louis Buys",
+      "role": "Author of The Delta's About and 2035 Vision statement (exact title not stated in sources)",
+      "source": "https://thedelta.io/about"
+    },
+    {
+      "name": "Alexandra Matthews",
+      "role": "Blog Author",
+      "source": "https://thedelta.io/blog/author/alexandra-matthews"
+    }
+  ],
+  "messaging": {
+    "pillars": [
+      {
+        "title": "Launchpad for Generational Companies",
+        "message": "The right environment—combining space, community, capital, and support under one roof—transforms ambitious founders and creates the conditions for extraordinary startup success.",
+        "source": "https://thedelta.io/about"
+      },
+      {
+        "title": "A Workspace That Scales With Your Venture",
+        "message": "Founders can start with a day pass and grow through dedicated desks, private offices, and custom team offices without leaving the building or losing their community.",
+        "source": "https://thedelta.io/"
+      },
+      {
+        "title": "Space as Performance Infrastructure",
+        "message": "Office design and hospitality-led amenities exist to speed up decisions, sharpen alignment, and protect founder energy for real work—not for gimmicks or office theatre.",
+        "source": "https://thedelta.io/blog/amenities-that-actually-matter-in-2026-what-high-performing-teams-expect-from-their-workspace"
+      },
+      {
+        "title": "Execution Over Hype in Venture Building",
+        "message": "The Delta Studio looks for founders who focus on customer validation, real market understanding, clear thinking, and execution rather than polished decks or AI-generated copy.",
+        "source": "https://thedelta.io/blog/category/studio"
+      },
+      {
+        "title": "Curated, Purpose-Driven Community",
+        "message": "Talent matching, mentorship, and investor access are built on honesty, shared purpose, and long-term trust rather than transactional job boards or cold introductions.",
+        "source": "https://thedelta.io/blog/how-startups-find-and-grow-great-people"
+      }
+    ],
+    "wordsTheyUse": [
+      "launchpad",
+      "generational companies",
+      "startup campus",
+      "founder ecosystem",
+      "under one roof",
+      "ambitious founders",
+      "rigorous selection",
+      "founder energy",
+      "real work",
+      "office theatre",
+      "mission-led ventures",
+      "co-founders",
+      "AI-native"
+    ],
+    "wordsTheyAvoid": [
+      "gimmicks",
+      "luxury",
+      "corporate",
+      "transactional",
+      "cold intros",
+      "overselling",
+      "AI-polished copy",
+      "vanity perks"
+    ],
+    "claims": [
+      {
+        "text": "The launchpad for the next wave of generational companies.",
+        "source": "https://thedelta.io/",
+        "confidence": 0.95
+      },
+      {
+        "text": "Work alongside 800+ members from 200+ companies, and find the next answer one floor away.",
+        "source": "https://thedelta.io/",
+        "confidence": 0.95
+      },
+      {
+        "text": "Our vision: to enable the top 1,000 founders in each of Europe's five biggest startup capitals by 2035.",
+        "source": "https://thedelta.io/about",
+        "confidence": 0.98
+      },
+      {
+        "text": "Insights, stories, and updates from Europe's leading startup ecosystem.",
+        "source": "https://thedelta.io/blog/category/studio",
+        "confidence": 0.9
+      },
+      {
+        "text": "At The Delta Campus, we see teams move faster when space supports their rhythm.",
+        "source": "https://thedelta.io/blog",
+        "confidence": 0.9
+      }
+    ]
+  },
+  "openQuestions": [
+    "What is The Delta's exact founding year and corporate legal structure?",
+    "Who are The Delta's founders, executive leadership team, and venture studio partners, and what is Louis Buys's official title?",
+    "What is the exact street address in Berlin-Neukölln, total campus size, and confirmed current status of amenities mentioned in older social posts (such as the rooftop, rooftop pool, and jazz bar)?",
+    "What are the pricing, contract terms, and inclusions for private offices (2–12 people), custom offices (12+ people), and event space rentals, and what separates the €99/month coworking tier from the €259/month pre-seed tier?",
+    "What are The Delta Venture Studio's investment thesis, equity terms, check sizes, and application process?",
+    "Who invested in The Delta's €4.5 million funding round, when did it close, and which four additional European startup capitals are targeted for expansion by 2035?",
+    "What is the complete portfolio of companies originated by The Delta Studio, and what is The Delta's exact relationship with HalloTheo and Agent F?",
+    "Which specific coworking spaces, startup campuses, and venture studios in Berlin and Europe does The Delta view as its primary direct competitors?",
+    "What independent third-party reviews, member satisfaction metrics, or press coverage exist outside The Delta's own channels and Tavily's directory summary?",
+    "What are the dedicated contact emails, booking workflows, and SLAs for campus tours, studio applications, event hire, partnerships, and press inquiries beyond network@thedelta.io?"
+  ]
+}

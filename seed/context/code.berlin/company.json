@@ -1,0 +1,297 @@
+{
+  "overview": {
+    "whatTheyDo": {
+      "text": "CODE is a private university of applied sciences embedded in Berlin's tech ecosystem, offering Bachelor's and Master's programs for aspiring software engineers, designers, and entrepreneurs.",
+      "source": "https://code.berlin/",
+      "confidence": 1
+    },
+    "category": {
+      "text": "Private university of applied sciences (Higher Education)",
+      "source": "https://code.berlin/",
+      "confidence": 1
+    },
+    "mission": {
+      "text": "To serve as the university for the digital pioneers of tomorrow by empowering students through curiosity-driven, self-directed, and project-based learning while fostering resilience, adaptability, and innovation.",
+      "source": "https://code.berlin/",
+      "confidence": 0.9
+    },
+    "founded": {
+      "text": "Founded in 2017 by Thomas Bachem, Manuel Dolderer, and Jonathan Rüth along with 24 internet entrepreneurs and startup investors, and officially recognized by the Senate of Berlin on July 14, 2017 (note: Tavily lists founding year as 2016).",
+      "source": "https://en.wikipedia.org/wiki/CODE_University_of_Applied_Sciences",
+      "confidence": 0.85
+    },
+    "headquarters": {
+      "text": "Berlin, Germany",
+      "source": "https://tavily.com/knowledge/company/IOVvYSg5z5DX",
+      "confidence": 1
+    },
+    "stage": null
+  },
+  "products": [
+    {
+      "name": "Software Engineering (B.Sc.)",
+      "description": "Build and deploy software using the latest technologies.",
+      "features": [
+        "Bachelor of Science (B.Sc.) degree",
+        "Curiosity-driven, self-directed learning guided by professors as mentors",
+        "Project-based learning with own or company projects",
+        "Dynamic curricula with flexible semester focus"
+      ],
+      "source": "https://code.berlin/"
+    },
+    {
+      "name": "Digital Design & Innovation (B.A.)",
+      "description": "Craft meaningful user experiences and realize artistic vision.",
+      "features": [
+        "Bachelor of Arts (B.A.) degree",
+        "Curiosity-driven, self-directed learning guided by professors as mentors",
+        "Project-based learning with own or company projects",
+        "Dynamic curricula with flexible semester focus"
+      ],
+      "source": "https://code.berlin/"
+    },
+    {
+      "name": "Business Management & Entrepreneurship (B.A.)",
+      "description": "Strategize business plans and launch real-world products.",
+      "features": [
+        "Bachelor of Arts (B.A.) degree",
+        "Curiosity-driven, self-directed learning guided by professors as mentors",
+        "Project-based learning with own or company projects",
+        "Dynamic curricula with flexible semester focus"
+      ],
+      "source": "https://code.berlin/"
+    },
+    {
+      "name": "Technology & Management (M.Sc.)",
+      "description": "Navigate and lead in technology-focused fields.",
+      "features": [
+        "Master of Science (M.Sc.) degree",
+        "Curiosity-driven, self-directed learning guided by professors as mentors",
+        "Project-based learning with own or company projects",
+        "Dynamic curricula with flexible semester focus"
+      ],
+      "source": "https://code.berlin/"
+    },
+    {
+      "name": "Innovation Design (M.A.)",
+      "description": "Drive change in organizations, technology, and society.",
+      "features": [
+        "Master of Arts (M.A.) degree",
+        "Curiosity-driven, self-directed learning guided by professors as mentors",
+        "Project-based learning with own or company projects",
+        "Dynamic curricula with flexible semester focus"
+      ],
+      "source": "https://code.berlin/"
+    },
+    {
+      "name": "Master of Business Administration (MBA)",
+      "description": "Connect business strategy, technology, and entrepreneurial leadership.",
+      "features": [
+        "Master of Business Administration (MBA) degree",
+        "State recognition in progress",
+        "Curiosity-driven, self-directed learning guided by professors as mentors",
+        "Project-based learning with own or company projects"
+      ],
+      "source": "https://code.berlin/"
+    }
+  ],
+  "pricing": {
+    "model": null,
+    "plans": []
+  },
+  "customers": {
+    "idealCustomer": {
+      "text": "Ambitious talents striving to become the software engineers, designers, and entrepreneurs of tomorrow who want to rethink education, follow their curiosity, and collaborate in an international student community on real projects.",
+      "source": "https://code.berlin/",
+      "confidence": 0.95
+    },
+    "named": [],
+    "proofPoints": [
+      {
+        "text": "Supported and valued by over 50 partners from the German corporate and start-up world.",
+        "source": "https://code.berlin/",
+        "confidence": 1
+      },
+      {
+        "text": "Officially state-recognized as a University of Applied Sciences on July 14, 2017, by the Senate of Berlin department for science and research.",
+        "source": "https://en.wikipedia.org/wiki/CODE_University_of_Applied_Sciences",
+        "confidence": 0.95
+      },
+      {
+        "text": "Co-founded alongside 24 internet entrepreneurs and startup investors.",
+        "source": "https://en.wikipedia.org/wiki/CODE_University_of_Applied_Sciences",
+        "confidence": 0.9
+      },
+      {
+        "text": "12,781 followers on LinkedIn.",
+        "source": "https://tavily.com/knowledge/company/IOVvYSg5z5DX",
+        "confidence": 0.85
+      },
+      {
+        "text": "1.99K subscribers on YouTube.",
+        "source": "https://www.youtube.com/watch?v=HGhe4lcT0C4",
+        "confidence": 0.9
+      }
+    ]
+  },
+  "positioning": {
+    "differentiators": [
+      {
+        "text": "Curiosity-driven, self-directed learning guided by professors acting as mentors.",
+        "source": "https://code.berlin/",
+        "confidence": 1
+      },
+      {
+        "text": "Project-based learning where students pursue their own projects or work on company projects connecting theory to real-world application.",
+        "source": "https://code.berlin/",
+        "confidence": 1
+      },
+      {
+        "text": "Dynamic curricula that let students decide where to focus each semester and learn content from other courses.",
+        "source": "https://code.berlin/",
+        "confidence": 1
+      },
+      {
+        "text": "Embedded in Berlin's tech ecosystem with over 50 corporate and start-up partners.",
+        "source": "https://code.berlin/",
+        "confidence": 1
+      },
+      {
+        "text": "Positioned against traditional universities with an emphasis on high energy and new methods of learning.",
+        "source": "https://www.youtube.com/watch?v=HGhe4lcT0C4",
+        "confidence": 0.85
+      }
+    ],
+    "competitors": [
+      {
+        "name": "Traditional German universities",
+        "detail": "Contrasted by co-founder Thomas Bachem as having computer science study programs of an outdated didactic and theoretical nature.",
+        "source": "https://en.wikipedia.org/wiki/CODE_University_of_Applied_Sciences"
+      }
+    ],
+    "outsideView": [
+      {
+        "text": "Described on Wikipedia as a private, state-recognized University of Applied Sciences for digital product development in Berlin, Germany.",
+        "source": "https://en.wikipedia.org/wiki/CODE_University_of_Applied_Sciences",
+        "confidence": 0.95
+      },
+      {
+        "text": "Originated from co-founder Thomas Bachem's experience as an autodidact coder who saw no fitting institution among traditional German universities' overly theoretical computer science programs.",
+        "source": "https://en.wikipedia.org/wiki/CODE_University_of_Applied_Sciences",
+        "confidence": 0.9
+      },
+      {
+        "text": "Described by Tavily as a B2C educational institution providing practice-oriented education and flexible options for students to start their careers in the digital world.",
+        "source": "https://tavily.com/knowledge/company/IOVvYSg5z5DX",
+        "confidence": 0.9
+      },
+      {
+        "text": "In a March 2026 student interview video, students contrast CODE's energy and new learning methods favorably against traditional universities.",
+        "source": "https://www.youtube.com/watch?v=HGhe4lcT0C4",
+        "confidence": 0.85
+      }
+    ]
+  },
+  "people": [
+    {
+      "name": "Thomas Bachem",
+      "role": "Co-founder",
+      "source": "https://en.wikipedia.org/wiki/CODE_University_of_Applied_Sciences"
+    },
+    {
+      "name": "Manuel Dolderer",
+      "role": "Co-founder",
+      "source": "https://en.wikipedia.org/wiki/CODE_University_of_Applied_Sciences"
+    },
+    {
+      "name": "Jonathan Rüth",
+      "role": "Co-founder",
+      "source": "https://en.wikipedia.org/wiki/CODE_University_of_Applied_Sciences"
+    }
+  ],
+  "messaging": {
+    "pillars": [
+      {
+        "title": "Curiosity-driven",
+        "message": "We empower students with self-directed learning guided by professors as mentors.",
+        "source": "https://code.berlin/"
+      },
+      {
+        "title": "Project-based learning",
+        "message": "Students pursue their own projects or work on company projects that connect theory to real-world application.",
+        "source": "https://code.berlin/"
+      },
+      {
+        "title": "Community",
+        "message": "Joining CODE means becoming part of a network of ambitious, supportive peers and mentors.",
+        "source": "https://code.berlin/"
+      },
+      {
+        "title": "Entrepreneurial spirit",
+        "message": "We foster resilience, adaptability and innovation in a rapidly changing world.",
+        "source": "https://code.berlin/"
+      }
+    ],
+    "wordsTheyUse": [
+      "digital pioneers",
+      "curiosity-driven",
+      "self-directed learning",
+      "project-based learning",
+      "professors as mentors",
+      "entrepreneurial spirit",
+      "dynamic curricula",
+      "real-world application",
+      "Berlin's tech ecosystem",
+      "rethink education",
+      "creative disruptors",
+      "ambitious talents"
+    ],
+    "wordsTheyAvoid": [
+      "lectures",
+      "rote memorization",
+      "elite",
+      "world-class",
+      "guaranteed placement",
+      "AI-powered",
+      "cheap"
+    ],
+    "claims": [
+      {
+        "text": "CODE is the university for the digital pioneers of tomorrow.",
+        "source": "https://code.berlin/",
+        "confidence": 1
+      },
+      {
+        "text": "Supported and valued by over 50 partners from the German corporate and start-up world.",
+        "source": "https://code.berlin/",
+        "confidence": 1
+      },
+      {
+        "text": "Each semester students can decide where they want to focus and learn content from other courses.",
+        "source": "https://code.berlin/",
+        "confidence": 1
+      },
+      {
+        "text": "Bachelor's and Master's programs provide the foundation of skills and network to thrive in an ever-changing digital world.",
+        "source": "https://code.berlin/",
+        "confidence": 1
+      },
+      {
+        "text": "State recognition of the new MBA program is in progress.",
+        "source": "https://code.berlin/",
+        "confidence": 1
+      }
+    ]
+  },
+  "openQuestions": [
+    "What are the tuition fees, payment plans (e.g., upfront payments or income-share agreements), and scholarship options for Bachelor's and Master's programs?",
+    "What is the current status and expected timeline for state recognition of the MBA program?",
+    "Who currently leads CODE University (e.g., President, Chancellor, Managing Directors), and are the co-founders still in active roles?",
+    "Was CODE legally founded in 2016 (as listed by Tavily) or 2017 (as stated on Wikipedia, with official state recognition on July 14, 2017)?",
+    "What is CODE's current student enrollment, faculty and staff headcount, graduation rate, and graduate employment or startup creation outcomes?",
+    "Who are the 50+ named corporate and start-up partners, and how do they collaborate on student projects or hiring?",
+    "What are the admissions criteria, application deadlines, language requirements, and program lengths (semesters/ECTS) for each degree?",
+    "Which specific private universities, coding schools, or international tech universities does CODE consider its primary competitors?",
+    "What is the exact physical campus address and facility setup in Berlin?"
+  ]
+}

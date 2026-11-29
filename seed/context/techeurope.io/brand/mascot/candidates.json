@@ -37,5 +37,50 @@
     "createdAt": "2026-11-28T20:54:29.155Z",
     "file": "brand/mascot/candidates/r1-3.png",
     "raw": "brand/mascot/candidates/r1-3.raw.jpg"
+  },
+  {
+    "name": "Luka",
+    "concept": "A stout five-pointed European star built on a stepped monospace grid that stepped out of the homepage's ASCII sky.",
+    "why": "It draws directly from the 'Europe' in {Tech: Europe} and the ASCII EU stars anchoring the top-left of the website, turning a recognizable pan-European symbol into an ownable companion. Its stepped grid silhouette mirrors the site's Kode Mono typography and ASCII box-drawing containers used across hackathons, The Sandbox residency, and the 38-country community.",
+    "personality": "Shows up early, connects the right people in the room, and keeps the focus on what ships next.",
+    "form": "A stout, upright five-pointed star with broad arms and slightly squared-off tips. Its outer edges follow small right-angled stair steps instead of smooth diagonals.",
+    "rendering": "Flat 2D vector illustration built on a strict grid, using solid matte fills and uniform razor-sharp outlines with no shading, no gradients, no glass, and no grain.",
+    "face": "Two wide horizontal rectangular block eyes centered on the torso, calm and steady, with no mouth.",
+    "colors": "Body fill in Terminal Surface #111114, bold stepped outer border in Terminal White #ffffff, subtle inner step ticks in Shadow Slate #27272a and Muted Ash #b6b6b7, and the two rectangular block eyes in Terminal Green #22c55e, standing cleanly against Void Canvas #09090b.",
+    "id": "r2-1",
+    "round": 1,
+    "createdAt": "2026-11-28T21:17:50.409Z",
+    "file": "brand/mascot/candidates/r2-1.png",
+    "raw": "brand/mascot/candidates/r2-1.raw.jpg"
+  },
+  {
+    "name": "Timo",
+    "concept": "An upright European ISO Enter mechanical keycap that embodies the moment builders execute code and ship.",
+    "why": "The tall, notched ISO Enter key is a distinctly European piece of developer hardware, uniting the company's pan-European footprint across 38 countries with the software engineers and AI builders shipping at its hackathons and Applied AI Conf. Turning the execute key into a quiet companion captures the unpretentious, shipping-first ethos of The Sandbox residency and the broader ecosystem.",
+    "personality": "No pitch decks, no filler—just press once and push to production.",
+    "form": "An upright, tall European ISO Enter keycap shaped as a compact vertical block with a single rectangular step cut out of its lower-left side, gently tapered side walls, and a shallowly concave top face. A small horizontal indicator slit sits recessed near the upper-right edge.",
+    "rendering": "Clean sculptural 3D industrial hardware render in matte injection-molded PBT plastic, lit with crisp even directional studio light that separates each beveled plane through flat tonal steps rather than gradients, with no gloss, no glass, and no grain.",
+    "face": "Two small circular dot eyes and a short, straight horizontal dash mouth centered on the upper front face.",
+    "colors": "Upper crown and front face in Terminal White #ffffff, angled side walls in Muted Ash #b6b6b7, lower recessed skirt in Shadow Slate #27272a, eyes and straight dash mouth in Void Canvas #09090b, and the tiny upper-right indicator slit in flat Terminal Green #22c55e.",
+    "id": "r2-2",
+    "round": 1,
+    "createdAt": "2026-11-28T21:17:50.410Z",
+    "file": "brand/mascot/candidates/r2-2.png",
+    "raw": "brand/mascot/candidates/r2-2.raw.jpg"
+  },
+  {
+    "name": "Kaja",
+    "concept": "A sharp, unpretentious European magpie that carries the resourceful, pan-European spirit of the builder community.",
+    "why": "Found across all 38 European countries, the magpie is one of Europe's sharpest tool-using problem-solvers, making it a natural match for {Tech: Europe}'s network of technical founders, engineers, and operators. Its bold black-and-white plumage translates directly into the site's high-contrast monochrome palette without forcing artificial color onto the brand.",
+    "personality": "Spots the signal fast, builds with whatever works, and never wastes time on hype.",
+    "form": "A compact, upright bird with a sturdy oval torso, a small rounded head with a short pointed beak angled slightly right, and a single long straight tail extending cleanly downward behind it.",
+    "rendering": "Hard-edged flat editorial graphic illustration using bold solid color blocking and crisp uniform technical linework to define wing and tail planes, completely flat and matte with no gradients, no glass, and no grain.",
+    "face": "Two crisp vertical pill eyes set high on the dark head above its neat pointed beak, with no separate mouth.",
+    "colors": "Head, back, and long tail in Terminal Surface #111114 separated from Void Canvas #09090b by clean Muted Ash #b6b6b7 and Shadow Slate #27272a contour lines, bold chest and shoulder patch in Terminal White #ffffff, vertical pill eyes in Terminal White #ffffff, and the small pointed beak in Terminal Green #22c55e.",
+    "id": "r2-3",
+    "round": 1,
+    "createdAt": "2026-11-28T21:17:50.411Z",
+    "file": "brand/mascot/candidates/r2-3.png",
+    "raw": "brand/mascot/candidates/r2-3.raw.jpg"
   }
 ]

@@ -1,0 +1,445 @@
+{
+  "identity": {
+    "slug": "gradium",
+    "name": "Gradium",
+    "oneLine": "Real-time voice AI API and foundational audio models for natural, low-latency voice agents.",
+    "audience": "Developers, AI engineers, and enterprises building production voice agents, customer experience tools, games, education, healthcare, and on-device voice applications.",
+    "sourceUrl": "https://gradium.ai/",
+    "extends": null
+  },
+  "tokens": {
+    "colors": [
+      {
+        "hex": "#121314",
+        "name": "Deep Ink",
+        "role": "background",
+        "usage": "Primary dark page canvas and default background surface (--color-ink).",
+        "source": "site"
+      },
+      {
+        "hex": "#1d1e21",
+        "name": "Slate Cell",
+        "role": "surface",
+        "usage": "Elevated dark UI containers, interactive cells, and primary dark ink on light badges and buttons (--color-cell).",
+        "source": "site"
+      },
+      {
+        "hex": "#f2f2f2",
+        "name": "Bright Alabaster",
+        "role": "text",
+        "usage": "Primary foreground copy on dark surfaces and high-contrast light button fills (--color-bright).",
+        "source": "site"
+      },
+      {
+        "hex": "#7e7e7e",
+        "name": "Muted Ash",
+        "role": "muted",
+        "usage": "Secondary copy, inactive player tabs, timestamps, and subdued display headline words (--color-lightgray).",
+        "source": "site"
+      },
+      {
+        "hex": "#37383a",
+        "name": "Hairline Graphite",
+        "role": "border",
+        "usage": "1px hairline strokes framing frosted glass audio players, text areas, and dropdown controls (--color-hairline).",
+        "source": "site"
+      },
+      {
+        "hex": "#aed2ff",
+        "name": "Ice Blue",
+        "role": "primary",
+        "usage": "Signature cool blue accent blocks and highlighted product sections (--color-lightblue).",
+        "source": "site"
+      },
+      {
+        "hex": "#d895ff",
+        "name": "Signal Violet",
+        "role": "secondary",
+        "usage": "Expressive spectral accent for secondary feature highlights and voice-model graphics (--color-purple).",
+        "source": "site"
+      },
+      {
+        "hex": "#daff52",
+        "name": "Acid Lime",
+        "role": "accent",
+        "usage": "High-visibility launch pills such as the top announcement bar NEW badge (--color-yellow).",
+        "source": "site"
+      }
+    ],
+    "typography": {
+      "families": [
+        {
+          "name": "favorit",
+          "role": "display",
+          "fallback": "\"favorit Fallback\", sans-serif"
+        },
+        {
+          "name": "IBM Plex Sans",
+          "role": "body",
+          "fallback": "\"IBM Plex Sans Fallback\", sans-serif"
+        },
+        {
+          "name": "IBM Plex Mono",
+          "role": "mono",
+          "fallback": "\"IBM Plex Mono Fallback\", monospace"
+        }
+      ],
+      "scale": [
+        {
+          "name": "display",
+          "sizePx": 172,
+          "weight": 500,
+          "lineHeight": 1,
+          "letterSpacing": "-6.08px"
+        },
+        {
+          "name": "h1",
+          "sizePx": 56,
+          "weight": 400,
+          "lineHeight": 1,
+          "letterSpacing": "0em"
+        },
+        {
+          "name": "h2",
+          "sizePx": 44,
+          "weight": 400,
+          "lineHeight": 1,
+          "letterSpacing": "0em"
+        },
+        {
+          "name": "h3",
+          "sizePx": 20,
+          "weight": 400,
+          "lineHeight": 1,
+          "letterSpacing": "0em"
+        },
+        {
+          "name": "body",
+          "sizePx": 15,
+          "weight": 400,
+          "lineHeight": 1.6,
+          "letterSpacing": "0em"
+        },
+        {
+          "name": "small",
+          "sizePx": 14,
+          "weight": 400,
+          "lineHeight": 1.43,
+          "letterSpacing": "0em"
+        },
+        {
+          "name": "caption",
+          "sizePx": 12,
+          "weight": 400,
+          "lineHeight": 1.33,
+          "letterSpacing": "0.025em"
+        }
+      ]
+    },
+    "spacing": {
+      "basePx": 4,
+      "scale": [
+        4,
+        8,
+        12,
+        16,
+        24,
+        32,
+        48,
+        64
+      ]
+    },
+    "radii": {
+      "smallPx": 4,
+      "mediumPx": 8,
+      "largePx": 12,
+      "pill": true
+    },
+    "gradients": [],
+    "material": {
+      "glass": true,
+      "grain": false
+    },
+    "motion": {
+      "easing": [
+        {
+          "name": "standard",
+          "value": "cubic-bezier(0.4, 0, 0.2, 1)"
+        },
+        {
+          "name": "decelerate",
+          "value": "cubic-bezier(0, 0, 0.2, 1)"
+        }
+      ],
+      "durationsMs": [
+        {
+          "name": "fast",
+          "ms": 150
+        },
+        {
+          "name": "base",
+          "ms": 300
+        },
+        {
+          "name": "slow",
+          "ms": 500
+        }
+      ],
+      "principle": "UI controls transition briskly at 150ms to 300ms with standard ease-in-out timing to echo real-time sub-50ms audio responsiveness against fluid organic background particle motion."
+    }
+  },
+  "assets": {
+    "logos": [
+      {
+        "kind": "img",
+        "src": "https://gradium.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fnav-drop-image-products.fa22e7dc.webp&w=1920&q=75",
+        "onBackground": "dark"
+      },
+      {
+        "kind": "img",
+        "src": "https://gradium.ai/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fnav-drop-image-resources.98e02119.webp&w=1920&q=75",
+        "onBackground": "dark"
+      }
+    ],
+    "mascot": {
+      "name": "Rado",
+      "personality": "Composed, precise, and always ready with the next turn in milliseconds.",
+      "images": [
+        {
+          "expression": "main",
+          "path": "brand/mascot/candidates/r1-1.png"
+        }
+      ]
+    },
+    "imagery": [
+      "Represent voice and generative audio with high-contrast 3D multi-colored point-cloud ribbons floating in deep dark space rather than stock photography or cliché microphone icons.",
+      "Pair kinetic spectral particle visuals (green, blue, lime, orange, violet) with dark translucent frosted-glass interactive players so live product utility sits directly over brand art.",
+      "Maintain generous dark negative space around focal typography and interactive demos so bright foreground controls and spectral accents read instantaneously.",
+      "Use clean data plots and head-to-head benchmark audio comparisons in editorial and technical content rather than decorative illustrations."
+    ]
+  },
+  "voice": {
+    "traits": [
+      "technical",
+      "direct",
+      "evidence-driven",
+      "pragmatic",
+      "confident"
+    ],
+    "do": [
+      "Lead with concrete latency figures, audio specs, and real-world edge cases like 8 kHz phone audio or alphanumeric strings.",
+      "Explain engineering trade-offs plainly in crisp, declarative sentences.",
+      "Name competitors and public benchmarks directly when backing up performance claims.",
+      "Address developers peer-to-peer with actionable setup instructions and transparent limitations."
+    ],
+    "dont": [
+      "Do not use vague AI hype adjectives such as magical, revolutionary, or game-changing.",
+      "Do not obscure latency-versus-accuracy trade-offs behind generic marketing slogans.",
+      "Do not pad announcements or documentation with corporate preambles.",
+      "Do not rely on exclamation marks to create artificial excitement in technical copy."
+    ],
+    "examples": [
+      "Gradium builds the technological backbone, models and infrastructure, to support all voice applications.",
+      "Choosing a fast model does not have to come with cutting corners for model robustness.",
+      "A voice agent giving you a tracking number has to be fast and correct: that's table stakes.",
+      "Labs optimize what is scored. When the metric is time to first byte, the cheapest way to move it is to send something early, and the thing sent does not have to be audible."
+    ]
+  },
+  "rules": [
+    {
+      "id": "r1",
+      "area": "color",
+      "text": "Use #121314 as the primary page background, #1d1e21 for elevated dark cells and dark button text, #f2f2f2 for primary foreground text and light buttons, and #7e7e7e for secondary copy.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r2",
+      "area": "color",
+      "text": "Reserve #daff52 exclusively for compact launch or status badges (such as NEW pills) paired with #1d1e21 text; never apply it to body text or large page canvases.",
+      "source": "extracted",
+      "confidence": 0.9,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r3",
+      "area": "color",
+      "text": "Frame floating dark surfaces, text inputs, and selector dropdowns with a 1px solid #37383a hairline border instead of heavy opaque drop shadows.",
+      "source": "extracted",
+      "confidence": 0.88,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r4",
+      "area": "typography",
+      "text": "Set all display headlines, h1 through h3 headings, and interactive button labels in favorit at weight 400 to 500 with tight 1.0 line-height; apply -0.035em (-6.08px at 172px) tracking on oversized display words.",
+      "source": "extracted",
+      "confidence": 0.9,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r5",
+      "area": "typography",
+      "text": "Set body copy, editorial articles, and UI descriptions in IBM Plex Sans (14px to 16px, line-height 1.43 to 1.6), and reserve IBM Plex Mono for code, API endpoints, and model identifiers.",
+      "source": "extracted",
+      "confidence": 0.92,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r6",
+      "area": "typography",
+      "text": "Create hierarchy inside oversized display headlines by setting contextual lead words in #7e7e7e and focal keywords in #f2f2f2.",
+      "source": "extracted",
+      "confidence": 0.85,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r7",
+      "area": "layout",
+      "text": "Snap all spacing to the 4px base grid (4, 8, 12, 16, 24, 32, 48, 64px) and restrict corner radii to 4px (small tags), 8px (buttons and dropdowns), 12px (cards and players), or 9999px (pills and circular play controls).",
+      "source": "extracted",
+      "confidence": 0.88,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r8",
+      "area": "layout",
+      "text": "Render interactive hero demo players as frosted dark glass cards (#0000004f translucent fill with 12px to 24px backdrop blur and 1px #37383a border) centered over display typography.",
+      "source": "extracted",
+      "confidence": 0.86,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r9",
+      "area": "motion",
+      "text": "Animate UI state transitions using cubic-bezier(0.4, 0, 0.2, 1) at 150ms for hover, focus, and control feedback and 300ms for tab or container transitions.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r10",
+      "area": "imagery",
+      "text": "Pair dark canvases with multi-colored 3D point-cloud particle visuals and embedded interactive audio demos; avoid stock photography of people, microphones, or generic flat waveforms.",
+      "source": "extracted",
+      "confidence": 0.85,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r11",
+      "area": "logo",
+      "text": "Place the Gradium geometric wordmark on dark #121314 backgrounds in #7e7e7e or #f2f2f2 without an enclosing container, keeping clear space equal to at least the wordmark height.",
+      "source": "extracted",
+      "confidence": 0.88,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r12",
+      "area": "voice",
+      "text": "Support every product and model claim with concrete measured values, explicit evaluation conditions (such as 50ms first audio or 8 kHz phone samples), and direct developer-focused phrasing.",
+      "source": "extracted",
+      "confidence": 0.92,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r13",
+      "area": "voice",
+      "text": "Keep copy understated and factual; use zero exclamation marks, superlatives, or promotional adjectives.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r14",
+      "area": "layout",
+      "text": "Render only headline, one-sentence subhead, and CTA with zero bullets and at least 32px internal card padding.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r15",
+      "area": "layout",
+      "text": "Set card container border-radius to 24px and CTA button border-radius to 9999px.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r16",
+      "area": "color",
+      "text": "Use a neutral background (#FFFFFF or #F8FAFC) with dark text (#0F172A) and apply the brand color only to the CTA button fill.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    }
+  ],
+  "examples": [],
+  "audit": [
+    {
+      "kind": "drift",
+      "area": "color",
+      "finding": "Near-duplicate dark grays and pure black proliferate across dark surfaces and text.",
+      "evidence": "Color cluster 1 groups five perceptually close darks: #121314 (0.659), #1d1e21 (0.297), #000000 (0.114), #212225 (0.034), and #18191b (0.018), alongside CSS variable --color-ink-deep (#0c0d0f); #000000 also appears as text (0.015) next to #1d1e21 (0.28).",
+      "suggestion": "Consolidate dark surfaces onto #121314 for base canvases and #1d1e21 for elevated UI cells and dark text, retiring #18191b, #212225, #0c0d0f, and one-off #000000 text fills."
+    },
+    {
+      "kind": "drift",
+      "area": "color",
+      "finding": "Pure white leaks into banners and controls alongside the intentional off-white token.",
+      "evidence": "Color cluster 2 pairs #f2f2f2 (0.209 combined weight; --color-bright) with #ffffff (0.024 background, 0.002 text; --color-white).",
+      "suggestion": "Standardize light fills, play buttons, and primary dark-mode text on #f2f2f2 (--color-bright) and remove stray #ffffff overrides."
+    },
+    {
+      "kind": "drift",
+      "area": "layout",
+      "finding": "Fractional and off-grid intermediate border radii cluster around 12px.",
+      "evidence": "Measured radii include 11px (0.005), 11.5px (0.016), 12px (0.038), and 18px (0.032) alongside the clean 4px (0.054), 8px (0.151), and pill (0.703) tiers.",
+      "suggestion": "Snap 11px, 11.5px, and 18px corners to the 12px large radius token (or 16px --radius-2xl for large modals) so all radii sit cleanly on the 4px grid."
+    },
+    {
+      "kind": "conflict",
+      "area": "typography",
+      "finding": "Measured h1 computed size and fixed pixel letter-spacing conflict with the 172px hero display text, and body falls back to generic sans-serif.",
+      "evidence": "Measured h1 reports size 16px, lineHeight 16px, and letterSpacing -6.08px (which matches -0.035em at the 172px size measured in fontSizes), while body resolves to generic sans-serif (15px) despite IBM Plex Sans carrying 0.665 of text weight and komuna appearing at 0.012.",
+      "suggestion": "Set the 172px display size directly on the semantic h1 using relative tracking (-0.035em), explicitly bind IBM Plex Sans on body, and deprecate the barely used komuna family unless reserved for a documented badge role."
+    },
+    {
+      "kind": "intentional",
+      "area": "motion",
+      "finding": "Transition timing and easing are tightly disciplined across interactive controls.",
+      "evidence": "cubic-bezier(0.4, 0, 0.2, 1) accounts for 0.976 of measured easings, and 0.952 of durations fall cleanly on 0.3s (0.512) and 0.15s (0.44).",
+      "suggestion": "Maintain this crisp two-tier 150ms / 300ms standard ease-in-out system as the baseline for all future product UI."
+    }
+  ],
+  "taste": [
+    {
+      "axis": "tone",
+      "choice": "a",
+      "label": "Calm",
+      "rule": "Keep copy understated and factual; use zero exclamation marks, superlatives, or promotional adjectives."
+    },
+    {
+      "axis": "density",
+      "choice": "a",
+      "label": "Airy",
+      "rule": "Render only headline, one-sentence subhead, and CTA with zero bullets and at least 32px internal card padding."
+    },
+    {
+      "axis": "shape",
+      "choice": "a",
+      "label": "Soft",
+      "rule": "Set card container border-radius to 24px and CTA button border-radius to 9999px."
+    },
+    {
+      "axis": "color",
+      "choice": "a",
+      "label": "Restrained",
+      "rule": "Use a neutral background (#FFFFFF or #F8FAFC) with dark text (#0F172A) and apply the brand color only to the CTA button fill."
+    }
+  ],
+  "version": "1.0",
+  "parentVersion": null,
+  "createdAt": "2026-11-29T07:33:03.260Z"
+}

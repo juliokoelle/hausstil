@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" width="640" height="520" role="img" aria-labelledby="dvbdf244-t dvbdf244-d" font-family="'Google Sans Flex', Arial, Helvetica, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dvbdf244-t">Who uses Google DeepMind models and for what</title>
+<desc id="dvbdf244-d">Network diagram: Who uses Google DeepMind models and for what. 17 nodes, 16 links, 3 groups. Developers use Google DeepMind models; Google DeepMind models power Google AI Studio; Enterprises use Google DeepMind models; Google DeepMind models power Agents; Google DeepMind models support Cyber defense; Governments use Google DeepMind models; Google DeepMind models support Scam detection; Scientists use Google DeepMind models; Google DeepMind models support Genomics; Google DeepMind models support Weather; Google DeepMind models support Mapping; Everyday users use Google DeepMind models; Google DeepMind models power Gemini app; MapBiomas — Google DeepMind models; Singapore Government — Google DeepMind models; Google — Google DeepMind models.</desc>
+<rect width="640" height="520" fill="#ffffff" data-role="background"/>
+<!--Title--><g data-part="title" data-role="title"><title>Title</title>
+<text x="320" y="31.4" font-size="15" font-weight="500" fill="#121317" text-anchor="middle" data-role="title">Who uses Google DeepMind models and for what</text>
+</g>
+<!--Legend--><g data-part="legend" data-role="legend"><title>Legend</title>
+<!--Legend: Audience--><g data-part="group-audience" data-role="legend"><title>Legend: Audience</title>
+<rect x="208.44" y="49.5" width="9" height="9" fill="#e7e7e8" stroke="#121317" stroke-width="1"/>
+<text x="222.94" y="57.96" font-size="11" fill="#121317" data-role="legend">Audience</text>
+</g>
+<!--Legend: Use--><g data-part="group-use" data-role="legend"><title>Legend: Use</title>
+<rect x="284.38" y="49.5" width="9" height="9" fill="#dbdcdc" stroke="#121317" stroke-width="1"/>
+<text x="298.88" y="57.96" font-size="11" fill="#121317" data-role="legend">Use</text>
+</g>
+<!--Legend: Named customer--><g data-part="group-named-customer" data-role="legend"><title>Legend: Named customer</title>
+<rect x="332.05" y="49.5" width="9" height="9" fill="#acacae" stroke="#121317" stroke-width="1"/>
+<text x="346.55" y="57.96" font-size="11" fill="#121317" data-role="legend">Named customer</text>
+</g>
+</g>
+<g transform="translate(82.86 73.13)"><g><!--Developers use Google DeepMind models--><g data-part="developers.google-deepmind-models"><title>Developers use Google DeepMind models</title>
+<path d="M299.91 340.75L288.7 293.62M284.89 277.62L274.66 234.58" fill="none" stroke="#121317" stroke-width="1.5"/>
+</g><!--Google DeepMind models power Google AI Studio--><g data-part="google-deepmind-models.google-ai-studio"><title>Google DeepMind models power Google AI Studio</title>
+<path d="M224.73 230.5L174.99 256.8M144.73 272.8L98.7 297.15" fill="none" stroke="#121317" stroke-width="1.5"/>
+</g><!--Enterprises use Google DeepMind models--><g data-part="enterprises.google-deepmind-models"><title>Enterprises use Google DeepMind models</title>
+<path d="M251.91 32L255.98 75.85M257.47 91.85L265.69 180.32" fill="none" stroke="#121317" stroke-width="1.5"/>
+</g><!--Google DeepMind models power Agents--><g data-part="google-deepmind-models.agents"><title>Google DeepMind models power Agents</title>
+<path d="M303.51 230.5L348.62 259.9M373.17 275.9L414.76 303" fill="none" stroke="#121317" stroke-width="1.5"/>
+</g><!--Google DeepMind models support Cyber defense--><g data-part="google-deepmind-models.cyber-defense"><title>Google DeepMind models support Cyber defense</title>
+<path d="M252.02 230.5L230.32 261.3M219.05 277.3L199.77 304.68" fill="none" stroke="#121317" stroke-width="1.5"/>
+</g><!--Governments use Google DeepMind models--><g data-part="governments.google-deepmind-models"><title>Governments use Google DeepMind models</title>
+<path d="M374.28 208.24L360.75 208.15M336.75 207.98L327.42 207.91" fill="none" stroke="#121317" stroke-width="1.5"/>
+</g><!--Google DeepMind models support Scam detection--><g data-part="google-deepmind-models.scam-detection"><title>Google DeepMind models support Scam detection</title>
+<path d="M213.22 197.25L206.63 196.02M161.63 187.64L148.09 185.12" fill="none" stroke="#121317" stroke-width="1.5"/>
+</g><!--Scientists use Google DeepMind models--><g data-part="scientists.google-deepmind-models"><title>Scientists use Google DeepMind models</title>
+<path d="M123.47 133.29L161.41 152.74M185.41 165.04L219.62 182.58" fill="none" stroke="#121317" stroke-width="1.5"/>
+</g><!--Google DeepMind models support Genomics--><g data-part="google-deepmind-models.genomics"><title>Google DeepMind models support Genomics</title>
+<path d="M323.22 188.64L383.13 168.09" fill="none" stroke="#121317" stroke-width="1.5"/>
+</g><!--Google DeepMind models support Weather--><g data-part="google-deepmind-models.weather"><title>Google DeepMind models support Weather</title>
+<path d="M323.22 226.32L337.89 231.34M382.89 246.74L393.59 250.4" fill="none" stroke="#121317" stroke-width="1.5"/>
+</g><!--Google DeepMind models support Mapping--><g data-part="google-deepmind-models.mapping"><title>Google DeepMind models support Mapping</title>
+<path d="M284.84 230.5L299.39 250.63M310.96 266.63L323.04 283.35" fill="none" stroke="#121317" stroke-width="1.5"/>
+</g><!--Everyday users use Google DeepMind models--><g data-part="everyday-users.google-deepmind-models"><title>Everyday users use Google DeepMind models</title>
+<path d="M213.25 134.18L226.11 151.34M238.11 167.34L248.45 181.14" fill="none" stroke="#121317" stroke-width="1.5"/>
+</g><!--Google DeepMind models power Gemini app--><g data-part="google-deepmind-models.gemini-app"><title>Google DeepMind models power Gemini app</title>
+<path d="M278.19 184.5L288.01 161.83M294.95 145.83L303.1 127.01" fill="none" stroke="#121317" stroke-width="1.5"/>
+</g><!--MapBiomas — Google DeepMind models--><g data-part="mapbiomas.google-deepmind-models"><title>MapBiomas — Google DeepMind models</title>
+<path d="M402.02 97.69L296.24 184.5" fill="none" stroke="#121317" stroke-width="1.5"/>
+</g><!--Singapore Government — Google DeepMind models--><g data-part="singapore-government.google-deepmind-models"><title>Singapore Government — Google DeepMind models</title>
+<path d="M173.78 220.16L213.22 214.87" fill="none" stroke="#121317" stroke-width="1.5"/>
+</g><!--Google — Google DeepMind models--><g data-part="google.google-deepmind-models"><title>Google — Google DeepMind models</title>
+<path d="M252.52 394.74L266.29 230.5" fill="none" stroke="#121317" stroke-width="1.5"/>
+</g></g><!--Google DeepMind models--><g data-part="google-deepmind-models"><title>Google DeepMind models</title><rect x="213.22" y="184.5" width="110" height="46" fill="#ffffff" stroke="#121317" stroke-width="1.5"/><text x="268.22" y="204.46" font-size="11" fill="#121317" text-anchor="middle" data-role="label">Google DeepMind</text><text x="268.22" y="218.46" font-size="11" fill="#121317" text-anchor="middle" data-role="label">models</text></g><!--Developers, Audience--><g data-part="developers"><title>Developers, Audience</title><rect x="265.71" y="340.75" width="76" height="32" fill="#e7e7e8" stroke="#121317" stroke-width="1.5"/><text x="303.71" y="360.72" font-size="11" fill="#121317" text-anchor="middle" data-role="label">Developers</text></g><!--Enterprises, Audience--><g data-part="enterprises"><title>Enterprises, Audience</title><rect x="212.42" y="0" width="76" height="32" fill="#e7e7e8" stroke="#121317" stroke-width="1.5"/><text x="250.42" y="19.97" font-size="11" fill="#121317" text-anchor="middle" data-role="label">Enterprises</text></g><!--Governments, Audience--><g data-part="governments"><title>Governments, Audience</title><rect x="374.28" y="192.55" width="88" height="32" fill="#e7e7e8" stroke="#121317" stroke-width="1.5"/><text x="418.28" y="212.51" font-size="11" fill="#121317" text-anchor="middle" data-role="label">Governments</text></g><!--Scientists, Audience--><g data-part="scientists"><title>Scientists, Audience</title><rect x="58.26" y="101.29" width="68" height="32" fill="#e7e7e8" stroke="#121317" stroke-width="1.5"/><text x="92.26" y="121.25" font-size="11" fill="#121317" text-anchor="middle" data-role="label">Scientists</text></g><!--Everyday users, Audience--><g data-part="everyday-users"><title>Everyday users, Audience</title><rect x="154.25" y="102.18" width="94" height="32" fill="#e7e7e8" stroke="#121317" stroke-width="1.5"/><text x="201.25" y="122.14" font-size="11" fill="#121317" text-anchor="middle" data-role="label">Everyday users</text></g><!--Google AI Studio (Build apps), Use--><g data-part="google-ai-studio"><title>Google AI Studio (Build apps), Use</title><rect x="0" y="299.11" width="103" height="46" fill="#dbdcdc" stroke="#121317" stroke-width="1.5"/><text x="51.5" y="319.57" font-size="11" fill="#121317" text-anchor="middle" data-role="label">Google AI Studio</text><text x="51.5" y="332.57" font-size="11" fill="#121317" text-anchor="middle" data-role="caption">Build apps</text></g><!--Agents (Deploy), Use--><g data-part="agents"><title>Agents (Deploy), Use</title><rect x="418.28" y="300.54" width="56" height="46" fill="#dbdcdc" stroke="#121317" stroke-width="1.5"/><text x="446.28" y="321" font-size="11" fill="#121317" text-anchor="middle" data-role="label">Agents</text><text x="446.28" y="334" font-size="11" fill="#121317" text-anchor="middle" data-role="caption">Deploy</text></g><!--Cyber defense, Use--><g data-part="cyber-defense"><title>Cyber defense, Use</title><rect x="139.58" y="308.11" width="93" height="32" fill="#dbdcdc" stroke="#121317" stroke-width="1.5"/><text x="186.08" y="328.08" font-size="11" fill="#121317" text-anchor="middle" data-role="label">Cyber defense</text></g><!--Scam detection, Use--><g data-part="scam-detection"><title>Scam detection, Use</title><rect x="45.96" y="159.22" width="98" height="32" fill="#dbdcdc" stroke="#121317" stroke-width="1.5"/><text x="94.96" y="179.19" font-size="11" fill="#121317" text-anchor="middle" data-role="label">Scam detection</text></g><!--Genomics, Use--><g data-part="genomics"><title>Genomics, Use</title><rect x="387.1" y="138.55" width="71" height="32" fill="#dbdcdc" stroke="#121317" stroke-width="1.5"/><text x="422.6" y="158.52" font-size="11" fill="#121317" text-anchor="middle" data-role="label">Genomics</text></g><!--Weather, Use--><g data-part="weather"><title>Weather, Use</title><rect x="397.56" y="246.54" width="63" height="32" fill="#dbdcdc" stroke="#121317" stroke-width="1.5"/><text x="429.06" y="266.51" font-size="11" fill="#121317" text-anchor="middle" data-role="label">Weather</text></g><!--Mapping, Use--><g data-part="mapping"><title>Mapping, Use</title><rect x="304.57" y="286.76" width="65" height="32" fill="#dbdcdc" stroke="#121317" stroke-width="1.5"/><text x="337.07" y="306.72" font-size="11" fill="#121317" text-anchor="middle" data-role="label">Mapping</text></g><!--Gemini app (Create), Use--><g data-part="gemini-app"><title>Gemini app (Create), Use</title><rect x="276.24" y="77.16" width="77" height="46" fill="#dbdcdc" stroke="#121317" stroke-width="1.5"/><text x="314.74" y="97.63" font-size="11" fill="#121317" text-anchor="middle" data-role="label">Gemini app</text><text x="314.74" y="110.63" font-size="11" fill="#121317" text-anchor="middle" data-role="caption">Create</text></g><!--MapBiomas, Named customer--><g data-part="mapbiomas"><title>MapBiomas, Named customer</title><rect x="382.02" y="65.69" width="79" height="32" fill="#acacae" stroke="#121317" stroke-width="1.5"/><text x="421.52" y="85.65" font-size="11" fill="#121317" text-anchor="middle" data-role="label">MapBiomas</text></g><!--Singapore Government, Named customer--><g data-part="singapore-government"><title>Singapore Government, Named customer</title><rect x="38.78" y="213.21" width="135" height="32" fill="#acacae" stroke="#121317" stroke-width="1.5"/><text x="106.28" y="233.18" font-size="11" fill="#121317" text-anchor="middle" data-role="label">Singapore Government</text></g><!--Google, Named customer--><g data-part="google"><title>Google, Named customer</title><rect x="223.18" y="394.74" width="56" height="32" fill="#acacae" stroke="#121317" stroke-width="1.5"/><text x="251.18" y="414.71" font-size="11" fill="#121317" text-anchor="middle" data-role="label">Google</text></g><!--Developers use Google DeepMind models--><g data-part="developers.google-deepmind-models"><title>Developers use Google DeepMind models</title>
+<path d="M273.69 230.5L277.98 236.67L272.63 237.94Z" fill="#121317"/>
+</g><!--Google DeepMind models power Google AI Studio--><g data-part="google-deepmind-models.google-ai-studio"><title>Google DeepMind models power Google AI Studio</title>
+<path d="M94.99 299.11L99.89 293.41L102.46 298.27Z" fill="#121317"/>
+</g><!--Enterprises use Google DeepMind models--><g data-part="enterprises.google-deepmind-models"><title>Enterprises use Google DeepMind models</title>
+<path d="M266.08 184.5L262.69 177.78L268.17 177.27Z" fill="#121317"/>
+</g><!--Google DeepMind models power Agents--><g data-part="google-deepmind-models.agents"><title>Google DeepMind models power Agents</title>
+<path d="M418.28 305.29L410.92 303.77L413.92 299.17Z" fill="#121317"/>
+</g><!--Google DeepMind models support Cyber defense--><g data-part="google-deepmind-models.cyber-defense"><title>Google DeepMind models support Cyber defense</title>
+<path d="M197.35 308.11L199.14 300.8L203.63 303.97Z" fill="#121317"/>
+</g><!--Governments use Google DeepMind models--><g data-part="governments.google-deepmind-models"><title>Governments use Google DeepMind models</title>
+<path d="M323.22 207.88L330.24 205.18L330.2 210.68Z" fill="#121317"/>
+</g><!--Google DeepMind models support Scam detection--><g data-part="google-deepmind-models.scam-detection"><title>Google DeepMind models support Scam detection</title>
+<path d="M143.96 184.35L151.34 182.93L150.34 188.33Z" fill="#121317"/>
+</g><!--Scientists use Google DeepMind models--><g data-part="scientists.google-deepmind-models"><title>Scientists use Google DeepMind models</title>
+<path d="M223.36 184.5L215.87 183.75L218.38 178.86Z" fill="#121317"/>
+</g><!--Google DeepMind models support Genomics--><g data-part="google-deepmind-models.genomics"><title>Google DeepMind models support Genomics</title>
+<path d="M387.1 166.73L381.37 171.6L379.59 166.4Z" fill="#121317"/>
+</g><!--Google DeepMind models support Weather--><g data-part="google-deepmind-models.weather"><title>Google DeepMind models support Weather</title>
+<path d="M397.56 251.76L390.05 252.1L391.83 246.89Z" fill="#121317"/>
+</g><!--Google DeepMind models support Mapping--><g data-part="google-deepmind-models.mapping"><title>Google DeepMind models support Mapping</title>
+<path d="M325.51 286.76L319.18 282.69L323.63 279.47Z" fill="#121317"/>
+</g><!--Everyday users use Google DeepMind models--><g data-part="everyday-users.google-deepmind-models"><title>Everyday users use Google DeepMind models</title>
+<path d="M250.97 184.5L244.57 180.55L248.97 177.25Z" fill="#121317"/>
+</g><!--Google DeepMind models power Gemini app--><g data-part="google-deepmind-models.gemini-app"><title>Google DeepMind models power Gemini app</title>
+<path d="M304.77 123.16L304.51 130.68L299.47 128.49Z" fill="#121317"/>
+</g><!--Developers use Google DeepMind models--><g data-part="developers.google-deepmind-models" data-role="label"><title>Developers use Google DeepMind models</title>
+<text x="286.8" y="289.59" font-size="11" fill="#121317" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use</text>
+</g><!--Google DeepMind models power Google AI Studio--><g data-part="google-deepmind-models.google-ai-studio" data-role="label"><title>Google DeepMind models power Google AI Studio</title>
+<text x="159.86" y="268.77" font-size="11" fill="#121317" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">power</text>
+</g><!--Enterprises use Google DeepMind models--><g data-part="enterprises.google-deepmind-models" data-role="label"><title>Enterprises use Google DeepMind models</title>
+<text x="256.73" y="87.82" font-size="11" fill="#121317" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use</text>
+</g><!--Google DeepMind models power Agents--><g data-part="google-deepmind-models.agents" data-role="label"><title>Google DeepMind models power Agents</title>
+<text x="360.9" y="271.86" font-size="11" fill="#121317" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">power</text>
+</g><!--Google DeepMind models support Cyber defense--><g data-part="google-deepmind-models.cyber-defense" data-role="label"><title>Google DeepMind models support Cyber defense</title>
+<text x="224.69" y="273.27" font-size="11" fill="#121317" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">support</text>
+</g><!--Governments use Google DeepMind models--><g data-part="governments.google-deepmind-models" data-role="label"><title>Governments use Google DeepMind models</title>
+<text x="348.75" y="212.03" font-size="11" fill="#121317" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use</text>
+</g><!--Google DeepMind models support Scam detection--><g data-part="google-deepmind-models.scam-detection" data-role="label"><title>Google DeepMind models support Scam detection</title>
+<text x="184.13" y="195.8" font-size="11" fill="#121317" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">support</text>
+</g><!--Scientists use Google DeepMind models--><g data-part="scientists.google-deepmind-models" data-role="label"><title>Scientists use Google DeepMind models</title>
+<text x="173.41" y="162.86" font-size="11" fill="#121317" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use</text>
+</g><!--Google DeepMind models support Genomics--><g data-part="google-deepmind-models.genomics" data-role="label"><title>Google DeepMind models support Genomics</title>
+<text x="357.53" y="163.58" font-size="11" fill="#121317" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">support</text>
+</g><!--Google DeepMind models support Weather--><g data-part="google-deepmind-models.weather" data-role="label"><title>Google DeepMind models support Weather</title>
+<text x="360.39" y="243.01" font-size="11" fill="#121317" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">support</text>
+</g><!--Google DeepMind models support Mapping--><g data-part="google-deepmind-models.mapping" data-role="label"><title>Google DeepMind models support Mapping</title>
+<text x="305.17" y="262.59" font-size="11" fill="#121317" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">support</text>
+</g><!--Everyday users use Google DeepMind models--><g data-part="everyday-users.google-deepmind-models" data-role="label"><title>Everyday users use Google DeepMind models</title>
+<text x="232.11" y="163.3" font-size="11" fill="#121317" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use</text>
+</g><!--Google DeepMind models power Gemini app--><g data-part="google-deepmind-models.gemini-app" data-role="label"><title>Google DeepMind models power Gemini app</title>
+<text x="291.48" y="157.8" font-size="11" fill="#121317" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">power</text>
+</g></g>
+</svg>

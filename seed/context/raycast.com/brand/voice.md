@@ -1,6 +1,6 @@
 # Voice
 
-_Raycast · generated from https://raycast.com/ on 2026-11-28 · brand v1.8_
+_Raycast · generated from https://raycast.com/ on 2026-11-28 · brand v1.0_
 
 Traits: concise, craft-obsessed, direct, developer-native, approachable
 

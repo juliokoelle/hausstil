@@ -33,7 +33,7 @@
     "form": "A squat desk stamp silhouette with a wide rectangular base tapering through a narrow neck into a rounded top handle, with a single stepped collar just above the base.",
     "id": "r2-1",
     "material": "glass",
-    "round": 2,
+    "round": 1,
     "createdAt": "2026-11-28T20:55:03.285Z",
     "file": "brand/mascot/candidates/r2-1.png",
     "raw": "brand/mascot/candidates/r2-1.raw.jpg"
@@ -46,7 +46,7 @@
     "form": "A thick, rounded X-shaped silhouette with four short arms meeting at a broad central body, with a small rectangular notch in the tip of its upper-right arm.",
     "id": "r2-2",
     "material": "vinyl",
-    "round": 2,
+    "round": 1,
     "createdAt": "2026-11-28T20:55:03.286Z",
     "file": "brand/mascot/candidates/r2-2.png",
     "raw": "brand/mascot/candidates/r2-2.raw.jpg"
@@ -59,7 +59,7 @@
     "form": "A rounded, upright beaver silhouette with two small oval ears at the top and a wide, flat paddle tail extending out to its lower right.",
     "id": "r2-3",
     "material": "chrome",
-    "round": 2,
+    "round": 1,
     "createdAt": "2026-11-28T20:55:03.286Z",
     "file": "brand/mascot/candidates/r2-3.png",
     "raw": "brand/mascot/candidates/r2-3.raw.jpg"
@@ -72,11 +72,54 @@
     "form": "A thick, rounded X-shaped silhouette with four short arms meeting at a broad central body, with a small rectangular notch in the tip of its upper-right arm.",
     "id": "r3-1",
     "material": "vinyl",
-    "round": 3,
+    "round": 1,
     "createdAt": "2026-11-28T20:56:16.168Z",
     "file": "brand/mascot/candidates/r3-1.png",
-    "raw": "brand/mascot/candidates/r3-1.raw.jpg",
-    "note": "happy eyes as two white arcs, like a smile",
-    "from": "r2-2"
+    "raw": "brand/mascot/candidates/r3-1.raw.jpg"
+  },
+  {
+    "name": "Quin",
+    "concept": "The Qontext diamond mark brought to life as a calm, upright geometric sentinel with a bright inset face.",
+    "why": "Qontext's logo is a tilted rounded diamond with a smooth lower-right opening framing an upright white square, symbolizing an open yet governed loop of company knowledge. Turning that exact negative-space aperture into a quiet face makes the character unmistakably native to Qontext's docs, sidebar, and multi-agent workflows.",
+    "personality": "Direct, architectural, and quietly certain—the single source of truth every agent checks first.",
+    "form": "A solid, compact rounded diamond balanced upright on its rounded bottom corner, equal in height and width, with a single smooth capsule-shaped notch carved into its lower-right edge.",
+    "rendering": "Flat 2D vector illustration with solid, uniform matte fills, precise geometric curves, and zero gradients, grain, or gloss, lit evenly with no shading to match Qontext's crisp light-mode UI and Inter typography.",
+    "face": "Two centered vertical pill eyes set inside an upright rounded-square face window on the front plane, with no mouth, giving an alert and composed expression.",
+    "colors": "Obsidian Slate (#1f232b) for the rounded-diamond body, Pure Paper (#ffffff) for the upright rounded-square face window, Ink Black (#000000) for the vertical pill eyes, and Cobalt Signal (#412bcf) applied sparingly as a thin inner accent along the lower-right notch.",
+    "id": "r4-1",
+    "round": 1,
+    "createdAt": "2026-11-28T21:17:57.089Z",
+    "file": "brand/mascot/candidates/r4-1.png",
+    "raw": "brand/mascot/candidates/r4-1.raw.jpg"
+  },
+  {
+    "name": "Tove",
+    "concept": "An upright, dog-eared Markdown document sheet that embodies the governed operational files at the heart of Qontext.",
+    "why": "Qontext replaces scattered wikis with structured, real Markdown files like pricing-and-packaging.md and soc-2-controls.md inside a self-maintaining folder tree. Making that folded-corner page the mascot grounds the character directly in the concrete knowledge artifacts engineering teams curate and share with AI agents.",
+    "personality": "Organized, transparent, and pragmatic—keeps every operational spec structured and current without friction.",
+    "form": "A sturdy upright rectangular sheet, slightly taller than it is wide with softly rounded corners, featuring a single triangular dog-ear fold turned down cleanly at its upper-right corner.",
+    "rendering": "Layered heavy matte archival cardstock craft with smooth, grain-free paper surfaces and clean die-cut edges, lit by soft diffused studio daylight that creates a subtle crease shadow directly under the folded corner.",
+    "face": "Two small, wide-set circular dot eyes paired with a short, calm horizontal-to-slight-curve mouth centered in the upper half of the sheet.",
+    "colors": "Pure Paper (#ffffff) for the main document body, Alabaster Canvas (#fafafa) for the folded corner flap with Mist Silver (#a4a7ae) for the crease shading beneath it, Obsidian Slate (#1f232b) for the eyes, mouth, and crisp edge outline, and Cobalt Signal (#412bcf) for a tiny vertical bookmark tab peeking along the top edge beside the fold.",
+    "id": "r4-2",
+    "round": 1,
+    "createdAt": "2026-11-28T21:17:57.089Z",
+    "file": "brand/mascot/candidates/r4-2.png",
+    "raw": "brand/mascot/candidates/r4-2.raw.jpg"
+  },
+  {
+    "name": "Orin",
+    "concept": "A compact, sculptural mountain owl acting as a quiet, observant guardian of company knowledge.",
+    "why": "Qontext frames its crisp light-mode interface over muted classical mountain landscapes and serves as a calm, permission-aware brain governing what every AI agent accesses. A composed monochrome owl bridges that alpine stillness with sharp oversight, representing a reliable keeper of structured business context.",
+    "personality": "Observant, steady, and understated—watches over complex multi-agent operations with quiet composure.",
+    "form": "A compact, symmetrical upright oval owl body tapering softly toward a flat base, with neatly tucked wings hugging its sides and two short angled ear tufts rising slightly from the upper corners of its level crown.",
+    "rendering": "Smooth, unglazed matte stoneware and porcelain figurine with soft, even northern daylight, gentle natural tonal transitions, and zero gloss, grain, or metallic sheen.",
+    "face": "Two steady flat-bottomed half-circle eyes set on a smooth oval facial plane flanking a tiny triangular beak, with no mouth.",
+    "colors": "Obsidian Slate (#1f232b) for the matte stoneware body and tucked wings, Steel Gray (#717680) for subtle wing contour definition, Pure Paper (#ffffff) for the smooth oval facial plane and upper breast, Ink Black (#000000) for the half-circle eyes, and Cobalt Signal (#412bcf) solely on the tiny triangular beak.",
+    "id": "r4-3",
+    "round": 1,
+    "createdAt": "2026-11-28T21:17:57.090Z",
+    "file": "brand/mascot/candidates/r4-3.png",
+    "raw": "brand/mascot/candidates/r4-3.raw.jpg"
   }
 ]

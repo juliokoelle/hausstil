@@ -1,0 +1,91 @@
+{
+  "mascot": {
+    "name": "Tavi",
+    "concept": "A softly rounded directional tile character born directly from Tavily's dark rounded-square mark and its outward-reaching arrows.",
+    "personality": "Quietly oriented toward verified answers, never guessing when live data is one request away.",
+    "why": "Tavily's logo pairs a compact dark rounded square with crisp directional arrows representing live queries branching out into the web. Turning that exact mark into a calm, grounded figure ties the mascot directly to the API's search, extract, crawl, and research paths without adding visual noise.",
+    "chosen": "a",
+    "options": [
+      {
+        "id": "a",
+        "name": "Tavi",
+        "concept": "A softly rounded directional tile character born directly from Tavily's dark rounded-square mark and its outward-reaching arrows.",
+        "why": "Tavily's logo pairs a compact dark rounded square with crisp directional arrows representing live queries branching out into the web. Turning that exact mark into a calm, grounded figure ties the mascot directly to the API's search, extract, crawl, and research paths without adding visual noise.",
+        "personality": "Quietly oriented toward verified answers, never guessing when live data is one request away.",
+        "file": "brand/mascot/candidates/r1-1.png"
+      },
+      {
+        "id": "b",
+        "name": "Vero",
+        "concept": "A smooth droplet-shaped search lens character inspired by the frosted glass layer Tavily places between AI agents and the live web.",
+        "why": "Tavily acts as a clean extraction and grounding layer that turns sprawling web pages into structured, model-ready chunks rather than raw noise. Echoing the frosted glass search widget floating over the homepage's misty landscape, this clear optical figure embodies transparent, verifiable retrieval.",
+        "personality": "Clear, unhurried, and exact, distilling broad web signals down to what actually holds up.",
+        "file": "brand/mascot/candidates/r1-2.png"
+      },
+      {
+        "id": "c",
+        "name": "Olin",
+        "concept": "A calm, pebble-shaped meadow owl scout that carries Tavily's grounded, observant personality and sunlit pastoral atmosphere.",
+        "why": "Tavily's visual identity pairs evidence-driven AI infrastructure with sunlit, misty green fields rather than dark sci-fi tropes, signaling calm clarity in production systems. An unhurried, wide-eyed meadow owl naturally represents patient live observation and accurate retrieval that keeps AI agents from hallucinating.",
+        "personality": "Observant, steady, and grounded, keeping watch over the live web so your agents stay anchored to fact.",
+        "file": "brand/mascot/candidates/r1-3.png"
+      }
+    ]
+  },
+  "visuals": [
+    {
+      "id": "tavily-search-product-sheet",
+      "title": "Tavily Search Core Capabilities",
+      "kind": "sheet",
+      "request": "Product sheet diagram of Tavily Search: the product name in the center with 4 feature callouts around it: Real-time web search: retrieves live web data; Intelligent caching and indexing: keeps latency predictable; Structured chunked output: formatted for AI models; Security and validation layers: blocks PII and prompt injection.\n\nSecondary color #81b09a for emphasis. Design system of Tavily: background #fffcf6, cards #f7f7f5, text #3c3a39, primary #1f1e1e, accent #5f8072, lines #eaeae2. Fonts: Suisse Intl for headings and body text, Suisse Intl Mono for numbers and code. Corner radius 10px, pill-shaped tags. Tone: Direct, Technical, Grounded; calm, airy, soft, restrained.",
+      "basedOn": "Products (Tavily Web Access & Search API features: real-time web search, intelligent caching and indexing for predictable latency, structured and chunked outputs for LLMs, and security, privacy, and content validation layers blocking PII leakage, prompt injection, and malicious sources).",
+      "checkScore": 100,
+      "file": "visuals/tavily-search-product-sheet.svg"
+    },
+    {
+      "id": "tavily-retrieval-flow",
+      "title": "How Tavily Retrieves Agent-Ready Web Data",
+      "kind": "flow",
+      "request": "Flowchart of how Tavily works: AI agent sends request -> Security and privacy checks run -> Real-time search or URL extraction -> Content validation blocks malicious sources -> Intelligent caching and indexing -> Structured chunked data returned.\n\nSecondary color #81b09a for emphasis. Design system of Tavily: background #fffcf6, cards #f7f7f5, text #3c3a39, primary #1f1e1e, accent #5f8072, lines #eaeae2. Fonts: Suisse Intl for headings and body text, Suisse Intl Mono for numbers and code. Corner radius 10px, pill-shaped tags. Tone: Direct, Technical, Grounded; calm, airy, soft, restrained.",
+      "basedOn": "Overview (whatTheyDo), Products (Tavily Search API and Tavily Extract API), and Messaging pillars (Ground Models with Fresh Web Context, Production-Grade Retrieval Stack, Enterprise Security & Content Validation).",
+      "checkScore": 100,
+      "file": "visuals/tavily-retrieval-flow.svg"
+    },
+    {
+      "id": "tavily-competitive-matrix",
+      "title": "Tavily Competitive Landscape in Agentic Web Access",
+      "kind": "matrix",
+      "request": "2x2 matrix of agentic web access, horizontal axis from raw SERP links to cleaned full-page content, vertical axis from scheduled scraping tools to real-time agentic search: Tavily top-right; Exa top-left; Firecrawl bottom-right; Bright Data bottom-left.\n\nSecondary color #81b09a for emphasis. Design system of Tavily: background #fffcf6, cards #f7f7f5, text #3c3a39, primary #1f1e1e, accent #5f8072, lines #eaeae2. Fonts: Suisse Intl for headings and body text, Suisse Intl Mono for numbers and code. Corner radius 10px, pill-shaped tags. Tone: Direct, Technical, Grounded; calm, airy, soft, restrained.",
+      "basedOn": "Positioning differentiators and competitors (Tavily delivers cleaned full-page content per result in one predictable call for real-time agentic search; Exa is a semantic-search rival outperformed by Tavily on cleaned full-page content per call; Firecrawl extracts pages with pre-extraction actions and scheduled re-runs; Bright Data returns Google SERP results needing a second request plus scheduled interactive scraping tools).",
+      "checkScore": 100,
+      "file": "visuals/tavily-competitive-matrix.svg"
+    },
+    {
+      "id": "tavily-office-map",
+      "title": "Tavily Global Office Locations",
+      "kind": "map",
+      "request": "Map of North America and the Middle East marking New York as headquarters; Tel Aviv as office; Abu Dhabi as office.\n\nSecondary color #81b09a for emphasis. Design system of Tavily: background #fffcf6, cards #f7f7f5, text #3c3a39, primary #1f1e1e, accent #5f8072, lines #eaeae2. Fonts: Suisse Intl for headings and body text, Suisse Intl Mono for numbers and code. Corner radius 10px, pill-shaped tags. Tone: Direct, Technical, Grounded; calm, airy, soft, restrained.",
+      "basedOn": "Company overview headquarters (Headquartered in New York, NY, with additional offices in Tel Aviv and Abu Dhabi).",
+      "checkScore": 100,
+      "file": "visuals/tavily-office-map.svg"
+    },
+    {
+      "id": "tavily-milestone-timeline",
+      "title": "Tavily Company Milestones from 2023 to 2025",
+      "kind": "timeline",
+      "request": "Timeline of Tavily milestones: 2023 GPT Researcher project created; 2024 Tavily founded by Rotem Weiss; August 2025 $20M Series A announced.\n\nSecondary color #81b09a for emphasis. Design system of Tavily: background #fffcf6, cards #f7f7f5, text #3c3a39, primary #1f1e1e, accent #5f8072, lines #eaeae2. Fonts: Suisse Intl for headings and body text, Suisse Intl Mono for numbers and code. Corner radius 10px, pill-shaped tags. Tone: Direct, Technical, Grounded; calm, airy, soft, restrained.",
+      "basedOn": "Company overview founded and stage (GPT Researcher created in 2023 by Rotem Weiss; Tavily founded in 2024; $20 million Series A announced August 6, 2025, bringing total funding to $25 million).",
+      "checkScore": 100,
+      "file": "visuals/tavily-milestone-timeline.svg"
+    },
+    {
+      "id": "tavily-user-network",
+      "title": "Who Uses Tavily and Named Customers",
+      "kind": "infographic",
+      "request": "Network diagram of who uses Tavily for what, with Tavily in the center: Developers -> integrate live search via SDKs; Analysts -> run rapid account and company research; Researchers -> gather cited web intelligence on demand; Enterprise AI teams -> ground agents with verified web data. Named customers: Rox, Cohere, Groq, MongoDB, Writer.\n\nSecondary color #81b09a for emphasis. Design system of Tavily: background #fffcf6, cards #f7f7f5, text #3c3a39, primary #1f1e1e, accent #5f8072, lines #eaeae2. Fonts: Suisse Intl for headings and body text, Suisse Intl Mono for numbers and code. Corner radius 10px, pill-shaped tags. Tone: Direct, Technical, Grounded; calm, airy, soft, restrained.",
+      "basedOn": "Customers idealCustomer (developers, analysts, researchers, and enterprise AI teams), Products (Developer SDKs, Company Data, Tavily Research), and named customers (Rox, Cohere, Groq, MongoDB, Writer).",
+      "checkScore": 100,
+      "file": "visuals/tavily-user-network.svg"
+    }
+  ]
+}

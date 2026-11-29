@@ -1,0 +1,91 @@
+{
+  "mascot": {
+    "name": "Rado",
+    "concept": "A translucent acoustic dome with graduated inner shells and a calm luminous core, drawn directly from the name Gradium.",
+    "personality": "Composed, precise, and always ready with the next turn in milliseconds.",
+    "why": "Gradium combines the idea of graduated acoustic steps with a quiet radiant core, mirroring how its foundational models layer speech-to-text, voice design, and synthesis into a single low-latency pipeline. Its smoked translucent shell directly echoes the frosted liquid-glass audio players and dark negative space of the Gradium interface.",
+    "chosen": "a",
+    "options": [
+      {
+        "id": "a",
+        "name": "Rado",
+        "concept": "A translucent acoustic dome with graduated inner shells and a calm luminous core, drawn directly from the name Gradium.",
+        "why": "Gradium combines the idea of graduated acoustic steps with a quiet radiant core, mirroring how its foundational models layer speech-to-text, voice design, and synthesis into a single low-latency pipeline. Its smoked translucent shell directly echoes the frosted liquid-glass audio players and dark negative space of the Gradium interface.",
+        "personality": "Composed, precise, and always ready with the next turn in milliseconds.",
+        "file": "brand/mascot/candidates/r1-1.png"
+      },
+      {
+        "id": "b",
+        "name": "Sona",
+        "concept": "A soft three-lobed voice waveform shaped into a calm conversational companion, capturing live audio without resorting to cliché microphone icons.",
+        "why": "Gradium's product centers on natural, real-time spoken interaction—from live translation to expressive text-to-speech—making the sound wave itself the purest physical object of the brand. Its crisp hairline geometry and single live-status dot translate Gradium's clean technical UI and spectral particle demos into a silhouette that still reads clearly at 32 pixels.",
+        "personality": "Direct, articulate, and built to handle the messy pauses and interruptions of real human speech.",
+        "file": "brand/mascot/candidates/r1-2.png"
+      },
+      {
+        "id": "c",
+        "name": "Bela",
+        "concept": "A serene, pebble-compact beluga whale—nature's master of nuanced voice and real-time acoustic sensing in deep dark space.",
+        "why": "Belugas communicate effortlessly in dark water using subtle vocal modulation and low-latency acoustic feedback, matching Gradium's focus on expressive, production-ready voice agents and on-device audio models. Its bright alabaster presence stands out calmly against Gradium's Deep Ink canvas while carrying the brand's quiet confidence for developers and enterprises.",
+        "personality": "Quietly intelligent, unhurried, and engineered for clear communication under real-world conditions.",
+        "file": "brand/mascot/candidates/r1-3.png"
+      }
+    ]
+  },
+  "visuals": [
+    {
+      "id": "gradium-tts-product-sheet",
+      "title": "Gradium Text-to-Speech core capabilities",
+      "kind": "sheet",
+      "request": "Product sheet diagram of Gradium Text-to-Speech: the product name in the center with four feature callouts around it: 50ms first audio: First audio chunk arrives around 50ms; Hard-case pronunciation: Reads phone numbers and alphanumeric text; 1,400+ multilingual voices: 28 accents across five languages; Expressive natural speech: High naturalness and expressivity across languages\n\nPrimary color #aed2ff for emphasis. Design system of Gradium: background #121314, cards #1d1e21, text #f2f2f2, secondary text #7e7e7e, lines #37383a, secondary #d895ff, accent #daff52. Fonts: favorit for display, IBM Plex Sans for body text, IBM Plex Mono for numbers and code. Corner radius 8px, pill-shaped tags. Tone: technical, direct, evidence-driven; calm, airy, soft, restrained.",
+      "basedOn": "Text-to-Speech (TTS) product description and features (~50ms latency, naturalness and expressivity, hard-case phone numbers and alphanumeric text) and voice catalog proof point (1,400+ voices spanning 28 accents across five languages).",
+      "checkScore": 100,
+      "file": "visuals/gradium-tts-product-sheet.svg"
+    },
+    {
+      "id": "gradbot-voice-agent-flow",
+      "title": "How Gradbot real-time voice agents work",
+      "kind": "flow",
+      "request": "Flowchart of how Gradbot voice agents work: Live audio streams to Gradium API -> Gradium STT transcribes speech live -> Gradbot coordinates flow and tool calls -> Gradbot handles conversational interruptions -> Gradium TTS synthesizes natural speech -> First audio chunk arrives in 50ms\n\nPrimary color #aed2ff for emphasis. Design system of Gradium: background #121314, cards #1d1e21, text #f2f2f2, secondary text #7e7e7e, lines #37383a, secondary #d895ff, accent #daff52. Fonts: favorit for display, IBM Plex Sans for body text, IBM Plex Mono for numbers and code. Corner radius 8px, pill-shaped tags. Tone: technical, direct, evidence-driven; calm, airy, soft, restrained.",
+      "basedOn": "Gradbot product features (wires transport layer between STT and TTS models, handles conversational interruptions, conversation flow, and tool call coordination), Speech-to-Text live streaming transcription, and Text-to-Speech ~50ms first audio chunk latency.",
+      "checkScore": 100,
+      "file": "visuals/gradbot-voice-agent-flow.svg"
+    },
+    {
+      "id": "voice-ai-competitive-matrix",
+      "title": "Gradium position in real-time voice AI",
+      "kind": "matrix",
+      "request": "2x2 matrix of real-time voice AI platforms, horizontal axis from Full agent pipeline to Dedicated speech API, vertical axis from Cloud-only to Cloud and on-device: Gradium in top right; Deepgram in bottom right; OpenAI in bottom left; Retell AI in bottom left\n\nPrimary color #aed2ff for emphasis. Design system of Gradium: background #121314, cards #1d1e21, text #f2f2f2, secondary text #7e7e7e, lines #37383a, secondary #d895ff, accent #daff52. Fonts: favorit for display, IBM Plex Sans for body text, IBM Plex Mono for numbers and code. Corner radius 8px, pill-shaped tags. Tone: technical, direct, evidence-driven; calm, airy, soft, restrained.",
+      "basedOn": "Cekura outside view and competitor positioning noting Gradium stands out as a low-latency multilingual speech layer and is the only platform on its 10-provider voice API list offering on-device TTS (Phonon), compared to Deepgram on transcription APIs, OpenAI on full pipeline capability, and Retell AI as a full phone agent platform.",
+      "checkScore": 100,
+      "file": "visuals/voice-ai-competitive-matrix.svg"
+    },
+    {
+      "id": "gradium-geographic-footprint",
+      "title": "Gradium offices and data residency regions",
+      "kind": "map",
+      "request": "Map of Europe and the United States marking Paris, France as headquarters and EU-pinned processing; San Francisco Bay Area as US office; United States as US data residency\n\nPrimary color #aed2ff for emphasis. Design system of Gradium: background #121314, cards #1d1e21, text #f2f2f2, secondary text #7e7e7e, lines #37383a, secondary #d895ff, accent #daff52. Fonts: favorit for display, IBM Plex Sans for body text, IBM Plex Mono for numbers and code. Corner radius 8px, pill-shaped tags. Tone: technical, direct, evidence-driven; calm, airy, soft, restrained.",
+      "basedOn": "Company overview headquarters (Paris, France, with a San Francisco Bay Area office), European data residency differentiator (built in Paris with EU-pinned processing), and Bland AI outside view (EU/US data residency).",
+      "checkScore": 100,
+      "file": "visuals/gradium-geographic-footprint.svg"
+    },
+    {
+      "id": "gradium-company-timeline",
+      "title": "Gradium key company milestones",
+      "kind": "timeline",
+      "request": "Timeline of Gradium milestones: 2025 Founded by Kyutai founding team; December 2025 Launched publicly; July 2026 Seed extended to $100M with NVIDIA; October 19, 2026 Eden AI verifies 70ms EU latency; October 26, 2026 Yampa voice agent partnership announced\n\nPrimary color #aed2ff for emphasis. Design system of Gradium: background #121314, cards #1d1e21, text #f2f2f2, secondary text #7e7e7e, lines #37383a, secondary #d895ff, accent #daff52. Fonts: favorit for display, IBM Plex Sans for body text, IBM Plex Mono for numbers and code. Corner radius 8px, pill-shaped tags. Tone: technical, direct, evidence-driven; calm, airy, soft, restrained.",
+      "basedOn": "Dated events in overview (founded in 2025, launched publicly in December 2025, seed funding extended to $100 million in July 2026 with NVIDIA), Eden AI independent test (October 19, 2026, 70ms first audio chunk from France), and Yampa partnership announcement (October 26, 2026).",
+      "checkScore": 100,
+      "file": "visuals/gradium-company-timeline.svg"
+    },
+    {
+      "id": "gradium-customer-network",
+      "title": "Who uses Gradium voice AI",
+      "kind": "infographic",
+      "request": "Network diagram of who uses Gradium for what, with Gradium in the center: AI agent developers -> Build real-time voice agents; Customer care teams -> Deploy voice agents for support; Gaming teams -> Add natural real-time voice interactions; Language learning apps -> Deliver multilingual speech and translation; Healthcare organizations -> Run EU-pinned regulated voice workloads. Named customers: Yampa, Eden AI, Hugging Face, Arm, Qualcomm, Ollama.\n\nPrimary color #aed2ff for emphasis. Design system of Gradium: background #121314, cards #1d1e21, text #f2f2f2, secondary text #7e7e7e, lines #37383a, secondary #d895ff, accent #daff52. Fonts: favorit for display, IBM Plex Sans for body text, IBM Plex Mono for numbers and code. Corner radius 8px, pill-shaped tags. Tone: technical, direct, evidence-driven; calm, airy, soft, restrained.",
+      "basedOn": "Ideal customer segments (developers and enterprises across AI agents, customer care, gaming, language learning/education, and healthcare), European data residency messaging for regulated voice workloads, and named customers/partners (Yampa, Eden AI, Hugging Face, Arm, Qualcomm, Ollama).",
+      "checkScore": 100,
+      "file": "visuals/gradium-customer-network.svg"
+    }
+  ]
+}

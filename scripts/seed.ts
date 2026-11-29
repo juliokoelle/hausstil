@@ -1,13 +1,17 @@
 // Runs before the server starts: an empty data folder (a new volume) gets the demo brands.
 // A folder that already holds a version store is left alone.
-import { cp, mkdir, readdir, rename, rm } from "node:fs/promises";
+import { cp, mkdir, readdir, readFile, rename, rm, writeFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import path from "node:path";
 
 const root = path.join(import.meta.dirname, "..");
 const data = path.join(root, "data");
-// INHERIT_RESEED=1 replaces the data with the seed once, e.g. after the demo brands were finished.
-const reseed = process.env.INHERIT_RESEED === "1";
+// INHERIT_RESEED=<value> replaces the data with the seed once, e.g. after the demo brands were finished. The value
+// is kept in data/.reseed: Docker keeps a container's variables over a restart, and a restart must not wipe what
+// was built since. Only a new value reseeds again.
+const reseedWith = process.env.INHERIT_RESEED?.trim() || null;
+const marker = path.join(data, ".reseed");
+const reseed = reseedWith !== null && (existsSync(marker) ? (await readFile(marker, "utf8")).trim() : null) !== reseedWith;
 if (existsSync(path.join(data, "hausstil.sqlite")) && !reseed) {
   console.log("data/ already has brands, seed skipped");
 } else if (existsSync(path.join(root, "seed", "hausstil.sqlite"))) {
@@ -17,6 +21,7 @@ if (existsSync(path.join(data, "hausstil.sqlite")) && !reseed) {
     for (const entry of await readdir(data)) await rm(path.join(data, entry), { recursive: true, force: true });
   }
   await cp(path.join(root, "seed"), data, { recursive: true });
+  if (reseedWith !== null) await writeFile(marker, reseedWith);
   console.log("data/ seeded with the demo brands");
 }
 

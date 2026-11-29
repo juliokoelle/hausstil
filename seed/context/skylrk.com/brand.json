@@ -1,0 +1,403 @@
+{
+  "identity": {
+    "slug": "skylrk",
+    "name": "SKYLRK",
+    "oneLine": "Justin Bieber's minimalist drop-based streetwear label with an atmospheric, liquid-glass storefront.",
+    "audience": "Streetwear collectors, minimalist fashion enthusiasts, and Justin Bieber's global fanbase shopping limited-release apparel, footwear, and accessories.",
+    "sourceUrl": "https://skylrk.com/",
+    "extends": null
+  },
+  "tokens": {
+    "colors": [
+      {
+        "hex": "#677f90",
+        "name": "Slate Blue",
+        "role": "primary",
+        "usage": "Primary dark brand accent, button labels, and numerals placed on Cloud White badges and controls (--color-dark-blue).",
+        "source": "site"
+      },
+      {
+        "hex": "#fbfbfb",
+        "name": "Cloud White",
+        "role": "text",
+        "usage": "Primary foreground text over dark atmospheric canvases, 1px hairline borders, solid light pills, and translucent glass fills at 20% (#fbfbfb33) or 80% (#fbfbfbcc) opacity (--color-white).",
+        "source": "site"
+      },
+      {
+        "hex": "#f7fcff",
+        "name": "Sky Mist",
+        "role": "background",
+        "usage": "Cool ice-tinted light canvas background token for bright states and drawers (--color-light-blue).",
+        "source": "site"
+      },
+      {
+        "hex": "#f1f5f7",
+        "name": "Baby Blue",
+        "role": "surface",
+        "usage": "Soft cool-gray surface fill for secondary panels and light UI containers (--baby-blue).",
+        "source": "site"
+      },
+      {
+        "hex": "#b3bfc7",
+        "name": "Steel Mist",
+        "role": "muted",
+        "usage": "Inactive controls, disabled icons, and de-emphasized metadata (--color-blue-inactive).",
+        "source": "site"
+      }
+    ],
+    "typography": {
+      "families": [
+        {
+          "name": "Suisse Intl",
+          "role": "heading",
+          "fallback": "sans-serif"
+        },
+        {
+          "name": "Suisse Intl Mono",
+          "role": "mono",
+          "fallback": "monospace"
+        }
+      ],
+      "scale": [
+        {
+          "name": "h2",
+          "sizePx": 16,
+          "weight": 600,
+          "lineHeight": 1,
+          "letterSpacing": "normal"
+        },
+        {
+          "name": "h3",
+          "sizePx": 14,
+          "weight": 600,
+          "lineHeight": 1.2,
+          "letterSpacing": "normal"
+        },
+        {
+          "name": "body",
+          "sizePx": 10,
+          "weight": 400,
+          "lineHeight": 1.4,
+          "letterSpacing": "normal"
+        }
+      ]
+    },
+    "spacing": {
+      "basePx": 4,
+      "scale": [
+        4,
+        8,
+        12,
+        16,
+        24,
+        32,
+        48
+      ]
+    },
+    "radii": {
+      "smallPx": 4,
+      "mediumPx": 8,
+      "largePx": 22,
+      "pill": true
+    },
+    "gradients": [],
+    "material": {
+      "glass": true,
+      "grain": true
+    },
+    "motion": {
+      "easing": [
+        {
+          "name": "ease-out",
+          "value": "cubic-bezier(0.23, 1, 0.32, 1)"
+        },
+        {
+          "name": "ease-in-out",
+          "value": "cubic-bezier(0.77, 0, 0.175, 1)"
+        },
+        {
+          "name": "ease-in-out-smooth",
+          "value": "cubic-bezier(0.76, 0, 0.24, 1)"
+        },
+        {
+          "name": "ease-in",
+          "value": "cubic-bezier(0.4, 0, 1, 1)"
+        }
+      ],
+      "durationsMs": [
+        {
+          "name": "fast",
+          "ms": 150
+        },
+        {
+          "name": "normal",
+          "ms": 200
+        },
+        {
+          "name": "medium",
+          "ms": 250
+        },
+        {
+          "name": "slow",
+          "ms": 350
+        },
+        {
+          "name": "nav",
+          "ms": 400
+        }
+      ],
+      "principle": "Navigation and spatial surfaces glide smoothly into place with an exponential ease-out over 350–400ms while utility controls respond crisply in 150–200ms."
+    }
+  },
+  "assets": {
+    "logos": [
+      {
+        "kind": "svg",
+        "svg": "<svg class=\"w-full max-w-[220px]\" viewBox=\"0 0 220 20\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n  <g clip-path=\"url(#clip0_6_1527)\">\n  <path d=\"M103.554 -4.58308e-05C103.057 -4.58308e-05 102.572 0.147244 102.161 0.42379L98.7127 2.73535C95.0048 5.22426 90.1358 5.23326 86.4161 2.76541L82.8761 0.41778C82.4648 0.144239 81.9769 -0.00305176 81.4799 -0.00305176C79.0347 -0.00305176 78.0407 3.09606 80.0406 4.48178L86.6753 9.07485C88.4559 10.3073 89.5139 12.3152 89.5139 14.4555V16.8302C89.5139 18.4564 90.8525 19.773 92.5019 19.773C94.1514 19.773 95.4896 18.4533 95.4896 16.8302V14.4464C95.4896 12.3092 96.5448 10.3073 98.3132 9.07485L104.981 4.43371C106.957 3.05999 105.969 -0.00305176 103.551 -0.00305176L103.554 -4.58308e-05Z\" fill=\"currentColor\"></path>\n  <path d=\"M139.829 14.7351H129.081C125.679 14.7351 122.919 12.0177 122.919 8.6631V2.87367C122.919 1.28654 121.614 0 120.005 0C118.395 0 117.09 1.28654 117.09 2.87367V18.1708C117.09 19.0576 117.818 19.776 118.718 19.776H139.826C141.237 19.776 142.384 18.6458 142.384 17.254C142.384 15.8623 141.237 14.7321 139.826 14.7321L139.829 14.7351Z\" fill=\"currentColor\"></path>\n  <path d=\"M63.9665 7.48475L67.6191 4.88765C69.7715 3.35461 68.6712 0 66.0154 0C65.4117 0 64.8262 0.195385 64.3478 0.559101L57.4022 5.81648C56.3533 6.61003 55.0665 7.04289 53.7433 7.04289H50.9383C48.5875 7.04289 46.6789 5.1642 46.6789 2.84361C46.6789 1.27451 45.3861 0 43.7916 0C42.197 0 40.9043 1.27451 40.9043 2.84361V16.9324C40.9043 18.5045 42.197 19.776 43.7916 19.776C45.3861 19.776 46.6789 18.5015 46.6789 16.9324C46.6789 14.6148 48.5847 12.7331 50.9383 12.7331H53.7556C55.1305 12.7331 56.4662 13.199 57.5334 14.0527L63.9057 19.1327C64.4268 19.5505 65.0795 19.776 65.7531 19.776C68.5736 19.776 69.7747 16.238 67.5184 14.5667L63.9207 11.9005C62.4237 10.7913 62.4451 8.56689 63.9665 7.48475Z\" fill=\"currentColor\"></path>\n  <path d=\"M218.756 14.5667L215.158 11.9005C213.661 10.7913 213.682 8.56689 215.204 7.48475L218.856 4.88765C221.009 3.35461 219.912 0 217.253 0C216.649 0 216.064 0.195385 215.585 0.559101L208.64 5.81648C207.591 6.61003 206.304 7.04289 204.981 7.04289H202.176C199.825 7.04289 197.917 5.1642 197.917 2.84361C197.917 1.27451 196.624 0 195.029 0C193.434 0 192.142 1.27451 192.142 2.84361V16.9324C192.142 18.5045 193.434 19.776 195.029 19.776C196.624 19.776 197.917 18.5015 197.917 16.9324C197.917 14.6148 199.822 12.7331 202.176 12.7331H204.993C206.368 12.7331 207.7 13.199 208.771 14.0527L215.143 19.1327C215.664 19.5505 216.317 19.776 216.99 19.776C219.811 19.776 221.012 16.238 218.756 14.5667Z\" fill=\"currentColor\"></path>\n  <path d=\"M175.098 12.162C175.988 11.9425 176.61 11.6299 177.177 11.2452C178.479 10.3584 179.427 8.56088 179.302 6.32146C179.095 2.66324 177.351 0.447876 173.137 0.447876H156.332C154.704 0.447876 153.38 1.74944 153.38 3.35461V16.9234C153.38 18.4143 154.542 19.7038 156.054 19.77C157.661 19.8421 158.902 18.4804 158.987 17.0105C159.109 14.4315 162.445 13.1509 164.918 13.8032C167.594 14.5096 175.311 19.4183 175.311 19.4183C175.708 19.6527 176.159 19.779 176.622 19.779C179.19 19.779 180.126 16.4424 177.921 15.1438L174.952 13.3253C174.442 13.0517 174.537 12.3003 175.101 12.162H175.098ZM171.994 8.50077H160.597C159.71 8.50077 158.987 7.79136 158.987 6.91363C158.987 6.03591 159.692 5.36557 160.557 5.36557H171.964C173.107 5.36557 173.61 5.8886 173.61 6.93167C173.61 7.9747 173.165 8.49774 171.991 8.49774L171.994 8.50077Z\" fill=\"currentColor\"></path>\n  <path d=\"M22.5902 9.09861L9.92493 6.57664C9.52249 6.50451 9.16574 6.25199 9.16574 5.81613C9.16574 5.81613 9.16574 5.08268 10.0378 5.08268L25.5538 5.24802C27.1453 5.24802 28.432 4.28313 28.432 2.83727C28.432 1.39141 27.4258 0.378418 25.7184 0.378418H6.14425C3.35448 0.378418 0.171387 2.0407 0.171387 5.18489C0.171387 8.32909 2.53126 9.74489 6.20217 10.5445L19.4468 13.346C20.084 13.5083 20.2639 13.854 20.2639 14.2057C20.2639 14.7197 19.834 14.9872 19.3157 14.9752L2.92458 14.6085C1.53121 14.6085 0.244561 15.5764 0.296393 17.2777C0.296393 18.7597 1.52816 19.7727 3.03434 19.7727H22.7884C26.2093 19.7727 28.8436 17.4341 28.8436 14.5063C28.8436 11.3591 25.6971 9.67875 22.5963 9.10161L22.5902 9.09861Z\" fill=\"currentColor\"></path>\n  </g>\n  <defs>\n  <clipPath id=\"clip0_6_1527\">\n  <rect width=\"220\" height=\"20\" fill=\"white\"></rect>\n  </clipPath>\n  </defs>\n</svg>",
+        "onBackground": "dark"
+      },
+      {
+        "kind": "svg",
+        "svg": "<svg width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\">\n  <circle cx=\"10\" cy=\"6\" r=\"3\"></circle>\n  <path d=\"M10 11a7 7 0 0 0-7 7h14a7 7 0 0 0-7-7Z\"></path>\n</svg>",
+        "onBackground": "dark"
+      }
+    ],
+    "mascot": {
+      "name": "Loft",
+      "personality": "Unbothered, heavy-fabric calm, always dressed for the release and saying nothing extra.",
+      "images": [
+        {
+          "expression": "main",
+          "path": "brand/mascot/candidates/r1-2.png"
+        }
+      ]
+    },
+    "imagery": [
+      "Present apparel as isolated, transparent-background studio cutouts floating asymmetrically across a full-bleed atmospheric sky canvas rather than inside conventional e-commerce grids.",
+      "Modulate garment contrast and opacity across the canvas so foreground pieces appear vivid and crisp while distant pieces recede softly into the atmospheric mist.",
+      "Layer tactile, fine-grained film noise over atmospheric sky backdrops so tonal transitions feel analog and physical rather than flat digital vectors."
+    ]
+  },
+  "voice": {
+    "traits": [
+      "minimal",
+      "utilitarian",
+      "enigmatic",
+      "drop-driven"
+    ],
+    "do": [
+      "Set storefront prompts, status indicators, and utility controls in stark uppercase micro-copy.",
+      "Keep transactional copy brutally concise—typically two to seven words—with zero filler.",
+      "Frame technical utility selectors and release markers with spare punctuation such as square brackets ([ €EUR ]).",
+      "Communicate inventory and release states plainly without hype adjectives."
+    ],
+    "dont": [
+      "Write explanatory marketing paragraphs or brand manifestos on storefront surfaces.",
+      "Use exclamation marks, promotional urgency clichés, or playful emojis in web UI copy.",
+      "Mix conversational sentence-case slogans with technical monospace labels.",
+      "Clutter floating product displays with prices, badges, or verbose descriptions before interaction."
+    ],
+    "examples": [
+      "SOLD OUT",
+      "SIGN UP TO BE NEXT ON THE LIST",
+      "OFFICIAL WEB STORE"
+    ]
+  },
+  "rules": [
+    {
+      "id": "r1",
+      "area": "color",
+      "text": "Use #fbfbfb (--color-white) for all foreground text, icons, and 1px hairline borders over dark or atmospheric backgrounds; never substitute pure #ffffff.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r2",
+      "area": "color",
+      "text": "Use #677f90 (--color-dark-blue) for text and numerals set against #fbfbfb or #f7fcff light surfaces, such as the cart counter badge and light utility buttons.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r3",
+      "area": "color",
+      "text": "Apply #b3bfc7 (--color-blue-inactive) exclusively to inactive controls and muted states, and use #f7fcff or #f1f5f7 for cool-tinted light containers.",
+      "source": "extracted",
+      "confidence": 0.85,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r4",
+      "area": "typography",
+      "text": "Pair Suisse Intl (600 weight, 14px–16px) for headings and primary interactive controls with Suisse Intl Mono (400 weight, 10px/14px) for form prompts, metadata, and utility labels.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r5",
+      "area": "typography",
+      "text": "Format utility copy, input placeholders, status tags, and currency toggles in all-caps Suisse Intl Mono (e.g., EMAIL, [ €EUR ], SOLD OUT).",
+      "source": "extracted",
+      "confidence": 0.9,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r6",
+      "area": "layout",
+      "text": "Group primary navigation in floating top-left liquid-glass pill capsules (22px radius, #fbfbfb33 fill, multi-layer sRGB inset specular shadow) balanced by minimal outlined controls at the top-right.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r7",
+      "area": "layout",
+      "text": "Build component spacing on a 4px base grid (--spacing: 0.25rem) with 16px horizontal button padding and 24px structural margins; use 4px radius for inputs, 8px for panels, and 22px or 50% for pills and circular badges.",
+      "source": "extracted",
+      "confidence": 0.9,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r8",
+      "area": "imagery",
+      "text": "Float isolated garment cutouts directly over a full-bleed grainy blue atmospheric backdrop with staggered depths and generous negative space rather than boxed product cards.",
+      "source": "extracted",
+      "confidence": 0.9,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r9",
+      "area": "imagery",
+      "text": "Apply a visible, uniform fine film grain over atmospheric sky backgrounds so surface transitions retain analog texture.",
+      "source": "extracted",
+      "confidence": 0.9,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r10",
+      "area": "motion",
+      "text": "Animate navigation and surface transitions with cubic-bezier(0.23, 1, 0.32, 1) at 400ms (--duration-nav) or 350ms (--duration-slow), reserving 150ms–200ms for hover and input states.",
+      "source": "extracted",
+      "confidence": 0.9,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r11",
+      "area": "logo",
+      "text": "Render the wide Cloud White (#fbfbfb) SKYLRK wordmark inside its translucent liquid-glass pill over dark or mid-tone atmospheric backgrounds to preserve crisp specular contrast.",
+      "source": "extracted",
+      "confidence": 0.9,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r12",
+      "area": "voice",
+      "text": "Keep all interface copy uppercase, deadpan, and under eight words, using bracketed utility tokens ([ €EUR ]) and plain inventory labels (SOLD OUT) with no exclamation points.",
+      "source": "extracted",
+      "confidence": 0.9,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r13",
+      "area": "voice",
+      "text": "Use neutral, factual language with zero exclamation marks, no superlatives, and sentence-case copy.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r14",
+      "area": "layout",
+      "text": "Restrict card content to headline, single-sentence subhead, and CTA with 0 bullets and padding >= 32px.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r15",
+      "area": "layout",
+      "text": "Set border-radius to >= 20px on the card container and 9999px on the CTA button.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r16",
+      "area": "color",
+      "text": "Fill 100% of the card background with the primary brand color and pair it with high-contrast text and inverted CTA styling (>= 4.5:1 contrast ratio).",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    }
+  ],
+  "examples": [],
+  "audit": [
+    {
+      "kind": "drift",
+      "area": "color",
+      "finding": "Hardcoded pure white (#ffffff) drifts from the intentional Cloud White (#fbfbfb) token.",
+      "evidence": "Color cluster pairs #fbfbfb (weight 1.914, --color-white) with un-tokenized #ffffff (weight 0.182, applied across all 5 measured anchor links).",
+      "suggestion": "Replace hardcoded #ffffff link colors with var(--color-white) (#fbfbfb) so all light text and borders share one consistent neutral white."
+    },
+    {
+      "kind": "drift",
+      "area": "layout",
+      "finding": "Small corner radii drift between 3px and 4px, while --radius-md and --radius-lg duplicate 8px and omit the 22px pill radius.",
+      "evidence": "Measured radii include 4px (0.333, --radius-sm), 3px (0.167), and 22px (0.333), while CSS variables define both --radius-md: 8px and --radius-lg: .5rem (8px).",
+      "suggestion": "Consolidate 3px radii onto --radius-sm (4px), assign --radius-lg to 16px or 22px (or add --radius-pill: 22px), and remove the duplicate 8px token."
+    },
+    {
+      "kind": "drift",
+      "area": "motion",
+      "finding": "Generic browser 'ease' transitions coexist with bespoke cubic-bezier motion tokens.",
+      "evidence": "Measured transitions use generic ease (35.9% weight) alongside --ease-out cubic-bezier(0.23, 1, 0.32, 1) (45.3%) and --ease-in-out cubic-bezier(0.77, 0, 0.175, 1) (18.8%).",
+      "suggestion": "Replace all generic ease declarations with var(--ease-out) or var(--ease-in-out-smooth) so every motion follows a unified deceleration curve."
+    },
+    {
+      "kind": "intentional",
+      "area": "layout",
+      "finding": "Liquid-glass navigation pills over a grainy atmospheric canvas form the signature visual system.",
+      "evidence": "Top-left capsules combine #fbfbfb33 fill, 22px border-radius, and a 10-layer sRGB inset/outer specular shadow over a full-bleed stippled sky background.",
+      "suggestion": "Promote the 10-layer liquid-glass box-shadow into a dedicated CSS custom property (e.g., --shadow-glass) paired with --glassy so future modals and tooltips reuse it verbatim."
+    },
+    {
+      "kind": "conflict",
+      "area": "typography",
+      "finding": "A 10px monospace body baseline risks readability on longer pages, and the skip-link button uses 0px radius against the 4px input/control system.",
+      "evidence": "Measured body is Suisse Intl Mono at 10px/14px (24.8% weight) with an outlier 12px size (0.8%), while the 'Skip to content' button uses radius: 0px.",
+      "suggestion": "Keep 10px Suisse Intl Mono for uppercase micro-labels and metadata, establish a 12px–14px body scale for multi-line product or checkout copy, and apply var(--radius-sm) to utility buttons."
+    }
+  ],
+  "taste": [
+    {
+      "axis": "tone",
+      "choice": "a",
+      "label": "Calm",
+      "rule": "Use neutral, factual language with zero exclamation marks, no superlatives, and sentence-case copy."
+    },
+    {
+      "axis": "density",
+      "choice": "a",
+      "label": "Airy",
+      "rule": "Restrict card content to headline, single-sentence subhead, and CTA with 0 bullets and padding >= 32px."
+    },
+    {
+      "axis": "shape",
+      "choice": "a",
+      "label": "Soft",
+      "rule": "Set border-radius to >= 20px on the card container and 9999px on the CTA button."
+    },
+    {
+      "axis": "color",
+      "choice": "b",
+      "label": "Vivid",
+      "rule": "Fill 100% of the card background with the primary brand color and pair it with high-contrast text and inverted CTA styling (>= 4.5:1 contrast ratio)."
+    }
+  ],
+  "version": "1.0",
+  "parentVersion": null,
+  "createdAt": "2026-11-29T07:33:04.610Z"
+}

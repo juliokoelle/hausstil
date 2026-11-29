@@ -1,0 +1,82 @@
+{
+  "mascot": {
+    "name": "Teo",
+    "concept": "A poised geometric balance-disc character born from Cortea's bisected circular mark, held in calm alignment by a straight horizontal datum bar.",
+    "personality": "Measured, impartial, and quietly thorough, keeping every figure aligned without ever taking judgment away from the auditor.",
+    "why": "Cortea's brand mark pairs an open ring with a horizontal dividing rule and a clean left-side notch, directly evoking precision alignment across lines of financial data. Turning that geometry into a quiet standing figure anchors the mascot in the firm's own identity while reflecting the clear, standards-driven quality layer auditors rely on.",
+    "chosen": "a",
+    "options": [
+      {
+        "id": "a",
+        "name": "Teo",
+        "concept": "A poised geometric balance-disc character born from Cortea's bisected circular mark, held in calm alignment by a straight horizontal datum bar.",
+        "why": "Cortea's brand mark pairs an open ring with a horizontal dividing rule and a clean left-side notch, directly evoking precision alignment across lines of financial data. Turning that geometry into a quiet standing figure anchors the mascot in the firm's own identity while reflecting the clear, standards-driven quality layer auditors rely on.",
+        "personality": "Measured, impartial, and quietly thorough, keeping every figure aligned without ever taking judgment away from the auditor.",
+        "file": "brand/mascot/candidates/r1-1.png"
+      },
+      {
+        "id": "b",
+        "name": "Nora",
+        "concept": "An upright, neatly bound archival working-paper folio with a single raised index tab, embodying the financial reports and trial balances reviewed inside Cortea.",
+        "why": "Cortea's AI quality agents inspect real annual reports, notes checklists, and tabbed trial balance workbooks like TB 25.xlsx to surface discrepancies with traceable evidence. Translating that tabbed audit dossier into a composed desk companion turns the core artifact of financial and IT engagements into an approachable, trustworthy guide.",
+        "personality": "Orderly, transparent, and calmly accountable, presenting every verification in its exact place with complete traceability.",
+        "file": "brand/mascot/candidates/r1-2.png"
+      },
+      {
+        "id": "c",
+        "name": "Bram",
+        "concept": "A still, upright European hare seated in quiet vigilance, carrying the composed, sharp-eyed judgment of an experienced audit partner.",
+        "why": "Cortea serves European and UK audit firms that value calm authority, editorial restraint, and human oversight over loud sci-fi AI tropes. A seated hare remains poised and alert across wide ground, catching subtle irregularities early without haste—mirroring how Cortea's agents monitor audit quality in the background.",
+        "personality": "Unhurried, perceptive, and grounded, catching the smallest discrepancy across the full engagement without ever raising its voice.",
+        "file": "brand/mascot/candidates/r1-3.png"
+      }
+    ]
+  },
+  "visuals": [
+    {
+      "id": "audit-quality-agents-sheet",
+      "title": "Cortea Audit Quality Agents capabilities",
+      "kind": "sheet",
+      "request": "Product sheet diagram of Cortea Audit Quality Agents: the product name in the center with 4 feature callouts around it: Figure cross-checking: checks figures, disclosures, and documentation; Issue detection: identifies inconsistencies and missing information; Compliance flagging: flags filing and compliance issues; Existing workflow fit: works alongside current audit systems.\n\nAccent color #163449 for emphasis. Design system of Cortea: primary #151514, secondary #193c24, background #fdfcf8, cards #f1f0ed, cards #f6f1e0, secondary text #5b5a58. Fonts: Tiempos Text for headings, ABC Diatype for body text, ABCDiatype Mono for numbers and code. Corner radius 10px, pill-shaped tags. Tone: Authoritative, Precise, Calm; calm, airy, crisp, restrained.",
+      "basedOn": "Flagship product Audit Quality Agents and its four documented features: cross-checking figures, disclosures, and documentation; identifying inconsistencies and missing information; flagging filing discrepancies and potential compliance issues; working alongside existing audit systems and workflows.",
+      "checkScore": 100,
+      "file": "visuals/audit-quality-agents-sheet.svg"
+    },
+    {
+      "id": "cortea-audit-workflow",
+      "title": "How Cortea supports audit review workflows",
+      "kind": "flow",
+      "request": "Flowchart of how Cortea works: Collect engagement files and documents -> Run risk analysis and audit planning -> Cross-check figures, disclosures, and evidence -> Flag inconsistencies and compliance issues -> Produce verifiable logic path and trail -> Certified auditor reviews and signs off.\n\nAccent color #163449 for emphasis. Design system of Cortea: primary #151514, secondary #193c24, background #fdfcf8, cards #f1f0ed, cards #f6f1e0, secondary text #5b5a58. Fonts: Tiempos Text for headings, ABC Diatype for body text, ABCDiatype Mono for numbers and code. Corner radius 10px, pill-shaped tags. Tone: Authoritative, Precise, Calm; calm, airy, crisp, restrained.",
+      "basedOn": "Product workflow across Audit Workflow and Collaboration (file requests tracking), Financial Audits (risk analysis and audit planning, financial data validation, evidence testing), Audit Quality Agents (cross-checking and flagging issues), White Box AI verifiable logic path and full audit trail, and keeping sign-off control with certified auditors.",
+      "checkScore": 100,
+      "file": "visuals/cortea-audit-workflow.svg"
+    },
+    {
+      "id": "cortea-markets-map",
+      "title": "Cortea headquarters and audit expansion markets",
+      "kind": "map",
+      "request": "Map of Europe and the United States marking Berlin, Germany as headquarters and German market; United Kingdom as UK audit expansion market; Europe as audit firm collaboration region; United States as US audit expansion market.\n\nAccent color #163449 for emphasis. Design system of Cortea: primary #151514, secondary #193c24, background #fdfcf8, cards #f1f0ed, cards #f6f1e0, secondary text #5b5a58. Fonts: Tiempos Text for headings, ABC Diatype for body text, ABCDiatype Mono for numbers and code. Corner radius 10px, pill-shaped tags. Tone: Authoritative, Precise, Calm; calm, airy, crisp, restrained.",
+      "basedOn": "Headquarters in Berlin, Germany; Audit Quality Agents developed in collaboration with audit firms across the UK and Europe; expansion in the UK, Germany, and the US.",
+      "checkScore": 100,
+      "file": "visuals/cortea-markets-map.svg"
+    },
+    {
+      "id": "cortea-milestones-timeline",
+      "title": "Cortea founding and funding milestones",
+      "kind": "timeline",
+      "request": "Timeline of Cortea milestones: 2024 Founded in Berlin, Germany; March 2025 €3.1 million seed, Cherry Ventures; June 2026 €12 million Seed, Dawn Capital.\n\nAccent color #163449 for emphasis. Design system of Cortea: primary #151514, secondary #193c24, background #fdfcf8, cards #f1f0ed, cards #f6f1e0, secondary text #5b5a58. Fonts: Tiempos Text for headings, ABC Diatype for body text, ABCDiatype Mono for numbers and code. Corner radius 10px, pill-shaped tags. Tone: Authoritative, Precise, Calm; calm, airy, crisp, restrained.",
+      "basedOn": "Company overview dates: founded in 2024 in Berlin, Germany; €3.1 million seed round led by Cherry Ventures in March 2025; €12 million Seed round led by Dawn Capital with Cherry Ventures in June 2026.",
+      "checkScore": 100,
+      "file": "visuals/cortea-milestones-timeline.svg"
+    },
+    {
+      "id": "cortea-users-network",
+      "title": "Audit teams and firms using Cortea",
+      "kind": "infographic",
+      "request": "Network diagram of who uses Cortea for what, with Cortea in the center: Financial auditors -> validate financial data and disclosures; IT auditors -> review system documentation and controls; Statutory audit teams -> review audit reports before sign-off; Audit engagement teams -> coordinate file requests and milestones. Named customers: dhpg, PSP Munich, Forvis Mazars, ETL Wirtschaftsprüfung, GVB.\n\nAccent color #163449 for emphasis. Design system of Cortea: primary #151514, secondary #193c24, background #fdfcf8, cards #f1f0ed, cards #f6f1e0, secondary text #5b5a58. Fonts: Tiempos Text for headings, ABC Diatype for body text, ABCDiatype Mono for numbers and code. Corner radius 10px, pill-shaped tags. Tone: Authoritative, Precise, Calm; calm, airy, crisp, restrained.",
+      "basedOn": "Ideal customer profile (financial and IT audit teams), product use cases across Financial Audits, IT Audits, Audit Quality Agents, and Audit Workflow and Collaboration, and the five named customers: dhpg, PSP Munich, Forvis Mazars, ETL Wirtschaftsprüfung, and GVB.",
+      "checkScore": 100,
+      "file": "visuals/cortea-users-network.svg"
+    }
+  ]
+}

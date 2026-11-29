@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Reno",
+    "concept": "A sturdy, forward-leaning chevron figure formed directly from the sweeping twin blades of Reonic's logo mark.",
+    "why": "Its curved double-chevron body lifts the exact directional geometry out of Reonic's app icon so the mascot reads as a native part of the operating system rather than an added graphic. Leaning calmly forward, it mirrors how Reonic guides renewable energy installers smoothly from initial lead to signed quote and completed build.",
+    "personality": "Gets every project moving from first roof scan to signed proposal without wasting a step.",
+    "form": "A compact, upright, softly rounded chevron block roughly as tall as it is wide, with a smoothly curved back, a sturdy rounded base, and a blunt forward-pointing prow. Its single distinctive detail is a recessed double-ribbon notch carved along its side that echoes the twin sweeping blades of the mark.",
+    "rendering": "Crisp flat vector illustration with zero gradients, solid matte ink fills, gently rounded corners, and a fine film-grain texture layered evenly across the surface under flat, shadowless lighting.",
+    "face": "Two vertical rounded-pill eyes in Pure White (#ffffff) set calmly toward the upper front edge, with no mouth.",
+    "colors": "Carbon Ink #1b1d20 for the main chevron body, Pure White #ffffff for the vertical pill eyes, Solar Amber #ee8038 strictly inside the recessed side notch as a warm accent, and Mist Hairline #e5e7eb for crisp outer edge separation against Warm Paper #fdfdfb.",
+    "id": "r1-1",
+    "round": 1,
+    "createdAt": "2026-11-28T23:37:31.986Z",
+    "file": "brand/mascot/candidates/r1-1.png",
+    "raw": "brand/mascot/candidates/r1-1.raw.jpg"
+  },
+  {
+    "name": "Kilo",
+    "concept": "A chunky, soft-cornered pitched roof block fitted with a neat dark solar array along one slope.",
+    "why": "Every workflow inside Reonic—from 3D PV planning and drone photogrammetry to kW sizing and customer proposals—centers on a real customer's roof. Turning the pitched roof and solar module into a compact companion grounds the AI platform in the physical trade installers practice every day.",
+    "personality": "Built for the field: checks the pitch, sizes the kW, and keeps every installation on schedule.",
+    "form": "A stout, symmetrical gable-roof block slightly wider than it is tall, with softly rounded eaves overhanging a short rectangular lower body and a gently peaked ridge. Its single distinctive detail is a raised solar panel slab divided into neat rectangular cells resting flush along the right roof slope.",
+    "rendering": "Matte 3D sculptural model with a smooth powder-coated ceramic and bead-blasted aluminum finish, completely free of glass or gloss, lit by soft diffuse overcast daylight with subtle ambient occlusion and a fine film-grain overlay.",
+    "face": "Two small, wide-set circular dot eyes in Carbon Ink (#1b1d20) centered on the front lower wall beneath the eaves, paired with a tiny, calm horizontal curve for a mouth in Warm Espresso (#2d1800).",
+    "colors": "Warm Paper #fdfdfb for the gable body, Pure White #ffffff for the softly lit upper overhang planes, Carbon Ink #1b1d20 for the solar panel slab and dot eyes, Mist Hairline #e5e7eb for the fine cell seams across the panel, Warm Espresso #2d1800 for the subtle mouth, and Solar Amber #ee8038 solely on the small rounded ridge cap at the roof peak.",
+    "id": "r1-2",
+    "round": 1,
+    "createdAt": "2026-11-28T23:37:31.987Z",
+    "file": "brand/mascot/candidates/r1-2.png",
+    "raw": "brand/mascot/candidates/r1-2.raw.jpg"
+  },
+  {
+    "name": "Bram",
+    "concept": "A plump, calm rooftop owl that surveys solar sites from above with quiet focus.",
+    "why": "Like Reonic's aerial drone models and automated lead scoring, an owl surveys every rooftop from above and spots what matters before a crew ever climbs a ladder. Its steady, unhurried presence reflects the pragmatic confidence of small and mid-sized renewable energy teams running their operations cleanly.",
+    "personality": "Keeps a clear eye on every site, offer, and deadline so your crew can stay focused on installing.",
+    "form": "A compact, rounded-oval perched owl body about one and a half times as tall as it is wide, with a smooth domed head, softly tucked wing curves along its sides, and two stubby feet resting close together at the base. Its single distinctive detail is a soft heart-shaped facial patch framing the front of its head.",
+    "rendering": "Tactile flat editorial print made of matte opaque ink layers with gently softened edges, subtle paper tooth, and fine analog film grain, completely without gradients, shine, or cast shadows.",
+    "face": "Two calm, upward-curving crescent-arc eyes in Carbon Ink (#1b1d20) set wide across the light facial patch, flanking a tiny diamond-shaped beak in Solar Amber (#ee8038), with no mouth.",
+    "colors": "Carbon Ink #1b1d20 for the outer body, tucked wings, and curved arc eyes, Warm Espresso #2d1800 for the stubby feet and subtle wing-edge overlaps, Warm Paper #fdfdfb for the heart-shaped facial patch, Pure White #ffffff for a clean lower chest highlight, and Solar Amber #ee8038 exclusively for the tiny beak.",
+    "id": "r1-3",
+    "round": 1,
+    "createdAt": "2026-11-28T23:37:31.987Z",
+    "file": "brand/mascot/candidates/r1-3.png",
+    "raw": "brand/mascot/candidates/r1-3.raw.jpg"
+  }
+]

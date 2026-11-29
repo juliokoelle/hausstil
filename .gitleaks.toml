@@ -1,0 +1,12 @@
+# Read by gitleaks from the repository root (.githooks/pre-commit). Every default rule stays on.
+[extend]
+useDefault = true
+
+# A stored guideline or touchpoints copy carries the hash of the brand it was written for
+# (guidelineKey in src/lib/guideline.ts, copyKey in src/lib/touchpoints.ts): 16 hex characters, not a secret.
+[[allowlists]]
+description = "Content hash of a stored guideline or touchpoints copy"
+condition = "AND"
+paths = ['''(^|/)context/[^/]+/brand/(guideline|touchpoints)\.json$''']
+regexTarget = "line"
+regexes = ['''^\s*"key": "[0-9a-f]{16}",?\s*$''']

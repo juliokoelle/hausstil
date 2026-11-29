@@ -1,0 +1,27 @@
+{
+  "hero": {
+    "eyebrow": "50ms Voice AI API",
+    "headline": "Audible speed on 8 kHz phone audio",
+    "sub": "Run speech-to-text, text-to-speech, and live translation at 50ms first audio without trading off accuracy on alphanumeric strings.",
+    "cta": "Read API docs"
+  },
+  "social": {
+    "headline": "50ms first audio on 8 kHz phone samples",
+    "body": "Silent padding inflates latency metrics. Gradium delivers 50ms audible first audio on 8 kHz phone calls without dropping accuracy on alphanumeric strings.",
+    "tag": "Audio specs"
+  },
+  "email": {
+    "subject": "50ms audible audio for 8 kHz voice agents",
+    "preheader": "Test 8 kHz telephony and alphanumeric accuracy in the API docs.",
+    "headline": "50ms audible output without accuracy compromises",
+    "body": "Silent first bytes skew latency metrics, while 8 kHz audio challenges alphanumeric accuracy. Reach 50ms audible first audio over API or run on-device voice models.",
+    "cta": "Open API docs"
+  },
+  "key": "20f356666727f21e",
+  "version": "1.1",
+  "check": {
+    "verdict": "on-brand",
+    "fit": 76,
+    "summary": "Verdict: on-brand. Exact checks 100/100. Tone and fit 76/100 (confidence 0.88): Claims 'without trading off accuracy on alphanumeric strings' and '50ms first audio' across STT, TTS, and live translation without concrete accuracy metrics, evaluation conditions (e.g., percentile, codec, or transport), or named benchmarks. Fix: Specify the exact accuracy metric and evaluation setup (e.g., alphanumeric CER/WER on 8 kHz G.711 samples and whether 50ms is P50/P95 TTS or STT latency) and tighten 'Audible speed on 8 kHz phone audio' so there is a single clear headline, one-sentence subhead, and CTA. Ends with a vague 'Audio specs' fragment without actually stating the supported audio specifications, actionable developer instructions, or measured alphanumeric accuracy figures. Fix: Replace the trailing 'Audio specs' label with concrete specs and actionable next steps (e.g., codec, sample rate, and endpoint/docs link) alongside a measured alphanumeric accuracy figure or benchmark comparison. Uses redundant phrasing ('50ms audible audio') in the subject line and introduces 'on-device voice models' without measured latency, hardware conditions, or transparent limitations. Fix: Change the subject to '50ms first audio for 8 kHz voice agents', include concrete accuracy numbers and evaluation conditions for 'without accuracy compromises', and add hardware targets or limitations for the on-device models. While tone, directness, and avoidance of AI hype match the brand well, none of the assets cite public benchmarks, competitors, or transparent engineering limitations as required by the voice guidelines. Fix: Anchor the silent-padding and alphanumeric claims to a specific public benchmark or measured baseline, and note practical constraints (such as supported codecs or minimum hardware for on-device inference)."
+  }
+}

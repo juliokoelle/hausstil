@@ -1,0 +1,27 @@
+{
+  "hero": {
+    "eyebrow": "Rewarded User Acquisition",
+    "headline": "Scale ROAS. Boost retention. Multiply LTV.",
+    "sub": "Reach 95M+ users on Freecash and drive non-cannibalizing monetization with Link.",
+    "cta": "Scale your ROAS"
+  },
+  "social": {
+    "headline": "Replace interruptive ads with high-LTV rewarded engagement.",
+    "body": "With 95M+ users and $500M paid out, Freecash and Link drive genuine post-install motivation for games, apps, and consumer brands.",
+    "tag": "Rewarded UA"
+  },
+  "email": {
+    "subject": "Scale ROAS with 95M+ rewarded users",
+    "preheader": "Drive D30 retention and ARPU gains via Freecash and Link.",
+    "headline": "Multiply LTV with rewarded user acquisition.",
+    "body": "Almedia powers rewarded UA and mobile monetization globally. Pair Freecash with Link to turn milestone completions into D30 retention and sustained ROAS.",
+    "cta": "Start scaling now"
+  },
+  "key": "a0726f8b3a0c4585",
+  "version": "1.1",
+  "check": {
+    "verdict": "on-brand",
+    "fit": 78,
+    "summary": "Verdict: on-brand. Exact checks 100/100. Tone and fit 78/100 (confidence 0.88): Hero copy omits the required 3-point checkmark benefit list and single bold unifying punchline, relying only on a short subhead. Fix: Add 3 concise checkmark lines highlighting quantified advertiser outcomes (e.g., ROAS lift, D30 retention, ARPU gains) followed by a single bold unifying punchline above or alongside the 'Scale your ROAS' CTA. While the scale metric (95M+ users) is present, advertiser performance proof points (ROAS lifts, D30 benchmarks, ARPU gains) are missing from the supporting copy, and 'non-cannibalizing monetization' reads as dense jargon rather than direct contrast against interruptive ads. Fix: Ground the hero value proposition in concrete advertiser uplift metrics and directly frame Freecash and Link around sustained player loyalty and post-install motivation. Includes company scale metrics (95M+ users, $500M paid out) and contrasts against interruptive ads, but lacks quantified advertiser outcome metrics (ROAS, D30 retention, ARPU) and ends on a passive label ('Rewarded UA'). Fix: Add a concrete advertiser performance proof point (such as a verified ROAS lift or D30 retention benchmark) and replace the trailing 'Rewarded UA' tag with an action-oriented CTA or punchy closing line. Body copy opens with generic corporate phrasing ('Almedia powers rewarded UA and mobile monetization globally') and repeats 'ROAS' and 'D30 retention' without providing quantified uplift numbers or benchmarks. Fix: Replace the generic opening sentence with a concrete proof point (such as verified ROAS/ARPU uplift or the $500M paid out figure) and contrast milestone-based rewards directly against interruptive legacy ad formats."
+  }
+}

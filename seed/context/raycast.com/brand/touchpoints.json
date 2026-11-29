@@ -1,27 +1,27 @@
 {
   "hero": {
-    "eyebrow": "Mac and Windows launcher",
-    "headline": "Run fast commands and powerful extensions",
-    "sub": "Trigger hotkeys, snippets, and AI actions from one ergonomic hub on Mac and Windows.",
+    "eyebrow": "For Mac and Windows",
+    "headline": "Run fast, powerful commands",
+    "sub": "Trigger hotkeys, extensions, snippets, and AI actions from one ergonomic launcher.",
     "cta": "Download for Mac"
   },
   "social": {
-    "headline": "Trigger fast commands with powerful hotkeys",
-    "body": "Combine custom extensions and AI actions in one reliable launcher for Mac and Windows.",
-    "tag": "Productivity"
+    "headline": "Trigger fast, powerful extensions",
+    "body": "Use hotkeys, snippets, and AI workflows to remove friction across Mac and Windows.",
+    "tag": "Launcher"
   },
   "email": {
-    "subject": "New fast commands, snippets, and extensions",
-    "preheader": "Explore reliable keyboard workflows for Mac and Windows. No spam.",
-    "headline": "Master fast workflows with powerful commands",
-    "body": "Read product updates on hotkeys, custom extensions, and AI workflows for developers. No spam.",
+    "subject": "Launch fast extensions and AI commands",
+    "preheader": "Keyboard hotkeys, snippets, extensions, and AI workflows in one reliable launcher.",
+    "headline": "Work fast with powerful tools",
+    "body": "Open extensions, snippets, and AI actions with keyboard commands on Mac and Windows.",
     "cta": "Install via Homebrew"
   },
-  "key": "6b1d1c71fc01f6a2",
-  "version": "1.4",
+  "key": "aef0e41532ed2b61",
+  "version": "1.0",
   "check": {
     "verdict": "on-brand",
-    "fit": 76,
-    "summary": "Verdict: on-brand. Exact checks 100/100. Tone and fit 76/100 (confidence 0.88): Copy promotes 'Mac and Windows' twice (in the eyebrow and subcopy), but the sole CTA is 'Download for Mac', creating a platform mismatch for Windows users. Fix: Drop the redundant 'on Mac and Windows' from the subcopy or pair 'Download for Mac' with a secondary Windows download option so the CTA matches the hero promise. 'No spam.' is repeated twice in the same email (after the first line and at the end of the body), and the 'Install via Homebrew' CTA conflicts with body copy that asks the reader to 'Read product updates' while also excluding Windows users mentioned earlier. Fix: Keep 'No spam.' once at the end, align the body copy with installing/updating Raycast (or change the CTA to 'Read the changelog' / 'Explore updates'), and clarify platform availability. The subject line ('New fast commands, snippets, and extensions') reads like a dry feature list without an imperative verb, and 'Master fast workflows with powerful commands' leans toward generic marketing phrasing rather than Raycast's grounded, builder-native voice. Fix: Use a sharper, action-led subject (e.g., 'Ship faster with new commands and snippets') and replace 'Master fast workflows' with a concrete developer benefit. All three headlines rely on an identical formula ('[Verb] fast [noun] with/and powerful [noun]'), making the copy feel mechanical rather than craft-obsessed and naturally direct. Fix: Vary the sentence rhythm across the hero, social post, and email while keeping concrete product terms and concise, punchy phrasing."
+    "fit": 80,
+    "summary": "Verdict: on-brand. Exact checks 100/100. Tone and fit 80/100 (confidence 0.85): Both pieces promote availability on 'Mac and Windows', but the Hero CTA only offers 'Download for Mac' and the Email CTA offers 'Install via Homebrew' (macOS/Linux), creating a technical mismatch for Windows users. Fix: Align the CTAs with the cross-platform claim (e.g., 'Download for Mac & Windows' or pair 'Install via Homebrew' with a Windows option like 'Install via winget' / 'Download for Windows'). Ends abruptly with the standalone label 'Launcher' instead of a pragmatic CTA, and 'Trigger fast, powerful extensions' uses slightly awkward phrasing since developers trigger commands or hotkeys rather than extensions. Fix: Change the headline to 'Run fast, powerful extensions' or 'Trigger fast, powerful commands' and replace the trailing 'Launcher' with a direct CTA like 'Download for Mac & Windows'. 'Keyboard hotkeys' is redundant for a developer-native audience, and repeating the exact 'hotkeys, snippets, extensions, and AI...' list across every asset feels formulaic rather than craft-obsessed. Fix: Trim 'Keyboard hotkeys' to 'Hotkeys' and vary the concrete workflow examples per channel (e.g., highlight clipboard history or window management in one asset instead of repeating the same four nouns)."
   }
 }

@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Karo",
+    "concept": "A standing geometric figure formed directly from the opposing angle brackets in CODE's logomark.",
+    "why": "CODE's own mark replaces the letter O with two opposing angle brackets, turning a recognizable structural piece of the university's identity into a living character without using literal text. Its twin interlocking halves mirror the interdisciplinary teams where CODE's software engineers, digital designers, and entrepreneurs build real projects together in Berlin.",
+    "personality": "Curious, structured, and always ready to pair up and turn an open question into something that works.",
+    "form": "A compact standing figure whose torso is built from two thick opposing chevron halves enclosing a hexagonal diamond silhouette, nearly as wide as it is tall, balanced on two short squared block feet. Its one distinctive detail is that the right half sits slightly higher than the left, leaving a narrow vertical seam running cleanly down the center.",
+    "rendering": "Flat 2D geometric vector illustration in the language of CODE's custom Neoform SVGs, built with razor-sharp 0px corners, solid unshaded fills, no outlines, no gradients, no grain, and completely even graphic light.",
+    "face": "Two crisp vertical rectangular bar eyes echoing blinking terminal cursors, set calmly across the upper center with no mouth.",
+    "colors": "Carbon Black #111111 for both bracket halves and block feet, Pure White #ffffff for the vertical bar eyes, and Volt Lime #c9fe6e restrained to the narrow inner vertical core peeking through the central seam.",
+    "id": "r1-1",
+    "round": 1,
+    "createdAt": "2026-11-28T23:43:58.155Z",
+    "file": "brand/mascot/candidates/r1-1.png",
+    "raw": "brand/mascot/candidates/r1-1.raw.jpg"
+  },
+  {
+    "name": "Takt",
+    "concept": "A solid, precision-beveled mechanical keycap turned into a compact, observant studio companion.",
+    "why": "Whether writing software, designing digital products, or launching a venture, every Bachelor's and Master's student at CODE builds their work through the tactile precision of a keyboard. Its dense, architectural block silhouette matches CODE's sharp 0px-corner grid and pragmatic, project-based learning culture without falling into generic tech-robot tropes.",
+    "personality": "Pragmatic, focused, and built for the steady momentum of shipping real work every day.",
+    "form": "A dense, low-slung sculpted keycap with a wide square footprint tapering sharply upward along four 45-degree beveled flanks to a level square top, resting on two stubby recessed rectangular feet. Its one distinctive detail is a slim square switch collar peeking out directly beneath the lower skirt rim.",
+    "rendering": "Architectural matte 3D render like a precision-milled solid matte polymer desk object, featuring sharp unrounded bevel edges, a completely dry chalk-matte finish with zero glass or grain, and clean directional studio light that separates faces into crisp, distinct tonal planes without soft gradients.",
+    "face": "Two small solid circular dot eyes set cleanly and slightly wide on the front angled bevel plane, with no mouth.",
+    "colors": "Chalk Grey #f4f4f4 for the flat top surface and front bevel, Pure White #ffffff along the crisp top catch-edge, Hairline Grey #c6c6c6 and Graphite Ink #444444 on the shaded side planes, Carbon Black #111111 for the dot eyes and recessed feet, and Volt Lime #c9fe6e restrained strictly to the thin under-rim switch collar.",
+    "id": "r1-2",
+    "round": 1,
+    "createdAt": "2026-11-28T23:43:58.155Z",
+    "file": "brand/mascot/candidates/r1-2.png",
+    "raw": "brand/mascot/candidates/r1-2.raw.jpg"
+  },
+  {
+    "name": "Bram",
+    "concept": "A sharp-angled Berlin hooded crow that channels the city's cleverest urban problem-solver into a calm companion.",
+    "why": "The hooded crow is Berlin's signature urban bird, renowned for curiosity-driven problem-solving, tool use, and tight group collaboration—traits that directly reflect CODE's campus culture in Berlin's tech ecosystem. Its natural dark-and-grey plumage maps directly onto CODE's restrained monochrome palette while bringing street-smart warmth and confidence to the brand.",
+    "personality": "Sharp-eyed, resourceful, and quick to spot the smartest path forward alongside the team.",
+    "form": "A compact, upright perched crow constructed from tight polygonal planes, with a broad blocky torso, an angled head, a short pointed triangular beak, a neat folded wing, and a clipped wedge tail balanced on two straight thin legs. Its one distinctive detail is a sharp stepped notch cutting cleanly into the back edge of its folded wing.",
+    "rendering": "Crisp technical line-and-block editorial illustration inspired by CODE's detailed line-art icons, combining sharp 0px-cornered uniform ink strokes with dense flat unshaded color blocks, a dry graphic finish with zero grain or gradients, and completely flat even light.",
+    "face": "Two crisp flat-topped semicircular eyes giving an alert, calm gaze above its short geometric beak.",
+    "colors": "Carbon Black #111111 for the head, beak, wing, tail, legs, and crisp linework, Chalk Grey #f4f4f4 for the geometric chest and back mantle, Muted Slate #787878 for the lower belly facet, Pure White #ffffff for the semicircular eyes, and Orchid Violet #8170ef restrained to a single sharp geometric bar marking across the folded wing.",
+    "id": "r1-3",
+    "round": 1,
+    "createdAt": "2026-11-28T23:43:58.155Z",
+    "file": "brand/mascot/candidates/r1-3.png",
+    "raw": "brand/mascot/candidates/r1-3.raw.jpg"
+  }
+]

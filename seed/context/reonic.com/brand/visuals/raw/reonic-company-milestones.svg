@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" width="640" height="160" role="img" aria-labelledby="dv431f38-t dv431f38-d" font-family="Saans, 'Helvetica Neue', Helvetica, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dv431f38-t">Reonic milestones</title>
+<desc id="dv431f38-d">Timeline: Reonic milestones. 3 events from 2021 to 2026: 2021: Founded in Augsburg, Germany; Sep 2024: Raised €13M Series A; 2026: Ranked #1 by SectorPunk.</desc>
+<rect width="640" height="160" fill="#ffffff" data-role="background"/>
+<!--Title--><g data-part="title" data-role="title"><title>Title</title>
+<text x="320" y="31.4" font-size="15" font-weight="500" fill="#000000" text-anchor="middle" data-role="title">Reonic milestones</text>
+</g>
+<g transform="translate(20 92)"><!--Time axis--><g data-part="x-axis" data-role="axis"><title>Time axis</title>
+<path d="M0 0L594 0" fill="none" stroke="#000000" stroke-width="1.5"/>
+<path d="M600 0L593 2.75L593 -2.75Z" fill="#000000"/>
+</g><!--2021: Founded in Augsburg, Germany--><circle cx="100" cy="0" r="4.5" fill="#ee8038" stroke="#000000" stroke-width="1" data-part="founded-in-augsburg-germany" data-role="point"><title>2021: Founded in Augsburg, Germany</title></circle><!--Sep 2024: Raised €13M Series A--><circle cx="300" cy="0" r="4.5" fill="#ee8038" stroke="#000000" stroke-width="1" data-part="raised-13m-series-a" data-role="point"><title>Sep 2024: Raised €13M Series A</title></circle><!--2026: Ranked #1 by SectorPunk--><circle cx="500" cy="0" r="4.5" fill="#ee8038" stroke="#000000" stroke-width="1" data-part="ranked-1-by-sectorpunk" data-role="point"><title>2026: Ranked #1 by SectorPunk</title></circle><!--2021: Founded in Augsburg, Germany--><g data-part="founded-in-augsburg-germany" data-role="value"><title>2021: Founded in Augsburg, Germany</title>
+<text x="100" y="-9.03" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="value">2021</text>
+</g><!--2021: Founded in Augsburg, Germany--><g data-part="founded-in-augsburg-germany" data-role="label"><title>2021: Founded in Augsburg, Germany</title>
+<text x="100" y="21.97" font-size="11" font-weight="500" fill="#000000" text-anchor="middle" data-role="label">Founded in Augsburg, Germany</text>
+</g><!--Sep 2024: Raised €13M Series A--><g data-part="raised-13m-series-a" data-role="value"><title>Sep 2024: Raised €13M Series A</title>
+<text x="300" y="-9.03" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="value">Sep 2024</text>
+</g><!--Sep 2024: Raised €13M Series A--><g data-part="raised-13m-series-a" data-role="label"><title>Sep 2024: Raised €13M Series A</title>
+<text x="300" y="21.97" font-size="11" font-weight="500" fill="#000000" text-anchor="middle" data-role="label">Raised €13M Series A</text>
+</g><!--2026: Ranked #1 by SectorPunk--><g data-part="ranked-1-by-sectorpunk" data-role="value"><title>2026: Ranked #1 by SectorPunk</title>
+<text x="500" y="-9.03" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="value">2026</text>
+</g><!--2026: Ranked #1 by SectorPunk--><g data-part="ranked-1-by-sectorpunk" data-role="label"><title>2026: Ranked #1 by SectorPunk</title>
+<text x="500" y="21.97" font-size="11" font-weight="500" fill="#000000" text-anchor="middle" data-role="label">Ranked #1 by SectorPunk</text>
+</g></g>
+</svg>

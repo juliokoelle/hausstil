@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 584" width="640" height="584" role="img" aria-labelledby="dve4a649-t dve4a649-d" font-family="'system-ui', -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dve4a649-t">Who uses Vonage and what they use it for</title>
+<desc id="dve4a649-d">Network diagram: Who uses Vonage and what they use it for. 13 nodes, 12 links, 3 groups. Vonage serves Software developers; Vonage serves Global enterprises; Vonage serves Small businesses; Vonage serves Healthcare organizations; Vonage serves Financial services; Vonage serves Retail, education, logistics, and travel; Vonage → My Senior Health Plan; Vonage → Southern Cross Credit Union; Vonage → Dunelm; Vonage → Domino's Pizza; Vonage → Kickstarter; Vonage → The Princeton Review.</desc>
+<rect width="640" height="584" fill="#ffffff" data-role="background"/>
+<!--Title--><g data-part="title" data-role="title"><title>Title</title>
+<text x="320" y="31.4" font-size="15" font-weight="500" fill="#313131" text-anchor="middle" data-role="title">Who uses Vonage and what they use it for</text>
+</g>
+<!--Legend--><g data-part="legend" data-role="legend"><title>Legend</title>
+<!--Legend: Provider--><g data-part="group-provider" data-role="legend"><title>Legend: Provider</title>
+<rect x="215.3" y="49.5" width="9" height="9" fill="#eaeaea" stroke="#313131" stroke-width="1"/>
+<text x="229.8" y="57.96" font-size="11" fill="#313131" data-role="legend">Provider</text>
+</g>
+<!--Legend: Audience--><g data-part="group-audience" data-role="legend"><title>Legend: Audience</title>
+<rect x="285.63" y="49.5" width="9" height="9" fill="#e0e0e0" stroke="#313131" stroke-width="1"/>
+<text x="300.13" y="57.96" font-size="11" fill="#313131" data-role="legend">Audience</text>
+</g>
+<!--Legend: Customer--><g data-part="group-customer" data-role="legend"><title>Legend: Customer</title>
+<rect x="361.56" y="49.5" width="9" height="9" fill="#797979" stroke="#313131" stroke-width="1"/>
+<text x="376.06" y="57.96" font-size="11" fill="#313131" data-role="legend">Customer</text>
+</g>
+</g>
+<g transform="translate(82.13 73.02)"><g><!--Vonage serves Software developers--><g data-part="vonage.software-developers"><title>Vonage serves Software developers</title>
+<path d="M198.5 231.21L184.18 302.07M180.95 318.07L161.39 414.85" fill="none" stroke="#313131" stroke-width="1.5"/>
+</g><!--Vonage serves Global enterprises--><g data-part="vonage.global-enterprises"><title>Vonage serves Global enterprises</title>
+<path d="M207.08 231.21L219.42 268.11M224.77 284.11L235.77 317.02" fill="none" stroke="#313131" stroke-width="1.5"/>
+</g><!--Vonage serves Small businesses--><g data-part="vonage.small-businesses"><title>Vonage serves Small businesses</title>
+<path d="M224.08 199.21L238.03 189.23M260.38 173.23L270.91 165.69" fill="none" stroke="#313131" stroke-width="1.5"/>
+</g><!--Vonage serves Healthcare organizations--><g data-part="vonage.healthcare-organizations"><title>Vonage serves Healthcare organizations</title>
+<path d="M195.73 199.21L185.15 171M179.15 155L164.87 116.93" fill="none" stroke="#313131" stroke-width="1.5"/>
+</g><!--Vonage serves Financial services--><g data-part="vonage.financial-services"><title>Vonage serves Financial services</title>
+<path d="M172.23 226.93L118.9 248.1" fill="none" stroke="#313131" stroke-width="1.5"/>
+</g><!--Vonage serves Retail, education, logistics, and travel--><g data-part="vonage.retail-education-logistics-and-travel"><title>Vonage serves Retail, education, logistics, and travel</title>
+<path d="M189.29 231.21L159.45 269.59M147 285.59L119.74 320.66" fill="none" stroke="#313131" stroke-width="1.5"/>
+</g><!--Vonage → My Senior Health Plan--><g data-part="vonage.my-senior-health-plan"><title>Vonage → My Senior Health Plan</title>
+<path d="M231.23 223.26L285.77 238.13" fill="none" stroke="#313131" stroke-width="1.5"/>
+</g><!--Vonage → Southern Cross Credit Union--><g data-part="vonage.southern-cross-credit-union"><title>Vonage → Southern Cross Credit Union</title>
+<path d="M220.42 231.21L350.41 342.52" fill="none" stroke="#313131" stroke-width="1.5"/>
+</g><!--Vonage → Dunelm--><g data-part="vonage.dunelm"><title>Vonage → Dunelm</title>
+<path d="M183.91 199.21L151.14 169.79" fill="none" stroke="#313131" stroke-width="1.5"/>
+</g><!--Vonage → Domino's Pizza--><g data-part="vonage.domino-s-pizza"><title>Vonage → Domino's Pizza</title>
+<path d="M207 199.21L260.76 35.99" fill="none" stroke="#313131" stroke-width="1.5"/>
+</g><!--Vonage → Kickstarter--><g data-part="vonage.kickstarter"><title>Vonage → Kickstarter</title>
+<path d="M172.23 212.55L129.75 208.71" fill="none" stroke="#313131" stroke-width="1.5"/>
+</g><!--Vonage → The Princeton Review--><g data-part="vonage.the-princeton-review"><title>Vonage → The Princeton Review</title>
+<path d="M231.23 213.26L344.55 205.74" fill="none" stroke="#313131" stroke-width="1.5"/>
+</g></g><!--Vonage, Provider--><g data-part="vonage"><title>Vonage, Provider</title><rect x="172.23" y="199.21" width="59" height="32" fill="#eaeaea" stroke="#313131" stroke-width="1.5"/><text x="201.73" y="219.18" font-size="11" fill="#313131" text-anchor="middle" data-role="label">Vonage</text></g><!--Software developers (Build communications-enabled applications), Audience--><g data-part="software-developers"><title>Software developers (Build communications-enabled applications), Audience</title><rect x="79.79" y="418.96" width="147" height="72" fill="#e0e0e0" stroke="#313131" stroke-width="1.5"/><text x="153.29" y="439.43" font-size="11" fill="#313131" text-anchor="middle" data-role="label">Software developers</text><text x="153.29" y="452.43" font-size="11" fill="#313131" text-anchor="middle" data-role="caption">Build</text><text x="153.29" y="465.43" font-size="11" fill="#313131" text-anchor="middle" data-role="caption">communications-enabled</text><text x="153.29" y="478.43" font-size="11" fill="#313131" text-anchor="middle" data-role="caption">applications</text></g><!--Global enterprises (Unify APIs, UC, and contact centers), Audience--><g data-part="global-enterprises"><title>Global enterprises (Unify APIs, UC, and contact centers), Audience</title><rect x="189.97" y="321" width="114" height="59" fill="#e0e0e0" stroke="#313131" stroke-width="1.5"/><text x="246.97" y="341.47" font-size="11" fill="#313131" text-anchor="middle" data-role="label">Global enterprises</text><text x="246.97" y="354.47" font-size="11" fill="#313131" text-anchor="middle" data-role="caption">Unify APIs, UC, and</text><text x="246.97" y="367.47" font-size="11" fill="#313131" text-anchor="middle" data-role="caption">contact centers</text></g><!--Small businesses (Run cloud calling and messaging), Audience--><g data-part="small-businesses"><title>Small businesses (Run cloud calling and messaging), Audience</title><rect x="263.54" y="104.25" width="104" height="59" fill="#e0e0e0" stroke="#313131" stroke-width="1.5"/><text x="315.54" y="124.71" font-size="11" fill="#313131" text-anchor="middle" data-role="label">Small businesses</text><text x="315.54" y="137.71" font-size="11" fill="#313131" text-anchor="middle" data-role="caption">Run cloud calling</text><text x="315.54" y="150.71" font-size="11" fill="#313131" text-anchor="middle" data-role="caption">and messaging</text></g><!--Healthcare organizations (Deliver omnichannel customer conversations), Audience--><g data-part="healthcare-organizations"><title>Healthcare organizations (Deliver omnichannel customer conversations), Audience</title><rect x="80.84" y="53.99" width="143" height="59" fill="#e0e0e0" stroke="#313131" stroke-width="1.5"/><text x="152.34" y="74.46" font-size="11" fill="#313131" text-anchor="middle" data-role="label">Healthcare organizations</text><text x="152.34" y="87.46" font-size="11" fill="#313131" text-anchor="middle" data-role="caption">Deliver omnichannel</text><text x="152.34" y="100.46" font-size="11" fill="#313131" text-anchor="middle" data-role="caption">customer conversations</text></g><!--Financial services (Validate customers and prevent fraud), Audience--><g data-part="financial-services"><title>Financial services (Validate customers and prevent fraud), Audience</title><rect x="0" y="242.98" width="115" height="59" fill="#e0e0e0" stroke="#313131" stroke-width="1.5"/><text x="57.5" y="263.44" font-size="11" fill="#313131" text-anchor="middle" data-role="label">Financial services</text><text x="57.5" y="276.44" font-size="11" fill="#313131" text-anchor="middle" data-role="caption">Validate customers</text><text x="57.5" y="289.44" font-size="11" fill="#313131" text-anchor="middle" data-role="caption">and prevent fraud</text></g><!--Retail, education, logistics, and travel (Engage customers on preferred channels), Audience--><g data-part="retail-education-logistics-and-travel"><title>Retail, education, logistics, and travel (Engage customers on preferred channels), Audience</title><rect x="24.78" y="323.97" width="128" height="73" fill="#e0e0e0" stroke="#313131" stroke-width="1.5"/><text x="88.78" y="344.44" font-size="11" fill="#313131" text-anchor="middle" data-role="label">Retail, education,</text><text x="88.78" y="358.44" font-size="11" fill="#313131" text-anchor="middle" data-role="label">logistics, and travel</text><text x="88.78" y="371.44" font-size="11" fill="#313131" text-anchor="middle" data-role="caption">Engage customers on</text><text x="88.78" y="384.44" font-size="11" fill="#313131" text-anchor="middle" data-role="caption">preferred channels</text></g><!--My Senior Health Plan, Customer--><g data-part="my-senior-health-plan"><title>My Senior Health Plan, Customer</title><rect x="284.49" y="239.24" width="128" height="32" fill="#797979" stroke="#313131" stroke-width="1.5"/><text x="348.49" y="259.21" font-size="11" fill="#000000" text-anchor="middle" data-role="label">My Senior Health Plan</text></g><!--Southern Cross Credit Union, Customer--><g data-part="southern-cross-credit-union"><title>Southern Cross Credit Union, Customer</title><rect x="331.96" y="345.26" width="97" height="46" fill="#797979" stroke="#313131" stroke-width="1.5"/><text x="380.46" y="365.22" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Southern Cross</text><text x="380.46" y="379.22" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Credit Union</text></g><!--Dunelm, Customer--><g data-part="dunelm"><title>Dunelm, Customer</title><rect x="100.7" y="134.99" width="59" height="32" fill="#797979" stroke="#313131" stroke-width="1.5"/><text x="130.2" y="154.95" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Dunelm</text></g><!--Domino's Pizza, Customer--><g data-part="domino-s-pizza"><title>Domino's Pizza, Customer</title><rect x="220.34" y="0" width="94" height="32" fill="#797979" stroke="#313131" stroke-width="1.5"/><text x="267.34" y="19.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Domino's Pizza</text></g><!--Kickstarter, Customer--><g data-part="kickstarter"><title>Kickstarter, Customer</title><rect x="51.57" y="188.99" width="74" height="32" fill="#797979" stroke="#313131" stroke-width="1.5"/><text x="88.57" y="208.95" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Kickstarter</text></g><!--The Princeton Review, Customer--><g data-part="the-princeton-review"><title>The Princeton Review, Customer</title><rect x="348.74" y="185.25" width="127" height="32" fill="#797979" stroke="#313131" stroke-width="1.5"/><text x="412.24" y="205.21" font-size="11" fill="#000000" text-anchor="middle" data-role="label">The Princeton Review</text></g><!--Vonage serves Software developers--><g data-part="vonage.software-developers"><title>Vonage serves Software developers</title>
+<path d="M160.56 418.96L159.25 411.56L164.64 412.65Z" fill="#313131"/>
+</g><!--Vonage serves Global enterprises--><g data-part="vonage.global-enterprises"><title>Vonage serves Global enterprises</title>
+<path d="M237.1 321L232.27 315.23L237.49 313.49Z" fill="#313131"/>
+</g><!--Vonage serves Small businesses--><g data-part="vonage.small-businesses"><title>Vonage serves Small businesses</title>
+<path d="M274.33 163.25L270.24 169.56L267.03 165.08Z" fill="#313131"/>
+</g><!--Vonage serves Healthcare organizations--><g data-part="vonage.healthcare-organizations"><title>Vonage serves Healthcare organizations</title>
+<path d="M163.4 112.99L168.43 118.58L163.28 120.51Z" fill="#313131"/>
+</g><!--Vonage serves Financial services--><g data-part="vonage.financial-services"><title>Vonage serves Financial services</title>
+<path d="M115 249.65L120.49 244.51L122.52 249.62Z" fill="#313131"/>
+</g><!--Vonage serves Retail, education, logistics, and travel--><g data-part="vonage.retail-education-logistics-and-travel"><title>Vonage serves Retail, education, logistics, and travel</title>
+<path d="M117.16 323.97L119.29 316.76L123.63 320.13Z" fill="#313131"/>
+</g><!--Vonage → My Senior Health Plan--><g data-part="vonage.my-senior-health-plan"><title>Vonage → My Senior Health Plan</title>
+<path d="M289.82 239.24L282.35 240.05L283.79 234.74Z" fill="#313131"/>
+</g><!--Vonage → Southern Cross Credit Union--><g data-part="vonage.southern-cross-credit-union"><title>Vonage → Southern Cross Credit Union</title>
+<path d="M353.6 345.26L346.49 342.79L350.07 338.61Z" fill="#313131"/>
+</g><!--Vonage → Dunelm--><g data-part="vonage.dunelm"><title>Vonage → Dunelm</title>
+<path d="M148.02 166.99L155.06 169.62L151.39 173.71Z" fill="#313131"/>
+</g><!--Vonage → Domino's Pizza--><g data-part="vonage.domino-s-pizza"><title>Vonage → Domino's Pizza</title>
+<path d="M262.07 32L262.5 39.51L257.27 37.79Z" fill="#313131"/>
+</g><!--Vonage → Kickstarter--><g data-part="vonage.kickstarter"><title>Vonage → Kickstarter</title>
+<path d="M125.57 208.33L132.79 206.22L132.3 211.7Z" fill="#313131"/>
+</g><!--Vonage → The Princeton Review--><g data-part="vonage.the-princeton-review"><title>Vonage → The Princeton Review</title>
+<path d="M348.74 205.46L341.94 208.67L341.58 203.18Z" fill="#313131"/>
+</g><!--Vonage serves Software developers--><g data-part="vonage.software-developers" data-role="label"><title>Vonage serves Software developers</title>
+<text x="182.56" y="314.03" font-size="11" fill="#313131" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">serves</text>
+</g><!--Vonage serves Global enterprises--><g data-part="vonage.global-enterprises" data-role="label"><title>Vonage serves Global enterprises</title>
+<text x="222.09" y="280.07" font-size="11" fill="#313131" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">serves</text>
+</g><!--Vonage serves Small businesses--><g data-part="vonage.small-businesses" data-role="label"><title>Vonage serves Small businesses</title>
+<text x="249.2" y="185.2" font-size="11" fill="#313131" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">serves</text>
+</g><!--Vonage serves Healthcare organizations--><g data-part="vonage.healthcare-organizations" data-role="label"><title>Vonage serves Healthcare organizations</title>
+<text x="182.15" y="166.97" font-size="11" fill="#313131" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">serves</text>
+</g><!--Vonage serves Financial services--><g data-part="vonage.financial-services" data-role="label"><title>Vonage serves Financial services</title>
+<text x="142.6" y="259.71" font-size="11" fill="#313131" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">serves</text>
+</g><!--Vonage serves Retail, education, logistics, and travel--><g data-part="vonage.retail-education-logistics-and-travel" data-role="label"><title>Vonage serves Retail, education, logistics, and travel</title>
+<text x="153.22" y="281.56" font-size="11" fill="#313131" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">serves</text>
+</g></g>
+</svg>

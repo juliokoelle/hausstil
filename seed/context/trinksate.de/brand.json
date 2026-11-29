@@ -1,0 +1,402 @@
+{
+  "identity": {
+    "slug": "trinksate",
+    "name": "SATE",
+    "oneLine": "Student-founded Karlsruhe Secco Mate crafted from Chardonnay-Secco and real Mate tea.",
+    "audience": "Students, club and music-scene nightlife drinkers (16+), and hospitality partners such as bars, clubs, Spätis, and restaurants across German cities.",
+    "sourceUrl": "https://trinksate.de/",
+    "extends": null
+  },
+  "tokens": {
+    "colors": [
+      {
+        "hex": "#0a0a0b",
+        "name": "Night Base",
+        "role": "background",
+        "usage": "Primary page canvas, header backdrop, theme color, and deep monochrome foundation (--color-base).",
+        "source": "site"
+      },
+      {
+        "hex": "#141416",
+        "name": "Club Surface",
+        "role": "surface",
+        "usage": "Elevated cards, marquee bands, and secondary dark containers (--color-surface).",
+        "source": "site"
+      },
+      {
+        "hex": "#ffffff",
+        "name": "Chalk White",
+        "role": "primary",
+        "usage": "High-contrast primary CTA pill fills, headline typography, active navigation labels, and brand mark (--color-white, --color-accent-400).",
+        "source": "site"
+      },
+      {
+        "hex": "#e5e5e5",
+        "name": "Silver Mist",
+        "role": "muted",
+        "usage": "Soft monochrome neutral accent for subdued UI highlights and secondary light accents (--color-accent-300).",
+        "source": "site"
+      }
+    ],
+    "typography": {
+      "families": [
+        {
+          "name": "Space Grotesk",
+          "role": "display",
+          "fallback": "Inter, system-ui, sans-serif"
+        },
+        {
+          "name": "Inter",
+          "role": "body",
+          "fallback": "system-ui, sans-serif"
+        }
+      ],
+      "scale": [
+        {
+          "name": "h1",
+          "sizePx": 96,
+          "weight": 700,
+          "lineHeight": 1.02,
+          "letterSpacing": "-0.025em"
+        },
+        {
+          "name": "h2",
+          "sizePx": 48,
+          "weight": 700,
+          "lineHeight": 1,
+          "letterSpacing": "-0.025em"
+        },
+        {
+          "name": "h3",
+          "sizePx": 20,
+          "weight": 600,
+          "lineHeight": 1.4,
+          "letterSpacing": "0em"
+        },
+        {
+          "name": "body",
+          "sizePx": 18,
+          "weight": 400,
+          "lineHeight": 1.625,
+          "letterSpacing": "0em"
+        },
+        {
+          "name": "small",
+          "sizePx": 14,
+          "weight": 600,
+          "lineHeight": 1.43,
+          "letterSpacing": "0em"
+        },
+        {
+          "name": "caption",
+          "sizePx": 12,
+          "weight": 500,
+          "lineHeight": 1.33,
+          "letterSpacing": "0.025em"
+        }
+      ]
+    },
+    "spacing": {
+      "basePx": 4,
+      "scale": [
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        32,
+        48,
+        64,
+        96
+      ]
+    },
+    "radii": {
+      "smallPx": 16,
+      "mediumPx": 24,
+      "largePx": 32,
+      "pill": true
+    },
+    "gradients": [],
+    "material": {
+      "glass": false,
+      "grain": false
+    },
+    "motion": {
+      "easing": [
+        {
+          "name": "standard",
+          "value": "cubic-bezier(0.4, 0, 0.2, 1)"
+        },
+        {
+          "name": "marquee",
+          "value": "linear"
+        }
+      ],
+      "durationsMs": [
+        {
+          "name": "fast",
+          "ms": 150
+        },
+        {
+          "name": "base",
+          "ms": 200
+        },
+        {
+          "name": "marquee",
+          "ms": 28000
+        }
+      ],
+      "principle": "UI controls snap with crisp 150–200ms standard-eased transitions while a continuous 28-second linear marquee gives the brand a steady club-ticker pulse."
+    }
+  },
+  "assets": {
+    "logos": [
+      {
+        "kind": "img",
+        "src": "https://trinksate.de/favicon.svg",
+        "onBackground": "dark"
+      }
+    ],
+    "mascot": {
+      "name": "Sami",
+      "personality": "Shows up at the bar with a cold bottle for everyone, skips the small talk, and keeps the night moving.",
+      "images": [
+        {
+          "expression": "main",
+          "path": "brand/mascot/candidates/r2-1.png"
+        }
+      ]
+    },
+    "imagery": [
+      "Use crisp, high-contrast product photography of chilled 0.33 L clear glass SATE bottles packed in ice so the golden Chardonnay-Secco Mate liquid stands out against dark monochrome surfaces and matte black labels.",
+      "Shoot authentic, documentary-style portraits of the student founders, team, and local bar/club culture rather than polished stock photography.",
+      "Frame hero and feature photographs in rounded 24px containers directly on #0a0a0b or #141416 surfaces without colored overlays or heavy drop shadows.",
+      "Reserve the playful white hand-drawn stick-figure illustration style exclusively for the logo mark and bottle labels, paired with minimal four-point star separators in marquee strips."
+    ]
+  },
+  "voice": {
+    "traits": [
+      "direct",
+      "community-rooted",
+      "unpretentious",
+      "energetic",
+      "honest"
+    ],
+    "do": [
+      "Address readers informally with German 'du' and speak as students embedded in the local music and nightlife scene.",
+      "Use punchy imperatives and rhythmic contrasts such as 'Trink SATE!' and '50 % Secco. 50 % Mate. 100 % SATE.'",
+      "Highlight concrete, real ingredients—Chardonnay-Secco, real Mate tea with natural caffeine, and regional bottling—without hype.",
+      "Anchor the brand in real places by referencing Karlsruhe, Heilbronn, Munich, Berlin, bars, clubs, and Spätis."
+    ],
+    "dont": [
+      "Do not use formal corporate German ('Sie') or stiff beverage-industry marketing jargon.",
+      "Do not exaggerate claims or omit mandatory 16+ responsible-drinking, alcohol (5,4 % vol), and caffeine disclosures.",
+      "Do not use generic lifestyle clichés disconnected from local club and music culture.",
+      "Do not bury the message in long technical paragraphs; keep copy conversational and transparent."
+    ],
+    "examples": [
+      "Trink SATE!",
+      "Wir sind vier Studenten aus Karlsruhe mit einer simplen Mission: Secco Mate für Alle.",
+      "50 % Secco. 50 % Mate. 100 % SATE.",
+      "Echte Zutaten, natürlicher Koffeinkick, keine künstlichen Aromen."
+    ]
+  },
+  "rules": [
+    {
+      "id": "r1",
+      "area": "color",
+      "text": "Use #0a0a0b as the default page background and #141416 for elevated surfaces such as cards and marquee bands.",
+      "source": "extracted",
+      "confidence": 0.96,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r2",
+      "area": "color",
+      "text": "Keep all UI chrome strictly monochrome (#0a0a0b, #141416, #ffffff, #e5e5e5) so the golden bottle photography provides the only chromatic accent on screen.",
+      "source": "extracted",
+      "confidence": 0.94,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r3",
+      "area": "typography",
+      "text": "Set all headings (h1, h2, h3) in Space Grotesk with weight 700 for h1 (96px, 1.02 line-height) and h2 (48px, 1.0 line-height), applying -0.025em letter-spacing to both.",
+      "source": "extracted",
+      "confidence": 0.98,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r4",
+      "area": "typography",
+      "text": "Set body copy in Inter at 18px with 1.625 line-height, and set button and navigation labels in Inter 14px semibold (600).",
+      "source": "extracted",
+      "confidence": 0.96,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r5",
+      "area": "typography",
+      "text": "Format eyebrow labels and marquee items in uppercase with 0.025em letter-spacing at 12px to 14px.",
+      "source": "extracted",
+      "confidence": 0.9,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r6",
+      "area": "layout",
+      "text": "Style all primary and secondary buttons as full pills (border-radius: 9999px) with 12px 24px padding in page sections and 8px 20px padding in the top header.",
+      "source": "extracted",
+      "confidence": 0.96,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r7",
+      "area": "layout",
+      "text": "Pair solid #ffffff primary CTA pills with transparent, subtle-bordered #ffffff-text secondary pills (such as 'Store Finder' and 'Partner werden') to establish visual hierarchy.",
+      "source": "extracted",
+      "confidence": 0.94,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r8",
+      "area": "layout",
+      "text": "Round media cards and content containers using 16px or 24px radii on dark surfaces, avoiding heavy drop shadows or sharp 0px boxes.",
+      "source": "extracted",
+      "confidence": 0.89,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r9",
+      "area": "motion",
+      "text": "Use cubic-bezier(0.4, 0, 0.2, 1) at 150ms for interactive state transitions and reserve the 28s linear infinite animation strictly for horizontal marquee bands.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r10",
+      "area": "logo",
+      "text": "Display the white stick-figure icon paired with the bold uppercase SATE wordmark exclusively on dark #0a0a0b or #141416 backgrounds.",
+      "source": "extracted",
+      "confidence": 0.93,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r11",
+      "area": "imagery",
+      "text": "Use unedited, high-contrast photography of chilled SATE bottles in ice and real Karlsruhe nightlife or founder moments without artificial duotone tints.",
+      "source": "extracted",
+      "confidence": 0.88,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r12",
+      "area": "voice",
+      "text": "Write German brand copy in an informal 'du' tone with short, punchy sentences and include the 'Genuss ab 16 Jahren · Bitte verantwortungsvoll genießen.' notice on product and footer surfaces.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r13",
+      "area": "voice",
+      "text": "Write plain, declarative sentences with zero exclamation marks and no hype adjectives.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r14",
+      "area": "layout",
+      "text": "Include 0 bullet points, keep copy under 25 words total, and apply at least 32px card padding.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r15",
+      "area": "layout",
+      "text": "Set border-radius: 24px on the card container and border-radius: 9999px on the CTA button.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r16",
+      "area": "color",
+      "text": "Fill 100% of the card background with the primary brand color, paired with high-contrast text and an inverted CTA button.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    }
+  ],
+  "examples": [],
+  "audit": [
+    {
+      "kind": "drift",
+      "area": "color",
+      "finding": "Pure black #000000 is used for inverted button text instead of the brand's charcoal base #0a0a0b, creating a third near-black tone in the dark cluster.",
+      "evidence": "Measured dark color cluster contains #141416 (0.555), #0a0a0b (0.306), and #000000 (0.148), with primary buttons using #000000 (--color-black) while the page base is #0a0a0b (--color-base).",
+      "suggestion": "Replace #000000 button ink with --color-base (#0a0a0b) so dark tones stay consolidated on two intentional tokens (#0a0a0b and #141416)."
+    },
+    {
+      "kind": "intentional",
+      "area": "color",
+      "finding": "Strict dark monochrome UI creates maximum contrast for golden bottle photography and reinforces the matte-black bottle label identity.",
+      "evidence": "Measured backgrounds are exclusively #141416 (55.5%), #0a0a0b (30.6%), and #ffffff (13.9%), with --color-accent-400 set to #fff and --color-accent-300 set to #e5e5e5.",
+      "suggestion": "Maintain this monochrome system across shop, store-finder, and B2B flows rather than introducing bright UI accent colors."
+    },
+    {
+      "kind": "drift",
+      "area": "layout",
+      "finding": "Container corner radii span four non-pill values across CSS tokens and measured elements, with 32px appearing rarely.",
+      "evidence": "Measured non-pill radii include 24px (0.227), 16px (0.182), and 32px (0.045), alongside --radius-xl (12px) defined in CSS variables.",
+      "suggestion": "Consolidate non-pill corners onto two clear tiers—16px for cards and 24px for featured media—while retaining 9999px pills for all buttons and nav chips."
+    },
+    {
+      "kind": "intentional",
+      "area": "typography",
+      "finding": "Tight-tracked geometric Space Grotesk display headlines contrast effectively against relaxed Inter body copy.",
+      "evidence": "h1 measures 96px Space Grotesk (weight 700, 1.02 line-height, -2.4px tracking) and h2 measures 48px (1.0 line-height, -1.2px tracking), while body text is 18px Inter (1.625 line-height, 82.2% of total text).",
+      "suggestion": "Keep Space Grotesk strictly on headings and display callouts, and Inter for all UI controls and body paragraphs."
+    },
+    {
+      "kind": "drift",
+      "area": "typography",
+      "finding": "Nine distinct measured font sizes—including near-unused 24px—and an undocumented red CSS variable indicate minor Tailwind utility sprawl.",
+      "evidence": "Measured fontSizes include 24px at 0.004 weight alongside 12px, 14px, 16px, 18px, 20px, 36px, 48px, and 96px, and cssVariables include --color-red-400 (oklch(70.4% .191 22.216)) without a measured visible use.",
+      "suggestion": "Prune rare one-off sizes like 24px into the core scale (12/14/18/20/48/96px) and scope --color-red-400 explicitly to form error states if needed."
+    }
+  ],
+  "taste": [
+    {
+      "axis": "tone",
+      "choice": "a",
+      "label": "Calm",
+      "rule": "Write plain, declarative sentences with zero exclamation marks and no hype adjectives."
+    },
+    {
+      "axis": "density",
+      "choice": "a",
+      "label": "Airy",
+      "rule": "Include 0 bullet points, keep copy under 25 words total, and apply at least 32px card padding."
+    },
+    {
+      "axis": "shape",
+      "choice": "a",
+      "label": "Soft",
+      "rule": "Set border-radius: 24px on the card container and border-radius: 9999px on the CTA button."
+    },
+    {
+      "axis": "color",
+      "choice": "b",
+      "label": "Vivid",
+      "rule": "Fill 100% of the card background with the primary brand color, paired with high-contrast text and an inverted CTA button."
+    }
+  ],
+  "version": "1.0",
+  "parentVersion": null,
+  "createdAt": "2026-11-29T07:33:05.973Z"
+}

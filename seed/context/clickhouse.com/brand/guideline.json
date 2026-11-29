@@ -1,0 +1,509 @@
+{
+  "key": "aed1329729c0dfb2",
+  "version": "1.2",
+  "generatedAt": "2026-11-28T23:02:51.318Z",
+  "guideline": {
+    "core": {
+      "claim": "Build. Observe. Secure. At any scale.",
+      "claimIsTheirs": true,
+      "idea": "Columnar speed made visible: a dark, engineering-grade workbench stripped to hairline structure, verifiable benchmarks, and high-voltage focal signals.",
+      "values": [
+        {
+          "name": "Speed",
+          "meaning": "Sub-second OLAP throughput across massive datasets via columnar storage and vectorized execution.",
+          "showsAs": "150ms snap transitions, compressed 1.0 hero headline leading, and concrete benchmark numbers up front."
+        },
+        {
+          "name": "Precision",
+          "meaning": "Full hardware utilization and best-in-class compression with zero wasted compute or visual ornament.",
+          "showsAs": "1px #282828 hairline grids, 0px structural cell edges, and crisp 1.5px-2px monoline #ffffff icons."
+        },
+        {
+          "name": "Openness",
+          "meaning": "Open-source software that deploys anywhere—local files, self-hosted clusters, or managed cloud—without vendor lock-in.",
+          "showsAs": "Live GitHub star count in the header, copyable CLI snippets, and transparent pricing floors alongside Cloud CTAs."
+        },
+        {
+          "name": "Scale",
+          "meaning": "Predictable real-time performance as agentic workloads, concurrent queries, and data volumes multiply.",
+          "showsAs": "Towering #1f1f1c vertical column motifs, dense 6-column capability grids, and assertive imperative headlines."
+        }
+      ],
+      "metaphors": [
+        "Vertical data columns packed side by side, expressed in the five-bar logo mark and the #1f1f1c hero backdrop.",
+        "A high-voltage signal lamp cutting through a matte charcoal server room, embodied by #faff69 and #eef400 on #151515.",
+        "A calibrated oscilloscope grid where 1px #282828 hairlines partition dense technical capabilities without chrome.",
+        "A bare-metal SQL terminal that returns the answer before you finish the sentence."
+      ],
+      "register": {
+        "between": [
+          "command-line utility",
+          "industrial control room"
+        ],
+        "explanation": "It takes terse, evidence-first directness and typographic discipline from a command-line utility, and matte dark surfaces with unmistakable warning-yellow focal cues from an industrial control room."
+      },
+      "verdict": "ClickHouse has a sharp, distinctive visual foundation: matte #151515 charcoal, luminous yellow focal accents, hairline-divided feature grids, columnar backdrop motifs, and unified 150ms motion immediately signal serious infrastructure. However, production implementation drifts in structural hygiene—eyebrows invert heading semantics (14px h2 smaller than 20px h3), button radii split between 4px and 8px with stray 2px and 6px values, and unused multi-hue ramps plus a leaked default blue variable and warm reddish shadow dilute palette discipline. Locking semantic type steps, unifying button radii"
+    },
+    "color": {
+      "roles": [
+        {
+          "hex": "#151515",
+          "name": "Obsidian Charcoal",
+          "job": "Primary page canvas, top navigation backdrop, and high-contrast text inside yellow primary buttons.",
+          "onLight": "#151515",
+          "onDark": null,
+          "never": [
+            "Never cover with translucent glass blurs or surface grain.",
+            "Never substitute pure black on standard web page canvases."
+          ]
+        },
+        {
+          "hex": "#1f1f1c",
+          "name": "Warm Graphite",
+          "job": "Subtle tonal elevation for background columnar bar graphics, code surfaces, and elevated dark containers.",
+          "onLight": null,
+          "onDark": "#1f1f1c",
+          "never": [
+            "Never use for body text or readable labels.",
+            "Never stack drop shadows beneath Warm Graphite containers."
+          ]
+        },
+        {
+          "hex": "#282828",
+          "name": "Hairline Slate",
+          "job": "Crisp 1px structural dividers for the top bar border, multi-column feature grids, and secondary containers.",
+          "onLight": null,
+          "onDark": "#282828",
+          "never": [
+            "Never render thicker than 1px for standard layout hairlines.",
+            "Never use for paragraphs, eyebrows, or captions."
+          ]
+        },
+        {
+          "hex": "#ffffff",
+          "name": "Pure White",
+          "job": "Primary foreground for display headlines, navigation items, feature titles, the monochrome logo lockup, and monoline icons.",
+          "onLight": null,
+          "onDark": "#ffffff",
+          "never": [
+            "Never place #ffffff text on #faff69 or #eef400 yellow fills.",
+            "Never surround white monoline icons with filled circular badges."
+          ]
+        },
+        {
+          "hex": "#c0c0c0",
+          "name": "Silver Mist",
+          "job": "Secondary foreground for hero lead copy, feature descriptions, uppercase section eyebrows, and attribution captions.",
+          "onLight": null,
+          "onDark": "#c0c0c0",
+          "never": [
+            "Never use for H1 display headlines or primary CTA labels.",
+            "Never place on light grounds where contrast fails accessibility."
+          ]
+        },
+        {
+          "hex": "#faff69",
+          "name": "ClickHouse Yellow",
+          "job": "Primary CTA button fill and localized soft ambient glow behind dark section transitions.",
+          "onLight": "#faff69",
+          "onDark": "#faff69",
+          "never": [
+            "Never pair with #ffffff text; always set button labels in #151515.",
+            "Never flood full page sections, navigation bars, or feature cards with yellow."
+          ]
+        },
+        {
+          "hex": "#eef400",
+          "name": "Volt Yellow",
+          "job": "Selective high-saturation emphasis on closing words inside #ffffff display headlines over #151515.",
+          "onLight": null,
+          "onDark": "#eef400",
+          "never": [
+            "Never set multi-line body paragraphs or UI descriptions in Volt Yellow.",
+            "Never place on light or white backgrounds."
+          ]
+        }
+      ],
+      "ratio": [
+        {
+          "label": "Obsidian Charcoal (#151515)",
+          "percent": 65
+        },
+        {
+          "label": "Warm Graphite (#1f1f1c)",
+          "percent": 16
+        },
+        {
+          "label": "Pure White (#ffffff)",
+          "percent": 8
+        },
+        {
+          "label": "Silver Mist (#c0c0c0)",
+          "percent": 5
+        },
+        {
+          "label": "Hairline Slate (#282828)",
+          "percent": 3
+        },
+        {
+          "label": "ClickHouse Yellow (#faff69)",
+          "percent": 2
+        },
+        {
+          "label": "Volt Yellow (#eef400)",
+          "percent": 1
+        }
+      ],
+      "gradients": [],
+      "forbidden": [
+        "Unstyled third-party blues (such as leaked #007aff theme tokens) and unused purple, red, or blue utility scales.",
+        "Off-palette warm red or orange ambient shadows behind dark sections; glows must originate strictly from #faff69.",
+        "White (#ffffff) or Silver Mist (#c0c0c0) text over #faff69 or #eef400 surfaces.",
+        "Multi-stop gradients, frosted glassmorphism, surface grain noise, and elevated card drop shadows.",
+        "Decorative colored fills behind the monochrome #ffffff logo lockup or monoline feature icons."
+      ]
+    },
+    "type": {
+      "families": [
+        {
+          "name": "basier",
+          "role": "heading",
+          "why": "Tight geometric sans whose 600 weight gives large display claims mechanical weight and clean horizontal cadence."
+        },
+        {
+          "name": "Inter",
+          "role": "body",
+          "why": "High-clarity neo-grotesque built for dense technical prose, navigation items, and small UI labels on dark screens."
+        },
+        {
+          "name": "Inconsolata",
+          "role": "mono",
+          "why": "Crisp monospace that distinguishes SQL queries, curl install commands, and benchmark telemetry from marketing copy."
+        }
+      ],
+      "levels": [
+        {
+          "name": "Display (H1)",
+          "sizePx": 72,
+          "lineHeight": 1,
+          "weight": 600,
+          "use": "Hero headlines in basier; maximum two tight lines, optionally closing with a #eef400 Volt Yellow emphasis phrase."
+        },
+        {
+          "name": "Section Heading (H2)",
+          "sizePx": 36,
+          "lineHeight": 1.25,
+          "weight": 600,
+          "use": "Primary section titles in basier; never downgraded to 14px uppercase kickers."
+        },
+        {
+          "name": "Feature Heading (H3)",
+          "sizePx": 20,
+          "lineHeight": 1.25,
+          "weight": 600,
+          "use": "Feature grid titles and sub-section headings in basier set directly below white monoline icons."
+        },
+        {
+          "name": "Body Lead",
+          "sizePx": 18,
+          "lineHeight": 1.375,
+          "weight": 400,
+          "use": "Hero lead paragraphs and core product explanations in Inter (#c0c0c0)."
+        },
+        {
+          "name": "UI & Nav (Small)",
+          "sizePx": 14,
+          "lineHeight": 1.5,
+          "weight": 500,
+          "use": "Top navigation links, CTA button labels, and compact feature descriptions in Inter."
+        },
+        {
+          "name": "Section Eyebrow",
+          "sizePx": 14,
+          "lineHeight": 1.25,
+          "weight": 500,
+          "use": "Uppercase section kickers tracked at 0.35px in #c0c0c0 Inter rendered as <p> or <span>, never <h2>."
+        },
+        {
+          "name": "Caption & Telemetry",
+          "sizePx": 12,
+          "lineHeight": 1.33,
+          "weight": 400,
+          "use": "Attribution notes ('Powered by RunReveal', 'Powered by Langfuse') in Inter and compact CLI/SQL annotations in Inconsolata."
+        }
+      ],
+      "treatments": [
+        "Two-tone display emphasis: highlight the final 2-3 words of a #ffffff H1 in #eef400 Volt Yellow ('Build. Observe. Secure. At any scale.').",
+        "Period-clipped verb stacks: separate single-word imperative actions with periods to create staccato technical rhythm.",
+        "Tracked uppercase eyebrow: 14px Inter in #c0c0c0 with 0.35px letter-spacing centered above hairline-divided feature grids.",
+        "Monospace proof blocks: single-line curl installers and SQL snippets in Inconsolata framed on #1f1f1c with 1px #282828 borders."
+      ],
+      "limits": [
+        "Never invert heading hierarchy by rendering <h2> smaller than <h3>; reserve <h2> strictly for 36px titles.",
+        "Never introduce off-scale sizes such as 17.5px; snap all copy strictly to the 12, 14, 18, 20, 36, or 72px scale.",
+        "Never set multi-line body copy in #eef400, #faff69, or all-caps.",
+        "Never mix heading weights; lock all basier display and section headings to weight 600."
+      ]
+    },
+    "form": {
+      "grid": "4px base spacing unit (4, 8, 12, 16, 20, 24, 32, 40, 48, 64, 72, 96px scale) structuring full-width multi-column grids partitioned by 1px #282828 hairlines.",
+      "radii": [
+        {
+          "part": "Feature grid cells and hairline-framed cards",
+          "px": 0
+        },
+        {
+          "part": "Primary, secondary, and navigation buttons",
+          "px": 4
+        },
+        {
+          "part": "Dropdown menus, panel controls, and UI containers",
+          "px": 8
+        },
+        {
+          "part": "Large showcase containers and dialogs",
+          "px": 16
+        },
+        {
+          "part": "Status pills and compact tags",
+          "px": 9999
+        }
+      ],
+      "shadow": "No drop shadows on cards, buttons, or navigation chrome; depth appears only as a localized, soft-blurred #faff69 ambient glow behind dark #151515 section transitions.",
+      "focus": "2px solid #faff69 outline with 2px offset on #151515 and #1f1f1c surfaces (2px solid #151515 outline on #faff69 fills), transitioning in 150ms.",
+      "layout": [
+        "Keep the top navigation bar fixed at 72px height on #151515 with a 1px #282828 bottom border, #ffffff logo lockup at left, and a single #faff69 CTA at right.",
+        "Partition multi-column feature grids with 1px #282828 vertical and horizontal hairlines at 0px corners instead of floating shadowed cards.",
+        "Standardize all interactive button primitives to 4px radius (10px 16px or 12px 24px padding) and purge stray 2px and 6px corner radii.",
+        "Place 1.5px-2px stroke #ffffff monoline icons directly on the dark grid above H3 titles, and anchor hero backdrops with subtle #1f1f1c vertical bars instead of stock photography."
+      ]
+    },
+    "motion": {
+      "curves": [
+        {
+          "name": "standard",
+          "value": "cubic-bezier(0.4, 0, 0.2, 1)",
+          "use": "Default curve for all button hovers, link states, focus rings, and UI transitions."
+        },
+        {
+          "name": "fade",
+          "value": "ease",
+          "use": "Subtle opacity and vertical fade-up entrances when major sections enter the viewport."
+        },
+        {
+          "name": "pulse",
+          "value": "cubic-bezier(0.4, 0, 0.6, 1)",
+          "use": "Subtle status indicators and active telemetry loaders in documentation or cloud UI."
+        }
+      ],
+      "durations": [
+        {
+          "name": "fast",
+          "ms": 150,
+          "use": "Default interactive hover, active, and focus state transitions."
+        },
+        {
+          "name": "medium",
+          "ms": 300,
+          "use": "Dropdown menus, tab switches, and compact panel expansions."
+        },
+        {
+          "name": "slow",
+          "ms": 500,
+          "use": "Maximum duration, reserved solely for section fade-up reveals."
+        }
+      ],
+      "behaviors": [
+        "Snap all interactive hover and focus states at 150ms on cubic-bezier(0.4, 0, 0.2, 1) to echo sub-second query execution.",
+        "Never exceed 500ms and eliminate off-scale durations such as 400ms by snapping them to 300ms or 500ms.",
+        "Keep structural 1px hairline grids, the 72px header, and #1f1f1c vertical background bars rock-solid—no floating, bouncing, or parallax drift.",
+        "Honor prefers-reduced-motion by removing vertical travel and switching section reveals to instant opacity transitions."
+      ]
+    },
+    "voice": {
+      "character": "A principal database engineer who speaks peer-to-peer in benchmarks, SQL, and architectural facts before you finish the question.",
+      "address": [
+        {
+          "channel": "Website & Product Pages",
+          "form": "Direct second-person imperative ('you', 'Build. Observe. Secure.') focused on workload outcomes."
+        },
+        {
+          "channel": "Docs & CLI",
+          "form": "Terse second-person commands paired immediately with copyable SQL or curl snippets."
+        },
+        {
+          "channel": "Pricing & Conversion",
+          "form": "Transparent, zero-friction specifics stating exact credits, trial days, and monthly minimums."
+        }
+      ],
+      "rules": [
+        "Open display headlines with strong action verbs and emphasize real-time scale in clipped, parallel phrasing.",
+        "Substantiate performance claims with concrete figures or architectural mechanisms (e.g., at least 100x faster on OLAP queries, vectorized execution, compression ratios).",
+        "Favor scannable structures—use 3 concise bullets of max 7 words each, schematic diagrams, or CLI snippets instead of long paragraphs.",
+        "Use exact engineering vocabulary (OLAP, OLTP, SQL, Parquet, SREs) without simplifying into vague marketing prose.",
+        "Present open-source and self-hosted installation options alongside ClickHouse Cloud CTAs, and never hide pricing floors behind sales friction."
+      ],
+      "banned": [
+        "synergy",
+        "digital transformation",
+        "disruptive",
+        "paradigm shift",
+        "best-of-breed",
+        "turnkey",
+        "revolutionary",
+        "world-class"
+      ],
+      "examples": [
+        {
+          "situation": "Hero headline",
+          "line": "Build. Observe. Secure. At any scale."
+        },
+        {
+          "situation": "Agentic era positioning",
+          "line": "More agents mean more data, more queries, and more demanding workloads."
+        },
+        {
+          "situation": "Deployment flexibility",
+          "line": "Unlike traditional closed-source databases, ClickHouse runs in every environment, whether it’s on your machine or in the cloud."
+        },
+        {
+          "situation": "Pricing and trial callout",
+          "line": "Start with a 30-day free trial and $300 in credits, or deploy managed ClickHouse Cloud starting at $50/month."
+        },
+        {
+          "situation": "Error message",
+          "line": "Query exceeded memory limit (10.00 GiB). Narrow the partition filter, add a LIMIT clause, or raise max_memory_usage."
+        },
+        {
+          "situation": "Empty state",
+          "line": "No tables in this database yet. Run CREATE TABLE or ingest Parquet directly from clickhouse-client."
+        }
+      ]
+    },
+    "not": [
+      "Not a soft pastel SaaS UI—no rounded floating cards, blurred drop shadows, frosted glass, or gradient meshes.",
+      "Not corporate stock-photo tech—no smiling office photography, abstract 3D renders, or glossy isometric illustrations.",
+      "Not sales-gated enterprise vaporware—no unsupported superlatives, hidden pricing floors, or paywalls in front of open-source installs.",
+      "Not a multi-color dashboard palette—#faff69 and #eef400 are the sole chromatic accents against matte charcoal.",
+      "Not playful or chatty—even with a fast, zero-fluff mascot (Col), copy never trades infrastructure credibility for slang or puns."
+    ]
+  },
+  "concept": {
+    "derivation": "Col is built directly from the five-bar ClickHouse mark and named after the columnar storage architecture that powers its real-time OLAP performance. By fusing the four tall bars into a dark graphite monolith and detaching the fifth short bar as a luminous yellow result cursor, the character could only belong to a database where every bar is a column of data.",
+    "anatomy": {
+      "silhouette": "A sharp-cornered rectangular monolith made of four equal vertical bars framed into a single block, standing on two short outward-pointing L-shaped blocky feet with zero arms, flanked on the right by a detached short vertical bar hovering at mid-torso height.",
+      "face": "Two horizontal pill-shaped Pure White eyes set side by side across the two inner columns, acting as a calm, deadpan readout; he never gets a mouth, nose, pupils, eyebrows, cheeks, or expressive human creases.",
+      "proportions": "The four-column body holds a roughly 4:5 width-to-height ratio with narrow dark channels separating each bar; the detached fifth bar matches one column in width at roughly one-third the body height; the outward L-shaped feet extend cleanly beneath the two inner columns for about one-sixth of the total height.",
+      "colors": "Warm Graphite (#1f1f1c) fills the four vertical columns and feet, Obsidian Charcoal (#151515) forms the narrow inter-column channels, Hairline Slate (#282828) strokes every 1px structural edge, Pure White (#ffffff) illuminates the pill eyes, and ClickHouse Yellow (#faff69)—spiking to Volt Yellow (#eef400) only at peak confirmation—fills the floating fifth bar and its tight ambient halo."
+    },
+    "forms": [
+      {
+        "name": "Avatar",
+        "job": "Marks Col's presence in CLI prompts, docs callout badges, developer forum profiles, and AI assistant threads using a tight crop of the two pill eyes and floating yellow bar.",
+        "size": "16 to 32 px"
+      },
+      {
+        "name": "Status Stamp",
+        "job": "Signals system readiness or completion in ClickHouse Cloud empty states, query banners, and 404 screens as a crisp full-body figure without the blurred ambient glow.",
+        "size": "48 to 96 px"
+      },
+      {
+        "name": "Editorial Spot",
+        "job": "Anchors benchmark reports, release notes, and documentation landing headers on #151515 surfaces with the full monolith and soft ClickHouse Yellow halo.",
+        "size": "120 to 240 px"
+      },
+      {
+        "name": "Hero Sentinel",
+        "job": "Stands once in major launch visuals, developer conference signage, or keynote title slides at architectural scale aligned to the subtle #1f1f1c vertical background bars.",
+        "size": "320 to 640 px"
+      }
+    ],
+    "states": [
+      {
+        "name": "Calm",
+        "when": "Default idle state in documentation headers, ready workspaces, and steady-state dashboards.",
+        "expression": "Both white pill eyes sit level and centered across the inner columns, feet remain planted square, and the floating #faff69 fifth bar holds steady at mid-torso height with a tight ambient glow."
+      },
+      {
+        "name": "Scanning",
+        "when": "A large SQL query, ingestion job, or agentic analytics workload is actively executing.",
+        "expression": "The two pill eyes compress vertically by one-third into focused horizontal slits and shift 2px right toward the floating bar while the yellow fifth bar steps crisply up and down in discrete vertical increments like a column scan cursor."
+      },
+      {
+        "name": "Done",
+        "when": "A query returns results in milliseconds, a cloud cluster finishes provisioning, or a benchmark check passes.",
+        "expression": "Eyes return to full crisp pill height looking dead ahead while the floating fifth bar shifts 4px above neutral, flashes once to Volt Yellow (#eef400), and pulls its glow halo into a sharp, settled frame."
+      },
+      {
+        "name": "Alert",
+        "when": "SQL syntax errors, failed cluster connections, ingestion drops, or 404 routes appear.",
+        "expression": "The left pill eye stays level while the right eye shortens horizontally by a quarter, both angled slightly down; the floating fifth bar drops into the lower third of the body, loses its yellow glow completely, and switches to muted Silver Mist (#c0c0c0) inside a Hairline Slate border."
+      },
+      {
+        "name": "Waiting",
+        "when": "A new ClickHouse Cloud service has no tables yet or the SQL editor sits empty awaiting input.",
+        "expression": "Both pill eyes slide subtly to the far left edge of the inner columns as if tracking the user's cursor; the feet stay firmly grounded and the floating fifth bar rests low beside the bottom third at half glow intensity."
+      },
+      {
+        "name": "Benchmark",
+        "when": "Accompanying verifiable throughput metrics, compression ratios, or 100x faster OLAP comparisons.",
+        "expression": "Pill eyes lock straight forward at full Pure White brightness; the four vertical body bars subtly offset in height by 2px steps like a vectorized bar readout while the #faff69 fifth bar locks high at eye level."
+      }
+    ],
+    "rules": [
+      "Limit Col to one instance per viewport or page—never repeat him as a background pattern, bullet icon, or crowd.",
+      "Never render the full-body figure smaller than 48px tall; between 16px and 32px, drop the feet and outer columns and use only the Avatar crop.",
+      "Never place Col behind typography, overlapping SQL snippets, or touching CTA buttons; enforce clear space around him equal to at least half his body width.",
+      "Keep ClickHouse Yellow (#faff69) strictly on the floating fifth bar—never recolor the four-column body yellow, never introduce off-palette hues, and place him primarily on #151515 or #1f1f1c canvases.",
+      "When Col must appear on a #ffffff light card or print surface, drop the ambient glow and render him strictly as crisp 1px #151515 geometry with a solid flat #faff69 fifth bar.",
+      "Never add arms, props, speech bubbles, holiday costumes, or comedic poses; his pill eyes and detached fifth bar carry all communication.",
+      "Keep Col out of the top navigation bar, billing checkout, pricing tables, legal documents, and live incident status pages where unadorned infrastructure authority comes first."
+    ],
+    "motion": [
+      "Col stays completely motionless at least 85% of the time; motion fires only in direct response to system events such as query execution, completion, or focus changes.",
+      "Blinks happen sparsely every 6 to 9 seconds, symmetrically snapping both pill eyes flat to a 2px white line and back within 150ms on cubic-bezier(0.4, 0, 0.2, 1).",
+      "All micro-movements obey the brand motion system: 150ms cubic-bezier(0.4, 0, 0.2, 1) for eye shifts and fifth-bar state snaps, reserving 300ms to 500ms fade-ups solely for initial page reveals.",
+      "Col never bounces, squashes, stretches, floats off his feet, or sways—the four-column chassis remains architecturally locked while motion stays confined to the eyes and floating fifth bar."
+    ],
+    "scenes": [
+      {
+        "place": "ClickHouse Cloud SQL Console empty state",
+        "what": "Sits at Status Stamp scale in the Waiting state beside a one-click sample dataset and SQL query, shifting to Scanning on execution and snapping to Done the millisecond rows render."
+      },
+      {
+        "place": "Documentation and CLI quickstart footer",
+        "what": "Appears once at Editorial Spot scale in the Calm state alongside the single-line curl install command on a matte #151515 grid, signaling speed without competing with copyable code."
+      },
+      {
+        "place": "Release notes and OLAP benchmark deep-dives",
+        "what": "Anchors the opening header in the Benchmark state next to concrete query latency and compression figures, tying the five-bar logo directly to vectorized columnar execution."
+      }
+    ]
+  },
+  "states": [
+    {
+      "name": "Calm",
+      "file": "brand/mascot/states/1-calm.png"
+    },
+    {
+      "name": "Scanning",
+      "file": "brand/mascot/states/2-scanning.png"
+    },
+    {
+      "name": "Done",
+      "file": "brand/mascot/states/3-done.png"
+    },
+    {
+      "name": "Alert",
+      "file": "brand/mascot/states/4-alert.png"
+    },
+    {
+      "name": "Waiting",
+      "file": "brand/mascot/states/5-waiting.png"
+    },
+    {
+      "name": "Benchmark",
+      "file": "brand/mascot/states/6-benchmark.png"
+    }
+  ]
+}

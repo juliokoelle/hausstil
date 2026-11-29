@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 292" width="640" height="292" role="img" aria-labelledby="dvad86c4-t dvad86c4-d" font-family="Saans, 'Helvetica Neue', Helvetica, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dvad86c4-t">Analytical databases by deployment model and workload scope</title>
+<desc id="dvad86c4-d">Matrix diagram: Analytical databases by deployment model and workload scope. 2 rows by 2 columns; columns (Deployment model →): Cloud-only proprietary, Open-source deploy anywhere; rows (Workload scope ↑): Multi-workload real-time platform, Focused analytics. Multi-workload real-time platform · Cloud-only proprietary: empty. Multi-workload real-time platform · Open-source deploy anywhere: ClickHouse. Focused analytics · Cloud-only proprietary: Firebolt, Snowflake, Google BigQuery. Focused analytics · Open-source deploy anywhere: Apache Druid.</desc>
+<rect width="640" height="292" fill="#ffffff" data-role="background"/>
+<!--Title--><g data-part="title" data-role="title"><title>Title</title>
+<text x="320" y="31.4" font-size="15" font-weight="500" fill="#000000" text-anchor="middle" data-role="title">Analytical databases by deployment model and workload scope</text>
+</g>
+<!--Multi-workload real-time platform · Cloud-only proprietary--><g data-part="multi-workload-real-time-platform-cloud-only-proprietary"><title>Multi-workload real-time platform · Cloud-only proprietary</title>
+<rect x="182" y="88" width="219" height="91.98" fill="#ffffff"/>
+</g>
+<!--Multi-workload real-time platform · Open-source deploy anywhere--><g data-part="multi-workload-real-time-platform-open-source-deploy-anywhere"><title>Multi-workload real-time platform · Open-source deploy anywhere</title>
+<rect x="401" y="88" width="219" height="91.98" fill="#feffde"/>
+<circle cx="415" cy="105" r="1.6" fill="#000000" data-role="leader"/>
+<text x="421" y="108.97" font-size="11" font-weight="500" fill="#000000" data-role="label">ClickHouse</text>
+</g>
+<!--Focused analytics · Cloud-only proprietary--><g data-part="focused-analytics-cloud-only-proprietary"><title>Focused analytics · Cloud-only proprietary</title>
+<rect x="182" y="179.98" width="219" height="91.98" fill="#ffffff"/>
+<circle cx="196" cy="196.98" r="1.6" fill="#000000" data-role="leader"/>
+<text x="202" y="200.95" font-size="11" fill="#000000" data-role="label">Firebolt</text>
+<circle cx="196" cy="213.98" r="1.6" fill="#000000" data-role="leader"/>
+<text x="202" y="217.95" font-size="11" fill="#000000" data-role="label">Snowflake</text>
+<circle cx="196" cy="230.98" r="1.6" fill="#000000" data-role="leader"/>
+<text x="202" y="234.95" font-size="11" fill="#000000" data-role="label">Google BigQuery</text>
+</g>
+<!--Focused analytics · Open-source deploy anywhere--><g data-part="focused-analytics-open-source-deploy-anywhere"><title>Focused analytics · Open-source deploy anywhere</title>
+<rect x="401" y="179.98" width="219" height="91.98" fill="#ffffff"/>
+<circle cx="415" cy="196.98" r="1.6" fill="#000000" data-role="leader"/>
+<text x="421" y="200.95" font-size="11" fill="#000000" data-role="label">Apache Druid</text>
+</g>
+<!--Gridlines--><g data-part="gridlines" data-role="grid"><title>Gridlines</title>
+<line x1="401" y1="88" x2="401" y2="271.96" stroke="#9a9a9a" stroke-width="0.75" stroke-dasharray="0.1 3.5" stroke-linecap="round"/>
+<line x1="182" y1="179.98" x2="620" y2="179.98" stroke="#9a9a9a" stroke-width="0.75" stroke-dasharray="0.1 3.5" stroke-linecap="round"/>
+</g>
+<!--Multi-workload real-time platform · Open-source deploy anywhere--><g data-part="multi-workload-real-time-platform-open-source-deploy-anywhere"><title>Multi-workload real-time platform · Open-source deploy anywhere</title>
+<rect x="401" y="88" width="219" height="91.98" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g>
+<!--Gridlines--><g data-part="gridlines" data-role="grid"><title>Gridlines</title>
+<rect x="182" y="88" width="438" height="183.96" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g>
+<!--Columns: Deployment model--><g data-part="x-axis" data-role="axis"><title>Columns: Deployment model</title>
+<text x="401" y="59.47" font-size="11" fill="#000000" text-anchor="middle" data-role="axis-title">Deployment model</text>
+<line x1="182" y1="55.5" x2="346.25" y2="55.5" stroke="#000000" stroke-width="1.5"/>
+<line x1="455.75" y1="55.5" x2="615.8" y2="55.5" stroke="#000000" stroke-width="1.5"/>
+<path d="M620 55.5L613 58.25L613 52.75Z" fill="#000000"/>
+<text x="291.5" y="76.97" font-size="11" font-weight="500" fill="#000000" text-anchor="middle" data-role="tick">Cloud-only proprietary</text>
+<text x="510.5" y="76.97" font-size="11" font-weight="500" fill="#000000" text-anchor="middle" data-role="tick">Open-source deploy anywhere</text>
+</g>
+<!--Rows: Workload scope--><g data-part="y-axis" data-role="axis"><title>Rows: Workload scope</title>
+<text x="34" y="76.97" font-size="11" fill="#000000" data-role="axis-title">Workload scope</text>
+<text x="174" y="130.96" font-size="11" font-weight="500" fill="#000000" text-anchor="end" data-role="tick">Multi-workload</text>
+<text x="174" y="144.96" font-size="11" font-weight="500" fill="#000000" text-anchor="end" data-role="tick">real-time platform</text>
+<text x="174" y="229.94" font-size="11" font-weight="500" fill="#000000" text-anchor="end" data-role="tick">Focused analytics</text>
+<line x1="23.75" y1="271.96" x2="23.75" y2="92.2" stroke="#000000" stroke-width="1.5"/>
+<path d="M23.75 88L26.5 95L21 95Z" fill="#000000"/>
+</g>
+</svg>

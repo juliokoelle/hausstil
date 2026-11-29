@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Palo",
+    "concept": "A compact, upright companion built from two slightly offset overlapping rounded slabs, inspired by the paired duality of PayPal's name and double-layered mark.",
+    "why": "PayPal connects two sides of every transaction—sender and receiver, consumer and merchant—and has long anchored its identity in paired, overlapping geometry. Turning that two-part connection into a steady figure fits naturally beside the company's monochrome wordmark, high-contrast checkout headers, and flat utility panels.",
+    "personality": "Ready when you are—direct, steady, and built to move your money forward without getting in the way.",
+    "form": "An upright, stocky rounded-corner arch about one and a half times as tall as it is wide, standing on two short rounded feet with no arms. Its single distinctive detail is a matching silhouette shifted slightly up and to the right behind the main body, peeking out as a narrow stepped rim.",
+    "rendering": "Pure flat 2D vector illustration with solid opaque color fills and razor-sharp edges, using zero shading, gradients, outlines, glass, or grain so it sits cleanly on crisp white interfaces.",
+    "face": "Two tall, vertical pill-shaped eyes centered high on the front body, evenly spaced and calm, with no mouth.",
+    "colors": "Main front body in Ink Black #000000, vertical pill eyes in Canvas White #ffffff, and the narrow offset rear rim in Action Blue #0066ff.",
+    "id": "r1-1",
+    "round": 1,
+    "createdAt": "2026-11-28T22:25:46.886Z",
+    "file": "brand/mascot/candidates/r1-1.png",
+    "raw": "brand/mascot/candidates/r1-1.raw.jpg"
+  },
+  {
+    "name": "Tuck",
+    "concept": "A standing, compact folded digital wallet with a single action-blue card corner neatly tucked into its top pocket.",
+    "why": "PayPal centers its product around a do-it-all digital wallet for everyday shopping, pooling funds, earning rewards, saving, pay-over-time plans, and managing cryptocurrency online and in stores. Making the wallet itself an approachable, grounded character turns balances and checkout flows into something immediately familiar and reassuring.",
+    "personality": "Everything you need to pay, save, and check out, kept right in one place and ready to go.",
+    "form": "An upright rounded rectangle slightly taller than it is wide, shaped like a folded pocket wallet with a recessed rectangular panel on its front and two short, wide tab feet at the bottom. Its single distinctive detail is a small rectangular card corner sticking slightly out at a gentle tilt from the top slot.",
+    "rendering": "Precision-molded matte 3D industrial-design object modeled like solid opaque ABS plastic, with crisp beveled edges, zero gloss, zero glass, zero grain, and even overhead studio lighting rendered in flat-toned planes without soft gradients or cast shadows.",
+    "face": "Two small, wide-set circular dot eyes on the upper front panel paired with a short, calm curved line smile directly beneath them.",
+    "colors": "Outer folded wallet shell, tab feet, eyes, and smile in Ink Black #000000, recessed front utility panel in Soft Tint #f5f5f5 bordered by Hairline Gray #cccccc, and the peeking top card corner in Action Blue #0066ff.",
+    "id": "r1-2",
+    "round": 1,
+    "createdAt": "2026-11-28T22:25:46.887Z",
+    "file": "brand/mascot/candidates/r1-2.png",
+    "raw": "brand/mascot/candidates/r1-2.raw.jpg"
+  },
+  {
+    "name": "Wren",
+    "concept": "A compact, poised homing swift built from high-contrast monochrome shapes that represents fast, reliable delivery of funds anywhere.",
+    "why": "PayPal moves money directly across consumers, merchants, enterprises, and developer checkout APIs where speed and dependability matter equally. A calm, alert courier bird captures that action-oriented pragmatism and global reach without relying on literal currency clichés.",
+    "personality": "Fast when you send, steady until it lands—no detours, no guesswork.",
+    "form": "A plump, upright teardrop-shaped bird standing on two short straight legs, with folded wings tucked tightly along its sides into a continuous oval silhouette and a short notched tail at the lower back. Its single distinctive detail is a small pointed triangular beak positioned high on the front of the head.",
+    "rendering": "High-contrast flat editorial vector combining bold opaque ink blocks with crisp uniform technical linework and clean negative-space cutouts, completely unshaded with no gradients, no glass, and no surface grain.",
+    "face": "Two calm, flat-bottomed half-circle eyes resting just above the small triangular beak, facing forward with steady alertness.",
+    "colors": "Head, back, folded wings, tail, and legs in Ink Black #000000, chest panel and half-circle eyes in Canvas White #ffffff, fine folded-wing seam line in Muted Slate #666666, and the small triangular beak in Action Blue #0066ff.",
+    "id": "r1-3",
+    "round": 1,
+    "createdAt": "2026-11-28T22:25:46.887Z",
+    "file": "brand/mascot/candidates/r1-3.png",
+    "raw": "brand/mascot/candidates/r1-3.raw.jpg"
+  }
+]

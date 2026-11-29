@@ -1,9 +1,10 @@
 // Usage: node scripts/flatten.ts <domain> [--studio]
 // Publishes a finished demo brand as its first version: the current state becomes v1.0 and the
 // version history, changes.md and (with --studio) the studio's round numbers and notes are cleared.
+// The version line under each Markdown file's title says v1.0 from then on.
 // Only this domain's versions go; another domain that shares the slug keeps its own.
 // Only for demo data; it cannot be undone, so back up data/ first.
-import { readFile, writeFile, rm } from "node:fs/promises";
+import { readdir, readFile, writeFile, rm } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import path from "node:path";
 
@@ -25,6 +26,13 @@ store.flatten(host, first);
 store.close();
 await writeFile(within(dir, "brand.json"), JSON.stringify(first, null, 2));
 await rm(within(dir, "changes.md"), { force: true });
+// Every Markdown file names the brand version under its title (src/lib/context/render.ts).
+for (const file of await readdir(dir, { recursive: true })) {
+  if (!file.endsWith(".md")) continue;
+  const text = await readFile(within(dir, file), "utf8");
+  const next = text.replace(/ · brand v\d+\.\d+_/g, " · brand v1.0_");
+  if (next !== text) await writeFile(within(dir, file), next);
+}
 
 if (process.argv.includes("--studio")) {
   const index = within(dir, "brand/mascot/candidates.json");

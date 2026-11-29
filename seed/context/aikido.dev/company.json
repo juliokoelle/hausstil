@@ -1,0 +1,512 @@
+{
+  "overview": {
+    "whatTheyDo": {
+      "text": "Aikido Security provides a continuous, autonomous software security platform that builds an understanding of a company's application across code, cloud, and runtime to find real vulnerabilities and deliver automated fixes through to production.",
+      "source": "https://aikido.dev/",
+      "confidence": 0.98
+    },
+    "category": {
+      "text": "Developer-first software and application security platform spanning code security (SAST, SCA, secrets, DAST), cloud security (CNAPP/CSPM, IaC, containers, Kubernetes), runtime protection, and autonomous AI pentesting.",
+      "source": "https://aikido.dev/blog/aqua-security-alternatives",
+      "confidence": 0.95
+    },
+    "mission": {
+      "text": "At the frontier of solving security's biggest challenges. Our mission? Get devs back to building.",
+      "source": "https://aikido.dev/",
+      "confidence": 1
+    },
+    "founded": {
+      "text": "Incorporated on October 26, 2022 (also reported as launched in September 2022).",
+      "source": "https://en.wikipedia.org/wiki/Aikido_Security",
+      "confidence": 0.95
+    },
+    "headquarters": {
+      "text": "Ghent, Flanders, Belgium (Keizer Karelstraat 15, Gent - 9000).",
+      "source": "https://marketplace.atlassian.com/vendors/1223450/aikido-security",
+      "confidence": 0.95
+    },
+    "stage": {
+      "text": "Series B unicorn; raised $60 million on January 14, 2026, at a $1 billion post-money valuation, led by DST Global with participation from PSG Equity, Singular, Notion Capital, Heliad, Connect Ventures, and others.",
+      "source": "https://multiples.vc/private-comps/aikido-security",
+      "confidence": 0.92
+    }
+  },
+  "products": [
+    {
+      "name": "Aikido Security Platform (Code, Cloud & Runtime)",
+      "description": "All-in-one software security platform covering code, cloud, and runtime in one central system, connecting over read-only APIs in minutes and drafting remediation pull requests automatically.",
+      "features": [
+        "SAST (Static Application Security Testing)",
+        "SCA (Software Composition Analysis)",
+        "Secrets detection",
+        "DAST (Dynamic Application Security Testing)",
+        "Container image, IaC, VM, and Kubernetes scanning",
+        "CSPM across AWS, Azure, and GCP",
+        "Exploitability re-scoring and reachability filtering",
+        "AutoFix pull request generation"
+      ],
+      "source": "https://aikido.dev/blog/aqua-security-alternatives"
+    },
+    {
+      "name": "Aikido Attack (AI Pentesting)",
+      "description": "Autonomous AI penetration testing that sends agents against running web applications and APIs, integrating into existing security stacks to find complex logic flaws that deterministic scanners miss.",
+      "features": [
+        "Whitebox pentesting with repository context",
+        "Detection of complex logic flaws such as IDORs and broken access control",
+        "Pooled multi-pass agent runs with false-lead filtering",
+        "Layering on top of existing code and cloud security tools"
+      ],
+      "source": "https://aikido.dev/blog/ai-pentesting-existing-security-stack"
+    },
+    {
+      "name": "Mobile AI Pentesting (iOS & Android)",
+      "description": "Agentic whitebox AI pentesting for iOS and Android applications and the shared backend APIs they connect to.",
+      "features": [
+        "Joint iOS, Android, and shared backend whitebox testing",
+        "AutoFix remediation",
+        "Automated retesting"
+      ],
+      "source": "https://aikido.dev/blog"
+    },
+    {
+      "name": "Code Security Audit (AI Code Audit)",
+      "description": "Agentic AI SAST that runs AI model reasoning across an entire source codebase to turn raw model analysis into reliable vulnerability findings.",
+      "features": [
+        "Full-source AI reasoning across repositories",
+        "False-lead filtering pipeline",
+        "Harness-engineered coverage per dollar"
+      ],
+      "source": "https://aikido.dev/blog/ai-model-benchmarks-aug-21-2026"
+    },
+    {
+      "name": "Aikido Cloud",
+      "description": "Cloud and Kubernetes security module that monitors live permissions, workload identities, and attack paths, including securing AI agents running inside clusters.",
+      "features": [
+        "Kubernetes RBAC over-privilege detection",
+        "Workload identity to cloud admin role posture checks",
+        "Reachability and attack path analysis",
+        "Mapping of AI agent permissions and exploitable secret paths"
+      ],
+      "source": "https://aikido.dev/blog/ai-agent-security-in-kubernetes-prompt-injection"
+    },
+    {
+      "name": "Aikido Machine",
+      "description": "On-premises autonomous pentesting appliance built for sovereign security intelligence, running entirely inside customer infrastructure including air-gapped environments.",
+      "features": [
+        "Fully on-premises and air-gapped deployment",
+        "Continuous vulnerability detection, exploitation, and validation",
+        "Local AI execution via Altar without sending sensitive context to third-party inference services"
+      ],
+      "source": "https://aikido.dev/blog/aikido-altar-open-weight-ai-sovereign-security"
+    },
+    {
+      "name": "Aikido Altar",
+      "description": "Aikido's first open-weight defensive security AI model purpose-built for sovereign security intelligence inside customer-controlled infrastructure.",
+      "features": [
+        "Open-weight model available under Aikido's organization",
+        "Deployable on a 4-H200s node using vLLM",
+        "Powers Aikido Machine and expanding to Aikido Attack, Code Security Audit, and Deep PR Review"
+      ],
+      "source": "https://aikido.dev/blog/aikido-altar-open-weight-ai-sovereign-security"
+    },
+    {
+      "name": "Aikido for Government",
+      "description": "FedRAMP Moderate authorized SaaS offering delivering Aikido's AI-native security platform to federal agencies in partnership with Knox.",
+      "features": [
+        "FedRAMP Moderate authorization",
+        "Unified triage, exploitability, and remediation workflow loop",
+        "Commercial capabilities delivered to federal users within weeks of launch"
+      ],
+      "source": "https://aikido.dev/blog/aikido-fedramp-moderate-authorization"
+    },
+    {
+      "name": "Zen",
+      "description": "In-app runtime firewall that protects applications against attacks (such as the public firewall-java repository).",
+      "features": [
+        "Runtime attack protection for Java applications"
+      ],
+      "source": "https://github.com/AikidoSec"
+    },
+    {
+      "name": "Noon",
+      "description": "Workforce security product designed for every employee (announced on the Aikido blog).",
+      "features": [],
+      "source": "https://aikido.dev/blog/aikido-fedramp-moderate-authorization"
+    },
+    {
+      "name": "Atlassian Marketplace Integrations",
+      "description": "Official integrations connecting Aikido findings and repository scanning with Atlassian engineering tools.",
+      "features": [
+        "Aikido issue integration for Jira",
+        "Aikido repo integration for Bitbucket"
+      ],
+      "source": "https://marketplace.atlassian.com/vendors/1223450/aikido-security"
+    }
+  ],
+  "pricing": {
+    "model": {
+      "text": "Published, flat-rate pricing that organizations can plan around without a sales call, alongside a self-serve free tier requiring no credit card.",
+      "source": "https://aikido.dev/blog/aqua-security-alternatives",
+      "confidence": 0.9
+    },
+    "plans": [
+      {
+        "name": "Free",
+        "price": "Free (No credit card required)",
+        "includes": "Connect a repository to scan code, cloud, and runtime with reasoning agents and receive scan results in 32 seconds.",
+        "source": "https://aikido.dev/blog/benchmarking-ai-models-known-cves"
+      },
+      {
+        "name": "Basic",
+        "price": "$300/mo",
+        "includes": "All-in-one AppSec coverage; additional users are added at a fixed rate rather than doubling per head.",
+        "source": "https://weavai.app/blog/en/2026/05/01/2026-aikido-security-review-is-all-in-one-appsec-worth-300"
+      },
+      {
+        "name": "Mobile AI Pentesting (Android & iOS)",
+        "price": "No findings? No pay.",
+        "includes": "AI agents pentest Android and iOS apps and backend APIs in hours with audit-grade reports, verified findings, and AutoFix.",
+        "source": "https://x.com/AikidoSecurity"
+      }
+    ]
+  },
+  "customers": {
+    "idealCustomer": {
+      "text": "Engineering and security teams (developers, engineering managers, AppSec/platform security leads, and SaaS CTOs) building modern and agentic software who want automated, low-noise security across code, cloud, and runtime.",
+      "source": "https://aikido.dev/",
+      "confidence": 0.95
+    },
+    "named": [
+      {
+        "name": "Raisin",
+        "detail": "Steeven George (Head of product security) reported eliminating friction between security and developers, supporting 50 deploys/day, 2 weeks from a new AI threat flagged to a shipped rule, and 200 AutoFixes per month.",
+        "source": "https://aikido.dev/"
+      },
+      {
+        "name": "Visma",
+        "detail": "Nicolai Brogaard (Service Owner of SAST & SCA) consolidated 150+ portfolio companies serving 2.7M customers onto 1 SCA & SAST solution to catch security blind spots.",
+        "source": "https://aikido.dev/"
+      },
+      {
+        "name": "Omnea",
+        "detail": "Engineering Manager featured on Aikido's homepage endorsing Aikido for developers.",
+        "source": "https://aikido.dev/"
+      },
+      {
+        "name": "Deel",
+        "detail": "Platform Security Teamlead featured on Aikido's homepage; Deel IT also partnered with Aikido so global teams using Deel can add Aikido without a new vendor review.",
+        "source": "https://aikido.dev/blog/aikido-deel-partnership"
+      },
+      {
+        "name": "PropertyGuru",
+        "detail": "Krishna Pandey (CISO) adopted Aikido into its engineering organization through its existing Deel relationship to keep security simple and consistent at scale.",
+        "source": "https://aikido.dev/blog/aikido-deel-partnership"
+      },
+      {
+        "name": "First National Bank of America",
+        "detail": "Started its first AI pentest within a day of choosing Aikido; its Identity & Access Management engineer credited the white-box approach with full repository context for impactful results.",
+        "source": "https://aikido.dev/blog/ai-pentesting-existing-security-stack"
+      }
+    ],
+    "proofPoints": [
+      {
+        "text": "Trusted by 150k+ orgs with a 4.7/5 rating (homepage also references 50k+ orgs and 100K devs worldwide).",
+        "source": "https://aikido.dev/",
+        "confidence": 0.85
+      },
+      {
+        "text": "Claims 99% fewer false positives, under 3 minutes from finding to fix, 18 hours saved per developer per week, and under 4 minutes to detect malware attacks.",
+        "source": "https://aikido.dev/",
+        "confidence": 0.8
+      },
+      {
+        "text": "Achieved FedRAMP Moderate authorization for its SaaS platform via FedRAMP-as-a-service partner Knox.",
+        "source": "https://aikido.dev/blog/aikido-fedramp-moderate-authorization",
+        "confidence": 0.95
+      },
+      {
+        "text": "Achieved ISO and SOC 2 compliance.",
+        "source": "https://manda.be/articles/aikido-security-winner-best-venture-capital-deal-2024-founder-roeland-delrue",
+        "confidence": 0.9
+      },
+      {
+        "text": "Raised $60M Series B at a $1B post-money valuation on January 14, 2026, becoming the fastest European cybersecurity company to achieve unicorn status.",
+        "source": "https://multiples.vc/private-comps/aikido-security",
+        "confidence": 0.92
+      },
+      {
+        "text": "Across more than 1,000 AI pentests, whitebox testing with source code access uncovered 7x more vulnerabilities than greybox testing.",
+        "source": "https://aikido.dev/blog/ai-pentesting-existing-security-stack",
+        "confidence": 0.85
+      },
+      {
+        "text": "In internal benchmarking, Aikido AI Code Audit found 8 more vulnerabilities than Claude Security with Mythos at less than half the cost.",
+        "source": "https://aikido.dev/blog/benchmarking-ai-models-known-cves",
+        "confidence": 0.82
+      },
+      {
+        "text": "Joined the OpenJS Foundation's Security Stewardship Program as an inaugural partner, funding bug bounties and maintainer support starting with Node.js.",
+        "source": "https://aikido.dev/blog/aikido-openjs-ssp-node-security",
+        "confidence": 0.98
+      },
+      {
+        "text": "Deployed its open-weight Altar model on its Aikido Machine fleet and identified a valid critical-severity vulnerability during a client production pentest shortly after deployment.",
+        "source": "https://aikido.dev/blog/aikido-altar-open-weight-ai-sovereign-security",
+        "confidence": 0.9
+      }
+    ]
+  },
+  "positioning": {
+    "differentiators": [
+      {
+        "text": "Opens smart AutoFix pull requests that respect repository rules instead of just generating security tickets, automatically filtering out unreachable findings and learning custom context from docs.",
+        "source": "https://aikido.dev/",
+        "confidence": 0.95
+      },
+      {
+        "text": "Consolidates code security (SAST, SCA, secrets, DAST) and cloud/CNAPP security (CSPM, IaC, containers, VM, Kubernetes) in one platform with read-only API setup in minutes and published flat-rate pricing.",
+        "source": "https://aikido.dev/blog/aqua-security-alternatives",
+        "confidence": 0.95
+      },
+      {
+        "text": "Layers fast deterministic CI/CD scanning with autonomous AI reasoning agents (Code Security Audit and whitebox AI pentesting) using harness engineering to maximize vulnerability coverage per dollar.",
+        "source": "https://aikido.dev/blog/ai-pentesting-existing-security-stack",
+        "confidence": 0.92
+      },
+      {
+        "text": "Enables sovereign security intelligence via Aikido Machine and the open-weight Altar model so organizations with strict data-residency or air-gapped requirements can run autonomous AI pentesting entirely on-premises.",
+        "source": "https://aikido.dev/blog/aikido-altar-open-weight-ai-sovereign-security",
+        "confidence": 0.95
+      },
+      {
+        "text": "Built around a developer-first model where 'the buyer is the user,' prioritizing fast setup and pragmatic UX over complex legacy workflows.",
+        "source": "https://techcrunch.com/2024/05/01/belgiums-aikido-lands-17m-series-a-for-its-no-bs-security-platform-aimed-at-developers",
+        "confidence": 0.9
+      }
+    ],
+    "competitors": [
+      {
+        "name": "Snyk",
+        "detail": "Has a stronger private SCA vulnerability database (discovering CVEs up to 47 days earlier than NVD), but lacks DAST, CSPM, and runtime protection and uses per-user pricing ($25/user/mo on Team, costing $750/mo for 30 users vs. Aikido Basic at $300/mo).",
+        "source": "https://weavai.app/blog/en/2026/05/01/2026-aikido-security-review-is-all-in-one-appsec-worth-300"
+      },
+      {
+        "name": "Aqua Security",
+        "detail": "Maintains open-source Trivy and sells a commercial platform with inline runtime enforcement, policy, and supply-chain checks, but has no free trial and quote-only per-workload pricing (reportedly low six figures for mid-market).",
+        "source": "https://aikido.dev/blog/aqua-security-alternatives"
+      },
+      {
+        "name": "Prisma Cloud (Palo Alto Networks)",
+        "detail": "Multi-cloud CNAPP with broad compliance coverage, but quote-only pricing, heavy setup/tuning overhead, and slower UX and release velocity compared to newer agentless platforms.",
+        "source": "https://aikido.dev/blog/aqua-security-alternatives"
+      },
+      {
+        "name": "Checkmarx One",
+        "detail": "Supports 35+ languages with deeper SAST and more complete compliance reporting (PCI-DSS, HIPAA, SOC 2) for enterprise teams.",
+        "source": "https://weavai.app/blog/en/2026/05/01/2026-aikido-security-review-is-all-in-one-appsec-worth-300"
+      },
+      {
+        "name": "Endor Labs",
+        "detail": "Positions itself against Aikido for enterprise-grade reachability analysis, noise reduction, and large engineering organizations scaling beyond 100 developers.",
+        "source": "https://www.endorlabs.com/learn/aikido-alternatives"
+      },
+      {
+        "name": "OX Security",
+        "detail": "Positions itself for teams outgrowing Aikido's simplified model that want deeper CI/CD context, runtime correlation, and commit-level traceability from AI-generated code to cloud runtime.",
+        "source": "https://www.ox.security/blog/aikido-alternatives"
+      },
+      {
+        "name": "Claude Security with Mythos",
+        "detail": "Competing AI code vulnerability discovery tool; Aikido claims its AI Code Audit found 8 more vulnerabilities at less than half the cost due to harness design.",
+        "source": "https://aikido.dev/blog/benchmarking-ai-models-known-cves"
+      },
+      {
+        "name": "CYBRI, Veracode, Wiz, Sonar (SonarQube), Mend.io, Semgrep, Jit",
+        "detail": "Identified by third-party analysts as leading application security and pentesting alternatives to Aikido Security.",
+        "source": "https://cybri.com/blog/10-best-aikido-security-alternatives-in-2026"
+      },
+      {
+        "name": "GitHub Advanced Security",
+        "detail": "Recommended alternative for engineering teams already deeply embedded in the GitHub ecosystem.",
+        "source": "https://www.endorlabs.com/learn/aikido-alternatives"
+      },
+      {
+        "name": "Qualys",
+        "detail": "Cited alongside Snyk, Checkmarx, and Veracode as offering broader coverage and deeper pipeline integrations for teams that outgrow Aikido.",
+        "source": "https://www.ox.security/blog/aikido-alternatives"
+      },
+      {
+        "name": "Invicti, PortSwigger, Traceable AI",
+        "detail": "Listed as application security testing (AST) alternatives and competitors to Aikido Security.",
+        "source": "https://www.rfp.wiki/it-security/application-security-testing/aikido-security/alternatives-and-competitors"
+      }
+    ],
+    "outsideView": [
+      {
+        "text": "TechCrunch described Aikido as a 'no BS' security platform aimed at developers, highlighting its pragmatic approach that is easy to set up while satisfying compliance and security requirements in one go.",
+        "source": "https://techcrunch.com/2024/05/01/belgiums-aikido-lands-17m-series-a-for-its-no-bs-security-platform-aimed-at-developers",
+        "confidence": 0.92
+      },
+      {
+        "text": "WeavAI concluded Aikido wins on all-around AppSec coverage and flat-rate cost efficiency ($300/mo Basic vs. per-seat competitors), while noting Snyk still leads in private SCA vulnerability database depth.",
+        "source": "https://weavai.app/blog/en/2026/05/01/2026-aikido-security-review-is-all-in-one-appsec-worth-300",
+        "confidence": 0.85
+      },
+      {
+        "text": "Investor PSG Equity describes Aikido as building developer-first security products that embed directly into engineering workflows and automate testing, validation, and remediation without slowing development.",
+        "source": "https://psgequity.com/news/aikido-security-announces-60m-series-b-investment-with-participation-from-psg-equity",
+        "confidence": 0.9
+      },
+      {
+        "text": "Competitor Endor Labs contends that while Aikido serves small teams well for basic scanning, its wrapper-based architecture and limited analytical depth can lead companies to switch due to performance issues beyond 100 developers, deeper reachability needs, or enterprise policy and compliance requirements.",
+        "source": "https://www.endorlabs.com/learn/aikido-alternatives",
+        "confidence": 0.72
+      },
+      {
+        "text": "Competitor OX Security characterizes Aikido as having a simplified model that larger DevSecOps teams may outgrow when requiring broader coverage, deeper CI/CD context, or runtime correlation.",
+        "source": "https://www.ox.security/blog/aikido-alternatives",
+        "confidence": 0.72
+      }
+    ]
+  },
+  "people": [
+    {
+      "name": "Willem Delbare",
+      "role": "Co-founder",
+      "source": "https://en.wikipedia.org/wiki/Aikido_Security"
+    },
+    {
+      "name": "Roeland Delrue",
+      "role": "Co-founder, CRO and COO",
+      "source": "https://techcrunch.com/2024/05/01/belgiums-aikido-lands-17m-series-a-for-its-no-bs-security-platform-aimed-at-developers"
+    },
+    {
+      "name": "Felix Garriau",
+      "role": "Co-founder, CMO",
+      "source": "https://techcrunch.com/2024/05/01/belgiums-aikido-lands-17m-series-a-for-its-no-bs-security-platform-aimed-at-developers"
+    },
+    {
+      "name": "Madeline Lawrence",
+      "role": "Co-founder (also reported as Chief Brand Officer)",
+      "source": "https://aikido.dev/blog/aikido-openjs-ssp-node-security"
+    },
+    {
+      "name": "Amber Rucker",
+      "role": "Co-founder (listed at launch in September 2022)",
+      "source": "https://manda.be/articles/aikido-security-winner-best-venture-capital-deal-2024-founder-roeland-delrue"
+    },
+    {
+      "name": "Vinit Patel",
+      "role": "VP Revenue - EMEA & APAC",
+      "source": "https://aikido.dev/blog/aikido-deel-partnership"
+    }
+  ],
+  "messaging": {
+    "pillars": [
+      {
+        "title": "Built for Devs, Trusted by Security",
+        "message": "Eliminate friction between engineering and security by opening repository-aware AutoFix pull requests instead of tickets so developers can get back to building.",
+        "source": "https://aikido.dev/"
+      },
+      {
+        "title": "Application-Aware Noise Reduction",
+        "message": "Build a complete understanding of the application, learn custom context from documentation, and filter out unreachable findings to eliminate false-positive floods.",
+        "source": "https://aikido.dev/"
+      },
+      {
+        "title": "Unified Code-to-Cloud Consolidation",
+        "message": "Replace fragmented security tools with one central system spanning code, cloud, and runtime, backed by fast read-only setup and transparent flat-rate pricing.",
+        "source": "https://aikido.dev/blog/aqua-security-alternatives"
+      },
+      {
+        "title": "Agentic AI & Harness Engineering",
+        "message": "Combine deterministic CI/CD scanning with autonomous reasoning agents for AI code audits and whitebox pentesting, optimizing multi-pass harnesses for higher coverage per dollar.",
+        "source": "https://aikido.dev/blog/ai-model-benchmarks-aug-21-2026"
+      },
+      {
+        "title": "Sovereign & Mission-Critical Security",
+        "message": "Deliver frontier-grade defensive AI wherever sensitive workloads live, from FedRAMP Moderate cloud for federal agencies to air-gapped on-premises Aikido Machine deployments running open-weight Altar.",
+        "source": "https://aikido.dev/blog/aikido-altar-open-weight-ai-sovereign-security"
+      }
+    ],
+    "wordsTheyUse": [
+      "Get devs back to building",
+      "Built for devs. Trusted by security.",
+      "Continuous, autonomous security",
+      "AutoFix",
+      "Opens a PR instead of a ticket",
+      "False positives",
+      "Real exploitability",
+      "Agentic software",
+      "Reasoning agents",
+      "Whitebox AI pentest",
+      "Harness engineering",
+      "Defender's advantage",
+      "Sovereign security intelligence",
+      "No findings? No pay."
+    ],
+    "wordsTheyAvoid": [
+      "Single pane of glass",
+      "Digital transformation",
+      "Best-of-breed",
+      "Paradigm shift",
+      "Synergy",
+      "Military-grade security",
+      "Holistic enterprise ecosystem",
+      "Next-generation cyber defense"
+    ],
+    "claims": [
+      {
+        "text": "99% fewer false positives.",
+        "source": "https://aikido.dev/",
+        "confidence": 0.8
+      },
+      {
+        "text": "Under 3 minutes from finding to fix.",
+        "source": "https://aikido.dev/",
+        "confidence": 0.8
+      },
+      {
+        "text": "18 hours saved per developer per week.",
+        "source": "https://aikido.dev/",
+        "confidence": 0.8
+      },
+      {
+        "text": "Under 4 minutes to detect malware attacks.",
+        "source": "https://aikido.dev/",
+        "confidence": 0.8
+      },
+      {
+        "text": "Scan results in 30 to 32 seconds with no credit card required.",
+        "source": "https://aikido.dev/blog/benchmarking-ai-models-known-cves",
+        "confidence": 0.85
+      },
+      {
+        "text": "Aikido AI Code Audit found 8 more vulnerabilities than Claude Security with Mythos at less than half the cost.",
+        "source": "https://aikido.dev/blog/benchmarking-ai-models-known-cves",
+        "confidence": 0.82
+      },
+      {
+        "text": "Across more than 1,000 pentests, whitebox testing uncovered 7x more vulnerabilities than greybox testing.",
+        "source": "https://aikido.dev/blog/ai-pentesting-existing-security-stack",
+        "confidence": 0.85
+      },
+      {
+        "text": "Aikido for Government is the only security platform providing the efficient workflow loop federal agencies require, delivering commercial capabilities weeks after launch rather than 2 to 5 years later.",
+        "source": "https://aikido.dev/blog/aikido-fedramp-moderate-authorization",
+        "confidence": 0.8
+      }
+    ]
+  },
+  "openQuestions": [
+    "What is the complete, current pricing table across all tiers (Free, Basic, higher commercial tiers, AI Pentesting, Aikido Machine on-prem, and FedRAMP Moderate), including exact seat/usage limits and feature gates?",
+    "What is Aikido's current employee headcount, office footprint beyond Ghent, and full executive roster (including Willem Delbare's official title, CTO/engineering leadership, and Amber Rucker's current role or status)?",
+    "What are the exact capabilities, architecture, and pricing of products only briefly mentioned in headlines or references—specifically Noon (workforce security), Deep PR Review, external network pentesting, and Zen runtime protection beyond Java?",
+    "Which adoption figure is canonical for external messaging given variations across the website ('50k orgs and 100K devs', '100k+ teams', and '150k+ orgs')?",
+    "What is the underlying measurement methodology and customer sample size behind headline ROI claims ('99% fewer false positives', '<3min from finding to fix', '18h saved per dev / week')?",
+    "How does Aikido technically rebut competitor critiques (from Endor Labs and OX Security) regarding performance beyond 100 developers, wrapper-based scanning architecture, and full-stack reachability depth?",
+    "What is the complete list of supported programming languages, cloud providers, CI/CD integrations, and compliance frameworks (SOC 2, ISO 27001, PCI-DSS, HIPAA, FedRAMP scope)?",
+    "What are the specific open-weight license terms, model architecture details, and benchmark metrics for Aikido Altar?",
+    "What are Aikido's current ARR, revenue growth rate, and customer retention metrics following its January 2026 $60M Series B?"
+  ]
+}

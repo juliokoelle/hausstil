@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 297" width="640" height="297" role="img" aria-labelledby="dvf9f01a-t dvf9f01a-d" font-family="'IBM Plex Sans', 'IBM Plex Sans Fallback', sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dvf9f01a-t">Real-time voice AI platforms</title>
+<desc id="dvf9f01a-d">Matrix diagram: Real-time voice AI platforms. 2 rows by 2 columns; columns: Full agent pipeline, Dedicated speech API; rows: Cloud and on-device, Cloud-only. Cloud and on-device · Full agent pipeline: empty. Cloud and on-device · Dedicated speech API: Gradium. Cloud-only · Full agent pipeline: OpenAI, Retell AI. Cloud-only · Dedicated speech API: Deepgram.</desc>
+<rect width="640" height="297" fill="#121314" data-role="background"/>
+<!--Title--><g data-part="title" data-role="title"><title>Title</title>
+<text x="320" y="31.4" font-size="15" font-weight="500" fill="#f2f2f2" text-anchor="middle" data-role="title">Real-time voice AI platforms</text>
+</g>
+<!--Cloud and on-device · Full agent pipeline--><g data-part="cloud-and-on-device-full-agent-pipeline"><title>Cloud and on-device · Full agent pipeline</title>
+<rect x="131.56" y="71" width="244.22" height="102.57" fill="#121314"/>
+</g>
+<!--Cloud and on-device · Dedicated speech API--><g data-part="cloud-and-on-device-dedicated-speech-api"><title>Cloud and on-device · Dedicated speech API</title>
+<rect x="375.78" y="71" width="244.22" height="102.57" fill="#121314"/>
+<circle cx="389.78" cy="88" r="1.6" fill="#f2f2f2" data-role="leader"/>
+<text x="395.78" y="91.97" font-size="11" fill="#f2f2f2" data-role="label">Gradium</text>
+</g>
+<!--Cloud-only · Full agent pipeline--><g data-part="cloud-only-full-agent-pipeline"><title>Cloud-only · Full agent pipeline</title>
+<rect x="131.56" y="173.57" width="244.22" height="102.57" fill="#121314"/>
+<circle cx="145.56" cy="190.57" r="1.6" fill="#f2f2f2" data-role="leader"/>
+<text x="151.56" y="194.54" font-size="11" fill="#f2f2f2" data-role="label">OpenAI</text>
+<circle cx="145.56" cy="207.57" r="1.6" fill="#f2f2f2" data-role="leader"/>
+<text x="151.56" y="211.54" font-size="11" fill="#f2f2f2" data-role="label">Retell AI</text>
+</g>
+<!--Cloud-only · Dedicated speech API--><g data-part="cloud-only-dedicated-speech-api"><title>Cloud-only · Dedicated speech API</title>
+<rect x="375.78" y="173.57" width="244.22" height="102.57" fill="#121314"/>
+<circle cx="389.78" cy="190.57" r="1.6" fill="#f2f2f2" data-role="leader"/>
+<text x="395.78" y="194.54" font-size="11" fill="#f2f2f2" data-role="label">Deepgram</text>
+</g>
+<!--Gridlines--><g data-part="gridlines" data-role="grid"><title>Gridlines</title>
+<line x1="375.78" y1="71" x2="375.78" y2="276.14" stroke="#6c6c6d" stroke-width="0.75" stroke-dasharray="0.1 3.5" stroke-linecap="round"/>
+<line x1="131.56" y1="173.57" x2="620" y2="173.57" stroke="#6c6c6d" stroke-width="0.75" stroke-dasharray="0.1 3.5" stroke-linecap="round"/>
+</g>
+<!--Gridlines--><g data-part="gridlines" data-role="grid"><title>Gridlines</title>
+<rect x="131.56" y="71" width="488.44" height="205.14" fill="none" stroke="#f2f2f2" stroke-width="1.5"/>
+</g>
+<!--Columns--><g data-part="x-axis"><title>Columns</title>
+<text x="253.67" y="59.97" font-size="11" font-weight="500" fill="#f2f2f2" text-anchor="middle" data-role="tick">Full agent pipeline</text>
+<text x="497.89" y="59.97" font-size="11" font-weight="500" fill="#f2f2f2" text-anchor="middle" data-role="tick">Dedicated speech API</text>
+</g>
+<!--Rows--><g data-part="y-axis"><title>Rows</title>
+<text x="123.56" y="126.25" font-size="11" font-weight="500" fill="#f2f2f2" text-anchor="end" data-role="tick">Cloud and on-device</text>
+<text x="123.56" y="228.82" font-size="11" font-weight="500" fill="#f2f2f2" text-anchor="end" data-role="tick">Cloud-only</text>
+</g>
+</svg>

@@ -1,0 +1,91 @@
+{
+  "mascot": {
+    "name": "Lio",
+    "concept": "A buoyant, forward-leaning wave sprite shaped directly from the three stepped organic lobes of Almedia's brand mark.",
+    "personality": "Always leaning into the next conversion, turning every user interaction into measurable growth without wasting a frame.",
+    "why": "It brings Almedia's slanted three-stroke logo mark and oversized hero backdrop waves to life as a recognizable guide across Freecash and Link touchpoints. Because it reduces cleanly to a single bold silhouette, it holds its clarity from 32-pixel publisher dashboard avatars to B2B performance campaign decks.",
+    "chosen": "a",
+    "options": [
+      {
+        "id": "a",
+        "name": "Lio",
+        "concept": "A buoyant, forward-leaning wave sprite shaped directly from the three stepped organic lobes of Almedia's brand mark.",
+        "why": "It brings Almedia's slanted three-stroke logo mark and oversized hero backdrop waves to life as a recognizable guide across Freecash and Link touchpoints. Because it reduces cleanly to a single bold silhouette, it holds its clarity from 32-pixel publisher dashboard avatars to B2B performance campaign decks.",
+        "personality": "Always leaning into the next conversion, turning every user interaction into measurable growth without wasting a frame.",
+        "file": "brand/mascot/candidates/r1-1.png"
+      },
+      {
+        "id": "b",
+        "name": "Kip",
+        "concept": "A sturdy, softly beveled reward token standing on two compact legs to embody the tangible payouts powering Almedia's ecosystem.",
+        "why": "Rewards are the engine behind Almedia's 95M+ user network on Freecash and its non-cannibalizing Link monetization widget, connecting player engagement directly to high-ROAS advertiser returns. Translating the reward coin into a restrained architectural form removes mobile-ad clichés while matching the sleek dimensional craft of Almedia's device mockups.",
+        "personality": "Built to deliver real value on every milestone, calm under scale and engineered so both players and publishers win.",
+        "file": "brand/mascot/candidates/r1-2.png"
+      },
+      {
+        "id": "c",
+        "name": "Bram",
+        "concept": "A calm, broad-shouldered Berlin bear built from soft geometric volumes who embodies Almedia's grounded, builder-minded adtech culture.",
+        "why": "As a subtle nod to Almedia's Berlin headquarters, a composed bear projects the steady engineering reliability that mobile game studios and performance marketers trust when scaling global user acquisition. Its collar borrows the clean pill geometry of Almedia's floating navigation bar and primary CTAs, anchoring the character directly in the brand's interface language.",
+        "personality": "Direct, composed, and relentlessly focused on building systems that turn player attention into durable revenue.",
+        "file": "brand/mascot/candidates/r1-3.png"
+      }
+    ]
+  },
+  "visuals": [
+    {
+      "id": "freecash-product-sheet",
+      "title": "Freecash Flagship Product Overview",
+      "kind": "sheet",
+      "request": "Product sheet diagram of Freecash: the product name in the center with 4 feature callouts around it: Owned User Inventory: 95M+ users across 16 markets; Matching Algorithm: personalized reward flows from behavioral data; Milestone-Based Rewards: installs, in-app milestones, and purchases; Custom Reward Funnels: 90-day structures optimized for ROAS.\n\nPrimary color #0021f3 for emphasis. Design system of Almedia: secondary #739ac2, text #0c2a4b, background #ffffff, cards #f0efe9, secondary text #676a71, lines #cccfd6. Fonts: Daimito Expanded for display, DM Sans for body text. Corner radius 12px, pill-shaped tags. Tone: Confident, Data-driven, Direct; bold, airy, soft, restrained.",
+      "basedOn": "Flagship product Freecash description and features including 95M+ owned users across 16 Tier 1 and Tier 2 markets, matching algorithm with behavioral data, task- and milestone-based rewards, and 90-day custom reward funnels optimized for ROAS.",
+      "checkScore": 100,
+      "file": "visuals/freecash-product-sheet.svg"
+    },
+    {
+      "id": "freecash-rewarded-ua-flow",
+      "title": "How Freecash Rewarded User Acquisition Works",
+      "kind": "flow",
+      "request": "Flowchart of how Freecash works: Advertiser launches campaign with MaxROAS bidding -> Matching algorithm personalizes reward flows -> User installs featured game or app -> User completes in-app milestones or purchases -> Freecash pays real cash rewards -> Advertiser grows post-install ROAS and LTV.\n\nPrimary color #0021f3 for emphasis. Design system of Almedia: secondary #739ac2, text #0c2a4b, background #ffffff, cards #f0efe9, secondary text #676a71, lines #cccfd6. Fonts: Daimito Expanded for display, DM Sans for body text. Corner radius 12px, pill-shaped tags. Tone: Confident, Data-driven, Direct; bold, airy, soft, restrained.",
+      "basedOn": "Almedia Advertiser Platform MaxROAS dynamic bidding, Freecash matching algorithm, milestone-based user tasks, real cash user payouts, and post-install ROAS and LTV campaign optimization.",
+      "checkScore": 100,
+      "file": "visuals/freecash-rewarded-ua-flow.svg"
+    },
+    {
+      "id": "mobile-ua-competitive-matrix",
+      "title": "Almedia Market Position in Mobile User Acquisition",
+      "kind": "matrix",
+      "request": "2x2 matrix of mobile user acquisition, horizontal axis from traditional ad networks to owned rewarded ecosystems, vertical axis from install-focused buying to full-lifecycle ROAS optimization: Almedia top right; Versus Systems bottom right; Apple Ads and Google UAC top left; Chartboost bottom left.\n\nPrimary color #0021f3 for emphasis. Design system of Almedia: secondary #739ac2, text #0c2a4b, background #ffffff, cards #f0efe9, secondary text #676a71, lines #cccfd6. Fonts: Daimito Expanded for display, DM Sans for body text. Corner radius 12px, pill-shaped tags. Tone: Confident, Data-driven, Direct; bold, airy, soft, restrained.",
+      "basedOn": "Positioning differentiators (owned Freecash inventory, Rewarded 3.0 full-lifecycle UA and monetization, post-install ROAS focus) compared against named competitors Apple Ads and Google UAC, Versus Systems, and Chartboost.",
+      "checkScore": 100,
+      "file": "visuals/mobile-ua-competitive-matrix.svg"
+    },
+    {
+      "id": "almedia-global-office-map",
+      "title": "Almedia Global Offices and Headquarters",
+      "kind": "map",
+      "request": "Map of the world marking Berlin as global headquarters; London as Western Europe office; New York as North America office; Beijing as Greater China office; Tokyo as Japan office; Seoul as Korea office.\n\nPrimary color #0021f3 for emphasis. Design system of Almedia: secondary #739ac2, text #0c2a4b, background #ffffff, cards #f0efe9, secondary text #676a71, lines #cccfd6. Fonts: Daimito Expanded for display, DM Sans for body text. Corner radius 12px, pill-shaped tags. Tone: Confident, Data-driven, Direct; bold, airy, soft, restrained.",
+      "basedOn": "Company overview naming Berlin as headquarters and global offices in Berlin, London, New York, Beijing, Tokyo, and Seoul, alongside Greater China business operations and regional market rankings.",
+      "checkScore": 100,
+      "file": "visuals/almedia-global-office-map.svg"
+    },
+    {
+      "id": "almedia-milestones-timeline",
+      "title": "Almedia Growth and Recognition Timeline",
+      "kind": "timeline",
+      "request": "Timeline of Almedia milestones: 2020 Founded in Berlin without VC; 2025 FT1000 3rd fastest-growing European company; 2026 #1 AppsFlyer Global iOS Gaming platform; 2026 Freecash reaches #2 US App Store.\n\nPrimary color #0021f3 for emphasis. Design system of Almedia: secondary #739ac2, text #0c2a4b, background #ffffff, cards #f0efe9, secondary text #676a71, lines #cccfd6. Fonts: Daimito Expanded for display, DM Sans for body text. Corner radius 12px, pill-shaped tags. Tone: Confident, Data-driven, Direct; bold, airy, soft, restrained.",
+      "basedOn": "Company founding in 2020 without venture capital, Financial Times FT1000 2025 ranking, AppsFlyer Performance Index 2026 #1 iOS Gaming Rewarded Platform recognition, and Freecash reaching No. 2 in the US App Store in 2026.",
+      "checkScore": 100,
+      "file": "visuals/almedia-milestones-timeline.svg"
+    },
+    {
+      "id": "almedia-customer-network",
+      "title": "Almedia Ecosystem Users and Named Customers",
+      "kind": "infographic",
+      "request": "Network diagram of who uses Almedia for what, with Almedia in the center: Mobile game studios -> scale ROAS-focused rewarded user acquisition; Hybrid-monetized studios -> add non-cannibalizing revenue via Link; Mobile app developers -> drive post-install retention and LTV; Consumer brands and retailers -> offer cashback and rewarded engagement; Mobile users -> earn real cash for milestones. Named customers: Gryphon Games, Candivore, TREEPLLA, Innplay Labs, Mad Brain, Potato Play, Superbox.\n\nPrimary color #0021f3 for emphasis. Design system of Almedia: secondary #739ac2, text #0c2a4b, background #ffffff, cards #f0efe9, secondary text #676a71, lines #cccfd6. Fonts: Daimito Expanded for display, DM Sans for body text. Corner radius 12px, pill-shaped tags. Tone: Confident, Data-driven, Direct; bold, airy, soft, restrained.",
+      "basedOn": "Ideal customer profile, product ecosystem (Freecash, Almedia Link, Freecash Cashback via zave.it), and all seven named customers from the context.",
+      "checkScore": 100,
+      "file": "visuals/almedia-customer-network.svg"
+    }
+  ]
+}

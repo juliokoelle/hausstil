@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" width="640" height="160" role="img" aria-labelledby="dvdbbf6d-t dvdbbf6d-d" font-family="'system-ui', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dvdbbf6d-t">PayPal milestones</title>
+<desc id="dvdbbf6d-d">Timeline: PayPal milestones. 4 events from 1 Mar 2000 to 2025: 1 Mar 2000: Founded from Confinity and X.com; 2000: Surpassed one million users; 2002: Raised $70.2 million in IPO; 2025: Reached US$33.2 billion in revenue.</desc>
+<rect width="640" height="160" fill="#ffffff" data-role="background"/>
+<!--Title--><g data-part="title" data-role="title"><title>Title</title>
+<text x="320" y="31.4" font-size="15" font-weight="500" fill="#000000" text-anchor="middle" data-role="title">PayPal milestones</text>
+</g>
+<g transform="translate(20 85)"><!--Time axis--><g data-part="x-axis" data-role="axis"><title>Time axis</title>
+<path d="M0 0L594 0" fill="none" stroke="#000000" stroke-width="1.5"/>
+<path d="M600 0L593 2.75L593 -2.75Z" fill="#000000"/>
+</g><!--1 Mar 2000: Founded from Confinity and X.com--><circle cx="75" cy="0" r="4.5" fill="#ffffff" stroke="#000000" stroke-width="1" data-part="founded-from-confinity-and-x-com" data-role="point"><title>1 Mar 2000: Founded from Confinity and X.com</title></circle><!--2000: Surpassed one million users--><circle cx="225" cy="0" r="4.5" fill="#ffffff" stroke="#000000" stroke-width="1" data-part="surpassed-one-million-users" data-role="point"><title>2000: Surpassed one million users</title></circle><!--2002: Raised $70.2 million in IPO--><circle cx="375" cy="0" r="4.5" fill="#ffffff" stroke="#000000" stroke-width="1" data-part="raised-70-2-million-in-ipo" data-role="point"><title>2002: Raised $70.2 million in IPO</title></circle><!--2025: Reached US$33.2 billion in revenue--><circle cx="525" cy="0" r="4.5" fill="#0066ff" stroke="#000000" stroke-width="1" data-part="reached-us-33-2-billion-in-revenue" data-role="point"><title>2025: Reached US$33.2 billion in revenue</title></circle><!--1 Mar 2000: Founded from Confinity and X.com--><g data-part="founded-from-confinity-and-x-com" data-role="value"><title>1 Mar 2000: Founded from Confinity and X.com</title>
+<text x="75" y="-9.03" font-size="11" fill="#595959" text-anchor="middle" data-role="value">1 Mar 2000</text>
+</g><!--1 Mar 2000: Founded from Confinity and X.com--><g data-part="founded-from-confinity-and-x-com" data-role="label"><title>1 Mar 2000: Founded from Confinity and X.com</title>
+<text x="75" y="21.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Founded from</text>
+<text x="75" y="35.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Confinity and X.com</text>
+</g><!--2000: Surpassed one million users--><g data-part="surpassed-one-million-users" data-role="value"><title>2000: Surpassed one million users</title>
+<text x="225" y="-9.03" font-size="11" fill="#595959" text-anchor="middle" data-role="value">2000</text>
+</g><!--2000: Surpassed one million users--><g data-part="surpassed-one-million-users" data-role="label"><title>2000: Surpassed one million users</title>
+<text x="225" y="21.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Surpassed one</text>
+<text x="225" y="35.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">million users</text>
+</g><!--2002: Raised $70.2 million in IPO--><g data-part="raised-70-2-million-in-ipo" data-role="value"><title>2002: Raised $70.2 million in IPO</title>
+<text x="375" y="-9.03" font-size="11" fill="#595959" text-anchor="middle" data-role="value">2002</text>
+</g><!--2002: Raised $70.2 million in IPO--><g data-part="raised-70-2-million-in-ipo" data-role="label"><title>2002: Raised $70.2 million in IPO</title>
+<text x="375" y="21.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Raised $70.2 million in IPO</text>
+</g><!--2025: Reached US$33.2 billion in revenue--><g data-part="reached-us-33-2-billion-in-revenue" data-role="value"><title>2025: Reached US$33.2 billion in revenue</title>
+<text x="525" y="-9.03" font-size="11" fill="#595959" text-anchor="middle" data-role="value">2025</text>
+</g><!--2025: Reached US$33.2 billion in revenue--><g data-part="reached-us-33-2-billion-in-revenue" data-role="label"><title>2025: Reached US$33.2 billion in revenue</title>
+<text x="525" y="21.97" font-size="11" font-weight="500" fill="#000000" text-anchor="middle" data-role="label">Reached US$33.2</text>
+<text x="525" y="35.97" font-size="11" font-weight="500" fill="#000000" text-anchor="middle" data-role="label">billion in revenue</text>
+</g></g>
+</svg>

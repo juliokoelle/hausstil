@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 1035" width="640" height="1035" role="img" aria-labelledby="dv5c6b44-t dv5c6b44-d" font-family="Saans, 'Helvetica Neue', Helvetica, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dv5c6b44-t">Who uses Aikido Security Platform and why</title>
+<desc id="dv5c6b44-d">Network diagram: Who uses Aikido Security Platform and why. 18 nodes, 22 links, 3 groups. Developers use for Merge AutoFix pull requests quickly; Developers use Aikido Security Platform; Aikido Security Platform supports Merge AutoFix pull requests quickly; AppSec leads use for Eliminate false-positive alert noise; AppSec leads use Aikido Security Platform; Aikido Security Platform supports Eliminate false-positive alert noise; Platform security teams use for Monitor cloud, Kubernetes, and runtime; Platform security teams use Aikido Security Platform; Aikido Security Platform supports Monitor cloud, Kubernetes, and runtime; SaaS CTOs use for Consolidate security into one system; SaaS CTOs use Aikido Security Platform; Aikido Security Platform supports Consolidate security into one system; Federal agencies use for Run FedRAMP Moderate cloud security; Federal agencies use Aikido Security Platform; Aikido Security Platform supports Run FedRAMP Moderate cloud security; Aikido Security Platform has customers including Named customers; Named customers includes Raisin; Named customers includes Visma; Named customers includes Omnea; Named customers includes Deel; Named customers includes PropertyGuru; Named customers includes First National Bank of America.</desc>
+<rect width="640" height="1035" fill="#ffffff" data-role="background"/>
+<!--Title--><g data-part="title" data-role="title"><title>Title</title>
+<text x="320" y="31.4" font-size="15" font-weight="500" fill="#000000" text-anchor="middle" data-role="title">Who uses Aikido Security Platform and why</text>
+</g>
+<!--Legend--><g data-part="legend" data-role="legend"><title>Legend</title>
+<!--Legend: User groups--><g data-part="group-user-groups" data-role="legend"><title>Legend: User groups</title>
+<rect x="202.41" y="49.5" width="9" height="9" fill="#ebebeb" stroke="#000000" stroke-width="1"/>
+<text x="216.91" y="57.96" font-size="11" fill="#000000" data-role="legend">User groups</text>
+</g>
+<!--Legend: Use cases--><g data-part="group-use-cases" data-role="legend"><title>Legend: Use cases</title>
+<rect x="291.33" y="49.5" width="9" height="9" fill="#d9d9d9" stroke="#000000" stroke-width="1"/>
+<text x="305.83" y="57.96" font-size="11" fill="#000000" data-role="legend">Use cases</text>
+</g>
+<!--Legend: Customers--><g data-part="group-customers" data-role="legend"><title>Legend: Customers</title>
+<rect x="369.36" y="49.5" width="9" height="9" fill="#a6a6a6" stroke="#000000" stroke-width="1"/>
+<text x="383.86" y="57.96" font-size="11" fill="#000000" data-role="legend">Customers</text>
+</g>
+</g>
+<g transform="translate(20 73.26)"><g><!--Developers use for Merge AutoFix pull requests quickly--><g data-part="developers.merge-autofix-pull-requests-quickly"><title>Developers use for Merge AutoFix pull requests quickly</title>
+<path d="M137.27 131.31L158.27 96.66M167.97 80.66L186.8 49.59" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Developers use Aikido Security Platform--><g data-part="developers.aikido-security-platform"><title>Developers use Aikido Security Platform</title>
+<path d="M148.74 163.31L185 190.72M206.17 206.72L216.36 214.42" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Aikido Security Platform supports Merge AutoFix pull requests quickly--><g data-part="aikido-security-platform.merge-autofix-pull-requests-quickly"><title>Aikido Security Platform supports Merge AutoFix pull requests quickly</title>
+<path d="M237.99 216.96L223.98 139.48M221.08 123.48L207.82 50.13" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--AppSec leads use for Eliminate false-positive alert noise--><g data-part="appsec-leads.eliminate-false-positive-alert-noise"><title>AppSec leads use for Eliminate false-positive alert noise</title>
+<path d="M206 525.07L327.97 439.39M350.75 423.39L404.62 385.55" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--AppSec leads use Aikido Security Platform--><g data-part="appsec-leads.aikido-security-platform"><title>AppSec leads use Aikido Security Platform</title>
+<path d="M186.21 525.07L210.55 395.01M213.55 379.01L237.11 253.09" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Aikido Security Platform supports Eliminate false-positive alert noise--><g data-part="aikido-security-platform.eliminate-false-positive-alert-noise"><title>Aikido Security Platform supports Eliminate false-positive alert noise</title>
+<path d="M266.03 248.96L322.76 285.05M347.91 301.05L401.1 334.88" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Platform security teams use for Monitor cloud, Kubernetes, and runtime--><g data-part="platform-security-teams.monitor-cloud-kubernetes-and-runtime"><title>Platform security teams use for Monitor cloud, Kubernetes, and runtime</title>
+<path d="M68.66 416.22L69.64 514.83M69.79 530.83L70.73 625.25" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Platform security teams use Aikido Security Platform--><g data-part="platform-security-teams.aikido-security-platform"><title>Platform security teams use Aikido Security Platform</title>
+<path d="M84.99 384.22L146.44 324.59M162.93 308.59L221.38 251.88" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Aikido Security Platform supports Monitor cloud, Kubernetes, and runtime--><g data-part="aikido-security-platform.monitor-cloud-kubernetes-and-runtime"><title>Aikido Security Platform supports Monitor cloud, Kubernetes, and runtime</title>
+<path d="M234.4 248.96L160.6 431.21M154.12 447.21L81.89 625.56" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--SaaS CTOs use for Consolidate security into one system--><g data-part="saas-ctos.consolidate-security-into-one-system"><title>SaaS CTOs use for Consolidate security into one system</title>
+<path d="M101.01 218.15L188.89 186.45M228.89 172.02L283.06 152.48" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--SaaS CTOs use Aikido Security Platform--><g data-part="saas-ctos.aikido-security-platform"><title>SaaS CTOs use Aikido Security Platform</title>
+<path d="M101.01 231.94L124.44 232.11M148.44 232.29L167.68 232.43" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Aikido Security Platform supports Consolidate security into one system--><g data-part="aikido-security-platform.consolidate-security-into-one-system"><title>Aikido Security Platform supports Consolidate security into one system</title>
+<path d="M257.33 216.96L282.37 192.6M298.82 176.6L320.86 155.16" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Federal agencies use for Run FedRAMP Moderate cloud security--><g data-part="federal-agencies.run-fedramp-moderate-cloud-security"><title>Federal agencies use for Run FedRAMP Moderate cloud security</title>
+<path d="M287.81 641.41L268.69 684.15M261.53 700.15L244.12 739.07" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Federal agencies use Aikido Security Platform--><g data-part="federal-agencies.aikido-security-platform"><title>Federal agencies use Aikido Security Platform</title>
+<path d="M292.76 609.41L269.03 437.18M266.82 421.18L243.66 253.12" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Aikido Security Platform supports Run FedRAMP Moderate cloud security--><g data-part="aikido-security-platform.run-fedramp-moderate-cloud-security"><title>Aikido Security Platform supports Run FedRAMP Moderate cloud security</title>
+<path d="M240.62 248.96L237.33 448.41M237.07 464.41L232.56 738.7" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Aikido Security Platform has customers including Named customers--><g data-part="aikido-security-platform.named-customers"><title>Aikido Security Platform has customers including Named customers</title>
+<path d="M246.02 248.96L324.27 492.43M333.59 521.43L387.68 689.74" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Named customers includes Raisin--><g data-part="named-customers.raisin"><title>Named customers includes Raisin</title>
+<path d="M394.95 725.74L398.11 785.61M398.96 801.61L403.26 883.13" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Named customers includes Visma--><g data-part="named-customers.visma"><title>Named customers includes Visma</title>
+<path d="M389.33 725.74L376.52 768.7M371.75 784.7L367.5 798.93" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Named customers includes Omnea--><g data-part="named-customers.omnea"><title>Named customers includes Omnea</title>
+<path d="M405.54 725.74L465.49 809.61M476.93 825.61L534.43 906.07" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Named customers includes Deel--><g data-part="named-customers.deel"><title>Named customers includes Deel</title>
+<path d="M401.75 693.74L440.43 612.81M448.07 596.81L484.94 519.67" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Named customers includes PropertyGuru--><g data-part="named-customers.propertyguru"><title>Named customers includes PropertyGuru</title>
+<path d="M414.75 693.74L464.73 655M485.37 639L532.04 602.83" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Named customers includes First National Bank of America--><g data-part="named-customers.first-national-bank-of-america"><title>Named customers includes First National Bank of America</title>
+<path d="M422.64 725.74L451.29 741.81M479.83 757.81L504.82 771.82" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g></g><!--Aikido Security Platform--><g data-part="aikido-security-platform"><title>Aikido Security Platform</title><rect x="171.88" y="216.96" width="138" height="32" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="240.88" y="236.92" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Aikido Security Platform</text></g><!--Developers, User groups--><g data-part="developers"><title>Developers, User groups</title><rect x="89.57" y="131.31" width="76" height="32" fill="#ebebeb" stroke="#000000" stroke-width="1.5"/><text x="127.57" y="151.28" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Developers</text></g><!--Merge AutoFix pull requests quickly, Use cases--><g data-part="merge-autofix-pull-requests-quickly"><title>Merge AutoFix pull requests quickly, Use cases</title><rect x="146.42" y="0" width="113" height="46" fill="#d9d9d9" stroke="#000000" stroke-width="1.5"/><text x="202.92" y="19.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Merge AutoFix pull</text><text x="202.92" y="33.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">requests quickly</text></g><!--AppSec leads, User groups--><g data-part="appsec-leads"><title>AppSec leads, User groups</title><rect x="139.22" y="525.07" width="88" height="32" fill="#ebebeb" stroke="#000000" stroke-width="1.5"/><text x="183.22" y="545.03" font-size="11" fill="#000000" text-anchor="middle" data-role="label">AppSec leads</text></g><!--Eliminate false-positive alert noise, Use cases--><g data-part="eliminate-false-positive-alert-noise"><title>Eliminate false-positive alert noise, Use cases</title><rect x="374.3" y="337.14" width="133" height="46" fill="#d9d9d9" stroke="#000000" stroke-width="1.5"/><text x="440.8" y="357.1" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Eliminate false-positive</text><text x="440.8" y="371.1" font-size="11" fill="#000000" text-anchor="middle" data-role="label">alert noise</text></g><!--Platform security teams, User groups--><g data-part="platform-security-teams"><title>Platform security teams, User groups</title><rect x="0" y="384.22" width="137" height="32" fill="#ebebeb" stroke="#000000" stroke-width="1.5"/><text x="68.5" y="404.18" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Platform security teams</text></g><!--Monitor cloud, Kubernetes, and runtime, Use cases--><g data-part="monitor-cloud-kubernetes-and-runtime"><title>Monitor cloud, Kubernetes, and runtime, Use cases</title><rect x="0" y="629.45" width="142" height="46" fill="#d9d9d9" stroke="#000000" stroke-width="1.5"/><text x="71" y="649.42" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Monitor cloud,</text><text x="71" y="663.42" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Kubernetes, and runtime</text></g><!--SaaS CTOs, User groups--><g data-part="saas-ctos"><title>SaaS CTOs, User groups</title><rect x="26.01" y="215.67" width="75" height="32" fill="#ebebeb" stroke="#000000" stroke-width="1.5"/><text x="63.51" y="235.64" font-size="11" fill="#000000" text-anchor="middle" data-role="label">SaaS CTOs</text></g><!--Consolidate security into one system, Use cases--><g data-part="consolidate-security-into-one-system"><title>Consolidate security into one system, Use cases</title><rect x="287.01" y="106.24" width="121" height="46" fill="#d9d9d9" stroke="#000000" stroke-width="1.5"/><text x="347.51" y="126.2" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Consolidate security</text><text x="347.51" y="140.2" font-size="11" fill="#000000" text-anchor="middle" data-role="label">into one system</text></g><!--Federal agencies, User groups--><g data-part="federal-agencies"><title>Federal agencies, User groups</title><rect x="242.97" y="609.41" width="104" height="32" fill="#ebebeb" stroke="#000000" stroke-width="1.5"/><text x="294.97" y="629.37" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Federal agencies</text></g><!--Run FedRAMP Moderate cloud security, Use cases--><g data-part="run-fedramp-moderate-cloud-security"><title>Run FedRAMP Moderate cloud security, Use cases</title><rect x="162.11" y="742.9" width="140" height="46" fill="#d9d9d9" stroke="#000000" stroke-width="1.5"/><text x="232.11" y="762.86" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Run FedRAMP</text><text x="232.11" y="776.86" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Moderate cloud security</text></g><!--Named customers, Customers--><g data-part="named-customers"><title>Named customers, Customers</title><rect x="338.61" y="693.74" width="111" height="32" fill="#a6a6a6" stroke="#000000" stroke-width="1.5"/><text x="394.11" y="713.71" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Named customers</text></g><!--Raisin, Customers--><g data-part="raisin"><title>Raisin, Customers</title><rect x="379.83" y="887.33" width="49" height="32" fill="#a6a6a6" stroke="#000000" stroke-width="1.5"/><text x="404.33" y="907.29" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Raisin</text></g><!--Visma, Customers--><g data-part="visma"><title>Visma, Customers</title><rect x="336.03" y="802.95" width="51" height="32" fill="#a6a6a6" stroke="#000000" stroke-width="1.5"/><text x="361.53" y="822.92" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Visma</text></g><!--Omnea, Customers--><g data-part="omnea"><title>Omnea, Customers</title><rect x="519.81" y="909.49" width="57" height="32" fill="#a6a6a6" stroke="#000000" stroke-width="1.5"/><text x="548.31" y="929.45" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Omnea</text></g><!--Deel, Customers--><g data-part="deel"><title>Deel, Customers</title><rect x="470.39" y="483.88" width="48" height="32" fill="#a6a6a6" stroke="#000000" stroke-width="1.5"/><text x="494.39" y="503.84" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Deel</text></g><!--PropertyGuru, Customers--><g data-part="propertyguru"><title>PropertyGuru, Customers</title><rect x="512" y="568.25" width="88" height="32" fill="#a6a6a6" stroke="#000000" stroke-width="1.5"/><text x="556" y="588.22" font-size="11" fill="#000000" text-anchor="middle" data-role="label">PropertyGuru</text></g><!--First National Bank of America, Customers--><g data-part="first-national-bank-of-america"><title>First National Bank of America, Customers</title><rect x="499" y="773.88" width="101" height="46" fill="#a6a6a6" stroke="#000000" stroke-width="1.5"/><text x="549.5" y="793.84" font-size="11" fill="#000000" text-anchor="middle" data-role="label">First National</text><text x="549.5" y="807.84" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Bank of America</text></g><!--Developers use for Merge AutoFix pull requests quickly--><g data-part="developers.merge-autofix-pull-requests-quickly"><title>Developers use for Merge AutoFix pull requests quickly</title>
+<path d="M188.98 46L187.7 53.41L183 50.56Z" fill="#000000"/>
+</g><!--Developers use Aikido Security Platform--><g data-part="developers.aikido-security-platform"><title>Developers use Aikido Security Platform</title>
+<path d="M219.71 216.96L212.47 214.93L215.79 210.54Z" fill="#000000"/>
+</g><!--Aikido Security Platform supports Merge AutoFix pull requests quickly--><g data-part="aikido-security-platform.merge-autofix-pull-requests-quickly"><title>Aikido Security Platform supports Merge AutoFix pull requests quickly</title>
+<path d="M207.07 46L211.03 52.4L205.61 53.38Z" fill="#000000"/>
+</g><!--AppSec leads use for Eliminate false-positive alert noise--><g data-part="appsec-leads.eliminate-false-positive-alert-noise"><title>AppSec leads use for Eliminate false-positive alert noise</title>
+<path d="M408.06 383.14L403.91 389.41L400.75 384.91Z" fill="#000000"/>
+</g><!--AppSec leads use Aikido Security Platform--><g data-part="appsec-leads.aikido-security-platform"><title>AppSec leads use Aikido Security Platform</title>
+<path d="M237.89 248.96L239.3 256.34L233.89 255.33Z" fill="#000000"/>
+</g><!--Aikido Security Platform supports Eliminate false-positive alert noise--><g data-part="aikido-security-platform.eliminate-false-positive-alert-noise"><title>Aikido Security Platform supports Eliminate false-positive alert noise</title>
+<path d="M404.65 337.14L397.26 335.7L400.22 331.06Z" fill="#000000"/>
+</g><!--Platform security teams use for Monitor cloud, Kubernetes, and runtime--><g data-part="platform-security-teams.monitor-cloud-kubernetes-and-runtime"><title>Platform security teams use for Monitor cloud, Kubernetes, and runtime</title>
+<path d="M70.77 629.45L67.95 622.48L73.45 622.43Z" fill="#000000"/>
+</g><!--Platform security teams use Aikido Security Platform--><g data-part="platform-security-teams.aikido-security-platform"><title>Platform security teams use Aikido Security Platform</title>
+<path d="M224.39 248.96L221.28 255.81L217.45 251.86Z" fill="#000000"/>
+</g><!--Aikido Security Platform supports Monitor cloud, Kubernetes, and runtime--><g data-part="aikido-security-platform.monitor-cloud-kubernetes-and-runtime"><title>Aikido Security Platform supports Monitor cloud, Kubernetes, and runtime</title>
+<path d="M80.31 629.45L80.39 621.93L85.49 624Z" fill="#000000"/>
+</g><!--SaaS CTOs use for Consolidate security into one system--><g data-part="saas-ctos.consolidate-security-into-one-system"><title>SaaS CTOs use for Consolidate security into one system</title>
+<path d="M287.01 151.06L281.36 156.02L279.49 150.85Z" fill="#000000"/>
+</g><!--SaaS CTOs use Aikido Security Platform--><g data-part="saas-ctos.aikido-security-platform"><title>SaaS CTOs use Aikido Security Platform</title>
+<path d="M171.88 232.46L164.86 235.16L164.9 229.66Z" fill="#000000"/>
+</g><!--Aikido Security Platform supports Consolidate security into one system--><g data-part="aikido-security-platform.consolidate-security-into-one-system"><title>Aikido Security Platform supports Consolidate security into one system</title>
+<path d="M323.87 152.24L320.77 159.09L316.93 155.15Z" fill="#000000"/>
+</g><!--Federal agencies use for Run FedRAMP Moderate cloud security--><g data-part="federal-agencies.run-fedramp-moderate-cloud-security"><title>Federal agencies use for Run FedRAMP Moderate cloud security</title>
+<path d="M242.4 742.9L242.75 735.39L247.77 737.63Z" fill="#000000"/>
+</g><!--Federal agencies use Aikido Security Platform--><g data-part="federal-agencies.aikido-security-platform"><title>Federal agencies use Aikido Security Platform</title>
+<path d="M243.08 248.96L246.76 255.52L241.32 256.27Z" fill="#000000"/>
+</g><!--Aikido Security Platform supports Run FedRAMP Moderate cloud security--><g data-part="aikido-security-platform.run-fedramp-moderate-cloud-security"><title>Aikido Security Platform supports Run FedRAMP Moderate cloud security</title>
+<path d="M232.49 742.9L229.86 735.85L235.35 735.95Z" fill="#000000"/>
+</g><!--Aikido Security Platform has customers including Named customers--><g data-part="aikido-security-platform.named-customers"><title>Aikido Security Platform has customers including Named customers</title>
+<path d="M388.97 693.74L384.21 687.92L389.44 686.24Z" fill="#000000"/>
+</g><!--Named customers includes Raisin--><g data-part="named-customers.raisin"><title>Named customers includes Raisin</title>
+<path d="M403.48 887.33L400.37 880.48L405.86 880.19Z" fill="#000000"/>
+</g><!--Named customers includes Visma--><g data-part="named-customers.visma"><title>Named customers includes Visma</title>
+<path d="M366.3 802.95L365.67 795.46L370.94 797.03Z" fill="#000000"/>
+</g><!--Named customers includes Omnea--><g data-part="named-customers.omnea"><title>Named customers includes Omnea</title>
+<path d="M536.88 909.49L530.57 905.39L535.04 902.19Z" fill="#000000"/>
+</g><!--Named customers includes Deel--><g data-part="named-customers.deel"><title>Named customers includes Deel</title>
+<path d="M486.75 515.88L486.21 523.38L481.25 521.01Z" fill="#000000"/>
+</g><!--Named customers includes PropertyGuru--><g data-part="named-customers.propertyguru"><title>Named customers includes PropertyGuru</title>
+<path d="M535.36 600.25L531.51 606.72L528.14 602.37Z" fill="#000000"/>
+</g><!--Named customers includes First National Bank of America--><g data-part="named-customers.first-national-bank-of-america"><title>Named customers includes First National Bank of America</title>
+<path d="M508.48 773.88L501.03 772.85L503.72 768.05Z" fill="#000000"/>
+</g><!--Developers use for Merge AutoFix pull requests quickly--><g data-part="developers.merge-autofix-pull-requests-quickly" data-role="label"><title>Developers use for Merge AutoFix pull requests quickly</title>
+<text x="163.12" y="92.62" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use for</text>
+</g><!--Developers use Aikido Security Platform--><g data-part="developers.aikido-security-platform" data-role="label"><title>Developers use Aikido Security Platform</title>
+<text x="195.58" y="202.68" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use</text>
+</g><!--Aikido Security Platform supports Merge AutoFix pull requests quickly--><g data-part="aikido-security-platform.merge-autofix-pull-requests-quickly" data-role="label"><title>Aikido Security Platform supports Merge AutoFix pull requests quickly</title>
+<text x="222.53" y="135.44" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">supports</text>
+</g><!--AppSec leads use for Eliminate false-positive alert noise--><g data-part="appsec-leads.eliminate-false-positive-alert-noise" data-role="label"><title>AppSec leads use for Eliminate false-positive alert noise</title>
+<text x="339.36" y="435.36" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use for</text>
+</g><!--AppSec leads use Aikido Security Platform--><g data-part="appsec-leads.aikido-security-platform" data-role="label"><title>AppSec leads use Aikido Security Platform</title>
+<text x="212.05" y="390.98" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use</text>
+</g><!--Aikido Security Platform supports Eliminate false-positive alert noise--><g data-part="aikido-security-platform.eliminate-false-positive-alert-noise" data-role="label"><title>Aikido Security Platform supports Eliminate false-positive alert noise</title>
+<text x="335.34" y="297.01" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">supports</text>
+</g><!--Platform security teams use for Monitor cloud, Kubernetes, and runtime--><g data-part="platform-security-teams.monitor-cloud-kubernetes-and-runtime" data-role="label"><title>Platform security teams use for Monitor cloud, Kubernetes, and runtime</title>
+<text x="69.72" y="526.8" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use for</text>
+</g><!--Platform security teams use Aikido Security Platform--><g data-part="platform-security-teams.aikido-security-platform" data-role="label"><title>Platform security teams use Aikido Security Platform</title>
+<text x="154.69" y="320.55" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use</text>
+</g><!--Aikido Security Platform supports Monitor cloud, Kubernetes, and runtime--><g data-part="aikido-security-platform.monitor-cloud-kubernetes-and-runtime" data-role="label"><title>Aikido Security Platform supports Monitor cloud, Kubernetes, and runtime</title>
+<text x="157.36" y="443.17" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">supports</text>
+</g><!--SaaS CTOs use for Consolidate security into one system--><g data-part="saas-ctos.consolidate-security-into-one-system" data-role="label"><title>SaaS CTOs use for Consolidate security into one system</title>
+<text x="208.89" y="183.2" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use for</text>
+</g><!--SaaS CTOs use Aikido Security Platform--><g data-part="saas-ctos.aikido-security-platform" data-role="label"><title>SaaS CTOs use Aikido Security Platform</title>
+<text x="136.44" y="236.17" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use</text>
+</g><!--Aikido Security Platform supports Consolidate security into one system--><g data-part="aikido-security-platform.consolidate-security-into-one-system" data-role="label"><title>Aikido Security Platform supports Consolidate security into one system</title>
+<text x="290.6" y="188.56" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">supports</text>
+</g><!--Federal agencies use for Run FedRAMP Moderate cloud security--><g data-part="federal-agencies.run-fedramp-moderate-cloud-security" data-role="label"><title>Federal agencies use for Run FedRAMP Moderate cloud security</title>
+<text x="265.11" y="696.12" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use for</text>
+</g><!--Federal agencies use Aikido Security Platform--><g data-part="federal-agencies.aikido-security-platform" data-role="label"><title>Federal agencies use Aikido Security Platform</title>
+<text x="267.92" y="433.15" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use</text>
+</g><!--Aikido Security Platform supports Run FedRAMP Moderate cloud security--><g data-part="aikido-security-platform.run-fedramp-moderate-cloud-security" data-role="label"><title>Aikido Security Platform supports Run FedRAMP Moderate cloud security</title>
+<text x="237.2" y="460.38" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">supports</text>
+</g><!--Aikido Security Platform has customers including Named customers--><g data-part="aikido-security-platform.named-customers" data-role="label"><title>Aikido Security Platform has customers including Named customers</title>
+<text x="328.93" y="504.4" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">has customers</text>
+<text x="328.93" y="517.4" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">including</text>
+</g><!--Named customers includes Raisin--><g data-part="named-customers.raisin" data-role="label"><title>Named customers includes Raisin</title>
+<text x="398.53" y="797.57" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">includes</text>
+</g><!--Named customers includes Visma--><g data-part="named-customers.visma" data-role="label"><title>Named customers includes Visma</title>
+<text x="374.13" y="780.67" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">includes</text>
+</g><!--Named customers includes Omnea--><g data-part="named-customers.omnea" data-role="label"><title>Named customers includes Omnea</title>
+<text x="471.21" y="821.58" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">includes</text>
+</g><!--Named customers includes Deel--><g data-part="named-customers.deel" data-role="label"><title>Named customers includes Deel</title>
+<text x="444.25" y="608.78" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">includes</text>
+</g><!--Named customers includes PropertyGuru--><g data-part="named-customers.propertyguru" data-role="label"><title>Named customers includes PropertyGuru</title>
+<text x="475.05" y="650.96" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">includes</text>
+</g><!--Named customers includes First National Bank of America--><g data-part="named-customers.first-national-bank-of-america" data-role="label"><title>Named customers includes First National Bank of America</title>
+<text x="465.56" y="753.77" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">includes</text>
+</g></g>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 370" width="640" height="370" role="img" aria-labelledby="dv53e604-t dv53e604-d" font-family="Saans, 'Helvetica Neue', Helvetica, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dv53e604-t">Who uses Raycast and for what</title>
+<desc id="dv53e604-d">Network diagram: Who uses Raycast and for what. 9 nodes, 8 links, 2 groups. Individuals use Raycast; Software developers use Raycast; Engineering teams use Raycast; Enterprise admins use Raycast; Atlassian uses Raycast; GitHub uses Raycast; Shopify uses Raycast; Antonio Stoilkov uses Raycast.</desc>
+<rect width="640" height="370" fill="#ffffff" data-role="background"/>
+<!--Title--><g data-part="title" data-role="title"><title>Title</title>
+<text x="320" y="31.4" font-size="15" font-weight="500" fill="#000000" text-anchor="middle" data-role="title">Who uses Raycast and for what</text>
+</g>
+<!--Legend--><g data-part="legend" data-role="legend"><title>Legend</title>
+<!--Legend: Audience--><g data-part="group-audience" data-role="legend"><title>Legend: Audience</title>
+<rect x="229.73" y="49.5" width="9" height="9" fill="#ebebeb" stroke="#000000" stroke-width="1"/>
+<text x="244.23" y="57.96" font-size="11" fill="#000000" data-role="legend">Audience</text>
+</g>
+<!--Legend: Named customers--><g data-part="group-named-customers" data-role="legend"><title>Legend: Named customers</title>
+<rect x="305.67" y="49.5" width="9" height="9" fill="#d9d9d9" stroke="#000000" stroke-width="1"/>
+<text x="320.17" y="57.96" font-size="11" fill="#000000" data-role="legend">Named customers</text>
+</g>
+</g>
+<g transform="translate(127.12 73.01)"><g><!--Individuals use Raycast--><g data-part="individuals.raycast"><title>Individuals use Raycast</title>
+<path d="M187.45 217.98L193.95 200.34M199.83 184.34L204.87 170.63" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Software developers use Raycast--><g data-part="software-developers.raycast"><title>Software developers use Raycast</title>
+<path d="M250.37 59L237.95 88.85M231.29 104.85L220.48 130.81" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Engineering teams use Raycast--><g data-part="engineering-teams.raycast"><title>Engineering teams use Raycast</title>
+<path d="M145.66 84.17L162.93 101.43M178.93 117.43L193.23 131.72" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Enterprise admins use Raycast--><g data-part="enterprise-admins.raycast"><title>Enterprise admins use Raycast</title>
+<path d="M286.66 217.36L267.3 200.02M249.43 184.02L233.2 169.49" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Atlassian uses Raycast--><g data-part="atlassian.raycast"><title>Atlassian uses Raycast</title>
+<path d="M321.75 172.88L296.23 167.71M267.23 161.83L245.82 157.5" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--GitHub uses Raycast--><g data-part="github.raycast"><title>GitHub uses Raycast</title>
+<path d="M90.96 222.51L124.57 202.6M151.58 186.6L181.58 168.83" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Shopify uses Raycast--><g data-part="shopify.raycast"><title>Shopify uses Raycast</title>
+<path d="M291.63 111.36L285.16 114.56M256.16 128.92L245.47 134.22" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Antonio Stoilkov uses Raycast--><g data-part="antonio-stoilkov.raycast"><title>Antonio Stoilkov uses Raycast</title>
+<path d="M100 130.96L126.85 135.68M155.85 140.78L178.57 144.78" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g></g><!--Raycast--><g data-part="raycast"><title>Raycast</title><rect x="182.71" y="134.69" width="59" height="32" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="212.21" y="154.66" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Raycast</text></g><!--Individuals (Speed up daily desktop workflows), Audience--><g data-part="individuals"><title>Individuals (Speed up daily desktop workflows), Audience</title><rect x="120.1" y="217.98" width="113" height="59" fill="#ebebeb" stroke="#000000" stroke-width="1.5"/><text x="176.6" y="238.45" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Individuals</text><text x="176.6" y="251.45" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">Speed up daily</text><text x="176.6" y="264.45" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">desktop workflows</text></g><!--Software developers (Build custom tools in TypeScript), Audience--><g data-part="software-developers"><title>Software developers (Build custom tools in TypeScript), Audience</title><rect x="201.65" y="0" width="122" height="59" fill="#ebebeb" stroke="#000000" stroke-width="1.5"/><text x="262.65" y="20.47" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Software developers</text><text x="262.65" y="33.47" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">Build custom tools</text><text x="262.65" y="46.47" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">in TypeScript</text></g><!--Engineering teams (Share internal tools via Private Store), Audience--><g data-part="engineering-teams"><title>Engineering teams (Share internal tools via Private Store), Audience</title><rect x="58.65" y="25.17" width="115" height="59" fill="#ebebeb" stroke="#000000" stroke-width="1.5"/><text x="116.15" y="45.64" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Engineering teams</text><text x="116.15" y="58.64" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">Share internal tools</text><text x="116.15" y="71.64" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">via Private Store</text></g><!--Enterprise admins (Approve extensions and govern AI), Audience--><g data-part="enterprise-admins"><title>Enterprise admins (Approve extensions and govern AI), Audience</title><rect x="261.1" y="217.36" width="117" height="59" fill="#ebebeb" stroke="#000000" stroke-width="1.5"/><text x="319.6" y="237.82" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Enterprise admins</text><text x="319.6" y="250.82" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">Approve extensions</text><text x="319.6" y="263.82" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">and govern AI</text></g><!--Atlassian, Named customers--><g data-part="atlassian"><title>Atlassian, Named customers</title><rect x="321.75" y="163.36" width="64" height="32" fill="#d9d9d9" stroke="#000000" stroke-width="1.5"/><text x="353.75" y="183.32" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Atlassian</text></g><!--GitHub, Named customers--><g data-part="github"><title>GitHub, Named customers</title><rect x="35.95" y="222.51" width="56" height="32" fill="#d9d9d9" stroke="#000000" stroke-width="1.5"/><text x="63.95" y="242.48" font-size="11" fill="#000000" text-anchor="middle" data-role="label">GitHub</text></g><!--Shopify, Named customers--><g data-part="shopify"><title>Shopify, Named customers</title><rect x="291.63" y="81" width="58" height="32" fill="#d9d9d9" stroke="#000000" stroke-width="1.5"/><text x="320.63" y="100.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Shopify</text></g><!--Antonio Stoilkov, Named customers--><g data-part="antonio-stoilkov"><title>Antonio Stoilkov, Named customers</title><rect x="0" y="106.17" width="100" height="32" fill="#d9d9d9" stroke="#000000" stroke-width="1.5"/><text x="50" y="126.14" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Antonio Stoilkov</text></g><!--Individuals use Raycast--><g data-part="individuals.raycast"><title>Individuals use Raycast</title>
+<path d="M206.32 166.69L206.49 174.21L201.32 172.31Z" fill="#000000"/>
+</g><!--Software developers use Raycast--><g data-part="software-developers.raycast"><title>Software developers use Raycast</title>
+<path d="M218.87 134.69L219.02 127.17L224.1 129.28Z" fill="#000000"/>
+</g><!--Engineering teams use Raycast--><g data-part="engineering-teams.raycast"><title>Engineering teams use Raycast</title>
+<path d="M196.2 134.69L189.31 131.69L193.19 127.8Z" fill="#000000"/>
+</g><!--Enterprise admins use Raycast--><g data-part="enterprise-admins.raycast"><title>Enterprise admins use Raycast</title>
+<path d="M230.07 166.69L237.12 169.31L233.45 173.41Z" fill="#000000"/>
+</g><!--Atlassian uses Raycast--><g data-part="atlassian.raycast"><title>Atlassian uses Raycast</title>
+<path d="M241.71 156.67L249.11 155.36L248.02 160.75Z" fill="#000000"/>
+</g><!--GitHub uses Raycast--><g data-part="github.raycast"><title>GitHub uses Raycast</title>
+<path d="M185.2 166.69L180.58 172.62L177.77 167.89Z" fill="#000000"/>
+</g><!--Shopify uses Raycast--><g data-part="shopify.raycast"><title>Shopify uses Raycast</title>
+<path d="M241.71 136.08L246.76 130.51L249.2 135.44Z" fill="#000000"/>
+</g><!--Antonio Stoilkov uses Raycast--><g data-part="antonio-stoilkov.raycast"><title>Antonio Stoilkov uses Raycast</title>
+<path d="M182.71 145.5L175.34 147L176.29 141.58Z" fill="#000000"/>
+</g><!--Individuals use Raycast--><g data-part="individuals.raycast" data-role="label"><title>Individuals use Raycast</title>
+<text x="196.89" y="196.3" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use</text>
+</g><!--Software developers use Raycast--><g data-part="software-developers.raycast" data-role="label"><title>Software developers use Raycast</title>
+<text x="234.62" y="100.81" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use</text>
+</g><!--Engineering teams use Raycast--><g data-part="engineering-teams.raycast" data-role="label"><title>Engineering teams use Raycast</title>
+<text x="170.93" y="113.4" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use</text>
+</g><!--Enterprise admins use Raycast--><g data-part="enterprise-admins.raycast" data-role="label"><title>Enterprise admins use Raycast</title>
+<text x="258.37" y="195.99" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use</text>
+</g><!--Atlassian uses Raycast--><g data-part="atlassian.raycast" data-role="label"><title>Atlassian uses Raycast</title>
+<text x="281.73" y="168.74" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">uses</text>
+</g><!--GitHub uses Raycast--><g data-part="github.raycast" data-role="label"><title>GitHub uses Raycast</title>
+<text x="138.08" y="198.57" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">uses</text>
+</g><!--Shopify uses Raycast--><g data-part="shopify.raycast" data-role="label"><title>Shopify uses Raycast</title>
+<text x="270.66" y="125.71" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">uses</text>
+</g><!--Antonio Stoilkov uses Raycast--><g data-part="antonio-stoilkov.raycast" data-role="label"><title>Antonio Stoilkov uses Raycast</title>
+<text x="141.35" y="142.2" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">uses</text>
+</g></g>
+</svg>

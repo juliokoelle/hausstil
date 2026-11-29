@@ -1,0 +1,578 @@
+{
+  "overview": {
+    "whatTheyDo": {
+      "text": "Google DeepMind is a team of scientists, engineers, ethicists, and others working to build the next generation of AI systems safely and responsibly—solving hard scientific and engineering challenges to advance science, transform work, serve diverse communities, and improve billions of lives.",
+      "source": "https://deepmind.google/about",
+      "confidence": 1
+    },
+    "category": {
+      "text": "Artificial intelligence (AI) research laboratory",
+      "source": "https://en.wikipedia.org/wiki/Google_DeepMind",
+      "confidence": 0.98
+    },
+    "mission": {
+      "text": "Our mission is to build AI responsibly to benefit humanity.",
+      "source": "https://deepmind.google/about",
+      "confidence": 1
+    },
+    "founded": {
+      "text": "Founded in the UK in 2010, acquired by Google in 2014, and merged with Google AI's Google Brain division to become Google DeepMind in April 2023.",
+      "source": "https://en.wikipedia.org/wiki/Google_DeepMind",
+      "confidence": 0.95
+    },
+    "headquarters": {
+      "text": "London, United Kingdom, with research centres in the United States, Canada, France, Germany, and Switzerland.",
+      "source": "https://en.wikipedia.org/wiki/Google_DeepMind",
+      "confidence": 0.95
+    },
+    "stage": {
+      "text": "Subsidiary of Alphabet Inc. with approximately 6,000 employees (2025) and £1.33 billion in revenue (2024).",
+      "source": "https://en.wikipedia.org/wiki/Google_DeepMind",
+      "confidence": 0.92
+    }
+  },
+  "products": [
+    {
+      "name": "Gemini 4 (Argon, Carbon, and Hydrogen)",
+      "description": "Next-era frontier intelligence models built to solve complex problems and extend into specialized domains such as robotics.",
+      "features": [
+        "Gemini 4 Argon for frontier intelligence and hard problem-solving",
+        "Gemini 4 Argon for Robotics",
+        "Gemini 4 Carbon frontier model",
+        "Gemini 4 Hydrogen model",
+        "Developed with dedicated model safety and security practices"
+      ],
+      "source": "https://deepmind.google/blog"
+    },
+    {
+      "name": "Gemini 4 Neon",
+      "description": "Frontier-level intelligence model built for fast task completion across coding, knowledge work, and science.",
+      "features": [
+        "Writes and debugs complex code",
+        "Turns dense documents and spreadsheets into clear reports",
+        "Four thinking levels to balance speed and depth",
+        "Cleaner, more focused code edits",
+        "Updated Gemini 4 safeguards"
+      ],
+      "source": "https://www.instagram.com/googledeepmind"
+    },
+    {
+      "name": "Gemini 3.8 Flash & 3.8 Flash Cyber",
+      "description": "Google DeepMind's most intelligent workhorse model yet for coding and agents, alongside a cybersecurity-focused variant.",
+      "features": [
+        "Coding and agentic workflows",
+        "Gemini 3.8 Flash Cyber variant",
+        "Proactive cyber defense for governments and enterprises"
+      ],
+      "source": "https://deepmind.google/"
+    },
+    {
+      "name": "Gemini 3.8 Live & Text-to-Speech",
+      "description": "Live conversational, extended thinking, avatar, and voice synthesis models in the Gemini 3.8 family.",
+      "features": [
+        "Gemini 3.8 Live",
+        "Gemini 3.8 Live Extended Thinking",
+        "Gemini 3.8 Live with Live Avatar",
+        "Gemini 3.8 text-to-speech"
+      ],
+      "source": "https://deepmind.google/blog"
+    },
+    {
+      "name": "Gemini Omni 1.1 Flash",
+      "description": "Multimodal model offering greater creative control and production-ready outputs.",
+      "features": [
+        "Greater creative control",
+        "Production-ready outputs"
+      ],
+      "source": "https://deepmind.google/"
+    },
+    {
+      "name": "Gemini Omni 1.2 Flash",
+      "description": "Fast and cost-effective multimodal model supporting longer clips.",
+      "features": [
+        "Fast and cost-effective generation",
+        "Support for longer clips"
+      ],
+      "source": "https://deepmind.google/blog"
+    },
+    {
+      "name": "Gemini 3.5 Transcribe",
+      "description": "Google DeepMind's most precise speech-to-text model yet, designed for intelligent voice interactions.",
+      "features": [
+        "High-precision speech-to-text",
+        "Intelligent transcription for voice interactions"
+      ],
+      "source": "https://deepmind.google/"
+    },
+    {
+      "name": "Gemini Image & Nano Banana 2 Lite",
+      "description": "Image creation and editing models, including Nano Banana 2 Lite as the fastest, most efficient Gemini Image model.",
+      "features": [
+        "Image creation and editing",
+        "Fast, efficient generation via Nano Banana 2 Lite",
+        "Available in Gemini app, Google AI Studio, and Gemini Enterprise Agent Platform"
+      ],
+      "source": "https://deepmind.google/"
+    },
+    {
+      "name": "Gemini Robotics 2 & 2.5",
+      "description": "Intelligence layer to power any kind of robot, with version 2.5 accelerating real-world general dexterity and physical intelligence.",
+      "features": [
+        "General-purpose robotics intelligence layer",
+        "Real-world general dexterity and physical intelligence (v2.5)"
+      ],
+      "source": "https://deepmind.google/blog"
+    },
+    {
+      "name": "Gemma & Gemma 4",
+      "description": "Google DeepMind's most capable and intelligent open models, with Gemma 4 built to maximize intelligence-per-parameter.",
+      "features": [
+        "Open-weight model family",
+        "Maximizes intelligence-per-parameter (Gemma 4)",
+        "Accessible via Google AI Studio, Run Gemma, and developer docs"
+      ],
+      "source": "https://deepmind.google/"
+    },
+    {
+      "name": "EmbeddingGemma 2",
+      "description": "An open, lightweight multimodal embedding model.",
+      "features": [
+        "Open model",
+        "Lightweight architecture",
+        "Multimodal embeddings"
+      ],
+      "source": "https://deepmind.google/blog"
+    },
+    {
+      "name": "Veo",
+      "description": "Google DeepMind's leading video generation model.",
+      "features": [
+        "AI video generation",
+        "Available in Gemini app, Google Flow, Google AI Studio, and Gemini Enterprise Agent Platform"
+      ],
+      "source": "https://deepmind.google/"
+    },
+    {
+      "name": "Lyria & Lyria 3.5",
+      "description": "Google DeepMind's most advanced music generation model, with Lyria 3.5 composing music with improved vocals and acoustic details.",
+      "features": [
+        "AI music composition",
+        "Improved vocals and acoustic details (Lyria 3.5)",
+        "Available in Gemini app, Google Flow Music, Google AI Studio, and Gemini Enterprise Agent Platform"
+      ],
+      "source": "https://deepmind.google/"
+    },
+    {
+      "name": "Genie 4",
+      "description": "A new generation of world simulation model.",
+      "features": [
+        "World simulation"
+      ],
+      "source": "https://deepmind.google/blog"
+    },
+    {
+      "name": "Co-Scientist & Gemini for Science",
+      "description": "AI research offerings powering scientific discovery, including Co-Scientist as a collaborative AI research partner.",
+      "features": [
+        "Collaborative AI research assistance (Co-Scientist)",
+        "AI-powered scientific discovery (Gemini for Science)"
+      ],
+      "source": "https://deepmind.google/"
+    },
+    {
+      "name": "WeatherNext 3",
+      "description": "Google DeepMind's most advanced and accurate global weather AI model.",
+      "features": [
+        "Global weather forecasting"
+      ],
+      "source": "https://deepmind.google/"
+    },
+    {
+      "name": "AlphaGenome 2 & AlphaGenome Atlas",
+      "description": "Genomics AI systems for deciphering how cells read DNA to better understand disease and mapping every possible DNA letter change in the human genome.",
+      "features": [
+        "Deciphers how cells read DNA",
+        "Predictive map of every possible DNA letter change in the human genome"
+      ],
+      "source": "https://deepmind.google/blog"
+    },
+    {
+      "name": "AlphaEarth Foundations",
+      "description": "An AI model functioning like a virtual satellite that integrates Earth observation data into unified digital embeddings characterizing terrestrial land and coastal waters.",
+      "features": [
+        "Satellite Embedding dataset released in Google Earth Engine",
+        "Classifies unmapped ecosystems",
+        "Tracks agricultural, environmental, deforestation, urban expansion, and water resource changes"
+      ],
+      "source": "https://deepmind.google/blog/alphaearth-foundations-helps-map-our-planet-in-unprecedented-detail"
+    },
+    {
+      "name": "AlphaEvolve",
+      "description": "A Gemini-powered coding agent for designing advanced, automatically verifiable algorithms.",
+      "features": [
+        "Automated algorithm discovery across math and computing",
+        "Deployed across Google's data centers, hardware, and software",
+        "User interface built with People + AI Research team",
+        "Planned Early Access Program for selected academic users"
+      ],
+      "source": "https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms"
+    },
+    {
+      "name": "AlphaProof Code",
+      "description": "Research breakthrough in verifying complex software at depth.",
+      "features": [
+        "Deep verification of complex software"
+      ],
+      "source": "https://deepmind.google/blog"
+    },
+    {
+      "name": "SIMA 2",
+      "description": "An interactive, human-centered generalist AI agent that plays, reasons, and learns with users in virtual 3D worlds.",
+      "features": [
+        "Translates language into action in rich 3D virtual environments",
+        "Explains its own reasoning",
+        "Self-improvement capabilities",
+        "Limited research preview with early access for academics and game developers"
+      ],
+      "source": "https://deepmind.google/blog/sima-2-an-agent-that-plays-reasons-and-learns-with-you-in-virtual-3d-worlds"
+    },
+    {
+      "name": "Google Antigravity",
+      "description": "Scientific AI platform/tool applied to agentic cheminformatics and accelerating antimicrobial peptide discovery.",
+      "features": [
+        "Agentic cheminformatics",
+        "Accelerating the search for antimicrobial peptides"
+      ],
+      "source": "https://deepmind.google/blog"
+    },
+    {
+      "name": "SynthID Bio",
+      "description": "Science-focused initiative introduced by Google DeepMind.",
+      "features": [],
+      "source": "https://deepmind.google/blog"
+    },
+    {
+      "name": "AI Research Foundations",
+      "description": "Hands-on AI education curriculum on Google Skills teaching how to build and fine-tune modern language models from the ground up.",
+      "features": [
+        "01 Build Your Own Small Language Model",
+        "02 Represent Your Language Data",
+        "03 Design And Train Neural Networks",
+        "Designed for Python-proficient university students and community learners"
+      ],
+      "source": "https://www.skills.google/collections/deepmind"
+    }
+  ],
+  "pricing": {
+    "model": null,
+    "plans": []
+  },
+  "customers": {
+    "idealCustomer": {
+      "text": "Developers, enterprises, governments, scientists, researchers, and everyday users accessing models through the Gemini app, Google AI Studio, Gemini Enterprise Agent Platform, open models, and scientific collaborations.",
+      "source": "https://deepmind.google/",
+      "confidence": 0.9
+    },
+    "named": [
+      {
+        "name": "MapBiomas",
+        "detail": "Testing the AlphaEarth Foundations Satellite Embedding dataset in Brazil to understand agricultural and environmental changes and inform conservation strategies in critical ecosystems like the Amazon rainforest.",
+        "source": "https://deepmind.google/blog/alphaearth-foundations-helps-map-our-planet-in-unprecedented-detail"
+      },
+      {
+        "name": "Singapore Government",
+        "detail": "Collaborating with Google DeepMind to build a fine-tuned on-device AI model for scam detection.",
+        "source": "https://deepmind.google/blog"
+      },
+      {
+        "name": "Google",
+        "detail": "Deployed algorithms discovered by AlphaEvolve across Google's computing ecosystem, including its data centers, hardware, and software.",
+        "source": "https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms"
+      }
+    ],
+    "proofPoints": [
+      {
+        "text": "Worked with more than 50 organizations over the past year to test AlphaEarth Foundations' Satellite Embedding dataset on real-world applications.",
+        "source": "https://deepmind.google/blog/alphaearth-foundations-helps-map-our-planet-in-unprecedented-detail",
+        "confidence": 1
+      },
+      {
+        "text": "MapBiomas founder Tasso Azevedo reported that the Satellite Embedding dataset enables creating maps that are more accurate, precise, and fast to produce than ever before.",
+        "source": "https://deepmind.google/blog/alphaearth-foundations-helps-map-our-planet-in-unprecedented-detail",
+        "confidence": 1
+      },
+      {
+        "text": "Algorithms discovered by AlphaEvolve have been deployed across Google's data centers, hardware, and software.",
+        "source": "https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms",
+        "confidence": 1
+      },
+      {
+        "text": "Reported £1.33 billion in revenue, £217 million in operating income, and £174 million in net income in 2024.",
+        "source": "https://en.wikipedia.org/wiki/Google_DeepMind",
+        "confidence": 0.92
+      },
+      {
+        "text": "Ranked 2nd among 1,738 active competitors on Tracxn, with 5,704 employees as of October 31, 2026.",
+        "source": "https://tracxn.com/d/companies/google-deepmind/__hSLbnjZVCoRao_cm-rH2daky6-0WJI06R23dZeTCtEQ",
+        "confidence": 0.85
+      },
+      {
+        "text": "Acquired by Google in 2014 for $650 million.",
+        "source": "https://ff.co/enterprise-ai",
+        "confidence": 0.9
+      },
+      {
+        "text": "1,693,690 followers on LinkedIn.",
+        "source": "https://tavily.com/knowledge/company/zSkGGhiz7cLX",
+        "confidence": 0.85
+      },
+      {
+        "text": "396,537 followers on its verified Instagram account (@googledeepmind).",
+        "source": "https://www.instagram.com/googledeepmind",
+        "confidence": 0.95
+      }
+    ]
+  },
+  "positioning": {
+    "differentiators": [
+      {
+        "text": "Unites two foundational AI research labs—Google Brain and DeepMind—into a single, focused team led by Demis Hassabis.",
+        "source": "https://deepmind.google/about",
+        "confidence": 1
+      },
+      {
+        "text": "Combines frontier general-purpose and open models (Gemini, Gemma) with deep scientific AI breakthroughs across genomics (AlphaGenome), weather (WeatherNext), planetary mapping (AlphaEarth), and algorithm discovery (AlphaEvolve).",
+        "source": "https://deepmind.google/blog",
+        "confidence": 0.95
+      },
+      {
+        "text": "Broad multimodal and embodied AI portfolio spanning coding, voice, image, video (Veo), music (Lyria), world simulation (Genie 4), virtual agents (SIMA 2), and robotics (Gemini Robotics).",
+        "source": "https://deepmind.google/",
+        "confidence": 0.95
+      },
+      {
+        "text": "Serves as the 'engine room of Google,' deploying models directly across Google's consumer, developer, and enterprise platforms (Gemini app, Google AI Studio, Gemini Enterprise Agent Platform, Google Flow, Google Earth Engine).",
+        "source": "https://www.instagram.com/googledeepmind",
+        "confidence": 0.95
+      },
+      {
+        "text": "Embeds safety and responsible development into its research process, including piloting the world's first double-blind AI evaluations and advancing Private AI Compute.",
+        "source": "https://deepmind.google/",
+        "confidence": 0.95
+      }
+    ],
+    "competitors": [
+      {
+        "name": "OpenAI",
+        "detail": "Artificial intelligence research and deployment company; cited across multiple trackers as a top competitor (17.59% market share for OpenAI and 10.06% for OpenAI ChatGPT on 6sense).",
+        "source": "https://www.distillintelligence.com/competitors/google-deepmind"
+      },
+      {
+        "name": "Anthropic",
+        "detail": "AI safety and research company competing directly in frontier AI models.",
+        "source": "https://www.distillintelligence.com/competitors/google-deepmind"
+      },
+      {
+        "name": "xAI",
+        "detail": "AI company advancing scientific discovery; its Grok product is listed as a top competitor in the AI category on 6sense (25.86% market share).",
+        "source": "https://www.distillintelligence.com/competitors/google-deepmind"
+      },
+      {
+        "name": "Microsoft",
+        "detail": "Global research organization advancing computer science and machine learning.",
+        "source": "https://www.distillintelligence.com/competitors/google-deepmind"
+      },
+      {
+        "name": "Meta AI",
+        "detail": "Listed among Google DeepMind's key AI competitors.",
+        "source": "https://www.hintwise.ai/competitors/google-deepmind"
+      },
+      {
+        "name": "Mistral AI",
+        "detail": "Developer of efficient open-weight and proprietary large language models.",
+        "source": "https://www.distillintelligence.com/competitors/google-deepmind"
+      },
+      {
+        "name": "DeepSeek",
+        "detail": "Open-source foundation model developer.",
+        "source": "https://www.distillintelligence.com/competitors/google-deepmind"
+      },
+      {
+        "name": "Cohere",
+        "detail": "Enterprise-focused artificial intelligence platform.",
+        "source": "https://www.distillintelligence.com/competitors/google-deepmind"
+      },
+      {
+        "name": "Moonshot AI",
+        "detail": "Specializes in AI and AGI, focusing on advanced AI models.",
+        "source": "https://www.cbinsights.com/company/deepmind-technologies/alternatives-competitors"
+      },
+      {
+        "name": "World Labs",
+        "detail": "Focuses on developing large world models (LWMs) for perceiving, generating, and interacting with environments.",
+        "source": "https://www.cbinsights.com/company/deepmind-technologies/alternatives-competitors"
+      },
+      {
+        "name": "Nvidia",
+        "detail": "Hardware and software provider for accelerated computing and AI.",
+        "source": "https://www.distillintelligence.com/competitors/google-deepmind"
+      },
+      {
+        "name": "Perplexity",
+        "detail": "Listed among key AI competitors.",
+        "source": "https://www.hintwise.ai/competitors/google-deepmind"
+      },
+      {
+        "name": "LG AI Research",
+        "detail": "Listed among top competitors in AI research.",
+        "source": "https://markets.apistemic.com/companies/googledeepmind-dag7j"
+      }
+    ],
+    "outsideView": [
+      {
+        "text": "Britannica describes DeepMind as founded in 2010 to 'solve intelligence' by creating AGI via neural networks trained to resemble human cognition rather than task-specific programming, later merged with Google Brain to form Google DeepMind.",
+        "source": "https://www.britannica.com/topic/Google-DeepMind",
+        "confidence": 0.95
+      },
+      {
+        "text": "Wikipedia notes that DeepMind Technologies Limited is a British-American AI research laboratory and Alphabet subsidiary whose early breakthroughs included 2013 research on AI surpassing human abilities in games like Pong.",
+        "source": "https://en.wikipedia.org/wiki/Google_DeepMind",
+        "confidence": 0.95
+      },
+      {
+        "text": "Dealroom News highlights intense researcher competition and high-valuation spin-offs from Google DeepMind—reporting that former Genie world-model alumni founded Emulate (incorporated August 2026) nearing a ~$3.7bn valuation—while also noting that Google DeepMind's January Genie unveil negatively impacted Take-Two, Roblox, and Unity stocks.",
+        "source": "https://dealroom.co/news/other-1gq37tf-google-deepmind-offshoot-nears-4bn-valuation-just-a-month-after-founding",
+        "confidence": 0.88
+      },
+      {
+        "text": "Apistemic describes Google DeepMind's landscape as a consolidated market with high barriers to entry and multiple fast-growing challengers requiring rapid execution to maintain competitive position.",
+        "source": "https://markets.apistemic.com/companies/googledeepmind-dag7j",
+        "confidence": 0.75
+      },
+      {
+        "text": "6sense tracks DeepMind as an AI tool in a market where Grok, OpenAI, and OpenAI ChatGPT hold the largest tracked shares, noting over 21 companies started using DeepMind as an AI tool in 2026.",
+        "source": "https://www.6sense.com/tech/artificial-intelligence/deepmind-market-share",
+        "confidence": 0.7
+      }
+    ]
+  },
+  "people": [
+    {
+      "name": "Demis Hassabis",
+      "role": "Co-founder and CEO, Google DeepMind",
+      "source": "https://deepmind.google/about"
+    },
+    {
+      "name": "Mustafa Suleyman",
+      "role": "Co-founder (DeepMind, 2010)",
+      "source": "https://www.britannica.com/topic/Google-DeepMind"
+    },
+    {
+      "name": "Shane Legg",
+      "role": "Co-founder (DeepMind, 2010)",
+      "source": "https://www.britannica.com/topic/Google-DeepMind"
+    }
+  ],
+  "messaging": {
+    "pillars": [
+      {
+        "title": "Responsible AI to Benefit Humanity",
+        "message": "Building the next generation of AI—and ultimately AGI—safely and responsibly to serve diverse communities and improve billions of people's lives.",
+        "source": "https://deepmind.google/about"
+      },
+      {
+        "title": "Advancing Scientific Discovery",
+        "message": "Solving the hardest scientific and engineering challenges of our time with AI breakthroughs across genomics, weather, planetary mapping, cheminformatics, and research collaboration.",
+        "source": "https://deepmind.google/about"
+      },
+      {
+        "title": "Frontier & Multimodal Intelligence",
+        "message": "Pushing the frontier of intelligence across reasoning, coding, agents, voice, image, video, music, world simulation, and robotics.",
+        "source": "https://deepmind.google/"
+      },
+      {
+        "title": "Open Models & Shared Knowledge",
+        "message": "Enabling developers, researchers, and learners worldwide through high-efficiency open models like Gemma 4 and EmbeddingGemma 2, open datasets, and AI research education.",
+        "source": "https://deepmind.google/"
+      },
+      {
+        "title": "Safety, Evaluation, and Security",
+        "message": "Embedding responsibility from the outset through double-blind AI evaluations, Private AI Compute, on-device scam detection, and proactive cyber defense.",
+        "source": "https://deepmind.google/"
+      }
+    ],
+    "wordsTheyUse": [
+      "build AI responsibly to benefit humanity",
+      "frontier intelligence",
+      "artificial general intelligence (AGI)",
+      "breakthrough technologies",
+      "scientific discovery",
+      "safely and responsibly",
+      "open models",
+      "intelligence-per-parameter",
+      "workhorse model",
+      "physical intelligence",
+      "world simulation",
+      "generalist AI",
+      "agentic",
+      "human-centered"
+    ],
+    "wordsTheyAvoid": [
+      "disruptive",
+      "10x",
+      "game-changer",
+      "move fast and break things",
+      "crush the competition",
+      "guaranteed ROI",
+      "replace humans",
+      "hype"
+    ],
+    "claims": [
+      {
+        "text": "Our mission is to build AI responsibly to benefit humanity.",
+        "source": "https://deepmind.google/about",
+        "confidence": 1
+      },
+      {
+        "text": "Gemini 3.8 Flash is our most intelligent workhorse model yet for coding and agents.",
+        "source": "https://deepmind.google/",
+        "confidence": 1
+      },
+      {
+        "text": "Gemini 3.5 Transcribe is our most precise speech-to-text model yet, designed for intelligent voice interactions.",
+        "source": "https://deepmind.google/",
+        "confidence": 1
+      },
+      {
+        "text": "WeatherNext 3 is our most advanced and accurate global weather AI model.",
+        "source": "https://deepmind.google/",
+        "confidence": 1
+      },
+      {
+        "text": "Gemma 4 is our most intelligent open models, built to maximize intelligence-per-parameter.",
+        "source": "https://deepmind.google/",
+        "confidence": 1
+      },
+      {
+        "text": "Piloting the world's first double-blind AI evaluations.",
+        "source": "https://deepmind.google/",
+        "confidence": 1
+      },
+      {
+        "text": "The engine room of Google. Building AI safely and responsibly to solve the world's most complex problems.",
+        "source": "https://www.instagram.com/googledeepmind",
+        "confidence": 1
+      }
+    ]
+  },
+  "openQuestions": [
+    "What are the commercial pricing models, API rates, subscription tiers, and enterprise licensing terms for Gemini 4, Gemini 3.8, Veo, Lyria, Gemini Robotics, and Gemini Enterprise Agent Platform?",
+    "Who makes up the current executive and research leadership team beyond CEO Demis Hassabis (e.g., Chief Scientist, heads of Gemini, Science, Robotics, and Responsibility & Safety)?",
+    "What is the exact release status (general availability, limited preview, or research-only) and benchmark performance of newly announced models such as Gemini 4 Argon, Carbon, Hydrogen, Neon, Genie 4, and AlphaProof Code?",
+    "How are commercial sales, customer support, and enterprise contracting divided between Google DeepMind, Google Cloud, and broader Google product organizations?",
+    "What formal security, privacy, and compliance certifications (e.g., SOC 2, ISO standards, government clearances) cover deployments such as Private AI Compute and Gemini 3.8 Flash Cyber?",
+    "Which major enterprise and public-sector customers beyond MapBiomas, the Singapore Government, and internal Google teams are deploying Google DeepMind technologies in production?",
+    "What are the exact licensing terms and commercial usage restrictions for open-weight models (Gemma 4, EmbeddingGemma 2) and released scientific datasets (weather datasets, AlphaEarth Satellite Embeddings)?",
+    "What are the technical capabilities, intended users, and availability of SynthID Bio and Google Antigravity?"
+  ]
+}

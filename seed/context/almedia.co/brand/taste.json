@@ -1,0 +1,218 @@
+{
+  "pairs": [
+    {
+      "axis": "tone",
+      "ask": "Which voice feels more like you?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Calm",
+          "description": "Calm, understated language that states what Almedia does plainly without hype.",
+          "rule": "Use neutral verbs, avoid exclamation marks and superlatives, and keep all copy strictly matter-of-fact.",
+          "preview": {
+            "headline": "Rewarded acquisition for games and apps",
+            "sub": "Almedia connects consumer brands and developers with users through Freecash and our Link widget.",
+            "cta": "Learn more",
+            "bullets": [],
+            "bg": "#ffffff",
+            "text": "#0c2a4b",
+            "accent": "#0021f3",
+            "font": "'Daimito Expanded', system-ui, sans-serif",
+            "radius": 12,
+            "weight": 500,
+            "size": 28,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        },
+        {
+          "id": "b",
+          "label": "Bold",
+          "description": "Bold, energetic copy built around direct performance and momentum.",
+          "rule": "Lead headlines with strong action verbs, emphasize performance outcomes, and use confident, direct phrasing.",
+          "preview": {
+            "headline": "Scale rewarded growth with Almedia",
+            "sub": "Turn Freecash and our Link widget into direct mobile monetization for brands and studios.",
+            "cta": "Start scaling",
+            "bullets": [],
+            "bg": "#ffffff",
+            "text": "#0c2a4b",
+            "accent": "#0021f3",
+            "font": "'Daimito Expanded', system-ui, sans-serif",
+            "radius": 12,
+            "weight": 800,
+            "size": 36,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        }
+      ]
+    },
+    {
+      "axis": "density",
+      "ask": "How much should one screen say?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Airy",
+          "description": "An airy layout focused on a single core message with ample breathing room.",
+          "rule": "Display 1 headline, 1 subhead under 14 words, 1 CTA button, and 0 bullet points with at least 32px of internal padding.",
+          "preview": {
+            "headline": "Rewarded growth for mobile and brands",
+            "sub": "Almedia powers rewarded user acquisition and mobile monetization from our Berlin headquarters.",
+            "cta": "Explore platform",
+            "bullets": [],
+            "bg": "#ffffff",
+            "text": "#0c2a4b",
+            "accent": "#0021f3",
+            "font": "'Daimito Expanded', system-ui, sans-serif",
+            "radius": 12,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        },
+        {
+          "id": "b",
+          "label": "Dense",
+          "description": "A dense, information-rich card presenting three concrete company facts upfront.",
+          "rule": "Include exactly 3 scannable bullet points under the subhead, keeping vertical spacing compact at 16px to 20px padding.",
+          "preview": {
+            "headline": "Almedia ad tech overview",
+            "sub": "Berlin-based advertising technology for games, apps, and consumer brands.",
+            "cta": "See solutions",
+            "bullets": [
+              "Flagship rewards platform: Freecash",
+              "In-game monetization widget: Link",
+              "Rewarded user acquisition and mobile monetization"
+            ],
+            "bg": "#ffffff",
+            "text": "#0c2a4b",
+            "accent": "#0021f3",
+            "font": "'Daimito Expanded', system-ui, sans-serif",
+            "radius": 12,
+            "weight": 600,
+            "size": 24,
+            "density": "dense",
+            "fill": "restrained"
+          }
+        }
+      ]
+    },
+    {
+      "axis": "shape",
+      "ask": "Which shapes feel like you?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Soft",
+          "description": "Soft, generously rounded corners that give the card an approachable, friendly feel.",
+          "rule": "Set the card container border-radius to 24px and the CTA button border-radius to 9999px.",
+          "preview": {
+            "headline": "Monetize and acquire through rewards",
+            "sub": "Reach users across games, apps, and brands via Freecash and Link.",
+            "cta": "View products",
+            "bullets": [],
+            "bg": "#ffffff",
+            "text": "#0c2a4b",
+            "accent": "#0021f3",
+            "font": "'Daimito Expanded', system-ui, sans-serif",
+            "radius": 22,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        },
+        {
+          "id": "b",
+          "label": "Crisp",
+          "description": "Crisp, sharp corners that create a structured, precise, and technical appearance.",
+          "rule": "Set the card container border-radius to 0px and the CTA button border-radius to 2px.",
+          "preview": {
+            "headline": "Monetize and acquire through rewards",
+            "sub": "Reach users across games, apps, and brands via Freecash and Link.",
+            "cta": "View products",
+            "bullets": [],
+            "bg": "#ffffff",
+            "text": "#0c2a4b",
+            "accent": "#0021f3",
+            "font": "'Daimito Expanded', system-ui, sans-serif",
+            "radius": 2,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        }
+      ]
+    },
+    {
+      "axis": "color",
+      "ask": "How much color do you show?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Restrained",
+          "description": "A restrained neutral surface where the brand color appears strictly on the call to action.",
+          "rule": "Use a #FFFFFF or #F8FAFC card background with #0F172A text, reserving the primary brand color exclusively for the CTA button fill.",
+          "preview": {
+            "headline": "Built for mobile monetization",
+            "sub": "Berlin-based ad tech powering rewarded acquisition through Freecash and Link.",
+            "cta": "Get started",
+            "bullets": [],
+            "bg": "#ffffff",
+            "text": "#0c2a4b",
+            "accent": "#0021f3",
+            "font": "'Daimito Expanded', system-ui, sans-serif",
+            "radius": 12,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        },
+        {
+          "id": "b",
+          "label": "Vivid",
+          "description": "A vivid, high-impact card flooded with the primary brand color across the entire surface.",
+          "rule": "Fill 100% of the card container background with the primary brand color, use high-contrast text, and render an inverted CTA button.",
+          "preview": {
+            "headline": "Built for mobile monetization",
+            "sub": "Berlin-based ad tech powering rewarded acquisition through Freecash and Link.",
+            "cta": "Get started",
+            "bullets": [],
+            "bg": "#ffffff",
+            "text": "#0c2a4b",
+            "accent": "#0021f3",
+            "font": "'Daimito Expanded', system-ui, sans-serif",
+            "radius": 12,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "vivid"
+          }
+        }
+      ]
+    }
+  ],
+  "picks": [
+    {
+      "axis": "tone",
+      "optionId": "b"
+    },
+    {
+      "axis": "density",
+      "optionId": "a"
+    },
+    {
+      "axis": "shape",
+      "optionId": "a"
+    },
+    {
+      "axis": "color",
+      "optionId": "a"
+    }
+  ]
+}

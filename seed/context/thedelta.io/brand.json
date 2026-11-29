@@ -1,0 +1,459 @@
+{
+  "identity": {
+    "slug": "thedelta",
+    "name": "The Delta",
+    "oneLine": "Berlin startup campus uniting workspace, venture studio, events, and founder community under one roof.",
+    "audience": "Ambitious early-stage to scaling startup founders, high-performing product teams, operators, and venture investors in Berlin and across Europe.",
+    "sourceUrl": "https://thedelta.io/",
+    "extends": null
+  },
+  "tokens": {
+    "colors": [
+      {
+        "hex": "#1a182f",
+        "name": "Midnight Navy",
+        "role": "primary",
+        "usage": "Signature dark canvas for hero overlays, stats bands, dark sections, active dark cards, and primary dark ink on light backgrounds.",
+        "source": "site"
+      },
+      {
+        "hex": "#211e38",
+        "name": "Deep Indigo",
+        "role": "secondary",
+        "usage": "Elevated dark surface for cards, containers, and tonal layering inside dark navy sections.",
+        "source": "site"
+      },
+      {
+        "hex": "#e600cf",
+        "name": "Electric Magenta",
+        "role": "accent",
+        "usage": "High-contrast brand accent reserved for primary CTA pills, dark-surface eyebrow labels, focus rings, and subtle button elevation glow.",
+        "source": "site"
+      },
+      {
+        "hex": "#a5008d",
+        "name": "Plum Magenta",
+        "role": "accent",
+        "usage": "Accessible darker magenta for accent text, section eyebrows, and interactive highlights on light backgrounds.",
+        "source": "site"
+      },
+      {
+        "hex": "#f7f7fa",
+        "name": "Cool Alabaster",
+        "role": "background",
+        "usage": "Primary light page canvas for alternating light content sections.",
+        "source": "site"
+      },
+      {
+        "hex": "#ffffff",
+        "name": "Pure White",
+        "role": "surface",
+        "usage": "Elevated cards and selectors on light canvases, plus primary display headlines, body text, and logo mark on dark surfaces.",
+        "source": "site"
+      },
+      {
+        "hex": "#6d6891",
+        "name": "Slate Lavender",
+        "role": "muted",
+        "usage": "Secondary body copy, metadata, captions, and subdued supporting text on light surfaces.",
+        "source": "site"
+      }
+    ],
+    "typography": {
+      "families": [
+        {
+          "name": "DM Sans",
+          "role": "display",
+          "fallback": "\"DM Sans Fallback\", sans-serif"
+        },
+        {
+          "name": "DM Sans",
+          "role": "heading",
+          "fallback": "\"DM Sans Fallback\", sans-serif"
+        },
+        {
+          "name": "DM Sans",
+          "role": "body",
+          "fallback": "\"DM Sans Fallback\", sans-serif"
+        },
+        {
+          "name": "JetBrains Mono",
+          "role": "mono",
+          "fallback": "\"JetBrains Mono Fallback\", monospace"
+        }
+      ],
+      "scale": [
+        {
+          "name": "display",
+          "sizePx": 76,
+          "weight": 400,
+          "lineHeight": 1,
+          "letterSpacing": "-2.28px"
+        },
+        {
+          "name": "h1",
+          "sizePx": 48,
+          "weight": 500,
+          "lineHeight": 1.1,
+          "letterSpacing": "-0.02em"
+        },
+        {
+          "name": "h2",
+          "sizePx": 34,
+          "weight": 500,
+          "lineHeight": 1.2,
+          "letterSpacing": "-0.015em"
+        },
+        {
+          "name": "h3",
+          "sizePx": 20,
+          "weight": 500,
+          "lineHeight": 1.4,
+          "letterSpacing": "normal"
+        },
+        {
+          "name": "body",
+          "sizePx": 14,
+          "weight": 400,
+          "lineHeight": 1.625,
+          "letterSpacing": "normal"
+        },
+        {
+          "name": "small",
+          "sizePx": 13,
+          "weight": 400,
+          "lineHeight": 1.5,
+          "letterSpacing": "normal"
+        },
+        {
+          "name": "caption",
+          "sizePx": 12,
+          "weight": 500,
+          "lineHeight": 1.33,
+          "letterSpacing": "0.08em"
+        }
+      ]
+    },
+    "spacing": {
+      "basePx": 4,
+      "scale": [
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        32,
+        48,
+        64,
+        96
+      ]
+    },
+    "radii": {
+      "smallPx": 4,
+      "mediumPx": 20,
+      "largePx": 20,
+      "pill": true
+    },
+    "gradients": [],
+    "material": {
+      "glass": true,
+      "grain": false
+    },
+    "motion": {
+      "easing": [
+        {
+          "name": "standard",
+          "value": "cubic-bezier(0.4, 0, 0.2, 1)"
+        },
+        {
+          "name": "decelerate",
+          "value": "cubic-bezier(0, 0, 0.2, 1)"
+        }
+      ],
+      "durationsMs": [
+        {
+          "name": "fast",
+          "ms": 150
+        },
+        {
+          "name": "base",
+          "ms": 200
+        },
+        {
+          "name": "moderate",
+          "ms": 300
+        },
+        {
+          "name": "slow",
+          "ms": 500
+        }
+      ],
+      "principle": "Keep button and navigation interactions crisp at 150ms–200ms with standard ease-in-out, reserving 300ms–500ms decelerated motion for section and stage reveals."
+    }
+  },
+  "assets": {
+    "logos": [
+      {
+        "kind": "img",
+        "src": "https://thedelta.io/_next/image?url=%2Flogo.png&w=128&q=75&dpl=dpl_AT7VdCyHzqR7PVBWn98cj1DJ1Lou",
+        "onBackground": "dark"
+      }
+    ],
+    "mascot": {
+      "name": "Tilo",
+      "personality": "Focused, direct, and built to turn rough ideas into generational companies without wasting a step.",
+      "images": [
+        {
+          "expression": "main",
+          "path": "brand/mascot/candidates/r1-1.png"
+        }
+      ]
+    },
+    "imagery": [
+      "Use candid, full-bleed editorial photography of real startup teams collaborating inside the Berlin-Neukölln campus—long shared tables, glass-walled offices, industrial ceilings, plants, and live events.",
+      "Apply a deep Midnight Navy (#1a182f) atmospheric overlay scrim (45%–75% opacity) behind hero and banner copy so pure white headlines and Electric Magenta actions stay effortlessly legible.",
+      "Avoid generic stock coworking clichés, overly staged smiles, or decorative illustrations; let authentic architectural atmosphere and working builders carry the visual narrative.",
+      "Pair photography with bold, uncluttered typographic proof points (such as 800+, 200+, 75+, 20k+) rather than heavy badges or graphic stickers."
+    ]
+  },
+  "voice": {
+    "traits": [
+      "Direct",
+      "Ambitious",
+      "Pragmatic",
+      "Operator-led",
+      "Grounded"
+    ],
+    "do": [
+      "Lead with concrete specifics, numbers, and pricing (e.g., 800+ members, 200+ companies, From €25 a day, Teams of 2–12).",
+      "Write crisp, rhythmic sentences with parallel structure that emphasize progression and outcomes.",
+      "Contrast real startup infrastructure and execution against superficial perks or hype.",
+      "Speak peer-to-peer to founders with candor about the hard realities of building companies."
+    ],
+    "dont": [
+      "Avoid coworking clichés and perk-driven fluff like office theatre, gimmicks, or generic community buzzwords.",
+      "Avoid AI-polished filler, vague superlatives, or empty motivational slogans without proof.",
+      "Avoid stiff corporate or bureaucratic language; never sound like a traditional commercial landlord.",
+      "Avoid overselling the startup dream; keep expectations honest and grounded in customer validation."
+    ],
+    "examples": [
+      "Work alongside 800+ members from 200+ companies, and find the next answer one floor away.",
+      "Start with a day pass, take a dedicated desk, then move into your own office as the team grows. Same building, same community, no change of address.",
+      "Great office design isn't decoration, it's infrastructure that shows up in outcomes.",
+      "High performing teams are not looking for office theatre."
+    ]
+  },
+  "rules": [
+    {
+      "id": "r1",
+      "area": "color",
+      "text": "Keep Electric Magenta (#e600cf) strictly below 2% of viewport area, using it only for primary CTA pills, dark-surface eyebrows, active accents, and focus rings.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r2",
+      "area": "color",
+      "text": "Use Plum Magenta (#a5008d) instead of #e600cf whenever rendering magenta text or eyebrow labels on light surfaces (#ffffff or #f7f7fa) to maintain accessible contrast.",
+      "source": "extracted",
+      "confidence": 0.9,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r3",
+      "area": "color",
+      "text": "Alternate full-bleed dark sections (#1a182f canvas with #211e38 elevated surfaces) and light sections (#f7f7fa canvas with #ffffff cards) to pace long landing pages.",
+      "source": "extracted",
+      "confidence": 0.94,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r4",
+      "area": "color",
+      "text": "Set primary light-surface ink in #1a182f and muted supporting copy in #6d6891; on dark surfaces use #ffffff for primary text and #ffffffb3 for secondary copy.",
+      "source": "extracted",
+      "confidence": 0.9,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r5",
+      "area": "typography",
+      "text": "Set hero display headlines in 76px DM Sans with 1.0 line-height and -2.28px letter-spacing, contrasting 400 regular lead-in words against 700 bold emphasis on the final 2–3 key words.",
+      "source": "extracted",
+      "confidence": 0.93,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r6",
+      "area": "typography",
+      "text": "Format section eyebrows in uppercase 12px DM Sans with 0.08em tracking directly above display or section headings.",
+      "source": "extracted",
+      "confidence": 0.86,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r7",
+      "area": "layout",
+      "text": "Use 9999px pill radius on all CTA buttons, nav items, and the floating header bar; use 20px radius on cards and interactive stage panels, and 4px only on small micro-elements.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r8",
+      "area": "layout",
+      "text": "Float the primary navigation bar as a translucent dark pill (#1a182f at ~72% opacity with a 1px rgba(255, 255, 255, 0.2) border) over hero photography, anchoring the white logo left and a single #e600cf CTA pill right.",
+      "source": "extracted",
+      "confidence": 0.93,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r9",
+      "area": "layout",
+      "text": "Pair filled #e600cf primary CTA pills (with subtle rgba(230, 0, 207, 0.2) drop shadow) next to transparent ghost pill secondary buttons with a 1px rgba(255, 255, 255, 0.3) ring on dark hero backgrounds.",
+      "source": "extracted",
+      "confidence": 0.92,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r10",
+      "area": "motion",
+      "text": "Apply 150ms cubic-bezier(0.4, 0, 0.2, 1) transitions to hover states, buttons, and links, and 300ms–500ms cubic-bezier(0, 0, 0.2, 1) to larger panel or stage transitions.",
+      "source": "extracted",
+      "confidence": 0.94,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r11",
+      "area": "imagery",
+      "text": "Back all full-bleed campus hero photography with a #1a182f dark scrim (45%–75% opacity) so overlaid white copy and translucent ghost buttons remain sharp across any photo detail.",
+      "source": "extracted",
+      "confidence": 0.91,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r12",
+      "area": "logo",
+      "text": "Place the white interlocking triangle mark with stacked uppercase 'THE DELTA' wordmark exclusively on dark #1a182f surfaces such as the floating header pill and dark footer.",
+      "source": "extracted",
+      "confidence": 0.9,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r13",
+      "area": "voice",
+      "text": "Ground every headline and value proposition in concrete founder outcomes or verifiable campus figures (e.g., 800+ members, 200+ companies, 75+ private offices) rather than generic coworking adjectives.",
+      "source": "extracted",
+      "confidence": 0.93,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r14",
+      "area": "voice",
+      "text": "Use active verbs and confident, direct statements focused on building and joining; avoid hedging words.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r15",
+      "area": "layout",
+      "text": "Include 0 bullet points, keep subcopy at 12 words or fewer, and maintain at least 32px internal card padding.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r16",
+      "area": "layout",
+      "text": "Set card border-radius to 24px and button border-radius to 9999px.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r17",
+      "area": "color",
+      "text": "Use #FFFFFF or #F7F7F7 for the card background, #111111 for text, and apply the primary brand color only to the CTA button fill.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    }
+  ],
+  "examples": [],
+  "audit": [
+    {
+      "kind": "drift",
+      "area": "color",
+      "finding": "Near-duplicate dark navy #1a1830 drifts by a single RGB blue unit from primary #1a182f.",
+      "evidence": "Color cluster pairs #1a182f (0.262 background, 0.023 border, plus #1a182fb8/#1a182f4d/#1a182f99) with #1a1830 (0.171 text, #1a1830bd background, #1a183026/#1a18301a borders)—rgb(26, 24, 47) vs rgb(26, 24, 48).",
+      "suggestion": "Consolidate all #1a1830 fills, text colors, borders, and alpha overlays onto the single canonical #1a182f token."
+    },
+    {
+      "kind": "drift",
+      "area": "color",
+      "finding": "One magenta CTA glow shadow drifts in hue toward rose-pink instead of matching #e600cf.",
+      "evidence": "Measured shadows mix rgba(230, 0, 207, 0.2) (exact #e600cf) with rgba(230, 25, 154, 0.45) (#e6199a), despite --accent-primary and --accent-glow both sharing hue 306.",
+      "suggestion": "Replace rgba(230, 25, 154, 0.45) with an alpha variant of #e600cf (e.g., rgba(230, 0, 207, 0.35)) so all accent glows share one hue."
+    },
+    {
+      "kind": "drift",
+      "area": "typography",
+      "finding": "Body and UI font sizes span every single 1px step from 11px to 20px, and semantic h2 is styled smaller than h3.",
+      "evidence": "Measured fontSizes include 11px, 12px, 13px, 14px, 15px, 16px, 17px, 18px, 19px, and 20px; measured h2 is 16px/600 while h3 is 20px/500 despite 48px and 34px display sizes existing on the page.",
+      "suggestion": "Collapse body/UI sizes to a tight scale (12px, 14px, 16px, 18px, 20px) and align semantic h2 tags to 34px–48px above 20px h3 subheadings."
+    },
+    {
+      "kind": "conflict",
+      "area": "layout",
+      "finding": "Root CSS variable --radius: 0rem directly contradicts the rounded pill and card language used across the live site.",
+      "evidence": "cssVariables declares --radius: 0rem, whereas 100% of measured element radii are rounded: 9999px (0.542), 20px (0.349), and 4px (0.108).",
+      "suggestion": "Update --radius to 1.25rem (20px) and add explicit --radius-sm (4px) and --radius-pill (9999px) tokens to match rendered components."
+    },
+    {
+      "kind": "drift",
+      "area": "color",
+      "finding": "Dark-surface white text fragments across six closely spaced alpha values while --font-mono goes unused.",
+      "evidence": "Measured text colors include #ffffff, #ffffffcc, #ffffffb3, #ffffffa6, #ffffff99, and #ffffff80; --font-mono (JetBrains Mono) is declared in :root while DM Sans accounts for 100% (weight 1) of rendered text.",
+      "suggestion": "Standardize white text opacity on dark surfaces to three levels (100%, 70% #ffffffb3, 50% #ffffff80), and either deploy JetBrains Mono deliberately for numeric indices (01, 02) or remove the unused token."
+    },
+    {
+      "kind": "intentional",
+      "area": "color",
+      "finding": "Disciplined alternating dark-navy/alabaster rhythm with strictly rationed Electric Magenta and an accessible light-surface magenta text variant.",
+      "evidence": "#1a182f (0.262) and #211e38 (0.135) balance #f7f7fa (0.246) and #ffffff (0.183), while #e600cf stays at 0.002 background / 0.017 text and #a5008d (0.018 text) provides higher contrast on light surfaces.",
+      "suggestion": "Preserve this <2% accent budget and dual-magenta accessibility split across all future pages and marketing assets."
+    }
+  ],
+  "taste": [
+    {
+      "axis": "tone",
+      "choice": "b",
+      "label": "Bold",
+      "rule": "Use active verbs and confident, direct statements focused on building and joining; avoid hedging words."
+    },
+    {
+      "axis": "density",
+      "choice": "a",
+      "label": "Airy",
+      "rule": "Include 0 bullet points, keep subcopy at 12 words or fewer, and maintain at least 32px internal card padding."
+    },
+    {
+      "axis": "shape",
+      "choice": "a",
+      "label": "Soft",
+      "rule": "Set card border-radius to 24px and button border-radius to 9999px."
+    },
+    {
+      "axis": "color",
+      "choice": "a",
+      "label": "Restrained",
+      "rule": "Use #FFFFFF or #F7F7F7 for the card background, #111111 for text, and apply the primary brand color only to the CTA button fill."
+    }
+  ],
+  "version": "1.0",
+  "parentVersion": null,
+  "createdAt": "2026-11-29T07:33:05.697Z"
+}

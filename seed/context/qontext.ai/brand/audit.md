@@ -1,6 +1,6 @@
 # Brand audit
 
-_Qontext · generated from http://qontext.ai/ on 2026-11-28 · brand v1.9_
+_Qontext · generated from http://qontext.ai/ on 2026-11-29 · brand v1.0_
 
 What looks intentional, what looks like drift, and where the site contradicts itself.
 

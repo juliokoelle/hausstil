@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 362" width="640" height="362" role="img" aria-labelledby="dvc0ec01-t dvc0ec01-d" font-family="'DM Sans Variable', ui-sans-serif, system-ui, -apple-system, Roboto, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dvc0ec01-t">Software Engineering (B.Sc.)</title>
+<desc id="dvc0ec01-d">Network diagram: Software Engineering (B.Sc.). 5 nodes, 4 links. Software Engineering (B.Sc.) includes B.Sc. Degree; Software Engineering (B.Sc.) includes Curiosity-Driven Learning; Software Engineering (B.Sc.) includes Project-Based Learning; Software Engineering (B.Sc.) includes Dynamic Curricula.</desc>
+<rect width="640" height="362" fill="#ffffff" data-role="background"/>
+<!--Title--><g data-part="title" data-role="title"><title>Title</title>
+<text x="320" y="31.4" font-size="15" font-weight="500" fill="#444444" text-anchor="middle" data-role="title">Software Engineering (B.Sc.)</text>
+</g>
+<!--Subtitle--><g data-part="subtitle" data-role="caption"><title>Subtitle</title>
+<text x="320" y="47.36" font-size="11" fill="#858585" text-anchor="middle" data-role="caption">Degree features</text>
+</g>
+<!--Legend--><g data-part="legend" data-role="legend"><title>Legend</title>
+<!--Legend: includes--><g data-part="legend-1" data-role="legend"><title>Legend: includes</title>
+<line x1="290.05" y1="69" x2="304.05" y2="69" stroke="#444444" stroke-width="1.5"/>
+<text x="309.05" y="72.96" font-size="11" fill="#444444" data-role="legend">includes</text>
+</g>
+</g>
+<g transform="translate(79.41 88.3)"><g><!--Software Engineering (B.Sc.) includes B.Sc. Degree--><g data-part="software-engineering-b-sc.b-sc-degree"><title>Software Engineering (B.Sc.) includes B.Sc. Degree</title>
+<path d="M230.87 96.24L231.61 50.2" fill="none" stroke="#444444" stroke-width="1.5"/>
+</g><!--Software Engineering (B.Sc.) includes Curiosity-Driven Learning--><g data-part="software-engineering-b-sc.curiosity-driven-learning"><title>Software Engineering (B.Sc.) includes Curiosity-Driven Learning</title>
+<path d="M286 118.25L331.98 117.43" fill="none" stroke="#444444" stroke-width="1.5"/>
+</g><!--Software Engineering (B.Sc.) includes Project-Based Learning--><g data-part="software-engineering-b-sc.project-based-learning"><title>Software Engineering (B.Sc.) includes Project-Based Learning</title>
+<path d="M230.77 142.24L231.34 190.19" fill="none" stroke="#444444" stroke-width="1.5"/>
+</g><!--Software Engineering (B.Sc.) includes Dynamic Curricula--><g data-part="software-engineering-b-sc.dynamic-curricula"><title>Software Engineering (B.Sc.) includes Dynamic Curricula</title>
+<path d="M175 118.09L128.2 117.11" fill="none" stroke="#444444" stroke-width="1.5"/>
+</g></g><!--Software Engineering (B.Sc.)--><g data-part="software-engineering-b-sc"><title>Software Engineering (B.Sc.)</title><rect x="175" y="96.24" width="111" height="46" fill="#ffffff" stroke="#444444" stroke-width="1.5"/><text x="230.5" y="116.21" font-size="11" fill="#444444" text-anchor="middle" data-role="label">Software</text><text x="230.5" y="130.21" font-size="11" fill="#444444" text-anchor="middle" data-role="label">Engineering (B.Sc.)</text></g><!--B.Sc. Degree (Build and deploy software)--><g data-part="b-sc-degree"><title>B.Sc. Degree (Build and deploy software)</title><rect x="158.54" y="0" width="147" height="46" fill="#ffffff" stroke="#444444" stroke-width="1.5"/><text x="232.04" y="20.47" font-size="11" fill="#444444" text-anchor="middle" data-role="label">B.Sc. Degree</text><text x="232.04" y="33.47" font-size="11" fill="#858585" text-anchor="middle" data-role="caption">Build and deploy software</text></g><!--Curiosity-Driven Learning (Self-directed study with professors as mentors)--><g data-part="curiosity-driven-learning"><title>Curiosity-Driven Learning (Self-directed study with professors as mentors)</title><rect x="336.18" y="86.55" width="145" height="59" fill="#ffffff" stroke="#444444" stroke-width="1.5"/><text x="408.68" y="107.02" font-size="11" fill="#444444" text-anchor="middle" data-role="label">Curiosity-Driven Learning</text><text x="408.68" y="120.02" font-size="11" fill="#858585" text-anchor="middle" data-role="caption">Self-directed study with</text><text x="408.68" y="133.02" font-size="11" fill="#858585" text-anchor="middle" data-role="caption">professors as mentors</text></g><!--Project-Based Learning (Own or real company projects)--><g data-part="project-based-learning"><title>Project-Based Learning (Own or real company projects)</title><rect x="163.73" y="194.39" width="136" height="59" fill="#ffffff" stroke="#444444" stroke-width="1.5"/><text x="231.73" y="214.86" font-size="11" fill="#444444" text-anchor="middle" data-role="label">Project-Based Learning</text><text x="231.73" y="227.86" font-size="11" fill="#858585" text-anchor="middle" data-role="caption">Own or real</text><text x="231.73" y="240.86" font-size="11" fill="#858585" text-anchor="middle" data-role="caption">company projects</text></g><!--Dynamic Curricula (Flexible semester focus across courses)--><g data-part="dynamic-curricula"><title>Dynamic Curricula (Flexible semester focus across courses)</title><rect x="0" y="86.23" width="124" height="59" fill="#ffffff" stroke="#444444" stroke-width="1.5"/><text x="62" y="106.7" font-size="11" fill="#444444" text-anchor="middle" data-role="label">Dynamic Curricula</text><text x="62" y="119.7" font-size="11" fill="#858585" text-anchor="middle" data-role="caption">Flexible semester</text><text x="62" y="132.7" font-size="11" fill="#858585" text-anchor="middle" data-role="caption">focus across courses</text></g><!--Software Engineering (B.Sc.) includes B.Sc. Degree--><g data-part="software-engineering-b-sc.b-sc-degree"><title>Software Engineering (B.Sc.) includes B.Sc. Degree</title>
+<path d="M231.67 46L234.31 53.04L228.81 52.96Z" fill="#444444"/>
+</g><!--Software Engineering (B.Sc.) includes Curiosity-Driven Learning--><g data-part="software-engineering-b-sc.curiosity-driven-learning"><title>Software Engineering (B.Sc.) includes Curiosity-Driven Learning</title>
+<path d="M336.18 117.35L329.23 120.23L329.13 114.73Z" fill="#444444"/>
+</g><!--Software Engineering (B.Sc.) includes Project-Based Learning--><g data-part="software-engineering-b-sc.project-based-learning"><title>Software Engineering (B.Sc.) includes Project-Based Learning</title>
+<path d="M231.39 194.39L228.55 187.43L234.05 187.36Z" fill="#444444"/>
+</g><!--Software Engineering (B.Sc.) includes Dynamic Curricula--><g data-part="software-engineering-b-sc.dynamic-curricula"><title>Software Engineering (B.Sc.) includes Dynamic Curricula</title>
+<path d="M124 117.02L131.06 114.42L130.94 119.92Z" fill="#444444"/>
+</g></g>
+</svg>

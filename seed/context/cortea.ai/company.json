@@ -1,0 +1,312 @@
+{
+  "overview": {
+    "whatTheyDo": {
+      "text": "Cortea builds the quality layer for AI-powered audits for financial and IT auditors, helping audit teams review work, identify issues, and produce traceable outputs while keeping auditors in control.",
+      "source": "https://cortea.ai/company",
+      "confidence": 1
+    },
+    "category": {
+      "text": "B2B SaaS AI audit agent company for professional audit firms.",
+      "source": "https://tavily.com/knowledge/company/ej8SOLKliCdx",
+      "confidence": 0.95
+    },
+    "mission": {
+      "text": "Help audit firms use AI with confidence.",
+      "source": "https://cortea.ai/blog/cortea-raises-12-mil-to-improve-audit-quality-with-ai",
+      "confidence": 1
+    },
+    "founded": {
+      "text": "2024",
+      "source": "https://dealroom.co/companies/cortea-ai",
+      "confidence": 0.95
+    },
+    "headquarters": {
+      "text": "Berlin, Germany",
+      "source": "https://tavily.com/knowledge/company/ej8SOLKliCdx",
+      "confidence": 0.95
+    },
+    "stage": {
+      "text": "Seed-stage; raised a €12 million Seed round in June 2026 led by Dawn Capital with Cherry Ventures, following a €3.1 million seed round led by Cherry Ventures in March 2025.",
+      "source": "https://dealroom.co/companies/cortea-ai",
+      "confidence": 0.95
+    }
+  },
+  "products": [
+    {
+      "name": "Audit Quality Agents",
+      "description": "Purpose-built AI agents developed in collaboration with audit firms across the UK and Europe to review audit reports, financial statements, disclosure notes, and supporting working papers before sign-off alongside existing audit systems and workflows.",
+      "features": [
+        "Cross-checks figures, disclosures, and documentation",
+        "Identifies inconsistencies and missing information",
+        "Flags filing discrepancies and potential compliance issues",
+        "Works alongside existing audit systems and workflows without replacing them"
+      ],
+      "source": "https://www.cortea.ai/blog/cortea-raises-12-mil-to-improve-audit-quality-with-ai"
+    },
+    {
+      "name": "Financial Audits",
+      "description": "Automates manual testing, evidence review, and disclosure checks while maintaining audit quality, repeatability, and alignment with firm methodology and auditing standards.",
+      "features": [
+        "Risk analysis and audit planning",
+        "Disclosure and compliance checklists",
+        "Financial data validation against source documents with a full audit trail ready for sign-off",
+        "Evidence testing and document sample review with auditor control over conclusions"
+      ],
+      "source": "https://cortea.ai/"
+    },
+    {
+      "name": "IT Audits",
+      "description": "Reviews system documentation, controls, and supporting evidence efficiently with fully traceable and consistent results.",
+      "features": [
+        "System documentation review",
+        "Controls review",
+        "Supporting evidence review",
+        "Traceable and consistent outputs"
+      ],
+      "source": "https://cortea.ai/"
+    },
+    {
+      "name": "Audit Workflow and Collaboration",
+      "description": "Platform capabilities to coordinate audit engagements, document collection, and team milestones in one place.",
+      "features": [
+        "File requests tracking for submissions and engagement files",
+        "Audit team collaboration to assign tasks, track progress, and keep audit milestones on schedule"
+      ],
+      "source": "https://cortea.ai/"
+    }
+  ],
+  "pricing": {
+    "model": null,
+    "plans": []
+  },
+  "customers": {
+    "idealCustomer": {
+      "text": "Innovative professional audit firms, specifically financial and IT audit teams.",
+      "source": "https://cortea.ai/company",
+      "confidence": 1
+    },
+    "named": [
+      {
+        "name": "dhpg",
+        "detail": "One of Germany's largest mid-market audit firms; entered a long-term technology and development partnership with Cortea to build AI agents grounded in dhpg's own audit methodology, live at every office, with a joint roadmap of ten further agents for an end-to-end AI-supported financial statement audit.",
+        "source": "https://cortea.ai/blog/ai-in-audit-report-review-dhpg-and-cortea-agree-on-technology-partnership"
+      },
+      {
+        "name": "PSP Munich",
+        "detail": "Entered a technology partnership with Cortea to automate every phase of the statutory audit step by step; specialized Cortea AI agents are already in use supporting audit teams with analysis, documentation, and review.",
+        "source": "https://cortea.ai/blog/psp-munich-and-cortea-enter-technology-partnership-for-end-to-end-automated-audit"
+      },
+      {
+        "name": "Forvis Mazars",
+        "detail": "Uses Cortea AI agents to significantly increase audit speed and create a better audit experience (testimonial from Stefan Weddemar, Director).",
+        "source": "https://cortea.ai/solutions/financial"
+      },
+      {
+        "name": "ETL Wirtschaftsprüfung",
+        "detail": "Uses Cortea to improve consistency and review quality across engagements, freeing team time for clients (testimonial from Armin Wilting, Partner).",
+        "source": "https://cortea.ai/solutions/financial"
+      },
+      {
+        "name": "GVB",
+        "detail": "Uses Cortea AI agents to deliver faster, more consistently, and with high quality even in time-critical reviews (testimonial from Florian Winterer, Team lead).",
+        "source": "https://cortea.ai/solutions/financial"
+      }
+    ],
+    "proofPoints": [
+      {
+        "text": "Over the most recent audit season, Cortea's technology helped review more than 4,000 audit reports, identifying issues requiring attention before sign-off and saving auditors several days of manual review work per engagement.",
+        "source": "https://cortea.ai/blog/cortea-raises-12-mil-to-improve-audit-quality-with-ai",
+        "confidence": 1
+      },
+      {
+        "text": "Raised €12 million from Dawn Capital with participation from Cherry Ventures, Mosaic Ventures, and angel investors including Larry Bradley, former Global Head of Audit at KPMG.",
+        "source": "https://finance.yahoo.com/technology/ai/articles/cortea-raises-12m-help-audit-065000083.html",
+        "confidence": 1
+      },
+      {
+        "text": "Big Four firms are reported among Cortea's customers.",
+        "source": "https://www.cortea.ai/blog",
+        "confidence": 0.9
+      },
+      {
+        "text": "Designed with UK GDPR and EU GDPR requirements and professional secrecy obligations in mind, with access controls enforcing need-to-know principles and no AI training on client or engagement data.",
+        "source": "https://cortea.ai/",
+        "confidence": 1
+      },
+      {
+        "text": "Risk analysis and audit planning capabilities are aligned with ISA (UK) 315.",
+        "source": "https://www.cortea.ai/",
+        "confidence": 1
+      },
+      {
+        "text": "Team includes former auditors ensuring the AI speaks the language of ISA, IFRS, and local audit standards.",
+        "source": "https://cortea.ai/company",
+        "confidence": 1
+      }
+    ]
+  },
+  "positioning": {
+    "differentiators": [
+      {
+        "text": "Follows a 'White Box' AI philosophy designed to provide a verifiable logic path from data to decision rather than opaque outputs.",
+        "source": "https://cortea.ai/company",
+        "confidence": 1
+      },
+      {
+        "text": "Builds methodology-first AI agents tailored to an audit firm's own review questions, checklists, and standards through partnerships rather than forcing firms to adapt to an off-the-shelf general-purpose model.",
+        "source": "https://cortea.ai/blog/ai-in-audit-report-review-dhpg-and-cortea-agree-on-technology-partnership",
+        "confidence": 1
+      },
+      {
+        "text": "Designed to work alongside existing audit systems and workflows rather than replacing them.",
+        "source": "https://www.cortea.ai/blog/cortea-raises-12-mil-to-improve-audit-quality-with-ai",
+        "confidence": 1
+      },
+      {
+        "text": "Keeps control, professional judgement, and responsibility with certified auditors rather than aiming to replace auditors.",
+        "source": "https://cortea.ai/blog/psp-munich-and-cortea-enter-technology-partnership-for-end-to-end-automated-audit",
+        "confidence": 1
+      },
+      {
+        "text": "Enforces strict professional secrecy and confidentiality: client data never crosses engagement boundaries and is never used to train AI models.",
+        "source": "https://cortea.ai/",
+        "confidence": 1
+      }
+    ],
+    "competitors": [],
+    "outsideView": [
+      {
+        "text": "Dealroom describes Cortea AI as a Berlin-based company building an AI quality layer and Audit Quality Agents that sit alongside existing audit systems to flag inconsistencies, missing information, and Companies House filing issues while keeping certified auditors in control.",
+        "source": "https://dealroom.co/companies/cortea-ai",
+        "confidence": 0.95
+      },
+      {
+        "text": "Yahoo Finance highlights Cortea's conviction that AI will only transform audits if firms can adopt it in a way that remains reviewable, defensible, and capable of withstanding scrutiny, noting its Audit Quality Agents complete cross-checks in minutes rather than hours.",
+        "source": "https://finance.yahoo.com/technology/ai/articles/cortea-raises-12m-help-audit-065000083.html",
+        "confidence": 0.95
+      },
+      {
+        "text": "Preqin characterizes Cortea as specializing in advanced AI-driven audit solutions for professional audit firms that automate completeness checks, financial data validation, and evidence testing while ensuring adherence to auditing standards.",
+        "source": "https://www.preqin.com/data/profile/asset/cortea/805618",
+        "confidence": 0.9
+      },
+      {
+        "text": "Simplify Jobs notes that Cortea integrates with current audit workflows to boost quality and capacity and is supporting expansion in the UK, Germany, and the US.",
+        "source": "https://simplify.jobs/p/e0a52f81-0c4d-49ec-8cdf-4491385a7e94/Financial-Auditor",
+        "confidence": 0.9
+      },
+      {
+        "text": "Larry Bradley, former Global Head of Audit at KPMG, states: 'Cortea integrates AI into the audit process in a way that is controlled, traceable and practical.'",
+        "source": "https://cortea.ai/",
+        "confidence": 1
+      }
+    ]
+  },
+  "people": [
+    {
+      "name": "Valentin Neumann",
+      "role": "Co-founder and CEO (formerly CTO at audibene)",
+      "source": "https://dealroom.co/companies/cortea-ai"
+    },
+    {
+      "name": "Philipp Hövelmann",
+      "role": "Founder",
+      "source": "https://cortea.ai/company"
+    },
+    {
+      "name": "Larry Bradley",
+      "role": "Angel investor (Former Global Head of Audit, KPMG)",
+      "source": "https://finance.yahoo.com/technology/ai/articles/cortea-raises-12m-help-audit-065000083.html"
+    }
+  ],
+  "messaging": {
+    "pillars": [
+      {
+        "title": "The Quality Layer for AI-Powered Audits",
+        "message": "Cortea helps audit firms increase capacity and speed while strengthening audit quality, consistency, and defensibility before sign-off.",
+        "source": "https://cortea.ai/company"
+      },
+      {
+        "title": "White Box Transparency and Traceability",
+        "message": "In a regulated profession, results without an audit trail are unusable; every output is built to provide a verifiable, reviewable logic path from source data to decision.",
+        "source": "https://cortea.ai/company"
+      },
+      {
+        "title": "Methodology First and Standards-Grounded",
+        "message": "Purpose-built AI agents are grounded in ISA, IFRS, and local auditing standards and adapted to each firm's own audit methodology rather than generic off-the-shelf models.",
+        "source": "https://cortea.ai/blog/ai-in-audit-report-review-dhpg-and-cortea-agree-on-technology-partnership"
+      },
+      {
+        "title": "Secure by Design and Professional Secrecy",
+        "message": "Built for UK/EU GDPR and strict professional secrecy obligations, with need-to-know access controls, engagement isolation, and a guarantee of no AI training on client data.",
+        "source": "https://cortea.ai/"
+      },
+      {
+        "title": "Auditors Stay in Control",
+        "message": "AI is built to empower auditors and relieve manual review burdens—not replace auditors—keeping professional judgement and sign-off responsibility with the audit team.",
+        "source": "https://cortea.ai/blog/cortea-raises-12-mil-to-improve-audit-quality-with-ai"
+      }
+    ],
+    "wordsTheyUse": [
+      "Audit Quality Agents",
+      "quality layer",
+      "White Box AI",
+      "defensible audits",
+      "traceable",
+      "reviewability",
+      "professional judgement",
+      "professional secrecy",
+      "methodology first",
+      "verifiable logic path",
+      "purpose-built AI agents",
+      "full audit trail",
+      "sign-off"
+    ],
+    "wordsTheyAvoid": [
+      "replace auditors",
+      "autonomous sign-off",
+      "black-box AI",
+      "off-the-shelf",
+      "general-purpose model",
+      "AI magic",
+      "zero-touch audit"
+    ],
+    "claims": [
+      {
+        "text": "Audit Quality Agents cross-check figures, disclosures, and documentation to identify inconsistencies, missing information, filing discrepancies, and potential compliance issues in minutes rather than hours.",
+        "source": "https://www.cortea.ai/blog/cortea-raises-12-mil-to-improve-audit-quality-with-ai",
+        "confidence": 1
+      },
+      {
+        "text": "Reviewed more than 4,000 audit reports over the most recent audit season and helped auditors save several days of manual review work per engagement.",
+        "source": "https://cortea.ai/blog/cortea-raises-12-mil-to-improve-audit-quality-with-ai",
+        "confidence": 1
+      },
+      {
+        "text": "Cortea never uses client or engagement data to train AI models, and client data never crosses engagement boundaries.",
+        "source": "https://cortea.ai/",
+        "confidence": 1
+      },
+      {
+        "text": "Every line of code is designed to provide a verifiable logic path from data to decision.",
+        "source": "https://cortea.ai/company",
+        "confidence": 1
+      },
+      {
+        "text": "Most teams start with a pilot using real-world documents and workflows before rolling out more broadly.",
+        "source": "https://cortea.ai/product",
+        "confidence": 1
+      }
+    ]
+  },
+  "openQuestions": [
+    "What is Cortea's exact pricing model, plan structure, and commercial terms (e.g., per-seat, per-engagement, enterprise license, or co-development partnership fees)?",
+    "Who are Cortea's primary competitors in AI audit quality and automation, and how does Cortea position against them?",
+    "Which specific Big Four firms are customers, and what is the scope of their deployments?",
+    "What formal security certifications and attestations does Cortea hold (e.g., SOC 2 Type II, ISO 27001, BSI C5) and where is client data hosted?",
+    "Which specific existing audit platforms, working-paper tools, and ERPs does Cortea integrate with (beyond the Microsoft Excel icon shown on the website)?",
+    "What specific capabilities are included in the Advisory and Internal Audit solutions listed on the website?",
+    "What is the company's current headcount, leadership team beyond the two founders, and office footprint across Germany, the UK, and the US?",
+    "What is Cortea's current official legal entity name (Tavily lists AI Audit Systems GmbH whereas Preqin references Cortea GmbH)?"
+  ]
+}

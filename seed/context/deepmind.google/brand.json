@@ -1,0 +1,457 @@
+{
+  "identity": {
+    "slug": "deepmind",
+    "name": "Google DeepMind",
+    "oneLine": "AI research lab building safe frontier intelligence to advance science and benefit humanity.",
+    "audience": "AI researchers, developers, scientists, enterprise technology leaders, policymakers, and technically curious audiences.",
+    "sourceUrl": "https://deepmind.google/",
+    "extends": null
+  },
+  "tokens": {
+    "colors": [
+      {
+        "hex": "#121317",
+        "name": "Obsidian Ink",
+        "role": "primary",
+        "usage": "Primary typography, wordmark on light surfaces, and solid primary pill CTA fills (--grey-1200).",
+        "source": "site"
+      },
+      {
+        "hex": "#3186ff",
+        "name": "Gemini Blue",
+        "role": "accent",
+        "usage": "Signature AI brand accent (--ai-brand-blue) powering atmospheric hero gradients and Gemini model highlights.",
+        "source": "site"
+      },
+      {
+        "hex": "#2daeb8",
+        "name": "Frontier Cyan",
+        "role": "secondary",
+        "usage": "Secondary AI brand cyan (--ai-brand-cyan) paired with Gemini Blue in gradients and scientific highlights.",
+        "source": "site"
+      },
+      {
+        "hex": "#ffffff",
+        "name": "Pure White",
+        "role": "background",
+        "usage": "Primary light-mode page canvas, inverse button labels, and lower hero atmospheric fade.",
+        "source": "site"
+      },
+      {
+        "hex": "#f8f9fc",
+        "name": "Tonal Mist",
+        "role": "surface",
+        "usage": "Subtle cool-tinted surface (--theme-tonal-tonal) for tonal buttons, cards, and secondary containers.",
+        "source": "site"
+      },
+      {
+        "hex": "#45474d",
+        "name": "Graphite Slate",
+        "role": "muted",
+        "usage": "Secondary copy, article descriptions, and supporting metadata (43.5% of measured text length).",
+        "source": "site"
+      },
+      {
+        "hex": "#e6eaf0",
+        "name": "Cool Hairline",
+        "role": "border",
+        "usage": "Subtle structural dividers, elevated light surface containers (--theme-surface-surface-container-higher), and dark-surface hairline rings.",
+        "source": "site"
+      }
+    ],
+    "typography": {
+      "families": [
+        {
+          "name": "Google Sans Flex",
+          "role": "display",
+          "fallback": "Arial, Helvetica, sans-serif"
+        },
+        {
+          "name": "Google Sans Flex",
+          "role": "heading",
+          "fallback": "Arial, Helvetica, sans-serif"
+        },
+        {
+          "name": "Google Sans Flex",
+          "role": "body",
+          "fallback": "Arial, Helvetica, sans-serif"
+        }
+      ],
+      "scale": [
+        {
+          "name": "display",
+          "sizePx": 98,
+          "weight": 500,
+          "lineHeight": 0.98,
+          "letterSpacing": "-0.027em"
+        },
+        {
+          "name": "h1",
+          "sizePx": 42,
+          "weight": 500,
+          "lineHeight": 1.12,
+          "letterSpacing": "-0.02em"
+        },
+        {
+          "name": "h2",
+          "sizePx": 28,
+          "weight": 500,
+          "lineHeight": 1.3,
+          "letterSpacing": "-0.01em"
+        },
+        {
+          "name": "h3",
+          "sizePx": 20,
+          "weight": 500,
+          "lineHeight": 1.45,
+          "letterSpacing": "-0.004em"
+        },
+        {
+          "name": "body",
+          "sizePx": 17.5,
+          "weight": 450,
+          "lineHeight": 1.45,
+          "letterSpacing": "0em"
+        },
+        {
+          "name": "small",
+          "sizePx": 14.5,
+          "weight": 450,
+          "lineHeight": 1.45,
+          "letterSpacing": "0em"
+        },
+        {
+          "name": "caption",
+          "sizePx": 10,
+          "weight": 500,
+          "lineHeight": 1.45,
+          "letterSpacing": "0em"
+        }
+      ]
+    },
+    "spacing": {
+      "basePx": 4,
+      "scale": [
+        4,
+        8,
+        12,
+        16,
+        24,
+        28,
+        40,
+        64,
+        80,
+        120,
+        180
+      ]
+    },
+    "radii": {
+      "smallPx": 4,
+      "mediumPx": 16,
+      "largePx": 24,
+      "pill": true
+    },
+    "gradients": [
+      {
+        "name": "Gemini Models Spectrum",
+        "css": "linear-gradient(90deg, #3b6bff 0%, #2e96ff 65%, #acb7ff 100%)",
+        "usage": "Primary Gemini model showcases, hero atmospheric washes, and frontier AI highlights (--gemini-models-gradient)."
+      },
+      {
+        "name": "AI Blue-Cyan",
+        "css": "linear-gradient(90deg, #3186ff 35%, #2daeb8 90%)",
+        "usage": "Core AI brand accent gradient bridging Gemini Blue and Frontier Cyan (--ai-gradient-1)."
+      },
+      {
+        "name": "AI Warm Spectrum",
+        "css": "linear-gradient(90deg, #fec700 35%, #ff902a 90%)",
+        "usage": "Secondary warm editorial and creative model accent gradient (--ai-gradient-4)."
+      }
+    ],
+    "material": {
+      "glass": true,
+      "grain": false
+    },
+    "motion": {
+      "easing": [
+        {
+          "name": "standard",
+          "value": "ease"
+        },
+        {
+          "name": "linear",
+          "value": "linear"
+        }
+      ],
+      "durationsMs": [
+        {
+          "name": "fast",
+          "ms": 150
+        },
+        {
+          "name": "base",
+          "ms": 200
+        },
+        {
+          "name": "slow",
+          "ms": 300
+        }
+      ],
+      "principle": "Motion is crisp, restrained, and utilitarian, relying on 150–200ms ease transitions for UI states while keeping ambient hero motion smooth and unhurried."
+    }
+  },
+  "assets": {
+    "logos": [
+      {
+        "kind": "img",
+        "src": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/images/0xBk-c8kzB5UTrWs/nav__gdm-lockup__light.height-25.svg",
+        "onBackground": "any"
+      },
+      {
+        "kind": "svg",
+        "svg": "<svg viewBox=\"0 -960 960 960\" aria-hidden=\"true\" fill=\"currentColor\" height=\"18px\" role=\"presentation\" width=\"18px\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M480-357.85 253.85-584l32.61-32.61L480-423.08l193.54-193.53L706.15-584 480-357.85Z\"></path></svg>",
+        "onBackground": "any"
+      }
+    ],
+    "mascot": {
+      "name": "Vela",
+      "personality": "Calm, perceptive, and quietly ambitious, approaching complex questions with clear focus and luminous curiosity.",
+      "images": [
+        {
+          "expression": "main",
+          "path": "brand/mascot/candidates/r1-1.png"
+        }
+      ]
+    },
+    "imagery": [
+      "Anchor hero moments with luminous, soft-focus atmospheric blue-to-white light fields rather than cluttered photography or hard-edged illustrations.",
+      "Pair monumental, softly defocused geometric or typographic forms with sparse, sharp micro-particles to convey scientific scale and frontier precision.",
+      "Place high-contrast #121317 headlines and frosted translucent pills directly over bright, airy visual areas that fade smoothly into the #ffffff canvas below.",
+      "Frame research and news visuals cleanly inside 3:2 or 4:3 aspect-ratio containers separated by generous whitespace."
+    ]
+  },
+  "voice": {
+    "traits": [
+      "ambitious",
+      "scientific",
+      "measured",
+      "human-centered",
+      "clear"
+    ],
+    "do": [
+      "Lead with plain-spoken clarity about scientific breakthroughs and concrete real-world impact.",
+      "Pair frontier technical ambition with explicit commitment to safety, rigor, and responsible deployment.",
+      "Keep headlines concise in sentence case and action labels to 1–3 crisp words such as 'Read blog' or 'Learn more'.",
+      "Ground capability claims in specific benchmarks, partner collaborations, or practical domains like coding, biology, and weather."
+    ],
+    "dont": [
+      "Do not use hyperbolic marketing buzzwords, exclamation marks, or breathless sci-fi exaggeration.",
+      "Do not anthropomorphize AI systems without immediately grounding them in technical reality.",
+      "Do not treat AI safety and responsibility as fine print; integrate them directly into launch and mission copy.",
+      "Do not write verbose multi-clause buttons or redundant promotional taglines."
+    ],
+    "examples": [
+      "Our mission is to build AI responsibly to benefit humanity",
+      "What if you were to peer inside the ‘mind’ of AI? You wouldn't find fully formed thoughts, just vast arrays of numbers.",
+      "We’re a team of scientists, engineers, ethicists and more, working to build the next generation of AI systems safely and responsibly.",
+      "Our most intelligent workhorse model yet for coding and agents"
+    ]
+  },
+  "rules": [
+    {
+      "id": "r1",
+      "area": "color",
+      "text": "Use #ffffff for primary light page canvases, #f8f9fc (--theme-tonal-tonal) for secondary tonal surfaces, #121317 for primary headings and ink, and #45474d for supporting body text.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r2",
+      "area": "color",
+      "text": "Style primary CTAs as #121317 pills with #ffffff text, secondary outlined pills with transparent or #ffffff fill and a 1px rgba(33, 34, 38, 0.12) ring, and utility pills over hero art with translucent rgba(255, 255, 255, 0.18) frosted glass.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r3",
+      "area": "color",
+      "text": "Reserve #3186ff (--ai-brand-blue), #2daeb8 (--ai-brand-cyan), and brand gradients for atmospheric hero canvases, Gemini model callouts, and data visualizations rather than standard UI controls or long-form copy.",
+      "source": "extracted",
+      "confidence": 0.9,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r4",
+      "area": "typography",
+      "text": "Render all headings, UI controls, and body copy exclusively in Google Sans Flex (fallback Arial, Helvetica, sans-serif), using weight 500 for headings/navigation and variable weight 450 for body text and pill CTAs.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r5",
+      "area": "typography",
+      "text": "Set hero display headlines to 98px with 0.98 line-height and -0.027em letter-spacing, while maintaining a 1.45 line-height across 17.5px (--font-base) body copy and 14.5px UI text.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r6",
+      "area": "layout",
+      "text": "Use 9999px full-pill radius for every button and navigation trigger, 24px (--shape-corner-lg) for large feature cards, 16px for medium containers, and 4px for small controls within a 1440px max-width grid.",
+      "source": "extracted",
+      "confidence": 0.9,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r7",
+      "area": "layout",
+      "text": "Separate surfaces and outlined controls with zero-blur 1px hairline rings (0 0 0 1px rgba(33, 34, 38, 0.12) on light, rgba(230, 234, 240, 0.12) on dark) rather than blurred drop shadows.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r8",
+      "area": "layout",
+      "text": "Apply button padding of 12px 24px for primary 17.5px CTAs and 8px 16px for 14.5px header navigation and utility pills inside a 64px-tall header (--header-height).",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r9",
+      "area": "motion",
+      "text": "Limit interactive UI hover and state transitions to 150ms–200ms with CSS ease timing (300ms maximum for larger container transitions) and avoid elastic overshoot.",
+      "source": "extracted",
+      "confidence": 0.9,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r10",
+      "area": "logo",
+      "text": "Position the 25px-tall Google DeepMind lockup top-left in the 64px header, selecting the dark lockup on light or luminous blue surfaces and the light lockup on dark sections.",
+      "source": "extracted",
+      "confidence": 0.92,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r11",
+      "area": "imagery",
+      "text": "Design hero visuals as bright, airy blue-to-white atmospheric fields with soft optical depth that transition seamlessly into white below, and crop editorial cards to 3:2 or 4:3 ratios.",
+      "source": "extracted",
+      "confidence": 0.85,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r12",
+      "area": "voice",
+      "text": "Write all headlines in sentence case without trailing punctuation, restrict CTAs to 1–3 words, and balance frontier capability statements with concrete scientific and safety framing.",
+      "source": "extracted",
+      "confidence": 0.92,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r13",
+      "area": "voice",
+      "text": "Lead with strong action verbs and emphasize large-scale outcomes; omit hedging qualifiers while keeping headline at 7 words or fewer.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r14",
+      "area": "layout",
+      "text": "Render 0 bullet points, 1 headline (max 7 words), 1 subheadline (max 12 words), and apply at least 32px internal card padding.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r15",
+      "area": "layout",
+      "text": "Set card border-radius to 24px and CTA button border-radius to 9999px.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r16",
+      "area": "color",
+      "text": "Set the full card background to brand color #1A73E8 with #FFFFFF headline and body text, and style the CTA button with #FFFFFF fill and #1A73E8 text.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    }
+  ],
+  "examples": [],
+  "audit": [
+    {
+      "kind": "drift",
+      "area": "color",
+      "finding": "Multiple near-black dark backgrounds compete without a clear semantic hierarchy.",
+      "evidence": "Measured backgrounds split across #18191d (27.9% weight), #2f3034 (18.6% weight), and #121317 (0.6% bg, 44.3% text, --grey-1200), while CSS variables also declare --grey-950 (#101218); the perceptual color cluster flags #121317 (0.449) and #18191d (0.279) as near-duplicates.",
+      "suggestion": "Consolidate dark-section canvases onto #121317 and a single elevated dark surface token (#2f3034), retiring near-duplicate #18191d and #101218."
+    },
+    {
+      "kind": "intentional",
+      "area": "color",
+      "finding": "Close light neutrals #ffffff and #f8f9fc serve distinct, intentional surface roles.",
+      "evidence": "Although #ffffff (0.306 weight) and #f8f9fc (0.255 weight) cluster perceptually, #f8f9fc is explicitly tokenized as --theme-tonal-tonal to create low-contrast tonal surfaces against #ffffff page canvases.",
+      "suggestion": "Preserve both tokens and document that #ffffff is reserved for primary page backgrounds while #f8f9fc is used strictly for tonal cards and secondary pills."
+    },
+    {
+      "kind": "drift",
+      "area": "typography",
+      "finding": "Heading levels h2 and h3 share identical computed styles while body base sizes diverge.",
+      "evidence": "Measured h2 and h3 both compute to 20px, weight 500, 29px line-height, and -0.0888px letter-spacing even though 28px (10.9%) and 32px (3.7%) appear in measured font sizes; additionally, body computes to 14.5px while --font-base (17.5px) accounts for 36.7% of text length.",
+      "suggestion": "Bind h2 explicitly to 28px or 32px for clear structural hierarchy, and set default body copy to 17.5px (--font-base) with 14.5px reserved for compact UI and navigation labels."
+    },
+    {
+      "kind": "drift",
+      "area": "layout",
+      "finding": "Corner radii include redundant intermediate values across components.",
+      "evidence": "Six radii appear in measured styles: 4px (40.3%), 9999px (22.0%), 16px (17.2%), 8px (10.2%), 24px (9.7%, --shape-corner-lg), and 50% (0.5%).",
+      "suggestion": "Standardize on a four-step radius scale (4px, 16px, 24px, 9999px), migrating 8px elements to 4px or 16px and replacing 50% circles with 9999px."
+    },
+    {
+      "kind": "intentional",
+      "area": "layout",
+      "finding": "Elevation is expressed entirely through 1px hairline box-shadow rings rather than soft drop shadows.",
+      "evidence": "100% of measured shadows have 0px blur and 1px spread: rgba(33, 34, 38, 0.12) 0px 0px 0px 1px (64.3%) and rgba(230, 234, 240, 0.12) 0px 0px 0px 1px (35.7%), matching the #2122260f border token.",
+      "suggestion": "Codify hairline-ring elevation as a core brand rule and forbid blurred drop shadows on cards, buttons, and modals."
+    }
+  ],
+  "taste": [
+    {
+      "axis": "tone",
+      "choice": "b",
+      "label": "Bold",
+      "rule": "Lead with strong action verbs and emphasize large-scale outcomes; omit hedging qualifiers while keeping headline at 7 words or fewer."
+    },
+    {
+      "axis": "density",
+      "choice": "a",
+      "label": "Airy",
+      "rule": "Render 0 bullet points, 1 headline (max 7 words), 1 subheadline (max 12 words), and apply at least 32px internal card padding."
+    },
+    {
+      "axis": "shape",
+      "choice": "a",
+      "label": "Soft",
+      "rule": "Set card border-radius to 24px and CTA button border-radius to 9999px."
+    },
+    {
+      "axis": "color",
+      "choice": "b",
+      "label": "Vivid",
+      "rule": "Set the full card background to brand color #1A73E8 with #FFFFFF headline and body text, and style the CTA button with #FFFFFF fill and #1A73E8 text."
+    }
+  ],
+  "version": "1.0",
+  "parentVersion": null,
+  "createdAt": "2026-11-29T07:33:02.437Z"
+}

@@ -1,6 +1,6 @@
 # {Tech: Europe} context repository
 
-_{Tech: Europe} · generated from https://techeurope.io/ on 2026-11-28 · brand v1.6_
+_{Tech: Europe} · generated from https://techeurope.io/ on 2026-11-28 · brand v1.0_
 
 One ecosystem for the people shipping the future of European tech.
 

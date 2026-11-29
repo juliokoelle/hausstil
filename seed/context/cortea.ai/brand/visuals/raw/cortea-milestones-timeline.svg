@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" width="640" height="160" role="img" aria-labelledby="dv3bc001-t dv3bc001-d" font-family="Saans, 'Helvetica Neue', Helvetica, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dv3bc001-t">Cortea milestones</title>
+<desc id="dv3bc001-d">Timeline: Cortea milestones. 3 events from 2024 to Jun 2026: 2024: Founded in Berlin, Germany; Mar 2025: €3.1 million seed; Jun 2026: €12 million Seed.</desc>
+<rect width="640" height="160" fill="#ffffff" data-role="background"/>
+<!--Title--><g data-part="title" data-role="title"><title>Title</title>
+<text x="320" y="31.4" font-size="15" font-weight="500" fill="#000000" text-anchor="middle" data-role="title">Cortea milestones</text>
+</g>
+<g transform="translate(20 84)"><!--Time axis--><g data-part="x-axis" data-role="axis"><title>Time axis</title>
+<path d="M0 0L594 0" fill="none" stroke="#000000" stroke-width="1.5"/>
+<path d="M600 0L593 2.75L593 -2.75Z" fill="#000000"/>
+</g><!--2024: Founded in Berlin, Germany--><circle cx="100" cy="0" r="4.5" fill="#ffffff" stroke="#000000" stroke-width="1" data-part="founded-in-berlin-germany" data-role="point"><title>2024: Founded in Berlin, Germany</title></circle><!--Mar 2025: €3.1 million seed. Cherry Ventures--><circle cx="300" cy="0" r="4.5" fill="#ffffff" stroke="#000000" stroke-width="1" data-part="3-1-million-seed" data-role="point"><title>Mar 2025: €3.1 million seed. Cherry Ventures</title></circle><!--Jun 2026: €12 million Seed. Dawn Capital--><circle cx="500" cy="0" r="4.5" fill="#163449" stroke="#000000" stroke-width="1" data-part="12-million-seed" data-role="point"><title>Jun 2026: €12 million Seed. Dawn Capital</title></circle><!--2024: Founded in Berlin, Germany--><g data-part="founded-in-berlin-germany" data-role="value"><title>2024: Founded in Berlin, Germany</title>
+<text x="100" y="-9.03" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="value">2024</text>
+</g><!--2024: Founded in Berlin, Germany--><g data-part="founded-in-berlin-germany" data-role="label"><title>2024: Founded in Berlin, Germany</title>
+<text x="100" y="21.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Founded in Berlin, Germany</text>
+</g><!--Mar 2025: €3.1 million seed. Cherry Ventures--><g data-part="3-1-million-seed" data-role="value"><title>Mar 2025: €3.1 million seed. Cherry Ventures</title>
+<text x="300" y="-9.03" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="value">Mar 2025</text>
+</g><!--Mar 2025: €3.1 million seed. Cherry Ventures--><g data-part="3-1-million-seed"><title>Mar 2025: €3.1 million seed. Cherry Ventures</title>
+<text x="300" y="21.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">€3.1 million seed</text>
+<text x="300" y="37.97" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">Cherry Ventures</text>
+</g><!--Jun 2026: €12 million Seed. Dawn Capital--><g data-part="12-million-seed" data-role="value"><title>Jun 2026: €12 million Seed. Dawn Capital</title>
+<text x="500" y="-9.03" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="value">Jun 2026</text>
+</g><!--Jun 2026: €12 million Seed. Dawn Capital--><g data-part="12-million-seed"><title>Jun 2026: €12 million Seed. Dawn Capital</title>
+<text x="500" y="21.97" font-size="11" font-weight="500" fill="#000000" text-anchor="middle" data-role="label">€12 million Seed</text>
+<text x="500" y="37.97" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">Dawn Capital</text>
+</g></g>
+</svg>

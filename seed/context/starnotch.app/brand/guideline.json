@@ -1,0 +1,521 @@
+{
+  "key": "ecd35a87a5283232",
+  "version": "1.8",
+  "generatedAt": "2026-11-28T21:34:43.452Z",
+  "guideline": {
+    "core": {
+      "claim": "Know the moment an agent needs you.",
+      "claimIsTheirs": true,
+      "idea": "Starnotch turns the MacBook hardware notch into a calm, local-first control strip and personal memory layer for developers running AI coding agents.",
+      "values": [
+        {
+          "name": "Subtraction",
+          "meaning": "Every visual element and tool must earn its place through live utility or intentional brand presence, or be removed.",
+          "showsAs": "Extra tools stay switched off until enabled, surfaces rely on dark neutrals with one Nova accent, and copy strips out filler and decoration."
+        },
+        {
+          "name": "Precision",
+          "meaning": "Software should feel as engineered and native as the MacBook hardware bezel it inhabits.",
+          "showsAs": "Pure black hardware notch across themes, native SF Pro and SF Mono typography with tight tracking, and brisk sub-200ms motion."
+        },
+        {
+          "name": "Sovereignty",
+          "meaning": "Developers own their context, transcripts, and memory on their own machine without accounts or silent telemetry.",
+          "showsAs": "Apache 2 open-source code, plain Markdown captures, on-Mac voice recognition, and notch chrome hidden from screen sharing."
+        },
+        {
+          "name": "Calm",
+          "meaning": "Interruptions surface only when human judgment is actually required, never as ambient visual noise.",
+          "showsAs": "No amber warnings in the notch, Turn Magenta reserved strictly for 'your turn' states, and quiet declarative language."
+        }
+      ],
+      "metaphors": [
+        "A star resting inside the dark top bezel of a laptop, quiet in peripheral vision until its light shifts to call you back.",
+        "Optical dark glass set over a deep night sky, where subtle film grain and star dust give software tactile depth without clutter.",
+        "A studio control strip clipped to the edge of your display, uniting active coding agents, calendar, and local memory at a glance.",
+        "Translucent blown jelly-glass catching a violet rim light—alive and approachable without slipping into cartoon illustration."
+      ],
+      "register": {
+        "between": [
+          "hardware-native craft",
+          "developer speed"
+        ],
+        "explanation": "Combines hardware-native integration, liquid-glass craft and typographic restraint with dark-first developer speed, strict hierarchy and a zero-hype engineering voice."
+      },
+      "verdict": "The v2 direction is sharp and ownable: pairing the jelly-glass Nova Tara mark with the clean white SF Pro Display wordmark over a grained night sky creates a memorable, hardware-native identity backed by clear positioning. However, the live site drifts badly from the spec—shipping retired v1 blue (#4c8dff) and amber (#e9a23b) tokens, fractured dark grays, 0.9s transitions, and fractional mockup radii—while the hero canvas leans heavily on ambient nebula glow that must hand off quickly to live notch utility so it does not read as generic dark-mode AI."
+    },
+    "color": {
+      "roles": [
+        {
+          "hex": "#3050ff",
+          "name": "Nova Blue",
+          "job": "Core brand hue, start stop of the Nova Brand gradient, running-agent status, and medium-effort Astra indicator.",
+          "onLight": "#3050ff",
+          "onDark": "#3050ff",
+          "never": [
+            "Never substitute retired v1 blues (#4c8dff, #2f6fea, #86b2ff).",
+            "Never flood full card surfaces or long body paragraphs with solid Nova Blue."
+          ]
+        },
+        {
+          "hex": "#aa59ff",
+          "name": "Nova Violet",
+          "job": "End stop of the Nova Brand gradient and the luminous violet edge of Tara and the hardware notch aura.",
+          "onLight": "#aa59ff",
+          "onDark": "#aa59ff",
+          "never": [
+            "Never use as a standalone semantic status color for running, waiting, or done.",
+            "Never pair with harsh unblended neon borders."
+          ]
+        },
+        {
+          "hex": "#e246c4",
+          "name": "Turn Magenta",
+          "job": "Reserved strictly for 'your turn' states when an agent waits for human input, plus restrained secondary nebula glow.",
+          "onLight": "#e246c4",
+          "onDark": "#e246c4",
+          "never": [
+            "Never use for primary marketing CTAs, decorative highlights, or non-waiting alerts.",
+            "Never replace Turn Magenta with amber or yellow in the notch."
+          ]
+        },
+        {
+          "hex": "#030309",
+          "name": "Night Canvas",
+          "job": "Primary dark-first page canvas and base void beneath Night Sky Stage backdrops.",
+          "onLight": null,
+          "onDark": "#030309",
+          "never": [
+            "Never fracture into near-duplicate dark backgrounds like #05060c or #060607.",
+            "Never paint Night Canvas blocks onto light mode, where the page canvas switches to #f6f6f9."
+          ]
+        },
+        {
+          "hex": "#0c0c14",
+          "name": "Night Surface",
+          "job": "Default dark-mode card and container surface, stepping up to #14141e for raised surfaces.",
+          "onLight": null,
+          "onDark": "#0c0c14",
+          "never": [
+            "Never stack Night Surface directly on Night Surface without an 8% white hairline or step to #14141e.",
+            "Never carry into light mode, where cards switch to #ffffff and #eff0f5."
+          ]
+        },
+        {
+          "hex": "#dcdce1",
+          "name": "Starlight Ink",
+          "job": "Primary body copy ink on dark canvases, sitting one step below pure #ffffff display headings.",
+          "onLight": null,
+          "onDark": "#dcdce1",
+          "never": [
+            "Never place on light grounds where body text must switch to #2a2a30.",
+            "Never drift into off-token grays like #f1f2f6."
+          ]
+        },
+        {
+          "hex": "#9d9dab",
+          "name": "Nebula Gray",
+          "job": "Secondary metadata, timestamps, captions, scroll cues, and subdued descriptions on dark surfaces.",
+          "onLight": null,
+          "onDark": "#9d9dab",
+          "never": [
+            "Never use for primary headings or critical status copy.",
+            "Never place on light grounds where muted ink switches to #5d5e6c."
+          ]
+        },
+        {
+          "hex": "#27e7b3",
+          "name": "Mint Done",
+          "job": "Completed agent or build status indicator and the low-effort Mint Astra colourway.",
+          "onLight": null,
+          "onDark": "#27e7b3",
+          "never": [
+            "Never set as text directly on light backgrounds where it fails contrast.",
+            "Never use as a general brand accent outside completion or low-effort semantics."
+          ]
+        }
+      ],
+      "ratio": [
+        {
+          "label": "Night Canvas & Night Surface (#030309, #",
+          "percent": 72
+        },
+        {
+          "label": "Starlight Ink & Nebula Gray (#dcdce1, #9",
+          "percent": 18
+        },
+        {
+          "label": "Nova Blue & Nova Violet (#3050ff, #aa59f",
+          "percent": 7
+        },
+        {
+          "label": "Turn Magenta & Mint Done (#e246c4, #27e7",
+          "percent": 3
+        }
+      ],
+      "gradients": [
+        {
+          "name": "Nova Brand",
+          "use": "The single signature brand accent gradient (#3050ff to #aa59ff at 135deg) reserved for primary focal actions and Tara's Nova identity while neutrals carry all other chrome."
+        },
+        {
+          "name": "Night Sky Stage",
+          "use": "Full-bleed dark-mode hero and showcase backdrops layering cobalt, magenta, and cyan nebulae over deep night, always finished with star dust and film grain."
+        },
+        {
+          "name": "Dark Liquid Glass",
+          "use": "Translucent product cards and floating panels paired with backdrop-filter: blur(24px) saturate(1.4), 20px radius, and an inner 14%–20% white hairline ring."
+        }
+      ],
+      "forbidden": [
+        "Retired v1 live-site blues (#4c8dff, #2f6fea, #86b2ff).",
+        "Amber or yellow warning tokens (#e9a23b) anywhere in the notch.",
+        "Uncontrolled dark-gray drift (#05060c, #060607, #0f1118) outside canonical night surface steps.",
+        "Sterile, grainless gradients lacking film grain (0.22 screen on dark, 0.3 multiply on light).",
+        "Recoloring the MacBook hardware notch off pure black in light mode.",
+        "Using Turn Magenta (#e246c4) for anything other than 'your turn' waiting states or subtle stage nebula."
+      ]
+    },
+    "type": {
+      "families": [
+        {
+          "name": "SF Pro Display",
+          "role": "heading",
+          "why": "Native macOS optical display cut that holds tight negative tracking at 20px–64px with quiet product precision."
+        },
+        {
+          "name": "SF Pro Text",
+          "role": "body",
+          "why": "Engineered for sustained reading clarity at 14px–16px on Retina displays without adding stylistic personality."
+        },
+        {
+          "name": "SF Mono",
+          "role": "mono",
+          "why": "Tabular alignment for keyboard shortcuts (⌃⌥K, ⌃⌥A), counts, timestamps, and micro-labels."
+        }
+      ],
+      "levels": [
+        {
+          "name": "Display",
+          "sizePx": 64,
+          "lineHeight": 1.04,
+          "weight": 500,
+          "use": "Hero headlines and centerpiece brand statements at -0.034em tracking in SF Pro Display."
+        },
+        {
+          "name": "H1",
+          "sizePx": 56,
+          "lineHeight": 1.04,
+          "weight": 500,
+          "use": "Top-level page titles and primary narrative statements at -1.904px tracking in SF Pro Display."
+        },
+        {
+          "name": "H2",
+          "sizePx": 40,
+          "lineHeight": 1.1,
+          "weight": 500,
+          "use": "Major feature section headings at -1.04px tracking in SF Pro Display."
+        },
+        {
+          "name": "H3",
+          "sizePx": 20,
+          "lineHeight": 1.3,
+          "weight": 500,
+          "use": "Card titles, liquid glass panel headers, and tool group headings at -0.24px tracking in SF Pro Display."
+        },
+        {
+          "name": "Body",
+          "sizePx": 16,
+          "lineHeight": 1.5,
+          "weight": 400,
+          "use": "Default paragraph copy and feature explanations at 0px tracking in SF Pro Text."
+        },
+        {
+          "name": "Small",
+          "sizePx": 14,
+          "lineHeight": 1.43,
+          "weight": 400,
+          "use": "Secondary descriptions, notch list items, and compact control labels at 0px tracking in SF Pro Text."
+        },
+        {
+          "name": "Caption",
+          "sizePx": 12,
+          "lineHeight": 1.33,
+          "weight": 500,
+          "use": "Timestamps, metadata, keyboard shortcuts, and agent status micro-labels in SF Mono."
+        }
+      ],
+      "treatments": [
+        "Step ink brightness for hierarchy: pure #ffffff for Display–H3, #dcdce1 Starlight Ink for Body, and #9d9dab Nebula Gray for Caption on dark grounds (#0b0b12, #2a2a30, #5d5e6c on light).",
+        "Emphasize high numeric values through brighter white ink rather than colored alert badges.",
+        "Set keyboard shortcuts (⌃⌥K, ⌃⌥A) in SF Mono at 12px–14px inside subtle 7px-radius keycap chips.",
+        "Pair the medium-weight (500) SF Pro Display Starnotch wordmark directly beside the Nova Tara mark in #ffffff on dark or #0b0b12 on light with no border or badge."
+      ],
+      "limits": [
+        "Never style headings, labels, navigation, or buttons in ALL CAPS.",
+        "Never use font weights outside 400 and 500; avoid heavy bold (700+) and decorative italics.",
+        "Never allow fractional or sub-12px font sizes from scaled mockups to leak into page UI.",
+        "Never override the 16px root body size with oversized lead styles."
+      ]
+    },
+    "form": {
+      "grid": "4px base unit stepping through 4, 8, 12, 16, 24, 32, 44, 52, and 64px inside a 1120px max container width with 24px gutters.",
+      "radii": [
+        {
+          "part": "Small chips, shortcuts, and inputs",
+          "px": 7
+        },
+        {
+          "part": "Compact controls and secondary buttons",
+          "px": 10
+        },
+        {
+          "part": "Standard cards and containers",
+          "px": 14
+        },
+        {
+          "part": "Liquid glass panels",
+          "px": 20
+        },
+        {
+          "part": "Primary pill CTAs",
+          "px": 999
+        }
+      ],
+      "shadow": "Avoid heavy drop shadows on dark grounds; express elevation through surface steps (#030309 to #0c0c14 to #14141e), 8% white hairlines, inner 14%–20% white hairline rings on frosted liquid glass panels, and the violet aura (rgb(170 110 255 /",
+      "focus": "2px solid Nova Blue (#3050ff) outline with a 2px offset so keyboard focus remains unmistakable across both dark and light themes without shifting layout.",
+      "layout": [
+        "Enforce a minimum 44px hit-target height on interactive controls and 54px on large primary pill buttons.",
+        "Keep cards airy with at least 32px internal padding and strip every element that does not carry live information or intentional brand presence.",
+        "Isolate scaled product preview mockups so their geometry never leaks fractional radii into global page components.",
+        "Anchor product visuals around the pure-black MacBook notch and crisp liquid glass cards rather than stock photography."
+      ]
+    },
+    "motion": {
+      "curves": [
+        {
+          "name": "ease-out",
+          "value": "cubic-bezier(0.23, 1, 0.32, 1)",
+          "use": "Default curve for all UI state changes, pill interactions, and panel entrances; replaces legacy 0.22/0.36 easing."
+        },
+        {
+          "name": "ease-in-out",
+          "value": "cubic-bezier(0.65, 0, 0.35, 1)",
+          "use": "Symmetric state toggles and reversible layout transitions."
+        }
+      ],
+      "durations": [
+        {
+          "name": "press",
+          "ms": 120,
+          "use": "Active button, chip, and shortcut press feedback."
+        },
+        {
+          "name": "ui",
+          "ms": 160,
+          "use": "Pill hover states, tab switches, and compact notch control updates."
+        },
+        {
+          "name": "interface-max",
+          "ms": 200,
+          "use": "Hard ceiling for all standard UI transitions."
+        },
+        {
+          "name": "enter",
+          "ms": 280,
+          "use": "Hard ceiling for liquid glass panel and notch expansion entrances."
+        }
+      ],
+      "behaviors": [
+        "Animate only transform and opacity; eliminate legacy 300ms–900ms transitions from non-ambient UI.",
+        "Reserve playful squash-and-stretch physics strictly for Tara's signature Notch-Drop; keep all other chrome crisp and restrained.",
+        "Keep Tara's eyes completely still and fall back to opacity-only transitions whenever Reduce Motion is enabled."
+      ]
+    },
+    "voice": {
+      "character": "A calm senior macOS engineer sitting beside you—direct, concrete, protective of your attention, and allergic to hype.",
+      "address": [
+        {
+          "channel": "Website",
+          "form": "Direct second person ('you', 'your MacBook's notch'), declarative and concrete."
+        },
+        {
+          "channel": "Notch UI & Agents Inbox",
+          "form": "Minimal literal status terms ('your turn', 'running', 'done') with zero conversational padding."
+        },
+        {
+          "channel": "Docs & Changelogs",
+          "form": "Plain engineering facts naming exact tools, shortcuts, file paths, and local-first defaults."
+        }
+      ],
+      "rules": [
+        "Write short, declarative sentences; keep card subcopy to a single sentence of 12 words or fewer.",
+        "Lead with the exact moment of utility—what waits for you, which shortcut opens it (⌃⌥K, ⌃⌥A), or what stays local.",
+        "Name supported agents and tools explicitly (Claude Code, Codex, Cursor, Copilot CLI, Gemini CLI, opencode, Obsidian, Apple Notes).",
+        "State privacy and permissions plainly, specifying what stays on this Mac and what remains off by default.",
+        "Use grounded, literal verbs and exact numbers instead of adjectives or bullet-point bloat."
+      ],
+      "banned": [
+        "revolutionize",
+        "supercharge",
+        "game-changing",
+        "seamless",
+        "AI magic",
+        "exclamation marks (!)",
+        "emoji decoration",
+        "ALL CAPS labels"
+      ],
+      "examples": [
+        {
+          "situation": "Hero headline",
+          "line": "Know the moment an agent needs you."
+        },
+        {
+          "situation": "Product summary",
+          "line": "A calm control strip in your MacBook's notch for Claude Code, Codex and four more coding agents."
+        },
+        {
+          "situation": "Privacy statement",
+          "line": "No account, no telemetry. Never reads passwords or cookies. Hidden from screen sharing."
+        },
+        {
+          "situation": "File permission note",
+          "line": "The file is only read, never moved."
+        },
+        {
+          "situation": "Status color changelog",
+          "line": "No more amber in the notch. What waits for you shows in Tara's colour, a high value in brighter text, and only a critical state is red."
+        },
+        {
+          "situation": "Agent disconnect error",
+          "line": "Codex stopped responding in Terminal tab 2. Open the tab to inspect the last command."
+        }
+      ]
+    },
+    "not": [
+      "Not playful-cheap mascot tech: Tara is translucent jelly-glass with calm vertical eyes, never flat clip-art, cartoon outlines, or cutesy quips.",
+      "Not noisy alert software: no amber notch warnings, no pulsing badge spam, and no exclamation-mark urgency.",
+      "Not cloud-first SaaS: no accounts, no telemetry, and no opaque sync—captures live in plain Markdown on your Mac.",
+      "Not generic cyberpunk AI: no rainbow neon glows, no grainless plastic gradients, and no claims about revolutionizing workflows.",
+      "Not a cluttered menubar utility: every extra tool stays switched off until you enable it, governed strictly by subtraction."
+    ]
+  },
+  "concept": {
+    "derivation": "Tara fuses the two halves of Starnotch into a single optical object: a translucent five-pointed star built around a glossy hardware-black oval lifted directly from the MacBook notch. Conceived as a quiet piece of glass hardware rather than a cartoon companion, she turns local coding-agent state and personal memory into one calm visual signal at the top edge of the display.",
+    "anatomy": {
+      "silhouette": "A soft, plump five-pointed jelly-glass star with deeply rounded tips, gentle valleys, a subtle 6-degree counter-clockwise tilt, crisp white specular rim highlights, and a diffused outer aura—never sharp spikes, limbs, or flat vector outlines.",
+      "face": "A centered horizontal glossy-black oval visor carrying one small upper-left specular dot and two vertical pill-shaped pure white eyes; it never gets a mouth, eyebrows, pupils, cheeks, nose, or accessories.",
+      "proportions": "Inscribed in a balanced square where the dark oval spans roughly 46% of total width and 36% of height, each vertical white pill eye stands about 38% as tall as the oval at a 1:2.2 width-to-height ratio, and all five lobes share near-equal visual weight so the silhouette holds down to 16 px.",
+      "colors": "Her canonical Nova form layers a Nova Blue (#3050ff) translucent core into Nova Violet (#aa59ff) and a soft pink-violet luminous rim, paired with pure hardware black (#000000) for the oval face and pure white (#ffffff) for the eyes and tiny four-point internal sparkles; the jelly body shifts strictly into the six Astra colourways—Mint (#27e7b3), Nova (#3050ff), Aurora (#ff59b3), Cosmo (#956ce7), Sol (#ff9b30), and Rosé (#ffbfda)—to encode agent effort, or into Turn Magenta (#e246c4) exclusively when an agent waits for human input."
+    },
+    "forms": [
+      {
+        "name": "Notch Pip",
+        "job": "Signals live coding-agent status, effort colourway, or a waiting approval inside the black hardware notch strip.",
+        "size": "16 to 22 px"
+      },
+      {
+        "name": "App Mark",
+        "job": "Anchors the macOS app icon and navigation lockup alongside the medium SF Pro Display Starnotch wordmark without borders or badges.",
+        "size": "24 to 48 px"
+      },
+      {
+        "name": "Memory Avatar",
+        "job": "Identifies Tara's local-memory answers, meeting recalls, and session summaries inside the expanded notch drawer.",
+        "size": "32 to 44 px"
+      },
+      {
+        "name": "Stage Hero",
+        "job": "Establishes the jelly-glass materiality, four-point internal sparkles, and soft rim glow on landing stages and release notes.",
+        "size": "120 to 240 px"
+      }
+    ],
+    "states": [
+      {
+        "name": "Calm",
+        "when": "No coding agents are active and the notch rests quietly at the top of the screen.",
+        "expression": "Held at her default 6-degree tilt in Nova Blue-to-Violet (#3050ff to #aa59ff) with full vertical white pill eyes centered in the dark oval and a steady, low-key rim glow."
+      },
+      {
+        "name": "Running",
+        "when": "One or more local coding agents such as Claude Code, Codex, or Cursor are actively working.",
+        "expression": "Tinted to the active session's Astra effort colourway (defaulting to Nova #3050ff) with the body still and both white pill eyes shifted slightly upward-right in unison as if reading output."
+      },
+      {
+        "name": "Waiting",
+        "when": "An agent pauses on an approval or question and it is strictly the user's turn.",
+        "expression": "Jelly core and rim glow shift cleanly to Turn Magenta (#e246c4), the silhouette levels 3 degrees upright, and both white pill eyes center directly forward with a slight increase in vertical prominence."
+      },
+      {
+        "name": "Done",
+        "when": "An agent task or build finishes cleanly with no further input needed.",
+        "expression": "Translucent shell illuminates in Mint Done (#27e7b3) with brighter four-point internal sparkles while both vertical white pill eyes shorten gently into rounded capsules lifted 2 px higher in the dark oval."
+      },
+      {
+        "name": "Recalling",
+        "when": "Tara reads local Markdown notes, calendar entries, or meeting memory to answer a prompt.",
+        "expression": "Nova Blue core deepens around brighter upper-lobe sparkles while both white pill eyes glance upward-left and narrow slightly in width to signal quiet lookup."
+      },
+      {
+        "name": "Quiet",
+        "when": "Quiet during meetings is active or the display is in a calm rest period.",
+        "expression": "Outer aura recedes almost completely into the hardware-black bezel, tint settles into subdued Cosmo (#956ce7), and both white pill eyes compress vertically into calm, thin horizontal dashes."
+      }
+    ],
+    "rules": [
+      "Show at most one Tara per screen or expanded notch view; never repeat her across stacked agent rows or card grids.",
+      "Maintain a 16 px minimum size; below 24 px, remove the internal four-point sparkles so the dark oval and two white eyes stay legible.",
+      "Never place Tara behind or over body copy, shortcuts, or terminal logs; keep clear space of at least half her diameter around her outer glow.",
+      "Reserve the Nova gradient (#3050ff to #aa59ff) as her default brand colourway, restrict Turn Magenta (#e246c4) strictly to 'your turn' waiting states, and never tint Tara amber.",
+      "Map the six Astra colourways exclusively to semantic agent effort levels (Mint low, Nova medium, Aurora high, Cosmo xhigh, Sol max, Rosé ultra) and never use them as arbitrary decoration.",
+      "Keep Tara absent from screen-shared feeds, active teleprompter reading text, and critical red error states where plain SF Pro text must carry the signal alone.",
+      "Never flatten Tara into hard-stroked vector clip-art or trap her inside circular badges; her jelly-glass rim always sits directly on Night Canvas, hardware black, or liquid glass."
+    ],
+    "motion": [
+      "Keep Tara completely still at least 90% of the time; never loop idle floating, breathing, or pulsing animations that pull eyes away from code.",
+      "Blink once every 5 to 8 seconds with a clean scaleY close-and-open under 140ms on cubic-bezier(0.23, 1, 0.32, 1), and keep her eyes completely still when macOS Reduce Motion is enabled.",
+      "Animate only transform and opacity on cubic-bezier(0.23, 1, 0.32, 1), keeping state transitions at or below 200ms and entrances at or below 280ms.",
+      "Reserve playful physics exclusively for the signature Notch-Drop squash as Tara drops out of the hardware bezel, and never bounce, spin, wave, or shake her for alerts."
+    ],
+    "scenes": [
+      {
+        "place": "Collapsed MacBook hardware notch",
+        "what": "Sits at 18 px inside the pure-black bezel in the active Astra effort colourway while local agents run, shifting quietly to Turn Magenta (#e246c4) the instant an approval waits."
+      },
+      {
+        "place": "Expanded Agents inbox and memory panel (⌃⌥K)",
+        "what": "Arrives with one 280ms Notch-Drop squash as a 36 px Memory Avatar beside local Markdown answers and calendar context, staying still while the developer jumps straight to the terminal."
+      },
+      {
+        "place": "starnotch.app Night Sky Stage hero",
+        "what": "Rests at 180 px above the hardware-black notch preview against the cobalt, magenta, and cyan nebula backdrop finished with film grain, anchoring the brand once before stepping back for liquid glass product cards."
+      }
+    ]
+  },
+  "states": [
+    {
+      "name": "Calm",
+      "file": "brand/mascot/states/1-calm.png"
+    },
+    {
+      "name": "Running",
+      "file": "brand/mascot/states/2-running.png"
+    },
+    {
+      "name": "Waiting",
+      "file": "brand/mascot/states/3-waiting.png"
+    },
+    {
+      "name": "Done",
+      "file": "brand/mascot/states/4-done.png"
+    },
+    {
+      "name": "Recalling",
+      "file": "brand/mascot/states/5-recalling.png"
+    },
+    {
+      "name": "Quiet",
+      "file": "brand/mascot/states/6-quiet.png"
+    }
+  ]
+}

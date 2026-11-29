@@ -1,0 +1,564 @@
+{
+  "overview": {
+    "whatTheyDo": {
+      "text": "Vonage is a global enterprise technology platform that combines Communications APIs, unified communications, and contact center software into one platform to power business communication across voice, messaging, chat, and video, alongside fraud prevention, identity verification, and mobile network data capabilities.",
+      "source": "https://vonage.com/blog/what-does-vonage-do",
+      "confidence": 0.98
+    },
+    "category": {
+      "text": "Cloud Communications / Enterprise Technology Platform spanning CPaaS (Communications Platform as a Service), Unified Communications, Contact Center, and Network-Powered Solutions.",
+      "source": "https://vonage.com/about-us",
+      "confidence": 0.96
+    },
+    "mission": {
+      "text": "To provide the technology platform for the future of enterprise communications that puts customers first, makes businesses more efficient, and gives developers the building blocks to succeed.",
+      "source": "https://vonage.com/blog/what-does-vonage-do",
+      "confidence": 0.94
+    },
+    "founded": {
+      "text": "Founded in 1998 as Min-X and on August 24, 2001 as Vonage in Edison, New Jersey.",
+      "source": "https://en.wikipedia.org/wiki/Vonage",
+      "confidence": 0.9
+    },
+    "headquarters": {
+      "text": "Holmdel, New Jersey, United States.",
+      "source": "https://tavily.com/knowledge/company/mIjb0YLDBxqW",
+      "confidence": 0.95
+    },
+    "stage": {
+      "text": "Wholly owned subsidiary of Ericsson since 2022, serving more than 100,000 business customers across 100+ countries.",
+      "source": "https://vonage.com/blog/what-does-vonage-do",
+      "confidence": 0.97
+    }
+  },
+  "products": [
+    {
+      "name": "Messages API & SMS API",
+      "description": "Programmable branded and omnichannel messaging API connecting businesses with customers across multiple preferred messaging channels from a single API.",
+      "features": [
+        "RCS branded rich messaging",
+        "WhatsApp messaging",
+        "SMS and MMS across virtual phone numbers, toll-free numbers, and short codes",
+        "Facebook Messenger, Viber, and Email support",
+        "Optional HIPAA compliance with BAA",
+        "Audit API and Auto-redact add-ons"
+      ],
+      "source": "https://vonage.com/communications-apis/messages/pricing"
+    },
+    {
+      "name": "Voice API",
+      "description": "Programmable voice API for delivering high-quality voice experiences over the low-latency, carrier-grade Vonage network.",
+      "features": [
+        "Low-latency, carrier-grade network delivery",
+        "Domestic and international calling",
+        "PSTN and VoIP support",
+        "AI-enabled voice capabilities"
+      ],
+      "source": "https://vonage.com/communications-apis"
+    },
+    {
+      "name": "Video API",
+      "description": "Fully programmable and customizable live video API for bringing people together globally.",
+      "features": [
+        "Customizable live video sessions",
+        "Global reach",
+        "AI-enabled video capabilities"
+      ],
+      "source": "https://vonage.com/communications-apis"
+    },
+    {
+      "name": "Conversation API",
+      "description": "API for creating context-aware customer journeys through omnichannel conversations across channels such as email, messaging, and video.",
+      "features": [
+        "Built-in conversation context",
+        "Omnichannel customer journey orchestration"
+      ],
+      "source": "https://vonage.com/communications-apis/conversation"
+    },
+    {
+      "name": "Verify API (Vonage Protection Suite)",
+      "description": "Global customer validation and two-factor authentication API with built-in fraud protection.",
+      "features": [
+        "One-time passcode generation and bring-your-own-code support",
+        "Automated workflows, pre-built 2FA templates, and channel failover",
+        "Sender ID and Voice CLI management",
+        "Integrations across SMS, RCS, Voice, WhatsApp, Email, and Silent Authentication",
+        "Fraud Defender Advanced included at no additional cost"
+      ],
+      "source": "https://vonage.com/communications-apis/verify/pricing"
+    },
+    {
+      "name": "Identity Insights API (Vonage Protection Suite)",
+      "description": "Pay-per-request network and subscriber intelligence API for validating numbers and detecting fraud.",
+      "features": [
+        "Number Format validation",
+        "Original Carrier lookup",
+        "Current Carrier lookup",
+        "SIM Swap detection",
+        "Subscriber Match verification"
+      ],
+      "source": "https://vonage.com/communications-apis/identity-insights/pricing"
+    },
+    {
+      "name": "Email API",
+      "description": "Omnichannel email API offered through Vonage Messages API with volume-discounted monthly tiers and pay-as-you-go options.",
+      "features": [
+        "Inbound and outbound email delivery",
+        "Dedicated IP option",
+        "Two-month Free Trial Pack for Managed Customers"
+      ],
+      "source": "https://vonage.com/communications-apis/email/pricing"
+    },
+    {
+      "name": "Reports API",
+      "description": "Unified record retrieval API consolidating call detail records (CDRs) across Vonage APIs.",
+      "features": [
+        "Record retrieval for SMS, Messages, Voice, Video, Verify, and Identity Insights APIs",
+        "Automated volume-based discounts as usage scales"
+      ],
+      "source": "https://vonage.com/communications-apis/reports/pricing"
+    },
+    {
+      "name": "Vonage Business Communications (Unified Communications)",
+      "description": "Cloud-based unified communications platform combining business phone service, messaging, video meetings, and team collaboration.",
+      "features": [
+        "Business VoIP calling",
+        "Messaging and video meetings",
+        "Team collaboration",
+        "Integrations with Salesforce and Microsoft Teams"
+      ],
+      "source": "https://www.nextiva.com/blog/vonage-reviews.html"
+    },
+    {
+      "name": "Contact Center Software",
+      "description": "Enterprise contact center software designed to unify customer communications and consolidate fragmented contact center systems.",
+      "features": [
+        "Omnichannel customer engagement",
+        "Salesforce-integrated contact center view"
+      ],
+      "source": "https://vonage.com/blog/what-does-vonage-do"
+    }
+  ],
+  "pricing": {
+    "model": {
+      "text": "Communications APIs are priced by usage (pay-as-you-go per minute, per message/conversation, per request, or per CDR), with free trials/free credit to start and automated or tiered volume discounts on select APIs such as Email and Reports.",
+      "source": "https://vonage.com/communications-apis/pricing",
+      "confidence": 0.95
+    },
+    "plans": [
+      {
+        "name": "Messages API - Messenger",
+        "price": "$0.0011/€0.0011 per delivered message",
+        "includes": "Facebook Messenger delivery via Messages API",
+        "source": "https://vonage.com/communications-apis/messages/pricing"
+      },
+      {
+        "name": "Messages API - Audit API Add-on",
+        "price": "$550 per month",
+        "includes": "Audit API advanced messaging feature",
+        "source": "https://vonage.com/communications-apis/messages/pricing"
+      },
+      {
+        "name": "Messages API - Auto-redact Add-on",
+        "price": "$1100 per month",
+        "includes": "Auto-redact advanced messaging feature",
+        "source": "https://vonage.com/communications-apis/messages/pricing"
+      },
+      {
+        "name": "Email API - 100K Tier",
+        "price": "$50/month ($0.00070 per email overage)",
+        "includes": "100K inbound/outbound emails per calendar/billing month; $30 non-recurring charge per Dedicated IP",
+        "source": "https://vonage.com/communications-apis/email/pricing"
+      },
+      {
+        "name": "Email API - 250K Tier",
+        "price": "$130/month ($0.00060 per email overage)",
+        "includes": "250K inbound/outbound emails per calendar/billing month; $30 non-recurring charge per Dedicated IP",
+        "source": "https://vonage.com/communications-apis/email/pricing"
+      },
+      {
+        "name": "Email API - 500K Tier",
+        "price": "$250/month ($0.00057 per email overage)",
+        "includes": "500K inbound/outbound emails per calendar/billing month; $30 non-recurring charge per Dedicated IP",
+        "source": "https://vonage.com/communications-apis/email/pricing"
+      },
+      {
+        "name": "Email API - 750K Tier",
+        "price": "$350/month ($0.00053 per email overage)",
+        "includes": "750K inbound/outbound emails per calendar/billing month; $30 non-recurring charge per Dedicated IP",
+        "source": "https://vonage.com/communications-apis/email/pricing"
+      },
+      {
+        "name": "Email API - 1M Tier",
+        "price": "$425/month ($0.00033 per email overage)",
+        "includes": "1M inbound/outbound emails per calendar/billing month; $30 non-recurring charge per Dedicated IP",
+        "source": "https://vonage.com/communications-apis/email/pricing"
+      },
+      {
+        "name": "Email API - 2.5M Tier",
+        "price": "$750/month ($0.00025 per email overage)",
+        "includes": "2.5M inbound/outbound emails per calendar/billing month; $30 non-recurring charge per Dedicated IP",
+        "source": "https://vonage.com/communications-apis/email/pricing"
+      },
+      {
+        "name": "Reports API - 0 to 2,500,000 CDRs/Month",
+        "price": "€0.00044 / $0.00052 per CDR (0% discount)",
+        "includes": "Record retrieval for SMS, Messages, Voice, Video, Verify, and Identity Insights APIs",
+        "source": "https://vonage.com/communications-apis/reports/pricing"
+      },
+      {
+        "name": "Reports API - 2,500,001 to 5,000,000 CDRs/Month",
+        "price": "€0.00041 / $0.00048 per CDR (7% discount)",
+        "includes": "Automated volume discount for monthly CDR retrieval",
+        "source": "https://vonage.com/communications-apis/reports/pricing"
+      },
+      {
+        "name": "Reports API - 5,000,001+ CDRs/Month",
+        "price": "€0.00037 / $0.00044 per CDR (15% discount)",
+        "includes": "Automated volume discount for monthly CDR retrieval",
+        "source": "https://vonage.com/communications-apis/reports/pricing"
+      },
+      {
+        "name": "Identity Insights API - Number Format",
+        "price": "No Cost",
+        "includes": "Pay-per-request number format insight",
+        "source": "https://vonage.com/communications-apis/identity-insights/pricing"
+      },
+      {
+        "name": "Identity Insights API - Original Carrier",
+        "price": "€0.001 / $0.00117 per request",
+        "includes": "Pay-per-request original carrier insight",
+        "source": "https://vonage.com/communications-apis/identity-insights/pricing"
+      },
+      {
+        "name": "Identity Insights API - Current Carrier",
+        "price": "€0.007 / $0.00819 per request",
+        "includes": "Pay-per-request current carrier insight",
+        "source": "https://vonage.com/communications-apis/identity-insights/pricing"
+      },
+      {
+        "name": "Identity Insights API - SIM Swap & Subscriber Match",
+        "price": "Price varies per country",
+        "includes": "Pay-per-request SIM Swap and Subscriber Match insights",
+        "source": "https://vonage.com/communications-apis/identity-insights/pricing"
+      },
+      {
+        "name": "Verify API - Verify Conversion",
+        "price": "Pay only for successful verifications + messaging & voice rates",
+        "includes": "Automated verification with PIN code management and auto-failover, plus option to manage own PIN code and workflow failover sequence; Fraud Defender Advanced included",
+        "source": "https://vonage.com/communications-apis/verify/pricing"
+      },
+      {
+        "name": "Verify API - Verify Success",
+        "price": "Pay ONLY for successful verifications (all-in, no charge for unsuccessful attempts)",
+        "includes": "Automated end-to-end verification including PIN code management, auto-failover, and Fraud Defender Advanced",
+        "source": "https://vonage.com/communications-apis/verify/pricing"
+      }
+    ]
+  },
+  "customers": {
+    "idealCustomer": {
+      "text": "Businesses ranging from small mom-and-pop shops to large global enterprises across industries including healthcare, financial services, retail/e-commerce, education, logistics, and travel, as well as software developers building communications-enabled applications.",
+      "source": "https://vonage.com/blog/what-does-vonage-do",
+      "confidence": 0.95
+    },
+    "named": [
+      {
+        "name": "My Senior Health Plan",
+        "detail": "Healthcare customer",
+        "source": "https://vonage.com/blog/what-does-vonage-do"
+      },
+      {
+        "name": "Southern Cross Credit Union",
+        "detail": "Financial services customer",
+        "source": "https://vonage.com/blog/what-does-vonage-do"
+      },
+      {
+        "name": "Dunelm",
+        "detail": "Retail/e-commerce customer",
+        "source": "https://vonage.com/blog/what-does-vonage-do"
+      },
+      {
+        "name": "Collette Health",
+        "detail": "Named customer",
+        "source": "https://vonage.com/blog/what-does-vonage-do"
+      },
+      {
+        "name": "Telescope Health",
+        "detail": "Named customer",
+        "source": "https://vonage.com/blog/what-does-vonage-do"
+      },
+      {
+        "name": "DocPlanner",
+        "detail": "Named customer",
+        "source": "https://vonage.com/blog/what-does-vonage-do"
+      },
+      {
+        "name": "CFA Institute",
+        "detail": "Named customer",
+        "source": "https://vonage.com/blog/what-does-vonage-do"
+      },
+      {
+        "name": "MaxFactory",
+        "detail": "Named customer",
+        "source": "https://vonage.com/blog/what-does-vonage-do"
+      },
+      {
+        "name": "Confer With",
+        "detail": "Named customer",
+        "source": "https://vonage.com/blog/what-does-vonage-do"
+      },
+      {
+        "name": "TP Vision",
+        "detail": "Named customer",
+        "source": "https://vonage.com/blog/what-does-vonage-do"
+      },
+      {
+        "name": "InTouch Health",
+        "detail": "Featured customer logo on Vonage Communications APIs page",
+        "source": "https://vonage.com/communications-apis/in-app-messaging/pricing"
+      },
+      {
+        "name": "Domino's Pizza",
+        "detail": "Featured customer logo on Vonage Communications APIs page",
+        "source": "https://vonage.com/communications-apis/in-app-messaging/pricing"
+      },
+      {
+        "name": "Story Corps",
+        "detail": "Featured customer logo on Vonage Communications APIs page",
+        "source": "https://vonage.com/communications-apis/in-app-messaging/pricing"
+      },
+      {
+        "name": "The Princeton Review",
+        "detail": "Featured customer logo on Vonage Communications APIs page",
+        "source": "https://vonage.com/communications-apis/in-app-messaging/pricing"
+      },
+      {
+        "name": "Kickstarter",
+        "detail": "Featured customer logo on Vonage Communications APIs page",
+        "source": "https://vonage.com/communications-apis/in-app-messaging/pricing"
+      },
+      {
+        "name": "Doxy.me",
+        "detail": "Featured customer logo on Vonage Communications APIs page",
+        "source": "https://vonage.com/communications-apis/in-app-messaging/pricing"
+      }
+    ],
+    "proofPoints": [
+      {
+        "text": "Serves more than 100,000 business customers across 100+ countries.",
+        "source": "https://vonage.com/blog/what-does-vonage-do",
+        "confidence": 0.96
+      },
+      {
+        "text": "Ranked No. 1 for the Video Use Case in Gartner Critical Capabilities for CPaaS and recognized as a Leader in the 2026 Gartner CPaaS Reports (fourth time recognized in the Gartner Magic Quadrant for CPaaS).",
+        "source": "https://vonage.com/communications-apis",
+        "confidence": 0.95
+      },
+      {
+        "text": "Named a Customers' Choice with a 93% Willingness to Recommend in Gartner Peer Insights Voice of the Customer for CPaaS.",
+        "source": "https://vonage.com/communications-apis/dispatch/pricing",
+        "confidence": 0.94
+      },
+      {
+        "text": "Recognized as a Global Top 100 Most Loved Workplace certified by Best Practice Institute (2026) and Metrigy Metristar Top Provider (2025).",
+        "source": "https://vonage.com/about-us",
+        "confidence": 0.9
+      },
+      {
+        "text": "25 years of operating history in communications technology.",
+        "source": "https://vonage.com/about-us",
+        "confidence": 0.95
+      }
+    ]
+  },
+  "positioning": {
+    "differentiators": [
+      {
+        "text": "Combines Communications APIs, unified communications, and contact center software into a single enterprise platform.",
+        "source": "https://vonage.com/blog/what-does-vonage-do",
+        "confidence": 0.95
+      },
+      {
+        "text": "As part of Ericsson, embeds mobile network intelligence into solutions to power fraud checks, silent authentication, SIM swap detection, device verification, and video quality.",
+        "source": "https://vonage.com/about-us",
+        "confidence": 0.94
+      },
+      {
+        "text": "Includes Fraud Defender Advanced at no additional cost with the Verify API and offers an all-in Verify Success model charging only for successful verifications.",
+        "source": "https://vonage.com/communications-apis/verify/pricing",
+        "confidence": 0.95
+      },
+      {
+        "text": "Ranked No. 1 for the Video Use Case in Gartner Critical Capabilities for CPaaS.",
+        "source": "https://vonage.com/communications-apis",
+        "confidence": 0.95
+      }
+    ],
+    "competitors": [],
+    "outsideView": [
+      {
+        "text": "Nextiva describes Vonage as a cloud communications provider and early VoIP pioneer that evolved from disrupting traditional landlines to delivering business calling, messaging, video, contact center tools, and communications APIs, led by Vonage Business Communications (VBC) with Salesforce and Microsoft Teams integrations.",
+        "source": "https://www.nextiva.com/blog/vonage-reviews.html",
+        "confidence": 0.9
+      },
+      {
+        "text": "Tavily profiles Vonage Holdings Corp. (parent company Ericsson AB) under IT Services and IT Consulting, describing it as offering flexible and scalable voice, messaging, video, and data capabilities across Unified Communications, Contact Centers, and Communications APIs, with 209,814 LinkedIn followers.",
+        "source": "https://tavily.com/knowledge/company/mIjb0YLDBxqW",
+        "confidence": 0.88
+      },
+      {
+        "text": "Wikipedia notes Vonage is a cloud communications subsidiary of Ericsson (formerly traded as Nasdaq: VG) with 2,082 employees and $1.39 billion in total assets as of 2021, serving worldwide across Unified Communications, Contact Center, Communications APIs, and Home VoIP.",
+        "source": "https://en.wikipedia.org/wiki/Vonage",
+        "confidence": 0.85
+      }
+    ]
+  },
+  "people": [
+    {
+      "name": "Christophe Van de Weyer",
+      "role": "Chief Executive Officer Vonage & Head of Business Area Global Communications Platform Ericsson",
+      "source": "https://vonage.com/about-us/management-team"
+    },
+    {
+      "name": "Geoffrey Friederich",
+      "role": "Chief People Officer",
+      "source": "https://vonage.com/about-us/management-team"
+    },
+    {
+      "name": "Fredrik Gessler",
+      "role": "Head of Solution Area Communications Platform as a Service (CPaaS)",
+      "source": "https://vonage.com/about-us/management-team"
+    },
+    {
+      "name": "Jens Jensen",
+      "role": "Chief Technology Officer",
+      "source": "https://vonage.com/about-us/management-team"
+    },
+    {
+      "name": "Colleen Ogana",
+      "role": "Chief Operating Officer and Chief Marketing Officer",
+      "source": "https://vonage.com/about-us/management-team"
+    },
+    {
+      "name": "Reggie Scales",
+      "role": "Chief Growth Officer",
+      "source": "https://vonage.com/about-us/management-team"
+    },
+    {
+      "name": "Pamela Hehn Schroeder",
+      "role": "Chief Financial Officer",
+      "source": "https://vonage.com/about-us/management-team"
+    },
+    {
+      "name": "Kunal Shukla",
+      "role": "Head of Solution Area Network-Powered Solutions",
+      "source": "https://vonage.com/about-us/management-team"
+    },
+    {
+      "name": "Andy Ulrich",
+      "role": "Chief Information Security Officer",
+      "source": "https://vonage.com/about-us/management-team"
+    },
+    {
+      "name": "Shari Wilkozek",
+      "role": "General Counsel",
+      "source": "https://vonage.com/about-us/management-team"
+    },
+    {
+      "name": "Todd Zerbe",
+      "role": "Head of Solution Area Contact Center (CC) & Unified Communications (UC)",
+      "source": "https://vonage.com/about-us/management-team"
+    },
+    {
+      "name": "Jeff Pulver",
+      "role": "Co-founder",
+      "source": "https://en.wikipedia.org/wiki/Vonage"
+    },
+    {
+      "name": "Jeffrey A. Citron",
+      "role": "Co-founder",
+      "source": "https://en.wikipedia.org/wiki/Vonage"
+    }
+  ],
+  "messaging": {
+    "pillars": [
+      {
+        "title": "Personalized, AI-Enabled Omnichannel Engagement",
+        "message": "Reach customers on their favorite channels at the right moment by bringing AI to voice, video, RCS, SMS, WhatsApp, email, and social channels.",
+        "source": "https://vonage.com/communications-apis"
+      },
+      {
+        "title": "Network-Powered Intelligence with Ericsson",
+        "message": "Embed mobile network intelligence into enterprise communications so businesses can connect smarter, faster, and more securely.",
+        "source": "https://vonage.com/about-us"
+      },
+      {
+        "title": "Own Your Brand & Prevent Fraud",
+        "message": "Replace spam-worthy calls and messages with branded interactions while validating customers globally and defending against SIM swap and account fraud.",
+        "source": "https://vonage.com/communications-apis"
+      },
+      {
+        "title": "Simple, Transparent Usage-Based Pricing",
+        "message": "Deliver big value with no surprises by charging only for what businesses use, with free trials to start and automated volume discounts as usage scales.",
+        "source": "https://vonage.com/communications-apis/pricing"
+      }
+    ],
+    "wordsTheyUse": [
+      "omnichannel",
+      "programmable APIs",
+      "customer engagement",
+      "network intelligence",
+      "carrier-grade",
+      "AI-enabled",
+      "usage-based pricing",
+      "Big value. No surprises.",
+      "own your brand",
+      "fraud protection",
+      "silent authentication",
+      "enterprise technology platform"
+    ],
+    "wordsTheyAvoid": [
+      "disruptive",
+      "revolutionary",
+      "game-changing",
+      "cutting-edge",
+      "synergy",
+      "cheap",
+      "hype"
+    ],
+    "claims": [
+      {
+        "text": "Ranked No. 1 for the Video Use Case in Gartner Critical Capabilities for CPaaS and recognized as a Leader in the 2026 Gartner CPaaS Reports.",
+        "source": "https://vonage.com/communications-apis",
+        "confidence": 0.95
+      },
+      {
+        "text": "Named a Customers' Choice with a 93% Willingness to Recommend in Gartner Peer Insights Voice of the Customer for CPaaS.",
+        "source": "https://vonage.com/communications-apis/dispatch/pricing",
+        "confidence": 0.94
+      },
+      {
+        "text": "Calls itself 'the world's most flexible cloud communications platform.'",
+        "source": "https://www.instagram.com/vonage",
+        "confidence": 0.9
+      },
+      {
+        "text": "Claims the network API market is scaling from $284 million to a projected $8 billion.",
+        "source": "https://www.instagram.com/vonage",
+        "confidence": 0.85
+      }
+    ]
+  },
+  "openQuestions": [
+    "Who are Vonage's primary competitors across CPaaS, UCaaS, and CCaaS, and how does Vonage differentiate against each in competitive sales situations?",
+    "What are the pricing tiers, contract structures, and included features for Vonage Business Communications (UCaaS) and Vonage Contact Center (CCaaS)?",
+    "What are the exact usage rates for the Voice API, Video API, Verify API, and country-specific SMS, MMS, RCS, WhatsApp, Viber, SIM Swap, and Subscriber Match services?",
+    "What is the exact current number of registered developers? One Vonage blog page cites both 1.6 million and 700,000 registered developers, while the About Us page shows an unlabeled '1.8 million+' metric.",
+    "What do the unlabeled statistics displayed on the About Us page ('1.8 million+', '236/71', and '25 billion') specifically represent?",
+    "What is Vonage's current employee headcount and recent financial performance following its 2022 acquisition by Ericsson (public financial and headcount data in sources dates from 2021)?",
+    "What specific AI capabilities, CRM integrations beyond Salesforce and Microsoft Teams, and network API products are currently generally available versus in early access?",
+    "What SLAs, uptime commitments, and security or compliance certifications (beyond HIPAA with BAA on Messages API) apply across Vonage's API, UCaaS, and CCaaS portfolios?",
+    "Is Vonage's legacy residential/home VoIP phone service still actively marketed or supported alongside its enterprise platform?"
+  ]
+}

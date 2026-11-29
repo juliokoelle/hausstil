@@ -1,0 +1,27 @@
+{
+  "hero": {
+    "eyebrow": "Real-Time Columnar Database",
+    "headline": "Power real-time analytics and AI at scale.",
+    "sub": "Vectorized SQL execution for OLAP, observability, and AI. Run open-source anywhere or start ClickHouse Cloud with $300 credits.",
+    "cta": "Start Free Trial"
+  },
+  "social": {
+    "headline": "Scale real-time OLAP and AI with vectorized SQL.",
+    "body": "Run SQL and Parquet workloads across OLAP, observability, and AI. Deploy open-source locally or try ClickHouse Cloud with a 30 day trial.",
+    "tag": "Real-Time OLAP"
+  },
+  "email": {
+    "subject": "Scale real-time OLAP, observability, and AI workloads",
+    "preheader": "Run vectorized SQL open-source or claim $300 credits on ClickHouse Cloud.",
+    "headline": "Power demanding analytics and AI at scale.",
+    "body": "Vectorized SQL and columnar storage for OLAP, observability, security, and AI. Deploy open-source anywhere or start ClickHouse Cloud with $300 credits.",
+    "cta": "Start Free Trial"
+  },
+  "key": "3a366d83677ff939",
+  "version": "1.1",
+  "check": {
+    "verdict": "on-brand",
+    "fit": 74,
+    "summary": "Verdict: on-brand. Exact checks 100/100. Tone and fit 74/100 (confidence 0.85): Copy omits concrete performance outcomes, benchmarks, and verifiable figures, relying instead on unquantified phrases like 'at scale' and 'demanding analytics'. Fix: Lead with or include verifiable technical metrics (e.g., 'at least 100x faster OLAP queries' or specific compression/throughput numbers) to substantiate performance claims. Open-source usage is only referenced in prose ('Run open-source anywhere' / 'Deploy open-source anywhere') while the sole CTA ('Start Free Trial') pushes exclusively to ClickHouse Cloud without surfacing a CLI install command or open-source CTA. Fix: Pair the 'Start Free Trial' button with a one-line curl install command or a secondary open-source installation CTA to match the developer-first requirement. Trial terms are incomplete in each asset: the Landing hero and Email state '$300 credits' without the trial duration, while the Social post states '30 day trial' without the '$300 credits'. Fix: Include the complete, transparent offer ('30 day trial and $300 credits') consistently across all three pieces. 'Power real-time analytics and AI at scale.' and 'Power demanding analytics and AI at scale.' are repetitive and feel softer than the crisp, parallel imperative structure modeled in the brand examples. Fix: Rewrite headlines using punchier, parallel imperatives paired with concrete capability (e.g., 'Build. Observe. Secure. At any scale.' or 'Query. Observe. Scale. Sub-second OLAP.'). The closing fragment 'Real-Time OLAP' reads like an orphaned tag rather than a pragmatic developer next step, and no scannable CLI command or trial CTA is provided. Fix: Replace 'Real-Time OLAP' with a direct developer CTA, trial link, or one-line CLI install snippet."
+  }
+}

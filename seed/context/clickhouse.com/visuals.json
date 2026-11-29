@@ -1,0 +1,91 @@
+{
+  "mascot": {
+    "name": "Col",
+    "concept": "ClickHouse's five-bar logo mark standing up as a dense, upright character made of four vertical bars with the short fifth bar floating beside it like an active query cursor.",
+    "personality": "Fast, composed, and zero-fluff—he returns the answer before you finish the sentence.",
+    "why": "Its silhouette translates the exact geometry of ClickHouse's four-bar-and-tick mark and the subtle columnar background bars on its site into a living figure that reads immediately at 32 pixels. The detached yellow fifth bar echoes both the active highlights in ClickHouse's dark-mode UI and the instant responsiveness of real-time analytical queries.",
+    "chosen": "a",
+    "options": [
+      {
+        "id": "a",
+        "name": "Col",
+        "concept": "ClickHouse's five-bar logo mark standing up as a dense, upright character made of four vertical bars with the short fifth bar floating beside it like an active query cursor.",
+        "why": "Its silhouette translates the exact geometry of ClickHouse's four-bar-and-tick mark and the subtle columnar background bars on its site into a living figure that reads immediately at 32 pixels. The detached yellow fifth bar echoes both the active highlights in ClickHouse's dark-mode UI and the instant responsiveness of real-time analytical queries.",
+        "personality": "Fast, composed, and zero-fluff—he returns the answer before you finish the sentence.",
+        "file": "brand/mascot/candidates/r1-1.png"
+      },
+      {
+        "id": "b",
+        "name": "Bram",
+        "concept": "A compact database cylinder rebuilt vertically out of tightly packed column slabs instead of traditional horizontal rows, with one active column popped above the rim.",
+        "why": "ClickHouse's core engineering advantage is column-oriented storage that reads only the exact columns a query needs rather than scanning entire rows, and Bram makes that architecture instantly recognizable to every data engineer and SRE. Its dense, machined proportions match ClickHouse's pragmatic infrastructure voice and bold, restrained dark-mode visual system.",
+        "personality": "Built for heavy loads without breaking a sweat, he pulls the exact slice you need at any scale.",
+        "file": "brand/mascot/candidates/r1-2.png"
+      },
+      {
+        "id": "c",
+        "name": "Sable",
+        "concept": "A compact, broad-shouldered perched falcon built from dense, tightly folded angular planes that embodies real-time speed and sharp observability.",
+        "why": "ClickHouse powers real-time analytics, observability, and security workloads where SREs and AI engineers need immediate visibility across massive data streams, making a calm, sharp-eyed raptor a natural fit. Its restrained dark plumage and focused gaze match the direct, developer-first authority of ClickHouse's charcoal and yellow interface without feeling playful or childish.",
+        "personality": "Quietly vigilant and relentlessly fast, he spots the anomaly in a billion rows before the alert even fires.",
+        "file": "brand/mascot/candidates/r1-3.png"
+      }
+    ]
+  },
+  "visuals": [
+    {
+      "id": "clickhouse-cloud-sheet",
+      "title": "ClickHouse Cloud flagship product capabilities",
+      "kind": "sheet",
+      "request": "Product sheet diagram of ClickHouse Cloud: the product name in the center with 4 feature callouts around it: Multi-cloud deployment: Runs on AWS, GCP, and Azure; Real-time analytics: Fast OLAP warehousing and SRE observability; Managed PostgreSQL: Supports transactional apps; AI workloads: RunReveal security and Langfuse engineering.\n\nPrimary color #faff69 for emphasis. Design system of ClickHouse: accent #eef400, background #151515, cards #1f1f1c, text #ffffff, secondary text #c0c0c0, lines #282828. Fonts: basier for headings, Inter for body text, Inconsolata for numbers and code. Corner radius 8px, pill-shaped tags. Tone: Direct, Technical, Confident; bold, dense, crisp, restrained.",
+      "basedOn": "products[0] (ClickHouse Cloud features: AWS, GCP, Azure; real-time analytics, data warehousing, observability for SREs; managed PostgreSQL for transactional apps; AI-powered security via RunReveal; AI engineering via Langfuse)",
+      "checkScore": 100,
+      "file": "visuals/clickhouse-cloud-sheet.svg"
+    },
+    {
+      "id": "clickhouse-query-flow",
+      "title": "How ClickHouse processes real-time SQL queries",
+      "kind": "flow",
+      "request": "Flowchart of how ClickHouse works: Choose deployment (ClickHouse Local, self-hosted, or ClickHouse Cloud) -> Ingest files or connect existing databases -> Compress data in column-oriented storage -> Write simple SQL queries -> Run vectorized query execution -> Drive analytics, observability, and AI apps.\n\nPrimary color #faff69 for emphasis. Design system of ClickHouse: accent #eef400, background #151515, cards #1f1f1c, text #ffffff, secondary text #c0c0c0, lines #282828. Fonts: basier for headings, Inter for body text, Inconsolata for numbers and code. Corner radius 8px, pill-shaped tags. Tone: Direct, Technical, Confident; bold, dense, crisp, restrained.",
+      "basedOn": "products (ClickHouse Local, ClickHouse, ClickHouse Cloud), positioning.differentiators (column-oriented OLAP storage, compression, vectorized query execution, simple SQL, speed layer on existing CDWH or OLTP databases, local/self-hosted/cloud deployment)",
+      "checkScore": 100,
+      "file": "visuals/clickhouse-query-flow.svg"
+    },
+    {
+      "id": "analytical-database-matrix",
+      "title": "ClickHouse positioning in the analytical database market",
+      "kind": "matrix",
+      "request": "2x2 matrix of analytical databases, horizontal axis from cloud-only proprietary to open-source deploy anywhere, vertical axis from focused analytics to multi-workload real-time platform: ClickHouse top-right; Apache Druid bottom-right; Firebolt bottom-left; Snowflake bottom-left; Google BigQuery bottom-left.\n\nPrimary color #faff69 for emphasis. Design system of ClickHouse: accent #eef400, background #151515, cards #1f1f1c, text #ffffff, secondary text #c0c0c0, lines #282828. Fonts: basier for headings, Inter for body text, Inconsolata for numbers and code. Corner radius 8px, pill-shaped tags. Tone: Direct, Technical, Confident; bold, dense, crisp, restrained.",
+      "basedOn": "positioning.differentiators (open-source, deployable everywhere, expanded real-time analytics, observability, PostgreSQL, AI security and engineering) and positioning.competitors (Apache Druid, Firebolt, Snowflake, Google BigQuery)",
+      "checkScore": 100,
+      "file": "visuals/analytical-database-matrix.svg"
+    },
+    {
+      "id": "clickhouse-headquarters-map",
+      "title": "ClickHouse headquarters in Palo Alto, California",
+      "kind": "map",
+      "request": "Map of California, United States marking Palo Alto as ClickHouse headquarters.\n\nPrimary color #faff69 for emphasis. Design system of ClickHouse: accent #eef400, background #151515, cards #1f1f1c, text #ffffff, secondary text #c0c0c0, lines #282828. Fonts: basier for headings, Inter for body text, Inconsolata for numbers and code. Corner radius 8px, pill-shaped tags. Tone: Direct, Technical, Confident; bold, dense, crisp, restrained.",
+      "basedOn": "company.overview.headquarters (Palo Alto, California, United States)",
+      "checkScore": 100,
+      "file": "visuals/clickhouse-headquarters-map.svg"
+    },
+    {
+      "id": "clickhouse-milestones-timeline",
+      "title": "ClickHouse milestones from 2009 to 2026",
+      "kind": "timeline",
+      "request": "Timeline of ClickHouse milestones: 2009 Development starts internally at Yandex; 2021 ClickHouse, Inc. established; January 2026 $400M round at $15B valuation; May 2026 Over $250M annual run-rate revenue.\n\nPrimary color #faff69 for emphasis. Design system of ClickHouse: accent #eef400, background #151515, cards #1f1f1c, text #ffffff, secondary text #c0c0c0, lines #282828. Fonts: basier for headings, Inter for body text, Inconsolata for numbers and code. Corner radius 8px, pill-shaped tags. Tone: Direct, Technical, Confident; bold, dense, crisp, restrained.",
+      "basedOn": "company.overview.founded (2009 at Yandex, 2021 ClickHouse, Inc.), company.overview.stage and customers.proofPoints (January 2026 $400M round at $15B valuation, May 2026 over $250M annual run-rate revenue)",
+      "checkScore": 100,
+      "file": "visuals/clickhouse-milestones-timeline.svg"
+    },
+    {
+      "id": "clickhouse-users-infographic",
+      "title": "Who uses ClickHouse and key customers",
+      "kind": "infographic",
+      "request": "Network diagram of who uses ClickHouse for what, with ClickHouse in the center: Developers -> Build real-time data and AI apps; SREs -> Run observability for systems and agents; Security teams -> Run AI-powered detection and response; AI engineers -> Trace and evaluate AI applications; Enterprises -> Query large datasets with fast SQL. Named customers: Sony, Lyft, Cisco, GitLab, Tesla, Anthropic, Meta, Yandex.\n\nPrimary color #faff69 for emphasis. Design system of ClickHouse: accent #eef400, background #151515, cards #1f1f1c, text #ffffff, secondary text #c0c0c0, lines #282828. Fonts: basier for headings, Inter for body text, Inconsolata for numbers and code. Corner radius 8px, pill-shaped tags. Tone: Direct, Technical, Confident; bold, dense, crisp, restrained.",
+      "basedOn": "customers.idealCustomer (developers, SREs, enterprises), products[0].features (observability, AI security, AI engineering), and customers.named (Sony, Lyft, Cisco, GitLab, Tesla, Anthropic, Meta, Yandex)",
+      "checkScore": 100,
+      "file": "visuals/clickhouse-users-infographic.svg"
+    }
+  ]
+}

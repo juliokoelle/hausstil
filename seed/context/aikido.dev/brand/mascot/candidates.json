@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Tori",
+    "concept": "The Aikido emblem stood up and softened into a grounded, wide-stance guardian figure with a floating horizontal brow bar.",
+    "why": "It lifts its exact geometry from Aikido Security's violet header emblem—an arched base supporting a horizontal lintel—so the character feels native to the brand mark from day one. In aikido martial arts, 'tori' is the practitioner who calmly neutralizes an attack, mirroring how Aikido's autonomous platform handles threats across /code, /cloud, /attack, and /protect without slowing engineers down.",
+    "personality": "Stands its ground, neutralizes real threats with zero wasted motion, and lets you ship without interruption.",
+    "form": "A squat, sturdy standing arch whose broad rounded body parts cleanly at the bottom into two wide-stance, blunt-tipped legs, nearly square in overall proportion so the silhouette holds at 32 pixels. Its single distinctive detail is a thick, pill-rounded horizontal bar hovering steadily just above the crown of its head.",
+    "rendering": "Soft matte 3D sculptural render resembling bead-blasted resin or unglazed ceramic, with zero gloss, no glass, no grain, and no gradients, lit by crisp diffused overhead studio light and a restrained Aiki Violet ambient rim light grazing one edge like the website's showcase frames.",
+    "face": "Two crisp, vertically oriented rounded pill eyes set evenly into the upper face of the arch for an attentive, steady gaze, with no mouth.",
+    "colors": "Carbon Black #111111 for the grounded arched body, Aiki Violet #6551f3 for the hovering horizontal bar and subtle edge illumination, and Pure White #ffffff for the vertical pill eyes.",
+    "id": "r1-1",
+    "round": 1,
+    "createdAt": "2026-11-28T22:46:16.413Z",
+    "file": "brand/mascot/candidates/r1-1.png",
+    "raw": "brand/mascot/candidates/r1-1.raw.jpg"
+  },
+  {
+    "name": "Pax",
+    "concept": "A compact, pillow-edged software build container representing the packages and automated patches teams ship safely to production.",
+    "why": "Aikido Security's core promise is securing everything developers build, ship, and run by verifying code and delivering AutoFix PRs straight through to production. Turning the software package itself into a calm, self-contained mascot avoids cybersecurity clichés like padlocks or shields while reflecting the crisp pill and card architecture of Aikido's product UI.",
+    "personality": "Checks every dependency, patches the real vulnerabilities, and rolls cleanly into production with zero false-positive noise.",
+    "form": "A compact, softly rounded horizontal container capsule slightly wider than it is tall, with pillowed corners, a broad flat-resting base, and no limbs so the silhouette reads cleanly at 32 pixels. Its single distinctive detail is a crisp recessed notch at the upper-right corner housing a tiny circular status indicator dot.",
+    "rendering": "Pure flat Swiss-modernist vector illustration with clean solid color fills and uniform hairline structural strokes, zero gradients, no grain, no glass, and no drop shadows, matching the crisp light-canvas UI cards and slash-module lockups on Aikido's site.",
+    "face": "Two wide-set, crisp circular dot eyes centered slightly low on the front surface for a calm, reliable presence, with no mouth.",
+    "colors": "Pure White #ffffff for the main container shell, Carbon Mist #f5f5f6 for the recessed lower band, Carbon Line #e5e5e9 for hairline borders, Midnight Indigo #141031 for the circular dot eyes, Aiki Violet #6551f3 for the recessed corner notch accent, and Signal Green #00c07d strictly for the single tiny verified-status dot.",
+    "id": "r1-2",
+    "round": 1,
+    "createdAt": "2026-11-28T22:46:16.414Z",
+    "file": "brand/mascot/candidates/r1-2.png",
+    "raw": "brand/mascot/candidates/r1-2.raw.jpg"
+  },
+  {
+    "name": "Ren",
+    "concept": "A calm, pebble-smooth seated frog who watches continuously in the background and quietly catches real bugs without drama.",
+    "why": "Aikido Security eliminates alert fatigue by finding genuine vulnerabilities across code, cloud, and runtime and fixing them automatically so developers stay in flow. A deadpan, composed frog captures both the unbothered poise of aikido and the pragmatic engineering craft of snapping up real bugs silently.",
+    "personality": "Watches your stack around the clock, ignores the noise, and clears real bugs before you even switch tabs.",
+    "form": "A low, grounded seated frog shaped as a single broad rounded dome that tapers neatly into tucked hind haunches at the base, wider than it is tall for an unmistakable silhouette at 32 pixels. Its single distinctive detail is a pair of smooth, symmetrical rounded brow ridges rising softly from the top edge of its head.",
+    "rendering": "Bold two-tone modernist graphic vector with matte paper-ink flat fills and one crisp, unblended cel-cut tonal shadow plane along its lower haunch, completely free of gradients, grain, glass, or cast shadows.",
+    "face": "Two calm, half-lidded semi-circle eyes—flat horizontal upper lids resting over rounded lower arcs—tucked cleanly inside its brow ridges for a poised, unshakeable expression, with no mouth.",
+    "colors": "Midnight Indigo #141031 for the smooth main body, Carbon Black #111111 for the single crisp shadow plane, Carbon Mist #f5f5f6 for a subtle rounded belly crescent, Pure White #ffffff for the calm half-lidded eyes, and Aiki Violet #6551f3 reserved as a thin, restrained collar trim beneath the chin.",
+    "id": "r1-3",
+    "round": 1,
+    "createdAt": "2026-11-28T22:46:16.414Z",
+    "file": "brand/mascot/candidates/r1-3.png",
+    "raw": "brand/mascot/candidates/r1-3.raw.jpg"
+  }
+]

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" width="640" height="160" role="img" aria-labelledby="dvffea84-t dvffea84-d" font-family="Saans, 'Helvetica Neue', Helvetica, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dvffea84-t">Vonage milestones</title>
+<desc id="dvffea84-d">Timeline: Vonage milestones. 5 events from 1998 to 2026: 1998: Founded as Min-X; 2001: Founded as Vonage in Edison; 2022: Became Ericsson wholly owned subsidiary; 2025: Named Metrigy Metristar Top Provider; 2026: Leader in Gartner CPaaS Reports.</desc>
+<rect width="640" height="160" fill="#ffffff" data-role="background"/>
+<!--Title--><g data-part="title" data-role="title"><title>Title</title>
+<text x="320" y="31.4" font-size="15" font-weight="500" fill="#000000" text-anchor="middle" data-role="title">Vonage milestones</text>
+</g>
+<g transform="translate(20 78)"><!--Time axis--><g data-part="x-axis" data-role="axis"><title>Time axis</title>
+<path d="M0 0L594 0" fill="none" stroke="#000000" stroke-width="1.5"/>
+<path d="M600 0L593 2.75L593 -2.75Z" fill="#000000"/>
+</g><!--1998: Founded as Min-X--><circle cx="60" cy="0" r="4.5" fill="#ffcf22" stroke="#000000" stroke-width="1" data-part="founded-as-min-x" data-role="point"><title>1998: Founded as Min-X</title></circle><!--2001: Founded as Vonage in Edison--><circle cx="180" cy="0" r="4.5" fill="#ffcf22" stroke="#000000" stroke-width="1" data-part="founded-as-vonage-in-edison" data-role="point"><title>2001: Founded as Vonage in Edison</title></circle><!--2022: Became Ericsson wholly owned subsidiary--><circle cx="300" cy="0" r="4.5" fill="#ffcf22" stroke="#000000" stroke-width="1" data-part="became-ericsson-wholly-owned-subsidiary" data-role="point"><title>2022: Became Ericsson wholly owned subsidiary</title></circle><!--2025: Named Metrigy Metristar Top Provider--><circle cx="420" cy="0" r="4.5" fill="#ffcf22" stroke="#000000" stroke-width="1" data-part="named-metrigy-metristar-top-provider" data-role="point"><title>2025: Named Metrigy Metristar Top Provider</title></circle><!--2026: Leader in Gartner CPaaS Reports--><circle cx="540" cy="0" r="4.5" fill="#ffcf22" stroke="#000000" stroke-width="1" data-part="leader-in-gartner-cpaas-reports" data-role="point"><title>2026: Leader in Gartner CPaaS Reports</title></circle><!--1998: Founded as Min-X--><g data-part="founded-as-min-x" data-role="value"><title>1998: Founded as Min-X</title>
+<text x="60" y="-9.03" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="value">1998</text>
+</g><!--1998: Founded as Min-X--><g data-part="founded-as-min-x" data-role="label"><title>1998: Founded as Min-X</title>
+<text x="60" y="21.97" font-size="11" font-weight="500" fill="#000000" text-anchor="middle" data-role="label">Founded as Min-X</text>
+</g><!--2001: Founded as Vonage in Edison--><g data-part="founded-as-vonage-in-edison" data-role="value"><title>2001: Founded as Vonage in Edison</title>
+<text x="180" y="-9.03" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="value">2001</text>
+</g><!--2001: Founded as Vonage in Edison--><g data-part="founded-as-vonage-in-edison" data-role="label"><title>2001: Founded as Vonage in Edison</title>
+<text x="180" y="21.97" font-size="11" font-weight="500" fill="#000000" text-anchor="middle" data-role="label">Founded as</text>
+<text x="180" y="35.97" font-size="11" font-weight="500" fill="#000000" text-anchor="middle" data-role="label">Vonage in Edison</text>
+</g><!--2022: Became Ericsson wholly owned subsidiary--><g data-part="became-ericsson-wholly-owned-subsidiary" data-role="value"><title>2022: Became Ericsson wholly owned subsidiary</title>
+<text x="300" y="-9.03" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="value">2022</text>
+</g><!--2022: Became Ericsson wholly owned subsidiary--><g data-part="became-ericsson-wholly-owned-subsidiary" data-role="label"><title>2022: Became Ericsson wholly owned subsidiary</title>
+<text x="300" y="21.97" font-size="11" font-weight="500" fill="#000000" text-anchor="middle" data-role="label">Became Ericsson</text>
+<text x="300" y="35.97" font-size="11" font-weight="500" fill="#000000" text-anchor="middle" data-role="label">wholly owned</text>
+<text x="300" y="49.97" font-size="11" font-weight="500" fill="#000000" text-anchor="middle" data-role="label">subsidiary</text>
+</g><!--2025: Named Metrigy Metristar Top Provider--><g data-part="named-metrigy-metristar-top-provider" data-role="value"><title>2025: Named Metrigy Metristar Top Provider</title>
+<text x="420" y="-9.03" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="value">2025</text>
+</g><!--2025: Named Metrigy Metristar Top Provider--><g data-part="named-metrigy-metristar-top-provider" data-role="label"><title>2025: Named Metrigy Metristar Top Provider</title>
+<text x="420" y="21.97" font-size="11" font-weight="500" fill="#000000" text-anchor="middle" data-role="label">Named Metrigy</text>
+<text x="420" y="35.97" font-size="11" font-weight="500" fill="#000000" text-anchor="middle" data-role="label">Metristar Top</text>
+<text x="420" y="49.97" font-size="11" font-weight="500" fill="#000000" text-anchor="middle" data-role="label">Provider</text>
+</g><!--2026: Leader in Gartner CPaaS Reports--><g data-part="leader-in-gartner-cpaas-reports" data-role="value"><title>2026: Leader in Gartner CPaaS Reports</title>
+<text x="540" y="-9.03" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="value">2026</text>
+</g><!--2026: Leader in Gartner CPaaS Reports--><g data-part="leader-in-gartner-cpaas-reports" data-role="label"><title>2026: Leader in Gartner CPaaS Reports</title>
+<text x="540" y="21.97" font-size="11" font-weight="500" fill="#000000" text-anchor="middle" data-role="label">Leader in Gartner</text>
+<text x="540" y="35.97" font-size="11" font-weight="500" fill="#000000" text-anchor="middle" data-role="label">CPaaS Reports</text>
+</g></g>
+</svg>

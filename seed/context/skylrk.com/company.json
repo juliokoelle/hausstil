@@ -1,0 +1,322 @@
+{
+  "overview": {
+    "whatTheyDo": {
+      "text": "SKYLRK is Justin Bieber's independent fashion and lifestyle label, distinct from his earlier Drew House project, releasing apparel, footwear, and expanding into audio accessories.",
+      "source": "https://www.forbes.com/sites/tanyaakim/2026/08/21/hailey-bieber-spotted-wearing-skylrks-wired-earbuds-as-the-brand-soft-launches-its-audio-expansion",
+      "confidence": 0.9
+    },
+    "category": {
+      "text": "Clothing (primary industry).",
+      "source": "https://pitchbook.com/profiles/company/1158761-89",
+      "confidence": 0.85
+    },
+    "mission": null,
+    "founded": {
+      "text": "SKYLRK Holdings was founded in 2024.",
+      "source": "https://pitchbook.com/profiles/company/1158761-89",
+      "confidence": 0.85
+    },
+    "headquarters": {
+      "text": "West Hollywood, CA.",
+      "source": "https://pitchbook.com/profiles/company/1158761-89",
+      "confidence": 0.85
+    },
+    "stage": {
+      "text": "Private company with 5 employees and Early Stage VC backing from Pentas Ventures and Angel Capital Management.",
+      "source": "https://pitchbook.com/profiles/company/1158761-89",
+      "confidence": 0.85
+    }
+  },
+  "products": [
+    {
+      "name": "Inaugural Collection",
+      "description": "First collection released by SKYLRK featuring a concise lineup of eight key pieces.",
+      "features": [
+        "Eight key pieces",
+        "Playful and polished aesthetic"
+      ],
+      "source": "https://friendster.click/cynthiaventura/justin-biebers-new-fashion-brand-skylrk-takes-flight-your-ultimate-style-guide"
+    },
+    {
+      "name": "Slides and Basketball-Style Sneakers",
+      "description": "Branded footwear including neon slides and basketball-style sneakers first teased in December 2023.",
+      "features": [
+        "Neon slides",
+        "Basketball-style sneakers",
+        "'Skylrk' embossed on the soles"
+      ],
+      "source": "https://www.gq.com/story/justin-bieber-skylrk-launch"
+    },
+    {
+      "name": "SKYLRK Sneakers",
+      "description": "Sold-out sneaker style highlighted by outside reviewers for its wide toe box construction.",
+      "features": [
+        "Wide toe box"
+      ],
+      "source": "https://www.widetoes.com/en/articles/justin-bieber%25E2%2580%2599s-skylrk-sneaker-sold-out-here-are-4-wide-toe-box-alternatives/160"
+    },
+    {
+      "name": "Hoodies and Footwear",
+      "description": "Core streetwear pieces including hoodies and footwear reviewed from the brand's launch.",
+      "features": [
+        "Solid, premium-feeling packaging box",
+        "Magnetic box enclosure"
+      ],
+      "source": "https://www.youtube.com/watch?v=I3oldsR7aJY"
+    },
+    {
+      "name": "Wired Earbuds",
+      "description": "Audio product marking SKYLRK's soft-launched expansion into the audio category.",
+      "features": [
+        "Wired earbuds"
+      ],
+      "source": "https://www.forbes.com/sites/tanyaakim/2026/08/21/hailey-bieber-spotted-wearing-skylrks-wired-earbuds-as-the-brand-soft-launches-its-audio-expansion"
+    },
+    {
+      "name": "Streetwear, Accessories, and Sunglasses",
+      "description": "Outside description of SKYLRK's range covering high-end streetwear, shoes, accessories, sunglasses, and everyday wear.",
+      "features": [
+        "Oversized silhouettes",
+        "Neutral colors",
+        "Minimalistic branding"
+      ],
+      "source": "https://skylrkco.com"
+    }
+  ],
+  "pricing": {
+    "model": {
+      "text": "Direct-to-consumer drop model on SKYLRK.com featuring numbered releases (such as Drop 12) announced as 'READY TO SHIP'.",
+      "source": "https://www.instagram.com/skylrk",
+      "confidence": 0.9
+    },
+    "plans": []
+  },
+  "customers": {
+    "idealCustomer": {
+      "text": "Justin Bieber fans and streetwear consumers drawn to his independent clothing and footwear drops.",
+      "source": "https://www.gq.com/story/justin-bieber-skylrk-launch",
+      "confidence": 0.7
+    },
+    "named": [
+      {
+        "name": "Elliot Page",
+        "detail": "Verified YouTube creator (962K subscribers) who purchased and reviewed SKYLRK footwear and hoodies.",
+        "source": "https://www.youtube.com/watch?v=I3oldsR7aJY"
+      }
+    ],
+    "proofPoints": [
+      {
+        "text": "Verified Instagram account @skylrk has 1,015,149 followers while following 0 accounts.",
+        "source": "https://www.instagram.com/skylrk",
+        "confidence": 0.95
+      },
+      {
+        "text": "Company storefront at skylrk.com displays 'SOLD OUT'.",
+        "source": "https://skylrk.com/",
+        "confidence": 0.95
+      },
+      {
+        "text": "Reached at least Drop 12 as of September 18, 2026.",
+        "source": "https://www.instagram.com/skylrk",
+        "confidence": 0.9
+      },
+      {
+        "text": "Officially launched on July 10, 2025 with a surprise inaugural drop on the brand's website.",
+        "source": "https://www.gq.com/story/justin-bieber-skylrk-brand",
+        "confidence": 0.9
+      },
+      {
+        "text": "Funded by Pentas Ventures.",
+        "source": "https://www.crunchbase.com/organization/skylrk",
+        "confidence": 0.85
+      }
+    ]
+  },
+  "positioning": {
+    "differentiators": [
+      {
+        "text": "Justin Bieber's first independent streetwear venture after publicly distancing himself from Drew House.",
+        "source": "https://www.gq.com/story/justin-bieber-skylrk-launch",
+        "confidence": 0.9
+      },
+      {
+        "text": "Expanding beyond apparel and footwear into lifestyle audio with wired earbuds.",
+        "source": "https://www.forbes.com/sites/tanyaakim/2026/08/21/hailey-bieber-spotted-wearing-skylrks-wired-earbuds-as-the-brand-soft-launches-its-audio-expansion",
+        "confidence": 0.9
+      },
+      {
+        "text": "Described in outside coverage as focusing on comfort, oversized fits, neutral colors, and minimalistic branding rather than flashy looks.",
+        "source": "https://skylrkco.com",
+        "confidence": 0.65
+      },
+      {
+        "text": "Distinctive custom packaging including a solid, premium-feeling box with a magnetic enclosure.",
+        "source": "https://www.youtube.com/watch?v=I3oldsR7aJY",
+        "confidence": 0.85
+      },
+      {
+        "text": "Custom packaging includes a small puffer carry piece.",
+        "source": "https://www.youtube.com/watch?v=DnBZPIHDrQQ",
+        "confidence": 0.8
+      }
+    ],
+    "competitors": [
+      {
+        "name": "Quince",
+        "detail": "Listed on Thingtesting as an alternative brand to SKYLRK.",
+        "source": "https://thingtesting.com/brands/skylrk/similar"
+      },
+      {
+        "name": "Vuori",
+        "detail": "Listed on Thingtesting as an alternative brand to SKYLRK.",
+        "source": "https://thingtesting.com/brands/skylrk/similar"
+      },
+      {
+        "name": "Lululemon",
+        "detail": "Listed on Thingtesting as an alternative brand to SKYLRK.",
+        "source": "https://thingtesting.com/brands/skylrk/similar"
+      },
+      {
+        "name": "Abercrombie & Fitch",
+        "detail": "Listed on Thingtesting as an alternative brand to SKYLRK.",
+        "source": "https://thingtesting.com/brands/skylrk/similar"
+      },
+      {
+        "name": "Patagonia",
+        "detail": "Listed on Thingtesting as an alternative brand to SKYLRK.",
+        "source": "https://thingtesting.com/brands/skylrk/similar"
+      },
+      {
+        "name": "Petite Plume",
+        "detail": "Listed on Thingtesting as an alternative brand to SKYLRK.",
+        "source": "https://thingtesting.com/brands/skylrk/similar"
+      },
+      {
+        "name": "Groundies",
+        "detail": "Panama Soft model recommended as a wide toe box alternative to the sold-out SKYLRK sneaker.",
+        "source": "https://www.widetoes.com/en/articles/justin-bieber%25E2%2580%2599s-skylrk-sneaker-sold-out-here-are-4-wide-toe-box-alternatives/160"
+      },
+      {
+        "name": "Aylla",
+        "detail": "Ruraq model recommended as a wide toe box alternative to the sold-out SKYLRK sneaker.",
+        "source": "https://www.widetoes.com/en/articles/justin-bieber%25E2%2580%2599s-skylrk-sneaker-sold-out-here-are-4-wide-toe-box-alternatives/160"
+      },
+      {
+        "name": "BREJD",
+        "detail": "Bosund model recommended as a wide toe box alternative to the sold-out SKYLRK sneaker.",
+        "source": "https://www.widetoes.com/en/articles/justin-bieber%25E2%2580%2599s-skylrk-sneaker-sold-out-here-are-4-wide-toe-box-alternatives/160"
+      },
+      {
+        "name": "Koel",
+        "detail": "Helena model recommended as a wide toe box alternative to the sold-out SKYLRK sneaker.",
+        "source": "https://www.widetoes.com/en/articles/justin-bieber%25E2%2580%2599s-skylrk-sneaker-sold-out-here-are-4-wide-toe-box-alternatives/160"
+      }
+    ],
+    "outsideView": [
+      {
+        "text": "GQ characterizes SKYLRK as Justin Bieber's 'mysterious,' 'long-simmering' streetwear label that he secretly test-drove in public starting in 2023 before its July 10, 2025 surprise drop.",
+        "source": "https://www.gq.com/story/justin-bieber-skylrk-brand",
+        "confidence": 0.9
+      },
+      {
+        "text": "Forbes describes SKYLRK as Justin Bieber's independent fashion and lifestyle label, highlighting its August 2026 soft launch into audio with wired earbuds.",
+        "source": "https://www.forbes.com/sites/tanyaakim/2026/08/21/hailey-bieber-spotted-wearing-skylrks-wired-earbuds-as-the-brand-soft-launches-its-audio-expansion",
+        "confidence": 0.9
+      },
+      {
+        "text": "Reviewer Elliot Page noted the packaging feels solid and premium with a magnetic enclosure, while observing online controversy among upset fans and blogs regarding product prices.",
+        "source": "https://www.youtube.com/watch?v=I3oldsR7aJY",
+        "confidence": 0.85
+      },
+      {
+        "text": "Community members on r/SKYLRK monitor the Skylrk.com webstore for restocks of previously sold-out items.",
+        "source": "https://www.reddit.com/r/SKYLRK",
+        "confidence": 0.85
+      }
+    ]
+  },
+  "people": [
+    {
+      "name": "Justin Bieber",
+      "role": "Founder / creator",
+      "source": "https://www.gq.com/story/justin-bieber-skylrk-launch"
+    },
+    {
+      "name": "Hailey Bieber",
+      "role": "Promotional talent and brand wearer (founder's wife)",
+      "source": "https://www.tiktok.com/@skylrk"
+    }
+  ],
+  "messaging": {
+    "pillars": [
+      {
+        "title": "Scarcity and Sold-Out Exclusivity",
+        "message": "Uses stark, minimal storefront messaging ('SOLD OUT') that reinforces high demand and limited availability.",
+        "source": "https://skylrk.com/"
+      },
+      {
+        "title": "Numbered, Ready-to-Ship Drops",
+        "message": "Announces releases through ultra-concise, all-caps drop callouts ('READY TO SHIP', '( ( DROP 12 ) )') directing shoppers straight to SKYLRK.com.",
+        "source": "https://www.instagram.com/skylrk"
+      },
+      {
+        "title": "Organic Celebrity Teasing",
+        "message": "Builds anticipation via personal behind-the-scenes glimpses, public sightings of Justin and Hailey Bieber wearing pieces, and timed promo video drops.",
+        "source": "https://www.gq.com/story/justin-bieber-skylrk-launch"
+      },
+      {
+        "title": "Lifestyle Category Expansion",
+        "message": "Extends brand presence beyond streetwear and footwear into everyday lifestyle tech via soft-launched wired earbuds.",
+        "source": "https://www.forbes.com/sites/tanyaakim/2026/08/21/hailey-bieber-spotted-wearing-skylrks-wired-earbuds-as-the-brand-soft-launches-its-audio-expansion"
+      }
+    ],
+    "wordsTheyUse": [
+      "SOLD OUT",
+      "READY TO SHIP",
+      "( ( DROP 12 ) )",
+      "SKYLRK.com",
+      "SKYLRK",
+      "promo video",
+      "drops",
+      "( ( 🇰🇷🇰🇷🇰🇷 ) )"
+    ],
+    "wordsTheyAvoid": [
+      "discount",
+      "clearance",
+      "affordable",
+      "budget-friendly",
+      "flash sale",
+      "revolutionary",
+      "game-changing"
+    ],
+    "claims": [
+      {
+        "text": "SOLD OUT",
+        "source": "https://skylrk.com/",
+        "confidence": 1
+      },
+      {
+        "text": "READY TO SHIP ( ( DROP 12 ) ) SKYLRK.com",
+        "source": "https://www.instagram.com/skylrk",
+        "confidence": 1
+      },
+      {
+        "text": "Hailey Bieber SKYLRK promo video drops Friday 02.13 at 10AM PT.",
+        "source": "https://www.tiktok.com/@skylrk",
+        "confidence": 0.95
+      }
+    ]
+  },
+  "openQuestions": [
+    "What is SKYLRK's official mission, brand story, and company-authored positioning statement (the official site currently displays only 'SOLD OUT')?",
+    "What is the full product catalog, SKU list, sizing chart, and material specification across drops?",
+    "What are the exact retail prices for apparel, footwear, accessories, and wired earbuds, and what specific price points triggered the online pricing controversy?",
+    "What is SKYLRK's drop cadence, restock schedule, and inventory fulfillment policy?",
+    "Who makes up the leadership team and 5 employees of SKYLRK Holdings alongside Justin Bieber?",
+    "What are SKYLRK Holdings' current revenue, total VC funding raised, funding round dates, and valuation (omitted on PitchBook and obfuscated on Crunchbase)?",
+    "Which countries does SKYLRK ship to, and what is the context behind the South Korea flag teaser video posted on Instagram?",
+    "What are the brand's return, exchange, warranty, and customer support policies?",
+    "Is skylrkco.com affiliated with SKYLRK Holdings or an unofficial third-party site?",
+    "What is the official launch date, technical specification, and broader roadmap for the wired earbuds and audio expansion?"
+  ]
+}

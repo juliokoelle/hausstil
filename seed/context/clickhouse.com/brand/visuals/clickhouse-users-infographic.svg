@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 825" width="640" height="825" role="img" aria-labelledby="dvffd691-t dvffd691-d" font-family="'Inter', ui-sans-serif, system-ui, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dvffd691-t">Who uses ClickHouse and for what</title>
+<desc id="dvffd691-d">Network diagram: Who uses ClickHouse and for what. 19 nodes, 18 links, 3 groups. Developers build Real-time data and AI apps; Real-time data and AI apps use ClickHouse; SREs run Observability for systems and agents; Observability for systems and agents uses ClickHouse; Security teams run AI-powered detection and response; AI-powered detection and response uses ClickHouse; AI engineers trace and evaluate Trace and evaluate AI applications; Trace and evaluate AI applications uses ClickHouse; Enterprises query Query large datasets with fast SQL; Query large datasets with fast SQL uses ClickHouse; ClickHouse is used by Sony; ClickHouse is used by Lyft; ClickHouse is used by Cisco; ClickHouse is used by GitLab; ClickHouse is used by Tesla; ClickHouse is used by Anthropic; ClickHouse is used by Meta; ClickHouse is used by Yandex.</desc>
+<rect width="640" height="825" fill="#151515" data-role="background"/>
+<!--Title--><g data-part="title" data-role="title"><title>Title</title>
+<text x="320" y="31.4" font-size="15" font-weight="500" fill="#ffffff" text-anchor="middle" data-role="title">Who uses ClickHouse and for what</text>
+</g>
+<!--Legend--><g data-part="legend" data-role="legend"><title>Legend</title>
+<!--Legend: Audience--><g data-part="group-audience" data-role="legend"><title>Legend: Audience</title>
+<rect x="214" y="49.5" width="9" height="9" fill="#2c2c2c" stroke="#ffffff" stroke-width="1"/>
+<text x="228.5" y="57.96" font-size="11" fill="#ffffff" data-role="legend">Audience</text>
+</g>
+<!--Legend: Use case--><g data-part="group-use-case" data-role="legend"><title>Legend: Use case</title>
+<rect x="289.93" y="49.5" width="9" height="9" fill="#383838" stroke="#ffffff" stroke-width="1"/>
+<text x="304.43" y="57.96" font-size="11" fill="#ffffff" data-role="legend">Use case</text>
+</g>
+<!--Legend: Customer--><g data-part="group-customer" data-role="legend"><title>Legend: Customer</title>
+<rect x="362.87" y="49.5" width="9" height="9" fill="#676767" stroke="#ffffff" stroke-width="1"/>
+<text x="377.37" y="57.96" font-size="11" fill="#ffffff" data-role="legend">Customer</text>
+</g>
+</g>
+<g transform="translate(20 73.3)"><g><!--Developers build Real-time data and AI apps--><g data-part="developers.real-time-data-and-ai-apps"><title>Developers build Real-time data and AI apps</title>
+<path d="M457.33 54.13L432.26 127.4M426.79 143.4L403.08 212.69" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+</g><!--Real-time data and AI apps use ClickHouse--><g data-part="real-time-data-and-ai-apps.clickhouse"><title>Real-time data and AI apps use ClickHouse</title>
+<path d="M364.69 262.67L332.53 288.02M312.25 304.02L283.39 326.78" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+</g><!--SREs run Observability for systems and agents--><g data-part="sres.observability-for-systems-and-agents"><title>SREs run Observability for systems and agents</title>
+<path d="M404.55 678.6L388.3 605.33M384.75 589.33L369.41 520.15" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+</g><!--Observability for systems and agents uses ClickHouse--><g data-part="observability-for-systems-and-agents.clickhouse"><title>Observability for systems and agents uses ClickHouse</title>
+<path d="M347.26 470.05L314.76 423.72M303.53 407.72L273.44 364.82" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+</g><!--Security teams run AI-powered detection and response--><g data-part="security-teams.ai-powered-detection-and-response"><title>Security teams run AI-powered detection and response</title>
+<path d="M260.17 32L277.21 63.21M285.95 79.21L300.99 106.74" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+</g><!--AI-powered detection and response uses ClickHouse--><g data-part="ai-powered-detection-and-response.clickhouse"><title>AI-powered detection and response uses ClickHouse</title>
+<path d="M309.51 156.43L288.86 234.9M284.66 250.9L265.08 325.32" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+</g><!--AI engineers trace and evaluate Trace and evaluate AI applications--><g data-part="ai-engineers.trace-and-evaluate-ai-applications"><title>AI engineers trace and evaluate Trace and evaluate AI applications</title>
+<path d="M53.44 67.38L71.77 98.21M81.28 114.21L97.47 141.43" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+</g><!--Trace and evaluate AI applications uses ClickHouse--><g data-part="trace-and-evaluate-ai-applications.clickhouse"><title>Trace and evaluate AI applications uses ClickHouse</title>
+<path d="M132.29 191.04L182.82 252.21M196.04 268.21L243.91 326.14" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+</g><!--Enterprises query Query large datasets with fast SQL--><g data-part="enterprises.query-large-datasets-with-fast-sql"><title>Enterprises query Query large datasets with fast SQL</title>
+<path d="M212.8 699.39L232.02 668.84M242.08 652.84L259.07 625.85" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+</g><!--Query large datasets with fast SQL uses ClickHouse--><g data-part="query-large-datasets-with-fast-sql.clickhouse"><title>Query large datasets with fast SQL uses ClickHouse</title>
+<path d="M274.33 576.29L268.07 476.84M267.06 460.84L261.07 365.57" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+</g><!--ClickHouse is used by Sony--><g data-part="clickhouse.sony"><title>ClickHouse is used by Sony</title>
+<path d="M221.8 333.38L187.31 322.48M136.67 306.48L106.19 296.85" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+</g><!--ClickHouse is used by Lyft--><g data-part="clickhouse.lyft"><title>ClickHouse is used by Lyft</title>
+<path d="M221.8 356.39L162.4 373.59M107.4 389.51L52.03 405.55" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+</g><!--ClickHouse is used by Cisco--><g data-part="clickhouse.cisco"><title>ClickHouse is used by Cisco</title>
+<path d="M235.88 361.38L205.63 381.61M181.7 397.61L154.94 415.51" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+</g><!--ClickHouse is used by GitLab--><g data-part="clickhouse.gitlab"><title>ClickHouse is used by GitLab</title>
+<path d="M248.54 361.38L194.7 437.85M183.44 453.85L132.02 526.88" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+</g><!--ClickHouse is used by Tesla--><g data-part="clickhouse.tesla"><title>ClickHouse is used by Tesla</title>
+<path d="M291.22 361.38L385.18 409.24M416.6 425.24L506.82 471.19" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+</g><!--ClickHouse is used by Anthropic--><g data-part="clickhouse.anthropic"><title>ClickHouse is used by Anthropic</title>
+<path d="M297.8 334.9L375.97 313.33M430.97 298.15L505.08 277.7" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+</g><!--ClickHouse is used by Meta--><g data-part="clickhouse.meta"><title>ClickHouse is used by Meta</title>
+<path d="M297.8 346.11L397.4 348.01M452.4 349.06L547.8 350.89" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+</g><!--ClickHouse is used by Yandex--><g data-part="clickhouse.yandex"><title>ClickHouse is used by Yandex</title>
+<path d="M297.8 353.18L340.33 361.91M395.33 373.19L433.74 381.07" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+</g></g><!--ClickHouse--><g data-part="clickhouse"><title>ClickHouse</title><rect x="221.8" y="329.38" width="76" height="32" fill="#faff69" stroke="#ffffff" stroke-width="1.5"/><text x="259.8" y="349.35" font-size="11" fill="#151515" text-anchor="middle" data-role="label">ClickHouse</text></g><!--Developers, Audience--><g data-part="developers"><title>Developers, Audience</title><rect x="424.81" y="22.13" width="76" height="32" fill="#2c2c2c" stroke="#ffffff" stroke-width="1.5"/><text x="462.81" y="42.09" font-size="11" fill="#ffffff" text-anchor="middle" data-role="label">Developers</text></g><!--Real-time data and AI apps, Use case--><g data-part="real-time-data-and-ai-apps"><title>Real-time data and AI apps, Use case</title><rect x="347.86" y="216.67" width="92" height="46" fill="#383838" stroke="#ffffff" stroke-width="1.5"/><text x="393.86" y="236.63" font-size="11" fill="#ffffff" text-anchor="middle" data-role="label">Real-time data</text><text x="393.86" y="250.63" font-size="11" fill="#ffffff" text-anchor="middle" data-role="label">and AI apps</text></g><!--SREs, Audience--><g data-part="sres"><title>SREs, Audience</title><rect x="384.1" y="678.6" width="48" height="32" fill="#2c2c2c" stroke="#ffffff" stroke-width="1.5"/><text x="408.1" y="698.57" font-size="11" fill="#ffffff" text-anchor="middle" data-role="label">SREs</text></g><!--Observability for systems and agents, Use case--><g data-part="observability-for-systems-and-agents"><title>Observability for systems and agents, Use case</title><rect x="304.4" y="470.05" width="118" height="46" fill="#383838" stroke="#ffffff" stroke-width="1.5"/><text x="363.4" y="490.02" font-size="11" fill="#ffffff" text-anchor="middle" data-role="label">Observability for</text><text x="363.4" y="504.02" font-size="11" fill="#ffffff" text-anchor="middle" data-role="label">systems and agents</text></g><!--Security teams, Audience--><g data-part="security-teams"><title>Security teams, Audience</title><rect x="204.43" y="0" width="94" height="32" fill="#2c2c2c" stroke="#ffffff" stroke-width="1.5"/><text x="251.43" y="19.97" font-size="11" fill="#ffffff" text-anchor="middle" data-role="label">Security teams</text></g><!--AI-powered detection and response, Use case--><g data-part="ai-powered-detection-and-response"><title>AI-powered detection and response, Use case</title><rect x="251.56" y="110.43" width="128" height="46" fill="#383838" stroke="#ffffff" stroke-width="1.5"/><text x="315.56" y="130.39" font-size="11" fill="#ffffff" text-anchor="middle" data-role="label">AI-powered detection</text><text x="315.56" y="144.39" font-size="11" fill="#ffffff" text-anchor="middle" data-role="label">and response</text></g><!--AI engineers, Audience--><g data-part="ai-engineers"><title>AI engineers, Audience</title><rect x="2.93" y="35.38" width="82" height="32" fill="#2c2c2c" stroke="#ffffff" stroke-width="1.5"/><text x="43.93" y="55.34" font-size="11" fill="#ffffff" text-anchor="middle" data-role="label">AI engineers</text></g><!--Trace and evaluate AI applications, Use case--><g data-part="trace-and-evaluate-ai-applications"><title>Trace and evaluate AI applications, Use case</title><rect x="56.78" y="145.04" width="113" height="46" fill="#383838" stroke="#ffffff" stroke-width="1.5"/><text x="113.28" y="165.01" font-size="11" fill="#ffffff" text-anchor="middle" data-role="label">Trace and evaluate</text><text x="113.28" y="179.01" font-size="11" fill="#ffffff" text-anchor="middle" data-role="label">AI applications</text></g><!--Enterprises, Audience--><g data-part="enterprises"><title>Enterprises, Audience</title><rect x="164.73" y="699.39" width="76" height="32" fill="#2c2c2c" stroke="#ffffff" stroke-width="1.5"/><text x="202.73" y="719.36" font-size="11" fill="#ffffff" text-anchor="middle" data-role="label">Enterprises</text></g><!--Query large datasets with fast SQL, Use case--><g data-part="query-large-datasets-with-fast-sql"><title>Query large datasets with fast SQL, Use case</title><rect x="214.77" y="576.29" width="122" height="46" fill="#383838" stroke="#ffffff" stroke-width="1.5"/><text x="275.77" y="596.26" font-size="11" fill="#ffffff" text-anchor="middle" data-role="label">Query large datasets</text><text x="275.77" y="610.26" font-size="11" fill="#ffffff" text-anchor="middle" data-role="label">with fast SQL</text></g><!--Sony, Customer--><g data-part="sony"><title>Sony, Customer</title><rect x="54.19" y="272" width="48" height="32" fill="#676767" stroke="#ffffff" stroke-width="1.5"/><text x="78.19" y="291.97" font-size="11" fill="#ffffff" text-anchor="middle" data-role="label">Sony</text></g><!--Lyft, Customer--><g data-part="lyft"><title>Lyft, Customer</title><rect x="0" y="397.67" width="48" height="32" fill="#676767" stroke="#ffffff" stroke-width="1.5"/><text x="24" y="417.63" font-size="11" fill="#ffffff" text-anchor="middle" data-role="label">Lyft</text></g><!--Cisco, Customer--><g data-part="cisco"><title>Cisco, Customer</title><rect x="103.53" y="417.84" width="48" height="32" fill="#676767" stroke="#ffffff" stroke-width="1.5"/><text x="127.53" y="437.81" font-size="11" fill="#ffffff" text-anchor="middle" data-role="label">Cisco</text></g><!--GitLab, Customer--><g data-part="gitlab"><title>GitLab, Customer</title><rect x="91.83" y="530.32" width="53" height="32" fill="#676767" stroke="#ffffff" stroke-width="1.5"/><text x="118.33" y="550.28" font-size="11" fill="#ffffff" text-anchor="middle" data-role="label">GitLab</text></g><!--Tesla, Customer--><g data-part="tesla"><title>Tesla, Customer</title><rect x="510.56" y="469.32" width="48" height="32" fill="#676767" stroke="#ffffff" stroke-width="1.5"/><text x="534.56" y="489.28" font-size="11" fill="#ffffff" text-anchor="middle" data-role="label">Tesla</text></g><!--Anthropic, Customer--><g data-part="anthropic"><title>Anthropic, Customer</title><rect x="509.13" y="251.06" width="69" height="32" fill="#676767" stroke="#ffffff" stroke-width="1.5"/><text x="543.63" y="271.03" font-size="11" fill="#ffffff" text-anchor="middle" data-role="label">Anthropic</text></g><!--Meta, Customer--><g data-part="meta"><title>Meta, Customer</title><rect x="552" y="335.43" width="48" height="32" fill="#676767" stroke="#ffffff" stroke-width="1.5"/><text x="576" y="355.39" font-size="11" fill="#ffffff" text-anchor="middle" data-role="label">Meta</text></g><!--Yandex, Customer--><g data-part="yandex"><title>Yandex, Customer</title><rect x="437.86" y="371.77" width="57" height="32" fill="#676767" stroke="#ffffff" stroke-width="1.5"/><text x="466.36" y="391.73" font-size="11" fill="#ffffff" text-anchor="middle" data-role="label">Yandex</text></g><!--Developers build Real-time data and AI apps--><g data-part="developers.real-time-data-and-ai-apps"><title>Developers build Real-time data and AI apps</title>
+<path d="M401.72 216.67L401.39 209.15L406.59 210.93Z" fill="#ffffff"/>
+</g><!--Real-time data and AI apps use ClickHouse--><g data-part="real-time-data-and-ai-apps.clickhouse"><title>Real-time data and AI apps use ClickHouse</title>
+<path d="M280.09 329.38L283.88 322.89L287.29 327.21Z" fill="#ffffff"/>
+</g><!--SREs run Observability for systems and agents--><g data-part="sres.observability-for-systems-and-agents"><title>SREs run Observability for systems and agents</title>
+<path d="M368.5 516.05L372.7 522.29L367.33 523.48Z" fill="#ffffff"/>
+</g><!--Observability for systems and agents uses ClickHouse--><g data-part="observability-for-systems-and-agents.clickhouse"><title>Observability for systems and agents uses ClickHouse</title>
+<path d="M271.03 361.38L277.3 365.53L272.79 368.69Z" fill="#ffffff"/>
+</g><!--Security teams run AI-powered detection and response--><g data-part="security-teams.ai-powered-detection-and-response"><title>Security teams run AI-powered detection and response</title>
+<path d="M303 110.43L297.23 105.6L302.06 102.96Z" fill="#ffffff"/>
+</g><!--AI-powered detection and response uses ClickHouse--><g data-part="ai-powered-detection-and-response.clickhouse"><title>AI-powered detection and response uses ClickHouse</title>
+<path d="M264.01 329.38L263.13 321.91L268.45 323.31Z" fill="#ffffff"/>
+</g><!--AI engineers trace and evaluate Trace and evaluate AI applications--><g data-part="ai-engineers.trace-and-evaluate-ai-applications"><title>AI engineers trace and evaluate Trace and evaluate AI applications</title>
+<path d="M99.61 145.04L93.67 140.43L98.4 137.62Z" fill="#ffffff"/>
+</g><!--Trace and evaluate AI applications uses ClickHouse--><g data-part="trace-and-evaluate-ai-applications.clickhouse"><title>Trace and evaluate AI applications uses ClickHouse</title>
+<path d="M246.58 329.38L240 325.74L244.24 322.23Z" fill="#ffffff"/>
+</g><!--Enterprises query Query large datasets with fast SQL--><g data-part="enterprises.query-large-datasets-with-fast-sql"><title>Enterprises query Query large datasets with fast SQL</title>
+<path d="M261.3 622.29L259.9 629.68L255.25 626.75Z" fill="#ffffff"/>
+</g><!--Query large datasets with fast SQL uses ClickHouse--><g data-part="query-large-datasets-with-fast-sql.clickhouse"><title>Query large datasets with fast SQL uses ClickHouse</title>
+<path d="M260.81 361.38L263.99 368.2L258.5 368.54Z" fill="#ffffff"/>
+</g><!--ClickHouse is used by Sony--><g data-part="clickhouse.sony"><title>ClickHouse is used by Sony</title>
+<path d="M102.19 295.58L109.69 295.07L108.03 300.31Z" fill="#ffffff"/>
+</g><!--ClickHouse is used by Lyft--><g data-part="clickhouse.lyft"><title>ClickHouse is used by Lyft</title>
+<path d="M48 406.72L53.96 402.13L55.49 407.41Z" fill="#ffffff"/>
+</g><!--ClickHouse is used by Cisco--><g data-part="clickhouse.cisco"><title>ClickHouse is used by Cisco</title>
+<path d="M151.45 417.84L155.74 411.67L158.8 416.24Z" fill="#ffffff"/>
+</g><!--ClickHouse is used by GitLab--><g data-part="clickhouse.gitlab"><title>ClickHouse is used by GitLab</title>
+<path d="M129.6 530.32L131.38 523.01L135.88 526.18Z" fill="#ffffff"/>
+</g><!--ClickHouse is used by Tesla--><g data-part="clickhouse.tesla"><title>ClickHouse is used by Tesla</title>
+<path d="M510.56 473.09L503.07 472.37L505.57 467.47Z" fill="#ffffff"/>
+</g><!--ClickHouse is used by Anthropic--><g data-part="clickhouse.anthropic"><title>ClickHouse is used by Anthropic</title>
+<path d="M509.13 276.58L503.11 281.09L501.65 275.79Z" fill="#ffffff"/>
+</g><!--ClickHouse is used by Meta--><g data-part="clickhouse.meta"><title>ClickHouse is used by Meta</title>
+<path d="M552 350.97L544.95 353.58L545.05 348.08Z" fill="#ffffff"/>
+</g><!--ClickHouse is used by Yandex--><g data-part="clickhouse.yandex"><title>ClickHouse is used by Yandex</title>
+<path d="M437.86 381.92L430.45 383.21L431.55 377.82Z" fill="#ffffff"/>
+</g><!--Developers build Real-time data and AI apps--><g data-part="developers.real-time-data-and-ai-apps" data-role="label"><title>Developers build Real-time data and AI apps</title>
+<text x="429.53" y="139.36" font-size="11" fill="#ffffff" text-anchor="middle" stroke="#151515" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">build</text>
+</g><!--Real-time data and AI apps use ClickHouse--><g data-part="real-time-data-and-ai-apps.clickhouse" data-role="label"><title>Real-time data and AI apps use ClickHouse</title>
+<text x="322.39" y="299.99" font-size="11" fill="#ffffff" text-anchor="middle" stroke="#151515" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use</text>
+</g><!--SREs run Observability for systems and agents--><g data-part="sres.observability-for-systems-and-agents" data-role="label"><title>SREs run Observability for systems and agents</title>
+<text x="386.53" y="601.29" font-size="11" fill="#ffffff" text-anchor="middle" stroke="#151515" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">run</text>
+</g><!--Observability for systems and agents uses ClickHouse--><g data-part="observability-for-systems-and-agents.clickhouse" data-role="label"><title>Observability for systems and agents uses ClickHouse</title>
+<text x="309.14" y="419.68" font-size="11" fill="#ffffff" text-anchor="middle" stroke="#151515" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">uses</text>
+</g><!--Security teams run AI-powered detection and response--><g data-part="security-teams.ai-powered-detection-and-response" data-role="label"><title>Security teams run AI-powered detection and response</title>
+<text x="281.58" y="75.18" font-size="11" fill="#ffffff" text-anchor="middle" stroke="#151515" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">run</text>
+</g><!--AI-powered detection and response uses ClickHouse--><g data-part="ai-powered-detection-and-response.clickhouse" data-role="label"><title>AI-powered detection and response uses ClickHouse</title>
+<text x="286.76" y="246.87" font-size="11" fill="#ffffff" text-anchor="middle" stroke="#151515" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">uses</text>
+</g><!--AI engineers trace and evaluate Trace and evaluate AI applications--><g data-part="ai-engineers.trace-and-evaluate-ai-applications" data-role="label"><title>AI engineers trace and evaluate Trace and evaluate AI applications</title>
+<text x="76.53" y="110.17" font-size="11" fill="#ffffff" text-anchor="middle" stroke="#151515" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">trace and evaluate</text>
+</g><!--Trace and evaluate AI applications uses ClickHouse--><g data-part="trace-and-evaluate-ai-applications.clickhouse" data-role="label"><title>Trace and evaluate AI applications uses ClickHouse</title>
+<text x="189.43" y="264.18" font-size="11" fill="#ffffff" text-anchor="middle" stroke="#151515" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">uses</text>
+</g><!--Enterprises query Query large datasets with fast SQL--><g data-part="enterprises.query-large-datasets-with-fast-sql" data-role="label"><title>Enterprises query Query large datasets with fast SQL</title>
+<text x="237.05" y="664.81" font-size="11" fill="#ffffff" text-anchor="middle" stroke="#151515" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">query</text>
+</g><!--Query large datasets with fast SQL uses ClickHouse--><g data-part="query-large-datasets-with-fast-sql.clickhouse" data-role="label"><title>Query large datasets with fast SQL uses ClickHouse</title>
+<text x="267.57" y="472.8" font-size="11" fill="#ffffff" text-anchor="middle" stroke="#151515" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">uses</text>
+</g><!--ClickHouse is used by Sony--><g data-part="clickhouse.sony" data-role="label"><title>ClickHouse is used by Sony</title>
+<text x="161.99" y="318.45" font-size="11" fill="#ffffff" text-anchor="middle" stroke="#151515" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">is used by</text>
+</g><!--ClickHouse is used by Lyft--><g data-part="clickhouse.lyft" data-role="label"><title>ClickHouse is used by Lyft</title>
+<text x="134.9" y="385.52" font-size="11" fill="#ffffff" text-anchor="middle" stroke="#151515" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">is used by</text>
+</g><!--ClickHouse is used by Cisco--><g data-part="clickhouse.cisco" data-role="label"><title>ClickHouse is used by Cisco</title>
+<text x="193.67" y="393.58" font-size="11" fill="#ffffff" text-anchor="middle" stroke="#151515" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">is used by</text>
+</g><!--ClickHouse is used by GitLab--><g data-part="clickhouse.gitlab" data-role="label"><title>ClickHouse is used by GitLab</title>
+<text x="189.07" y="449.82" font-size="11" fill="#ffffff" text-anchor="middle" stroke="#151515" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">is used by</text>
+</g><!--ClickHouse is used by Tesla--><g data-part="clickhouse.tesla" data-role="label"><title>ClickHouse is used by Tesla</title>
+<text x="400.89" y="421.2" font-size="11" fill="#ffffff" text-anchor="middle" stroke="#151515" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">is used by</text>
+</g><!--ClickHouse is used by Anthropic--><g data-part="clickhouse.anthropic" data-role="label"><title>ClickHouse is used by Anthropic</title>
+<text x="403.47" y="309.7" font-size="11" fill="#ffffff" text-anchor="middle" stroke="#151515" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">is used by</text>
+</g><!--ClickHouse is used by Meta--><g data-part="clickhouse.meta" data-role="label"><title>ClickHouse is used by Meta</title>
+<text x="424.9" y="352.5" font-size="11" fill="#ffffff" text-anchor="middle" stroke="#151515" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">is used by</text>
+</g><!--ClickHouse is used by Yandex--><g data-part="clickhouse.yandex" data-role="label"><title>ClickHouse is used by Yandex</title>
+<text x="367.83" y="371.52" font-size="11" fill="#ffffff" text-anchor="middle" stroke="#151515" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">is used by</text>
+</g></g>
+</svg>

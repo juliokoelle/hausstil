@@ -1,0 +1,447 @@
+{
+  "identity": {
+    "slug": "aikido",
+    "name": "Aikido Security",
+    "oneLine": "Continuous, autonomous developer-first security that secures everything teams build, ship, and run.",
+    "audience": "Software developers, engineering leaders, CTOs, and application security teams at SaaS companies, scale-ups, and federal or enterprise organizations.",
+    "sourceUrl": "https://aikido.dev/",
+    "extends": null
+  },
+  "tokens": {
+    "colors": [
+      {
+        "hex": "#6551f3",
+        "name": "Aiki Violet",
+        "role": "primary",
+        "usage": "Primary conversion CTAs ('Start for Free'), the global header emblem, and active interactive highlights (--primary--aiki--100).",
+        "source": "site"
+      },
+      {
+        "hex": "#141031",
+        "name": "Midnight Indigo",
+        "role": "text",
+        "usage": "Hero display headlines, product module lockups, and branded links on light backgrounds (--primary--aiki--140 / --swatch--brand-text).",
+        "source": "site"
+      },
+      {
+        "hex": "#111111",
+        "name": "Carbon Black",
+        "role": "background",
+        "usage": "Dominant dark-section canvas (56.8% of page area), dark header CTA pills, and primary neutral ink on light surfaces.",
+        "source": "site"
+      },
+      {
+        "hex": "#ffffff",
+        "name": "Pure White",
+        "role": "background",
+        "usage": "Primary light-section canvas, sticky navigation header, product UI frames, and primary text on dark sections.",
+        "source": "site"
+      },
+      {
+        "hex": "#f5f5f6",
+        "name": "Carbon Mist",
+        "role": "surface",
+        "usage": "Subtle cool-tinted surface fills for light cards, banners, and secondary section containers (--surface--carbon--5).",
+        "source": "site"
+      },
+      {
+        "hex": "#757575",
+        "name": "Slate Gray",
+        "role": "muted",
+        "usage": "Secondary descriptions, metadata, and low-emphasis labels on light backgrounds.",
+        "source": "site"
+      },
+      {
+        "hex": "#e5e5e9",
+        "name": "Carbon Line",
+        "role": "border",
+        "usage": "Crisp dividers, card outlines, and structural borders on light surfaces (--surface--carbon--20).",
+        "source": "site"
+      },
+      {
+        "hex": "#00c07d",
+        "name": "Signal Green",
+        "role": "success",
+        "usage": "Positive security metrics, healthy status indicators, and verified remediation accents (--surface--green--100).",
+        "source": "site"
+      }
+    ],
+    "typography": {
+      "families": [
+        {
+          "name": "Newgrotesk",
+          "role": "display",
+          "fallback": "Arial, sans-serif"
+        },
+        {
+          "name": "Newgrotesk",
+          "role": "body",
+          "fallback": "Arial, sans-serif"
+        },
+        {
+          "name": "Geist Mono",
+          "role": "mono",
+          "fallback": "ui-monospace, monospace"
+        }
+      ],
+      "scale": [
+        {
+          "name": "h1",
+          "sizePx": 80,
+          "weight": 500,
+          "lineHeight": 1.15,
+          "letterSpacing": "-1.5px"
+        },
+        {
+          "name": "h2",
+          "sizePx": 38,
+          "weight": 500,
+          "lineHeight": 1.2,
+          "letterSpacing": "0em"
+        },
+        {
+          "name": "h3",
+          "sizePx": 36,
+          "weight": 500,
+          "lineHeight": 1.2,
+          "letterSpacing": "0em"
+        },
+        {
+          "name": "body",
+          "sizePx": 15,
+          "weight": 400,
+          "lineHeight": 1.5,
+          "letterSpacing": "0em"
+        },
+        {
+          "name": "small",
+          "sizePx": 13,
+          "weight": 400,
+          "lineHeight": 1.5,
+          "letterSpacing": "0em"
+        },
+        {
+          "name": "caption",
+          "sizePx": 10,
+          "weight": 400,
+          "lineHeight": 1.4,
+          "letterSpacing": "0em"
+        }
+      ]
+    },
+    "spacing": {
+      "basePx": 4,
+      "scale": [
+        4,
+        8,
+        12,
+        16,
+        20,
+        32,
+        40,
+        64,
+        80,
+        112
+      ]
+    },
+    "radii": {
+      "smallPx": 8,
+      "mediumPx": 15,
+      "largePx": 30,
+      "pill": true
+    },
+    "gradients": [],
+    "material": {
+      "glass": false,
+      "grain": false
+    },
+    "motion": {
+      "easing": [
+        {
+          "name": "default",
+          "value": "ease"
+        },
+        {
+          "name": "snappy-out",
+          "value": "cubic-bezier(0.165, 0.84, 0.44, 1)"
+        },
+        {
+          "name": "smooth-out",
+          "value": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+        }
+      ],
+      "durationsMs": [
+        {
+          "name": "fast",
+          "ms": 200
+        },
+        {
+          "name": "standard",
+          "ms": 300
+        },
+        {
+          "name": "medium",
+          "ms": 400
+        },
+        {
+          "name": "slow",
+          "ms": 700
+        }
+      ],
+      "principle": "Interactions move swiftly with a 300ms ease-out deceleration, prioritizing immediate developer responsiveness over decorative animation."
+    }
+  },
+  "assets": {
+    "logos": [
+      {
+        "kind": "svg",
+        "svg": "<svg width=\"100%\" height=\"100%\" viewBox=\"0 0 100 22\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path d=\"M19.9951 0H0V6.90785H19.9951V0Z\" fill=\"#6551F3\"></path>\n  <path d=\"M0 13.387C5.68837 8.35223 14.3067 8.35223 19.9951 13.387V21.9961L19.9912 22L9.99754 12.0821L0.00392008 22L0 21.9961V13.387Z\" fill=\"#6551F3\"></path>\n  <path d=\"M43.7113 16.7779H43.2827C42.8779 16.7779 42.5683 16.7077 42.354 16.544C42.1397 16.3802 42.0206 16.0527 42.0206 15.5381V11.3507C42.0206 9.90033 41.5682 8.73067 40.6871 7.81834C39.806 6.906 38.3534 6.46153 36.3532 6.46153C34.5434 6.46153 33.1384 6.85921 32.1621 7.63119C31.1858 8.42656 30.5904 9.50264 30.4237 10.8828H33.5909C33.8052 9.50264 34.7101 8.82424 36.2579 8.82424C37.1866 8.82424 37.8534 9.05817 38.2106 9.52604C38.5678 9.9939 38.7583 10.6489 38.7583 11.4911V11.842H36.1865C34.1624 11.842 32.6145 12.1929 31.5668 12.918C30.519 13.6432 29.9951 14.6258 29.9951 15.8656C29.9951 17.1288 30.4714 18.0646 31.4239 18.6728C32.3764 19.3044 33.4956 19.6085 34.8053 19.6085C36.8294 19.6085 38.3296 18.9067 39.2583 17.4797C39.4726 18.1581 39.8298 18.6494 40.3299 18.9067C40.83 19.1874 41.5682 19.3278 42.5921 19.3278H43.7113V16.7779ZM35.5435 17.2458C34.8291 17.2458 34.2814 17.082 33.9004 16.7779C33.4956 16.4738 33.3051 16.0761 33.3051 15.5849C33.3051 14.4386 34.4005 13.8538 36.6151 13.8538H38.8059C38.8059 15.0234 38.4963 15.889 37.8534 16.427C37.2104 16.9651 36.4484 17.2458 35.5435 17.2458Z\" fill=\"currentColor\"></path>\n  <path d=\"M45.757 2.39111V5.40884H49.0194V2.39111H45.757ZM45.757 6.74225V19.3278H49.0194V6.74225H45.757Z\" fill=\"currentColor\"></path>\n  <path d=\"M51.7982 2.39111V19.3278H55.0606V15.7018L56.7275 14.0175L60.4185 19.3278H64.2762L58.9421 11.7016L63.7999 6.74225H59.7756L55.0606 11.608V2.39111H51.7982Z\" fill=\"currentColor\"></path>\n  <path d=\"M65.8259 2.39111V5.40884H69.0883V2.39111H65.8259ZM65.8259 6.74225V19.3278H69.0883V6.74225H65.8259Z\" fill=\"currentColor\"></path>\n  <path d=\"M84.3417 2.39111H81.0793V8.59031C80.1983 7.16332 78.8409 6.46153 77.055 6.46153C75.3643 6.46153 73.9831 7.04636 72.9591 8.23941C71.9352 9.43247 71.4113 11.0466 71.4113 13.035C71.4113 15.0234 71.9352 16.6142 72.9591 17.8072C73.9831 19.0003 75.3643 19.6085 77.055 19.6085C78.8409 19.6085 80.1983 18.9067 81.0793 17.4797V19.3278H84.3417V2.39111ZM77.936 17.0586C76.8645 17.0586 76.0786 16.6844 75.5309 15.9124C74.9832 15.1638 74.7213 14.2047 74.7213 13.035C74.7213 11.8654 74.9832 10.9062 75.5309 10.1343C76.0786 9.36228 76.8645 8.98799 77.936 8.98799C78.9838 8.98799 79.7934 9.36229 80.3888 10.0875C80.9603 10.8361 81.246 11.8186 81.246 13.035C81.246 14.2515 80.9603 15.234 80.3888 15.9592C79.7934 16.6844 78.9838 17.0586 77.936 17.0586Z\" fill=\"currentColor\"></path>\n  <path d=\"M92.7931 19.6085C94.7933 19.6085 96.365 19.0237 97.5318 17.8306C98.6748 16.6376 99.2464 15.0468 99.2464 13.035C99.2464 11.0232 98.6748 9.43247 97.5318 8.23941C96.365 7.04636 94.7933 6.46153 92.7931 6.46153C90.769 6.46153 89.1973 7.04636 88.0543 8.23941C86.9113 9.43247 86.3398 11.0232 86.3398 13.035C86.3398 15.0468 86.9113 16.6376 88.0543 17.8306C89.1973 19.0237 90.769 19.6085 92.7931 19.6085ZM92.7931 17.0586C91.7691 17.0586 91.0071 16.7077 90.4594 16.006C89.9117 15.3276 89.6498 14.3216 89.6498 13.035C89.6498 11.7484 89.9117 10.7425 90.4594 10.0407C91.0071 9.33889 91.7691 8.98799 92.7931 8.98799C93.817 8.98799 94.579 9.33889 95.1267 10.0407C95.6744 10.7425 95.9364 11.7484 95.9364 13.035C95.9364 14.3216 95.6744 15.3276 95.1267 16.006C94.579 16.7077 93.817 17.0586 92.7931 17.0586Z\" fill=\"currentColor\"></path>\n</svg>",
+        "onBackground": "any"
+      },
+      {
+        "kind": "svg",
+        "svg": "<svg width=\" 100%\" height=\" 100%\" viewBox=\"0 0 92 13\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M10.6043 0.957031H0V4.69275H10.6043V0.957031Z\" fill=\"currentColor\"></path>\n<path d=\"M0 8.19663C3.01679 5.47387 7.58745 5.47387 10.6043 8.19663V12.8524L10.6022 12.8545L5.30213 7.49096L0.00207899 12.8545L0 12.8524V8.19663Z\" fill=\"currentColor\"></path>\n<path d=\"M23.0517 9.25442H22.8243C22.6096 9.25442 22.4455 9.21647 22.3318 9.12791C22.2181 9.03936 22.155 8.86224 22.155 8.58392V6.31941C22.155 5.53506 21.915 4.90251 21.4478 4.40913C20.9805 3.91574 20.2101 3.67538 19.1493 3.67538C18.1895 3.67538 17.4444 3.89044 16.9266 4.30792C16.4088 4.73805 16.0931 5.31999 16.0047 6.06639H17.6843C17.798 5.31999 18.2779 4.95312 19.0988 4.95312C19.5913 4.95312 19.9449 5.07963 20.1344 5.33264C20.3238 5.58566 20.4248 5.93989 20.4248 6.39532V6.58508H19.0609C17.9874 6.58508 17.1665 6.77485 16.6109 7.16702C16.0552 7.5592 15.7773 8.09054 15.7773 8.76104C15.7773 9.44418 16.0299 9.95022 16.5351 10.2791C17.0402 10.6207 17.6338 10.7852 18.3284 10.7852C19.4019 10.7852 20.1975 10.4057 20.69 9.63395C20.8037 10.0008 20.9931 10.2665 21.2583 10.4057C21.5235 10.5575 21.915 10.6334 22.4581 10.6334H23.0517V9.25442ZM18.7199 9.50744C18.341 9.50744 18.0506 9.41888 17.8485 9.25442C17.6338 9.08996 17.5328 8.87489 17.5328 8.60922C17.5328 7.98933 18.1137 7.67306 19.2882 7.67306H20.4501C20.4501 8.3056 20.2859 8.77369 19.9449 9.06466C19.6039 9.35563 19.1998 9.50744 18.7199 9.50744Z\" fill=\"currentColor\"></path>\n<path d=\"M24.1366 1.47412V3.10609H25.8667V1.47412H24.1366ZM24.1366 3.82719V10.6334H25.8667V3.82719H24.1366Z\" fill=\"currentColor\"></path>\n<path d=\"M27.3405 1.47412V10.6334H29.0707V8.67248L29.9547 7.76162L31.9122 10.6334H33.9581L31.1292 6.50918L33.7055 3.82719H31.5712L29.0707 6.45857V1.47412H27.3405Z\" fill=\"currentColor\"></path>\n<path d=\"M34.78 1.47412V3.10609H36.5101V1.47412H34.78ZM34.78 3.82719V10.6334H36.5101V3.82719H34.78Z\" fill=\"currentColor\"></path>\n<path d=\"M44.5997 1.47412H42.8695V4.82661C42.4023 4.0549 41.6824 3.67538 40.7352 3.67538C39.8386 3.67538 39.1061 3.99165 38.563 4.63684C38.02 5.28204 37.7422 6.15495 37.7422 7.23028C37.7422 8.3056 38.02 9.16586 38.563 9.81106C39.1061 10.4563 39.8386 10.7852 40.7352 10.7852C41.6824 10.7852 42.4023 10.4057 42.8695 9.63395V10.6334H44.5997V1.47412ZM41.2025 9.40623C40.6342 9.40623 40.2174 9.20382 39.927 8.78634C39.6365 8.38151 39.4976 7.86282 39.4976 7.23028C39.4976 6.59773 39.6365 6.07905 39.927 5.66157C40.2174 5.24409 40.6342 5.04167 41.2025 5.04167C41.7582 5.04167 42.1876 5.24409 42.5033 5.63627C42.8064 6.04109 42.9579 6.57243 42.9579 7.23028C42.9579 7.88812 42.8064 8.41946 42.5033 8.81164C42.1876 9.20382 41.7582 9.40623 41.2025 9.40623Z\" fill=\"currentColor\"></path>\n<path d=\"M49.0818 10.7852C50.1427 10.7852 50.9762 10.4689 51.595 9.82371C52.2012 9.17852 52.5043 8.31825 52.5043 7.23028C52.5043 6.1423 52.2012 5.28204 51.595 4.63684C50.9762 3.99165 50.1427 3.67538 49.0818 3.67538C48.0084 3.67538 47.1749 3.99165 46.5687 4.63684C45.9625 5.28204 45.6594 6.1423 45.6594 7.23028C45.6594 8.31825 45.9625 9.17852 46.5687 9.82371C47.1749 10.4689 48.0084 10.7852 49.0818 10.7852ZM49.0818 9.40623C48.5388 9.40623 48.1347 9.21647 47.8442 8.83694C47.5537 8.47007 47.4148 7.92608 47.4148 7.23028C47.4148 6.53448 47.5537 5.99049 47.8442 5.61096C48.1347 5.23144 48.5388 5.04167 49.0818 5.04167C49.6249 5.04167 50.029 5.23144 50.3195 5.61096C50.6099 5.99049 50.7489 6.53448 50.7489 7.23028C50.7489 7.92608 50.6099 8.47007 50.3195 8.83694C50.029 9.21647 49.6249 9.40623 49.0818 9.40623Z\" fill=\"currentColor\"></path>\n<path d=\"M57.0478 12.3051H55.6768L58.9412 1.53225H60.3123L57.0478 12.3051ZM63.7241 11.1494C61.3541 11.1494 60.1005 9.90893 60.1005 7.57155V7.50626C60.1005 5.21459 61.3672 3.99367 63.7176 3.99367C65.8395 3.99367 67.0147 4.9469 67.1779 6.72278L65.722 6.93171C65.6241 5.60633 64.9581 4.94037 63.7111 4.94037C62.3269 4.94037 61.6022 5.78261 61.6022 7.42792V7.6499C61.6022 9.33438 62.3334 10.1962 63.7306 10.1962C64.9646 10.1962 65.6632 9.57595 65.7612 8.40073L67.2432 8.61619C67.0343 10.2615 65.8134 11.1494 63.7241 11.1494ZM71.445 11.1494C69.2056 11.1494 67.8214 9.97422 67.8214 7.65643V7.48668C67.8214 5.17542 69.2056 3.99367 71.445 3.99367C73.6779 3.99367 75.0621 5.17542 75.0621 7.48668V7.65643C75.0621 9.97422 73.6779 11.1494 71.445 11.1494ZM71.445 10.1962C72.7639 10.1962 73.5604 9.41925 73.5604 7.72172V7.42139C73.5604 5.71732 72.7639 4.94037 71.445 4.94037C70.1196 4.94037 69.3231 5.71732 69.3231 7.42139V7.72172C69.3231 9.41925 70.1196 10.1962 71.445 10.1962ZM78.7416 11.1233C76.7437 11.1233 75.6729 9.9024 75.6729 7.62378V7.51279C75.6729 5.22765 76.7437 4.01979 78.7416 4.01979C80.2106 4.01979 81.1703 4.71839 81.6078 5.91972L81.7449 5.86749C81.5164 5.07095 81.4184 4.48987 81.4184 3.77169V1.85869H82.8809V10.9993H81.3923C81.3989 10.5945 81.5164 10.0069 81.7318 9.28867L81.5947 9.24297C81.1442 10.4508 80.191 11.1233 78.7416 11.1233ZM79.2312 10.1897C80.648 10.1897 81.4184 9.2952 81.4184 7.64337V7.48015C81.4184 5.83484 80.648 4.93384 79.2312 4.93384C77.8732 4.93384 77.155 5.78914 77.155 7.46056V7.66296C77.155 9.33438 77.8732 10.1897 79.2312 10.1897ZM89.4527 8.66842L90.9152 8.87082C90.5953 10.366 89.3613 11.1494 87.3765 11.1494C85.0587 11.1494 83.7203 9.9481 83.7203 7.70866V7.43444C83.7203 5.24724 85.0522 3.99367 87.3896 3.99367C89.5833 3.99367 90.863 5.16889 90.863 7.16676C90.863 7.41486 90.8499 7.6499 90.8173 7.91759H85.2024C85.235 9.4519 86.0511 10.2027 87.4092 10.2027C88.5452 10.2027 89.2569 9.71959 89.4527 8.66842ZM87.4026 4.94037C86.1164 4.94037 85.3395 5.6455 85.222 6.95783H89.3875V6.87948C89.3875 5.6455 88.6693 4.94037 87.4026 4.94037Z\" fill=\"currentColor\"></path>\n</svg>",
+        "onBackground": "any"
+      }
+    ],
+    "mascot": {
+      "name": "Tori",
+      "personality": "Stands its ground, neutralizes real threats with zero wasted motion, and lets you ship without interruption.",
+      "images": [
+        {
+          "expression": "main",
+          "path": "brand/mascot/candidates/r1-1.png"
+        }
+      ]
+    },
+    "imagery": [
+      "Lead product showcases with crisp, lightly simplified SaaS UI screenshots (pentest views, agent telemetry, AutoFix PRs) housed inside dark-bezel application frames on clean white canvases.",
+      "Accentuate showcase frames with restrained ambient purple-violet edge illumination rather than decorative cybersecurity clichés such as padlocks, shields, hooded hackers, or glowing matrix grids.",
+      "Represent product pillars and autonomous workflows using structured slash-module lockups (aikido /code, aikido /cloud, aikido /attack, aikido /protect) and dark monospace agent status pills.",
+      "Keep photography understated and documentary, limited to authentic engineering customer portraits and team headshots rather than staged corporate stock imagery."
+    ]
+  },
+  "voice": {
+    "traits": [
+      "Direct",
+      "Developer-first",
+      "Pragmatic",
+      "Technical",
+      "No-nonsense"
+    ],
+    "do": [
+      "Speak peer-to-peer as engineers using exact technical vocabulary (PRs, SAST, SCA, CVEs, RBAC, whitebox pentesting, reachability).",
+      "Back product and research claims with concrete numbers, benchmarks, and timeframes (e.g., 99% fewer false positives, <3min from finding to fix, results in 30sec).",
+      "Frame security around developer velocity, shipped fixes, and noise reduction rather than abstract compliance checkboxes.",
+      "Keep headlines terse, punchy, and candid about the failures of fragmented legacy security tools."
+    ],
+    "dont": [
+      "Do not use fear, uncertainty, and doubt (FUD) or melodramatic cyber-warfare rhetoric.",
+      "Do not pad sentences with hollow enterprise buzzwords like 'holistic next-gen synergy' or 'transformative paradigm'.",
+      "Do not obscure pricing, benchmark methodology, or trade-offs behind vague superlatives.",
+      "Do not position security as an adversarial gatekeeper that slows engineering teams down."
+    ],
+    "examples": [
+      "Continuous, autonomous security that gets developers back to building.",
+      "Security that opens a PR instead of a ticket.",
+      "Software development has changed. Security hasn’t. Fragmented tools, flooding you with false positives while missing real risks; So we fixed it.",
+      "Aikido builds a complete understanding of your application, then uses it to find real vulnerabilities and deliver fixes through to production."
+    ]
+  },
+  "rules": [
+    {
+      "id": "r1",
+      "area": "color",
+      "text": "Reserve Aiki Violet (#6551f3) exclusively for primary conversion CTAs, the global brand mark, and focused interactive highlights; never use it as a full-section background fill.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r2",
+      "area": "color",
+      "text": "Alternate full-bleed Carbon Black (#111111, 56.8% page area) and Pure White (#ffffff, 27.3% page area) sections, using #ffffff and #ffffffbf text on dark sections and #141031 or #111111 text on light sections.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r3",
+      "area": "color",
+      "text": "Use Carbon Mist (#f5f5f6) for light-mode tinted surfaces, Carbon Line (#e5e5e9) for light-mode borders, and Signal Green (#00c07d) strictly for positive security metrics and healthy statuses.",
+      "source": "extracted",
+      "confidence": 0.9,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r4",
+      "area": "typography",
+      "text": "Set all display headlines, section headings, navigation, buttons, and body copy in Newgrotesk (fallback Arial, sans-serif), using weight 500 for headings and CTAs and weight 400 for body and nav links.",
+      "source": "extracted",
+      "confidence": 0.98,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r5",
+      "area": "typography",
+      "text": "Style hero H1 headlines at ~80px (weight 500, line-height 1.15, letter-spacing -1.5px) in #141031 on light surfaces, and reserve Geist Mono strictly for autonomous agent badges, CLI/code labels, and technical telemetry.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r6",
+      "area": "layout",
+      "text": "Build page layouts on a 12-column grid capped at 80rem (1280px) with 6vw outer gutters, 40px primary grid gaps, and 80px to 112px vertical section padding.",
+      "source": "extracted",
+      "confidence": 0.92,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r7",
+      "area": "layout",
+      "text": "Format primary and secondary action buttons as full pills (999px radius) with 11px 23px padding, applying inset 0 6px 12px 0 rgba(255, 255, 255, 0.25) to #6551f3 primary buttons while keeping module tabs and cards at 8px to 15px radius.",
+      "source": "extracted",
+      "confidence": 0.93,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r8",
+      "area": "motion",
+      "text": "Use 300ms standard transitions (200ms for compact controls) with ease or cubic-bezier(0.165, 0.84, 0.44, 1) deceleration, avoiding bouncy or protracted animations.",
+      "source": "extracted",
+      "confidence": 0.9,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r9",
+      "area": "logo",
+      "text": "Pair the #6551f3 arch emblem with the lowercase bold 'aikido' wordmark in #111111 on #ffffff headers, and use monochrome #141031 lockups with slash suffixes ('aikido /code', 'aikido /cloud', 'aikido /attack', 'aikido /protect') inside module tabs.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r10",
+      "area": "imagery",
+      "text": "Illustrate capabilities with crisp, dark-framed product UI screenshots showing concrete findings, agent logs, or autofix workflows rather than abstract security icons or stock photography.",
+      "source": "extracted",
+      "confidence": 0.9,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r11",
+      "area": "voice",
+      "text": "Write concise, engineering-first headlines and body copy anchored in measurable outcomes (e.g., '99% fewer false positives', '<3min from finding to fix', 'See results in 30sec') with zero FUD or legacy enterprise jargon.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r12",
+      "area": "voice",
+      "text": "Lead headlines with assertive phrasing and emphasize autonomy and production impact without adding unverified claims.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r13",
+      "area": "layout",
+      "text": "Render zero bullet points, restrict copy to one headline and one subheading, and enforce at least 32px internal card padding.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r14",
+      "area": "layout",
+      "text": "Set the card container border-radius to 24px and the CTA button border-radius to 9999px.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r15",
+      "area": "color",
+      "text": "Use #FFFFFF for the card background, #E5E7EB for a 1px border, #111827 for text, and apply the brand color only to the CTA button fill.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    }
+  ],
+  "examples": [],
+  "audit": [
+    {
+      "kind": "drift",
+      "area": "color",
+      "finding": "Near-duplicate off-white backgrounds fragment light surface styling.",
+      "evidence": "Measured light surfaces cluster across #f5f5f5 (0.106 bg weight) and #ededed (0.004) alongside the tokenized --surface--carbon--5 (#f5f5f6, 0.035).",
+      "suggestion": "Replace hardcoded #f5f5f5 and #ededed backgrounds with --surface--carbon--5 (#f5f5f6) so all light surfaces share one consistent cool carbon tint."
+    },
+    {
+      "kind": "drift",
+      "area": "color",
+      "finding": "Competing gray border and muted-text values exist from two overlapping neutral scales.",
+      "evidence": "Color clusters reveal #b9b9b9 (0.403 border weight), #bfbfc8 (0.085), #c9c9cf (0.009), #d6d6dc (0.009), and #e5e5e5 (0.001) coexisting alongside --surface--carbon--20 (#e5e5e9, 0.056).",
+      "suggestion": "Consolidate ad-hoc light grays (#b9b9b9, #bfbfc8, #c9c9cf, #d6d6dc, #e5e5e5) into a single light-mode border token (#e5e5e9) and muted text token (#757575)."
+    },
+    {
+      "kind": "drift",
+      "area": "color",
+      "finding": "Legacy dark ink and purple variables linger alongside the primary brand tokens.",
+      "evidence": "CSS defines --body-black (#010024, used on the 'Book a Demo' button and links) near --primary--aiki--140 (#141031) and #111111, plus legacy --_colors---brand--purple-900 (#7b61ff) and #a397f8 alongside --primary--aiki--100 (#6551f3), along with dozens of '<deleted|variable-...>' Webflow CSS variables.",
+      "suggestion": "Migrate all #010024 references to #141031 (brand ink) or #111111 (neutral ink), standardize interactive purple on #6551f3, and purge deleted Webflow CSS variables."
+    },
+    {
+      "kind": "drift",
+      "area": "typography",
+      "finding": "Monospace font naming is split across two declarations, and fluid root scaling yields fractional pixel sizes.",
+      "evidence": "Measured fonts split monospace text between 'Geist Mono' (0.038 weight) and 'Geistmono' (0.016 weight), while fluid scaling computes sizes like 15.1459px, 13.2527px, and 79.516px at 1440px.",
+      "suggestion": "Normalize all 'Geistmono' declarations to 'Geist Mono' and clamp root fluid sizing at desktop breakpoints so UI text lands on clean 16px/14px steps."
+    },
+    {
+      "kind": "conflict",
+      "area": "voice",
+      "finding": "Organization count social proof contradicts itself across the homepage and blog.",
+      "evidence": "The homepage hero states 'Trusted by 150k+ orgs', the section immediately below reads 'Join over 50k orgs and 100K devs worldwide', and blog templates repeat 'Trusted by 100k+ teams'.",
+      "suggestion": "Bind the customer count to a single shared CMS variable ('Trusted by 150k+ orgs') across all landing pages, banners, and blog CTAs."
+    },
+    {
+      "kind": "intentional",
+      "area": "layout",
+      "finding": "Clear geometric separation distinguishes conversion CTAs from structural product tabs.",
+      "evidence": "Primary and secondary CTAs ('Start for Free', 'Book a Demo') consistently use full pills (151.459px / 999px radius), while product tabs ('aikido /code', etc.) use 7.57px (~8px) corners and agent pills use 15.15px (~15px).",
+      "suggestion": "Keep the pill-for-actions vs. 8px–15px rounded-rectangle-for-containers convention, and clean up minor one-off radii (1.5px, 5.3px)."
+    }
+  ],
+  "taste": [
+    {
+      "axis": "tone",
+      "choice": "b",
+      "label": "Bold",
+      "rule": "Lead headlines with assertive phrasing and emphasize autonomy and production impact without adding unverified claims."
+    },
+    {
+      "axis": "density",
+      "choice": "a",
+      "label": "Airy",
+      "rule": "Render zero bullet points, restrict copy to one headline and one subheading, and enforce at least 32px internal card padding."
+    },
+    {
+      "axis": "shape",
+      "choice": "a",
+      "label": "Soft",
+      "rule": "Set the card container border-radius to 24px and the CTA button border-radius to 9999px."
+    },
+    {
+      "axis": "color",
+      "choice": "a",
+      "label": "Restrained",
+      "rule": "Use #FFFFFF for the card background, #E5E7EB for a 1px border, #111827 for text, and apply the brand color only to the CTA button fill."
+    }
+  ],
+  "version": "1.0",
+  "parentVersion": null,
+  "createdAt": "2026-11-29T07:33:00.756Z"
+}

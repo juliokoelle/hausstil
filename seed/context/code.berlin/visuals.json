@@ -1,0 +1,73 @@
+{
+  "mascot": {
+    "name": "Karo",
+    "concept": "A standing geometric figure formed directly from the opposing angle brackets in CODE's logomark.",
+    "personality": "Curious, structured, and always ready to pair up and turn an open question into something that works.",
+    "why": "CODE's own mark replaces the letter O with two opposing angle brackets, turning a recognizable structural piece of the university's identity into a living character without using literal text. Its twin interlocking halves mirror the interdisciplinary teams where CODE's software engineers, digital designers, and entrepreneurs build real projects together in Berlin.",
+    "chosen": "a",
+    "options": [
+      {
+        "id": "a",
+        "name": "Karo",
+        "concept": "A standing geometric figure formed directly from the opposing angle brackets in CODE's logomark.",
+        "why": "CODE's own mark replaces the letter O with two opposing angle brackets, turning a recognizable structural piece of the university's identity into a living character without using literal text. Its twin interlocking halves mirror the interdisciplinary teams where CODE's software engineers, digital designers, and entrepreneurs build real projects together in Berlin.",
+        "personality": "Curious, structured, and always ready to pair up and turn an open question into something that works.",
+        "file": "brand/mascot/candidates/r1-1.png"
+      },
+      {
+        "id": "b",
+        "name": "Takt",
+        "concept": "A solid, precision-beveled mechanical keycap turned into a compact, observant studio companion.",
+        "why": "Whether writing software, designing digital products, or launching a venture, every Bachelor's and Master's student at CODE builds their work through the tactile precision of a keyboard. Its dense, architectural block silhouette matches CODE's sharp 0px-corner grid and pragmatic, project-based learning culture without falling into generic tech-robot tropes.",
+        "personality": "Pragmatic, focused, and built for the steady momentum of shipping real work every day.",
+        "file": "brand/mascot/candidates/r1-2.png"
+      },
+      {
+        "id": "c",
+        "name": "Bram",
+        "concept": "A sharp-angled Berlin hooded crow that channels the city's cleverest urban problem-solver into a calm companion.",
+        "why": "The hooded crow is Berlin's signature urban bird, renowned for curiosity-driven problem-solving, tool use, and tight group collaboration—traits that directly reflect CODE's campus culture in Berlin's tech ecosystem. Its natural dark-and-grey plumage maps directly onto CODE's restrained monochrome palette while bringing street-smart warmth and confidence to the brand.",
+        "personality": "Sharp-eyed, resourceful, and quick to spot the smartest path forward alongside the team.",
+        "file": "brand/mascot/candidates/r1-3.png"
+      }
+    ]
+  },
+  "visuals": [
+    {
+      "id": "software-engineering-bsc-sheet",
+      "title": "Software Engineering B.Sc. program overview",
+      "kind": "sheet",
+      "request": "Product sheet diagram of Software Engineering (B.Sc.): the product name in the center with four feature callouts around it: B.Sc. Degree: Build and deploy software; Curiosity-Driven Learning: Self-directed study with professors as mentors; Project-Based Learning: Own or real company projects; Dynamic Curricula: Flexible semester focus across courses.\n\nPrimary color #c9fe6e for emphasis. Design system of CODE University of Applied Sciences: accent #8170ef, background #ffffff, cards #f4f4f4, secondary #111111, text #444444, secondary text #787878, lines #c6c6c6. Fonts: DM Sans Variable for display, DM Mono for numbers and code. Corner radius 4px, pill-shaped tags. Tone: ambitious, curious, pragmatic; bold, dense, crisp, restrained.",
+      "basedOn": "Software Engineering (B.Sc.) product description, its four listed features, and CODE University's dynamic curricula claim.",
+      "checkScore": 100,
+      "file": "visuals/software-engineering-bsc-sheet.svg"
+    },
+    {
+      "id": "code-learning-model-flow",
+      "title": "How CODE project-based learning works",
+      "kind": "flow",
+      "request": "Flowchart of how CODE University learning model works: Choose Bachelor's or Master's program -> Set semester focus via dynamic curricula -> Pick project track (branching to Own student project or Partner company project) -> Learn self-directed with professors as mentors -> Connect theory to real-world application -> Graduate with skills and network.\n\nPrimary color #c9fe6e for emphasis. Design system of CODE University of Applied Sciences: accent #8170ef, background #ffffff, cards #f4f4f4, secondary #111111, text #444444, secondary text #787878, lines #c6c6c6. Fonts: DM Sans Variable for display, DM Mono for numbers and code. Corner radius 4px, pill-shaped tags. Tone: ambitious, curious, pragmatic; bold, dense, crisp, restrained.",
+      "basedOn": "CODE University Bachelor's and Master's degree structure, dynamic curricula, project-based learning tracks, professor mentorship, and student outcome claims.",
+      "checkScore": 100,
+      "file": "visuals/code-learning-model-flow.svg"
+    },
+    {
+      "id": "code-berlin-germany-map",
+      "title": "CODE University Berlin campus and German network",
+      "kind": "map",
+      "request": "Map of Germany marking Berlin as CODE headquarters in tech ecosystem; Germany as over 50 corporate and start-up partners.\n\nPrimary color #c9fe6e for emphasis. Design system of CODE University of Applied Sciences: accent #8170ef, background #ffffff, cards #f4f4f4, secondary #111111, text #444444, secondary text #787878, lines #c6c6c6. Fonts: DM Sans Variable for display, DM Mono for numbers and code. Corner radius 4px, pill-shaped tags. Tone: ambitious, curious, pragmatic; bold, dense, crisp, restrained.",
+      "basedOn": "Headquarters in Berlin, Germany, embedding in Berlin's tech ecosystem, and proof point of over 50 German corporate and start-up partners.",
+      "checkScore": 100,
+      "file": "visuals/code-berlin-germany-map.svg"
+    },
+    {
+      "id": "code-community-network-infographic",
+      "title": "Who uses CODE University and for what",
+      "kind": "infographic",
+      "request": "Network diagram of who uses CODE University of Applied Sciences for what, with CODE University of Applied Sciences in the center: Aspiring software engineers -> Build and deploy software; Aspiring digital designers -> Craft meaningful user experiences; Aspiring entrepreneurs -> Strategize and launch real-world products; Future tech leaders -> Lead in technology-focused fields; Over 50 corporate and start-up partners -> Collaborate on real company projects.\n\nPrimary color #c9fe6e for emphasis. Design system of CODE University of Applied Sciences: accent #8170ef, background #ffffff, cards #f4f4f4, secondary #111111, text #444444, secondary text #787878, lines #c6c6c6. Fonts: DM Sans Variable for display, DM Mono for numbers and code. Corner radius 4px, pill-shaped tags. Tone: ambitious, curious, pragmatic; bold, dense, crisp, restrained.",
+      "basedOn": "Ideal customer profile, descriptions of CODE's Bachelor's and Master's degree programs, and the proof point on corporate and start-up partners.",
+      "checkScore": 100,
+      "file": "visuals/code-community-network-infographic.svg"
+    }
+  ]
+}

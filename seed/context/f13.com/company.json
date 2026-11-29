@@ -1,0 +1,279 @@
+{
+  "overview": {
+    "whatTheyDo": {
+      "text": "F13 builds AI models for precise, editable vector graphics.",
+      "source": "https://f13.com/blog/announcing-f13",
+      "confidence": 1
+    },
+    "category": {
+      "text": "Foundation AI models for vector graphics generation within AI, Data & Cloud Infrastructure (Content Creation, Data Visualization, API Management).",
+      "source": "https://www.caplight.com/company/f13",
+      "confidence": 0.9
+    },
+    "mission": {
+      "text": "Eliminate the assumption that AI-generated graphics are inherently approximate by building models that understand how visuals should be constructed with an arbitrary level of precision.",
+      "source": "https://f13.com/blog/announcing-f13",
+      "confidence": 0.85
+    },
+    "founded": null,
+    "headquarters": {
+      "text": "Berlin, Germany",
+      "source": "https://aipressroom.com/f13-5m-vector-graphics",
+      "confidence": 0.95
+    },
+    "stage": {
+      "text": "Pre-seed ($5M round led by Credo Ventures and Point Nine); 2-10 employees.",
+      "source": "https://www.linkedin.com/company/f13-com",
+      "confidence": 0.95
+    }
+  },
+  "products": [
+    {
+      "name": "F13 Vector Graphics AI Models",
+      "description": "AI models built for professional scenarios requiring speed, precision, and clarity, generating clean, true-to-spec SVG visuals grounded in user data, design systems, and real-world information. Public release of the first model is upcoming.",
+      "features": [
+        "Responses delivered in seconds rather than minutes",
+        "Outputs faithful to user-provided data, specifications, and real-world information",
+        "Accepts a brand's design system to return on-brand material",
+        "Clean SVG outputs usable and reworkable anywhere",
+        "Covers data visualization, editorial-quality infographics, diagrams, geospatial visualization, and brand-consistent documents",
+        "Embeddable in AI assistants, products, and applications"
+      ],
+      "source": "https://f13.com/"
+    },
+    {
+      "name": "Developer API and Web Platform (Early Access)",
+      "description": "Early access interfaces providing programmatic and web-based access to F13's vector graphics foundation models ahead of general availability.",
+      "features": [
+        "Developer API available in early access",
+        "Web platform available in early access",
+        "Generates vector graphics from text prompts, images, or existing design files",
+        "Designed for professional accuracy, proportions, and design consistency"
+      ],
+      "source": "https://invest-in.berlin/n/f13-launches-vector-graphics-ai-with-fresh-funding"
+    }
+  ],
+  "pricing": {
+    "model": {
+      "text": "B2B model categorized as Usage-Based SaaS and Subscription SaaS (per third-party profile; no official pricing has been published by F13).",
+      "source": "https://www.caplight.com/company/f13",
+      "confidence": 0.6
+    },
+    "plans": []
+  },
+  "customers": {
+    "idealCustomer": {
+      "text": "Teams and product builders needing accurate, production-grade, on-brand visuals for AI assistants, documents, and applications.",
+      "source": "https://www.early.tools/f13",
+      "confidence": 0.9
+    },
+    "named": [],
+    "proofPoints": [
+      {
+        "text": "Raised a $5M pre-seed round led by Credo Ventures and Point Nine, with participation from Carles Reina (Baobab Ventures), Dawid Rylski, Jack Richardson, and others.",
+        "source": "https://www.linkedin.com/company/f13-com",
+        "confidence": 0.95
+      },
+      {
+        "text": "Team includes machine learning researchers with previous experience at Meta and Porsche, alongside designers who have worked for companies including Versace, Gucci, and Nike.",
+        "source": "https://www.edtechinnovationhub.com/news/f13-emerges-from-stealth-with-5m-raise-and-ai-model-for-precise-vector-graphics",
+        "confidence": 0.9
+      },
+      {
+        "text": "Co-founder Ingimar Tomasson previously worked on production AI systems including a learning assistant handling millions of daily interactions; co-founder Gregory Janik previously built an ML infrastructure startup, an FCA-licensed fintech, and worked on autonomous drones at a company later acquired by Helsing.",
+        "source": "https://www.edtechinnovationhub.com/news/f13-emerges-from-stealth-with-5m-raise-and-ai-model-for-precise-vector-graphics",
+        "confidence": 0.9
+      },
+      {
+        "text": "Ranked in the top 5% of companies tracked by Caplight for momentum.",
+        "source": "https://www.caplight.com/company/f13",
+        "confidence": 0.8
+      },
+      {
+        "text": "Recognized with a One Page Website Award by One Page Love.",
+        "source": "https://onepagelove.com/f13",
+        "confidence": 0.95
+      }
+    ]
+  },
+  "positioning": {
+    "differentiators": [
+      {
+        "text": "Unlike frontier image models that excel at expressive imagery, F13 builds models for professional work requiring true-to-spec visuals grounded in reality and faithful to data and specifications.",
+        "source": "https://f13.com/",
+        "confidence": 0.95
+      },
+      {
+        "text": "Generates structured, editable vector graphics made of individual elements with positions, dimensions, and relationships that can be inspected, changed, and reasoned over.",
+        "source": "https://f13.com/blog/announcing-f13",
+        "confidence": 0.95
+      },
+      {
+        "text": "Every output is a clean SVG that can be used and reworked anywhere.",
+        "source": "https://f13.com/",
+        "confidence": 0.95
+      },
+      {
+        "text": "Supports feeding in an organization's design system to produce consistent, on-brand material.",
+        "source": "https://f13.com/",
+        "confidence": 0.95
+      },
+      {
+        "text": "Optimized for fast generation, delivering responses in seconds rather than minutes.",
+        "source": "https://f13.com/",
+        "confidence": 0.95
+      }
+    ],
+    "competitors": [
+      {
+        "name": "Frontier image generation models",
+        "detail": "Excel at expressive imagery, whereas F13 targets technical accuracy, faithful representation of data and specifications, design-system consistency, and editable SVG outputs.",
+        "source": "https://f13.com/"
+      }
+    ],
+    "outsideView": [
+      {
+        "text": "Dealroom describes F13 as targeting a technical-accuracy gap left open by frontier image models through foundation models that generate precise, controllable vector graphics from text, images, or existing graphics.",
+        "source": "https://dealroom.co/news/155837-f13-emerges-from-stealth-with-5m-pre-seed-for-vector-graphics-ai",
+        "confidence": 0.95
+      },
+      {
+        "text": "Grishin Robotics highlights F13's focus on both precision and visual quality—ensuring charts reflect underlying numbers, scientific diagrams hold accurate proportions, and brand assets follow design rules—while letting teams revise controllable SVGs instead of starting over.",
+        "source": "https://www.linkedin.com/posts/grishinrobotics_f13-is-building-ai-that-generates-editable-activity-7508888526025859072-0u9I",
+        "confidence": 0.9
+      },
+      {
+        "text": "One Page Love describes F13 as a Berlin-based laboratory whose website resembles a precision design workspace featuring a white technical grid, restrained black typography, fine measurement marks, modular demonstrations, and a single yellow accent color.",
+        "source": "https://onepagelove.com/f13",
+        "confidence": 0.95
+      },
+      {
+        "text": "early.tools characterizes F13 as a Berlin-based foundational lab training models that natively generate vector graphics for teams needing accurate, production-grade visuals, currently invite-only via a waitlist.",
+        "source": "https://www.early.tools/f13",
+        "confidence": 0.9
+      },
+      {
+        "text": "EdTech Innovation Hub notes that the founders met while working together at Knownunity integrating precise visuals into its product and assembled a team combining ML research experience from Meta and Porsche with luxury/consumer design backgrounds from Versace, Gucci, and Nike.",
+        "source": "https://www.edtechinnovationhub.com/news/f13-emerges-from-stealth-with-5m-raise-and-ai-model-for-precise-vector-graphics",
+        "confidence": 0.9
+      }
+    ]
+  },
+  "people": [
+    {
+      "name": "Gregory (Grzegorz) Janik",
+      "role": "Co-founder",
+      "source": "https://www.linkedin.com/posts/grishinrobotics_f13-is-building-ai-that-generates-editable-activity-7508888526025859072-0u9I"
+    },
+    {
+      "name": "Ingimar Tomasson",
+      "role": "Co-founder and Machine Learning Researcher",
+      "source": "https://www.edtechinnovationhub.com/news/f13-emerges-from-stealth-with-5m-raise-and-ai-model-for-precise-vector-graphics"
+    },
+    {
+      "name": "Carles Reina",
+      "role": "Pre-seed investor (Baobab Ventures)",
+      "source": "https://aipressroom.com/f13-5m-vector-graphics"
+    },
+    {
+      "name": "Jack Richardson",
+      "role": "Pre-seed investor (Mainframe)",
+      "source": "https://aipressroom.com/f13-5m-vector-graphics"
+    },
+    {
+      "name": "Dawid Rylski",
+      "role": "Pre-seed investor",
+      "source": "https://www.linkedin.com/company/f13-com"
+    }
+  ],
+  "messaging": {
+    "pillars": [
+      {
+        "title": "True-to-Spec Precision",
+        "message": "Frontier image models excel at expressive imagery, but professional work demands true-to-spec visuals grounded in reality and faithful to data and specifications.",
+        "source": "https://f13.com/"
+      },
+      {
+        "title": "Structured, Editable Vector Graphics",
+        "message": "Vector graphics consist of individual elements with positions, dimensions, and relationships that can be inspected, changed, and reasoned over with an arbitrary level of precision.",
+        "source": "https://f13.com/blog/announcing-f13"
+      },
+      {
+        "title": "Design-System Grounding",
+        "message": "Feed in your design system and context to generate on-brand documents and visuals that stay faithful to brand specifications.",
+        "source": "https://f13.com/"
+      },
+      {
+        "title": "Speed & Embeddability",
+        "message": "Responses arrive in seconds, not minutes, enabling teams to insert fast and accurate visuals into AI assistants, products, and documents.",
+        "source": "https://f13.com/"
+      }
+    ],
+    "wordsTheyUse": [
+      "true-to-spec visuals",
+      "grounded in reality",
+      "clean SVG",
+      "editable vector graphics",
+      "precision graphics",
+      "speed, precision and clarity",
+      "faithful to data and specifications",
+      "on-brand material",
+      "design system",
+      "editorial-quality infographics",
+      "where information meets design",
+      "arbitrary level of precision"
+    ],
+    "wordsTheyAvoid": [
+      "revolutionary",
+      "game-changing",
+      "magical",
+      "disruptive",
+      "hyper-realistic",
+      "10x",
+      "world-class",
+      "artistic masterpieces"
+    ],
+    "claims": [
+      {
+        "text": "Responses arrive in seconds, not minutes.",
+        "source": "https://f13.com/",
+        "confidence": 0.95
+      },
+      {
+        "text": "Outputs are faithful to data and specifications — grounded in information from you and the real world.",
+        "source": "https://f13.com/",
+        "confidence": 0.95
+      },
+      {
+        "text": "Every result is a clean SVG you can use and rework anywhere.",
+        "source": "https://f13.com/",
+        "confidence": 0.95
+      },
+      {
+        "text": "Feed in your design system and get back on-brand material.",
+        "source": "https://f13.com/",
+        "confidence": 0.95
+      },
+      {
+        "text": "Initial capabilities range from data visualization to editorial-quality infographics, with the same foundation powering diagrams, geospatial visualization, and brand-consistent documents.",
+        "source": "https://f13.com/",
+        "confidence": 0.95
+      },
+      {
+        "text": "F13 came out of stealth with $5M in funding to build AI models for precise, editable vector graphics.",
+        "source": "https://f13.com/blog/announcing-f13",
+        "confidence": 1
+      }
+    ]
+  },
+  "openQuestions": [
+    "What is F13's exact founding date and registered legal entity name?",
+    "When will F13's first model be publicly released, and what is the timeline or criteria for waitlist and early-access approval?",
+    "What are the official pricing plans, API usage rates, and enterprise contract terms for the developer API and web platform?",
+    "Which named customers or design partners are currently using F13 in early access, and what customer outcomes or case studies exist?",
+    "What specific input formats (e.g., Figma files, design tokens, CSV/JSON datasets), API endpoints, latency benchmarks, and accuracy evaluations does the first model support?",
+    "Which specific named competitors (such as vector-generation tools, AI diagramming tools, or design suites) does F13 consider its direct rivals, and how does it compare against them?",
+    "What are F13's data security, privacy, GDPR/SOC 2 compliance, and IP ownership policies for customer-supplied data and brand design systems?",
+    "What is the exact current team size, leadership breakdown beyond the two co-founders, and hiring roadmap beyond the Product Designer role in Berlin?"
+  ]
+}

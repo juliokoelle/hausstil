@@ -1,0 +1,27 @@
+{
+  "hero": {
+    "eyebrow": "BERLIN-NEUKÖLLN STARTUP CAMPUS",
+    "headline": "Build alongside 800+ members from 200+ companies.",
+    "sub": "Start at €25 a day. Scale into 75+ private offices.",
+    "cta": "Join The Delta"
+  },
+  "social": {
+    "headline": "Scale with 800+ members and 200+ companies.",
+    "body": "Start from €25 a day, then scale into 75+ private offices. Access our venture studio, talent matching, events, and investment under one roof.",
+    "tag": "BERLIN CAMPUS"
+  },
+  "email": {
+    "subject": "Build in Berlin alongside 200+ scaling companies",
+    "preheader": "Day passes from €25 and 75+ private offices in Berlin-Neukölln.",
+    "headline": "Build your company with 800+ Berlin members.",
+    "body": "Build with real startup infrastructure, not empty perks. Join 200+ companies in Berlin-Neukölln with coworking from €25 a day, offices for teams of 2–12, events, and investment.",
+    "cta": "Book a tour"
+  },
+  "key": "0cb7f6f14deeca40",
+  "version": "1.1",
+  "check": {
+    "verdict": "on-brand",
+    "fit": 78,
+    "summary": "Verdict: on-brand. Exact checks 100/100. Tone and fit 78/100 (confidence 0.85): Heavy repetition across consecutive lines weakens the crisp, rhythmic voice: 'Build' appears 3 times, 'Berlin'/'Berlin-Neukölln' 4 times, and '200+ companies' and '€25' twice each. Fix: Consolidate the preheader, headline, and body so each line advances a distinct point—for example, lead with the infrastructure contrast in the headline and state pricing and team sizes once in the body. The Email body (28 words) and Social post second paragraph (23 words) exceed the 12-word subcopy limit, turning into a dense feature list ('venture studio, talent matching, events, and investment'). Fix: Trim subcopy to 12 words or fewer per block, focusing on one concrete progression or founder outcome per line rather than listing every campus offering. Repeats 'Scale' back-to-back ('Scale with 800+ members... then scale into 75+ private offices') and uses the generic coworking phrase 'under one roof'. Fix: Replace the first 'Scale' with an execution-focused verb like 'Build' or 'Work' and replace 'under one roof' with concrete outcome framing (e.g., 'in one building, without changing address'). Uses 'coworking from €25 a day' and 'Book a tour', which lean toward generic coworking and commercial landlord phrasing rather than the brand's focus on 'day pass' progression and building/joining. Fix: Change 'coworking from €25 a day' to 'day passes from €25' and update the CTA to a building/joining action such as 'Join The Delta' or 'Visit the campus'."
+  }
+}

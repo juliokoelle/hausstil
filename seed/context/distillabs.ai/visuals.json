@@ -1,0 +1,82 @@
+{
+  "mascot": {
+    "name": "Tilo",
+    "concept": "A single, grounded distilled droplet that represents massive noisy models condensed into one pure specialist unit.",
+    "personality": "Strips away everything extraneous until only high-accuracy signal remains.",
+    "why": "The name distil labs centers on distillation—condensing sprawling general-purpose frontier LLMs and raw production traces into one focused small language model. Tilo turns that exact process into an unmistakable emblem whose orbiting ring directly echoes the circular data-to-deployment training loop featured on the homepage.",
+    "chosen": "a",
+    "options": [
+      {
+        "id": "a",
+        "name": "Tilo",
+        "concept": "A single, grounded distilled droplet that represents massive noisy models condensed into one pure specialist unit.",
+        "why": "The name distil labs centers on distillation—condensing sprawling general-purpose frontier LLMs and raw production traces into one focused small language model. Tilo turns that exact process into an unmistakable emblem whose orbiting ring directly echoes the circular data-to-deployment training loop featured on the homepage.",
+        "personality": "Strips away everything extraneous until only high-accuracy signal remains.",
+        "file": "brand/mascot/candidates/r1-1.png"
+      },
+      {
+        "id": "b",
+        "name": "Gram",
+        "concept": "A compact, softly rounded laboratory calibration weight representing a lean, high-precision specialist model weight.",
+        "why": "distil labs replaces oversized general-purpose LLM APIs with fast, private small language models, and in machine learning a trained model is literally its weights. Rooted in the brand's empirical benchmarks and evaluation-driven post-training, Gram embodies a tight, calibrated piece of lab hardware engineered for one bounded task.",
+        "personality": "Measured to the decimal, fast under load, and completely indifferent to hype.",
+        "file": "brand/mascot/candidates/r1-2.png"
+      },
+      {
+        "id": "c",
+        "name": "Kit",
+        "concept": "A compact, sharp-beaked specialist finch embodying a small, fast model tightly adapted to outperform bloated generalists.",
+        "why": "Small language models beat frontier APIs on bounded tasks by adapting narrowly to one job rather than carrying general-purpose overhead, just as specialist finches outcompete much larger birds in their niche. Kit captures distil labs' confident, engineering-first promise of fast, private models that teams own outright.",
+        "personality": "Built for one job, faster than anything ten times its size, and entirely yours.",
+        "file": "brand/mascot/candidates/r1-3.png"
+      }
+    ]
+  },
+  "visuals": [
+    {
+      "id": "distil-labs-platform-sheet",
+      "title": "distil labs Platform core capabilities",
+      "kind": "sheet",
+      "request": "Product sheet diagram of distil labs Platform: the product name in the center with 4 feature callouts around it: Synthetic data generation: builds training datasets from production traces; Automated post-training: fine-tunes task-specific small language models; Auto-research agent: builds first model in one day; Flexible deployment: OpenAI-compatible endpoint or self-hosted.\n\nPrimary color #99c7ff for emphasis. Design system of distil labs: background #10131b, cards #1c1f26, secondary #142038, accent #eb6748, text #ffffff, secondary text #a3a3a3, lines #282b32. Fonts: PP Neue Machina-dd47409f0955f9fa for headings, TT Commons Classic-2942f37aa6c881be for body text, ui-monospace for numbers and code. Corner radius 14px, pill-shaped tags. Tone: empirical, direct, engineering-first; bold, airy, soft, restrained.",
+      "basedOn": "distil labs Platform product description and features, Knowledge Distillation & Self-Hosted Packaging Pipeline, and positioning differentiators (auto-research agent first model in 1 day, OpenAI-compatible hosted endpoints or self-hosting).",
+      "checkScore": 100,
+      "file": "visuals/distil-labs-platform-sheet.svg"
+    },
+    {
+      "id": "distil-labs-post-training-flow",
+      "title": "How distil labs builds specialist models",
+      "kind": "flow",
+      "request": "Flowchart of how distil labs Platform works: Ingest production traces or prompt -> Generate and filter synthetic data -> Fine-tune student small language model -> Evaluate on held-out dataset -> branch into Deploy OpenAI-compatible hosted endpoint or Package for vLLM, Ollama, or on-prem.\n\nPrimary color #99c7ff for emphasis. Design system of distil labs: background #10131b, cards #1c1f26, secondary #142038, accent #eb6748, text #ffffff, secondary text #a3a3a3, lines #282b32. Fonts: PP Neue Machina-dd47409f0955f9fa for headings, TT Commons Classic-2942f37aa6c881be for body text, ui-monospace for numbers and code. Corner radius 14px, pill-shaped tags. Tone: empirical, direct, engineering-first; bold, airy, soft, restrained.",
+      "basedOn": "distil labs Platform workflow and Knowledge Distillation & Self-Hosted Packaging Pipeline features (production traces or few-shot prompt, synthetic data generation and filtering, student SLM fine-tuning, held-out evaluation, OpenAI-compatible endpoint or vLLM, Ollama, and on-prem packaging).",
+      "checkScore": 100,
+      "file": "visuals/distil-labs-post-training-flow.svg"
+    },
+    {
+      "id": "specialist-slm-positioning-matrix",
+      "title": "distil labs versus frontier LLM APIs",
+      "kind": "matrix",
+      "request": "2x2 matrix of production language models, horizontal axis from Third-party cloud API to Owned private weights, vertical axis from General-purpose frontier LLMs to Task-specific small models: distil labs top-right; GPT-4.1 bottom-left; Claude bottom-left; GPT-5.6 Luna bottom-left.\n\nPrimary color #99c7ff for emphasis. Design system of distil labs: background #10131b, cards #1c1f26, secondary #142038, accent #eb6748, text #ffffff, secondary text #a3a3a3, lines #282b32. Fonts: PP Neue Machina-dd47409f0955f9fa for headings, TT Commons Classic-2942f37aa6c881be for body text, ui-monospace for numbers and code. Corner radius 14px, pill-shaped tags. Tone: empirical, direct, engineering-first; bold, airy, soft, restrained.",
+      "basedOn": "Positioning differentiators (owned open-weight private task-specific small language models) and named general-purpose frontier LLM API competitors (GPT-4.1, Claude, GPT-5.6 Luna).",
+      "checkScore": 100,
+      "file": "visuals/specialist-slm-positioning-matrix.svg"
+    },
+    {
+      "id": "distil-labs-berlin-hub-map",
+      "title": "distil labs headquarters and ecosystem in Berlin",
+      "kind": "map",
+      "request": "Map of Germany marking Berlin as distil labs headquarters and Knowunity base.\n\nPrimary color #99c7ff for emphasis. Design system of distil labs: background #10131b, cards #1c1f26, secondary #142038, accent #eb6748, text #ffffff, secondary text #a3a3a3, lines #282b32. Fonts: PP Neue Machina-dd47409f0955f9fa for headings, TT Commons Classic-2942f37aa6c881be for body text, ui-monospace for numbers and code. Corner radius 14px, pill-shaped tags. Tone: empirical, direct, engineering-first; bold, airy, soft, restrained.",
+      "basedOn": "Company overview headquarters ('Built in Berlin') and named customer Knowunity ('Berlin-based edtech startup').",
+      "checkScore": 100,
+      "file": "visuals/distil-labs-berlin-hub-map.svg"
+    },
+    {
+      "id": "distil-labs-customers-use-cases",
+      "title": "Teams and workloads powered by distil labs",
+      "kind": "infographic",
+      "request": "Network diagram of who uses distil labs for what, with distil labs in the center: Edtech teams -> Classify study subjects and generate quizzes; Graph analytics teams -> Translate questions into OpenCypher queries; Cybersecurity teams -> Release specialized cybersecurity language models; Customer support teams -> Run sub-700 ms conversational support; Document processing teams -> Automate high-accuracy invoice decisions; Agent engineering teams -> Distill agent traces into small models. Named customers: Knowunity, Rocketgraph, Octodet, IBM Power.\n\nPrimary color #99c7ff for emphasis. Design system of distil labs: background #10131b, cards #1c1f26, secondary #142038, accent #eb6748, text #ffffff, secondary text #a3a3a3, lines #282b32. Fonts: PP Neue Machina-dd47409f0955f9fa for headings, TT Commons Classic-2942f37aa6c881be for body text, ui-monospace for numbers and code. Corner radius 14px, pill-shaped tags. Tone: empirical, direct, engineering-first; bold, airy, soft, restrained.",
+      "basedOn": "Ideal customer profile, proof points (conversational support under 700 ms, invoice decisions at 0.98 accuracy, Agent Distillation with dltHub), and named customers (Knowunity, Rocketgraph, Octodet, IBM Power).",
+      "checkScore": 100,
+      "file": "visuals/distil-labs-customers-use-cases.svg"
+    }
+  ]
+}

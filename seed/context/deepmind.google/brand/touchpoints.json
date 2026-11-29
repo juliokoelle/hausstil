@@ -1,0 +1,27 @@
+{
+  "hero": {
+    "eyebrow": "Safe frontier research",
+    "headline": "Build safe AI to advance science",
+    "sub": "Scientists, engineers, and ethicists building responsible AI to improve billions of lives.",
+    "cta": "Learn more"
+  },
+  "social": {
+    "headline": "Improve billions of lives with safe AI",
+    "body": "Our scientists, engineers, and ethicists build next-generation AI systems safely and responsibly to advance science and solve hard engineering challenges.",
+    "tag": "AI Research"
+  },
+  "email": {
+    "subject": "Advancing science with safe AI systems",
+    "preheader": "How our scientists, engineers, and ethicists build responsible AI systems.",
+    "headline": "Solve hard challenges with responsible AI",
+    "body": "Our team of scientists, engineers, and ethicists builds next-generation AI safely—advancing science, transforming work, serving diverse communities, and improving billions of lives.",
+    "cta": "Explore research"
+  },
+  "key": "349c8ce92003b232",
+  "version": "1.1",
+  "check": {
+    "verdict": "on-brand",
+    "fit": 78,
+    "summary": "Verdict: on-brand. Exact checks 100/100. Tone and fit 78/100 (confidence 0.88): The copy relies entirely on broad mission statements ('advance science', 'solve hard challenges', 'improve billions of lives') without grounding claims in concrete domains like biology, coding, or weather, specific breakthroughs, or partner collaborations. Fix: Replace at least one generic outcome phrase in each asset with a tangible scientific or technical domain—for example, 'advancing protein biology, weather forecasting, and complex coding'—to match the brand's scientific rigor. All three pieces repeat nearly identical boilerplate ('scientists, engineers, and ethicists' + 'next-generation AI safely' + 'improve billions of lives'), and the email repeats the 'scientists, engineers, and ethicists' framing in both the preheader/lead-in and the body copy. Fix: Vary the framing across channels: keep the team/mission phrasing in the landing hero, use the social post to spotlight a concrete engineering or research application, and tighten the email preheader to avoid echoing the body's opening clause. Phrases like 'transforming work, serving diverse communities, and improving billions of lives' and 'solve hard engineering challenges' drift toward broad corporate generalizations rather than plain-spoken scientific clarity. Fix: Trim sweeping multi-clause lists down to specific, verifiable impacts—for example, 'helping researchers model complex systems and assisting developers with everyday coding tasks.'"
+  }
+}

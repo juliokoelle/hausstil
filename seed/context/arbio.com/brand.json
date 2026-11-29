@@ -1,0 +1,438 @@
+{
+  "identity": {
+    "slug": "arbio",
+    "name": "Arbio",
+    "oneLine": "AI-native property management and hospitality platform for European vacation rentals.",
+    "audience": "Vacation rental property owners, short-term rental managers and operators across Europe, and travelers seeking reliable, home-like apartment stays.",
+    "sourceUrl": "https://arbio.com/",
+    "extends": null
+  },
+  "tokens": {
+    "colors": [
+      {
+        "hex": "#161616",
+        "name": "Obsidian Canvas",
+        "role": "background",
+        "usage": "Primary full-bleed dark page background (--background, 82.1% of measured background area).",
+        "source": "site"
+      },
+      {
+        "hex": "#212121",
+        "name": "Charcoal Surface",
+        "role": "surface",
+        "usage": "Elevated dark containers, section blocks, and secondary cards (--background-secondary, 17.2% of background area).",
+        "source": "site"
+      },
+      {
+        "hex": "#2f2f2f",
+        "name": "Graphite Control",
+        "role": "secondary",
+        "usage": "Secondary action buttons such as LOGIN and DEMO BUCHEN, plus top announcement strips (--background-button-secondary).",
+        "source": "site"
+      },
+      {
+        "hex": "#ffffff",
+        "name": "Pure White",
+        "role": "primary",
+        "usage": "Primary CTA button fills (DEMO VEREINBAREN, MEHR ERFAHREN), hero wordmark, and default foreground text (--background-button-primary, --text-default, 92.1% of text).",
+        "source": "site"
+      },
+      {
+        "hex": "#ddf299",
+        "name": "Lime Highlight",
+        "role": "accent",
+        "usage": "Sparse brand highlight accent defined via --color-brand and --background-highlight for focal accents.",
+        "source": "site"
+      },
+      {
+        "hex": "#939393",
+        "name": "Muted Ash",
+        "role": "muted",
+        "usage": "Secondary captions, metadata, and subdued supporting text on dark surfaces (--text-muted, 4.2% of text).",
+        "source": "site"
+      },
+      {
+        "hex": "#121212",
+        "name": "Deep Ink",
+        "role": "text",
+        "usage": "High-contrast dark text placed inside white primary buttons and light-mode UI cards (--text-inverse, 3.7% of text).",
+        "source": "site"
+      }
+    ],
+    "typography": {
+      "families": [
+        {
+          "name": "Haas Grot Disp",
+          "role": "display",
+          "fallback": "system-ui, sans-serif"
+        },
+        {
+          "name": "Inter Variable",
+          "role": "body",
+          "fallback": "system-ui, sans-serif"
+        },
+        {
+          "name": "Monument Grotesk Mono",
+          "role": "mono",
+          "fallback": "monospace"
+        }
+      ],
+      "scale": [
+        {
+          "name": "display",
+          "sizePx": 64,
+          "weight": 400,
+          "lineHeight": 1,
+          "letterSpacing": "normal"
+        },
+        {
+          "name": "h1",
+          "sizePx": 48,
+          "weight": 400,
+          "lineHeight": 1.05,
+          "letterSpacing": "normal"
+        },
+        {
+          "name": "h2",
+          "sizePx": 40,
+          "weight": 400,
+          "lineHeight": 1,
+          "letterSpacing": "normal"
+        },
+        {
+          "name": "h3",
+          "sizePx": 24,
+          "weight": 400,
+          "lineHeight": 1.2,
+          "letterSpacing": "normal"
+        },
+        {
+          "name": "body",
+          "sizePx": 18,
+          "weight": 400,
+          "lineHeight": 1.4,
+          "letterSpacing": "normal"
+        },
+        {
+          "name": "small",
+          "sizePx": 14,
+          "weight": 400,
+          "lineHeight": 1.43,
+          "letterSpacing": "normal"
+        },
+        {
+          "name": "caption",
+          "sizePx": 12,
+          "weight": 400,
+          "lineHeight": 1.33,
+          "letterSpacing": "normal"
+        }
+      ]
+    },
+    "spacing": {
+      "basePx": 4,
+      "scale": [
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        32,
+        48,
+        64,
+        96
+      ]
+    },
+    "radii": {
+      "smallPx": 6,
+      "mediumPx": 8,
+      "largePx": 20,
+      "pill": true
+    },
+    "gradients": [],
+    "material": {
+      "glass": false,
+      "grain": false
+    },
+    "motion": {
+      "easing": [
+        {
+          "name": "standard",
+          "value": "cubic-bezier(0.4, 0, 0.2, 1)"
+        },
+        {
+          "name": "decelerate",
+          "value": "cubic-bezier(0, 0, 0.2, 1)"
+        }
+      ],
+      "durationsMs": [
+        {
+          "name": "fast",
+          "ms": 150
+        },
+        {
+          "name": "medium",
+          "ms": 300
+        }
+      ],
+      "principle": "Crisp, utilitarian transitions using a fast 150ms standard curve for interactive controls and a 300ms ease-out for larger reveals."
+    }
+  },
+  "assets": {
+    "logos": [
+      {
+        "kind": "svg",
+        "svg": "<svg fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 693 228\">\n    <path d=\"M236.04 61.805v26.818h.624c9.667-15.592 26.506-28.69 48.023-28.69 4.678 0 7.172.624 10.291 1.872v24.323h-.936c-3.742-1.247-6.237-1.56-11.226-1.56-24.947 0-46.776 18.711-46.776 48.959v89.498h-25.259V61.805z\" fill=\"currentColor\"></path>\n    <path d=\"M394.486 227.701c-21.829 0-37.733-7.796-50.83-25.883h-.624v21.205h-25.259V.059h25.259v84.82h.624c12.162-16.528 28.377-26.819 51.765-26.819 40.851 0 68.605 31.184 68.605 84.821 0 51.765-25.883 84.82-69.54 84.82m-1.871-21.205c30.872 0 45.528-26.819 45.528-63.304 0-36.173-14.656-63.615-45.217-63.615-35.237 0-51.453 28.689-51.453 63.615 0 36.174 16.839 63.304 51.142 63.304\" fill=\"currentColor\"></path>\n    <path d=\"M487.824 223.023V61.803h25.259v161.22zm0-191.78V.058h25.259v31.183z\" fill=\"currentColor\"></path>\n    <path d=\"M615.026 227.388c-48.023 0-77.96-38.044-77.96-84.82s29.937-84.82 77.96-84.82c48.335 0 77.648 38.044 77.648 84.82s-29.313 84.82-77.648 84.82m0-21.205c34.302 0 51.765-28.065 51.765-63.615s-17.463-63.927-51.765-63.927-52.077 28.378-52.077 63.927 17.775 63.615 52.077 63.615\" fill=\"currentColor\"></path>\n    <path d=\"M155.559 145.945v77.019h26.04v-96.609L105.153 0H76.461L0 126.355v96.609h26.04v-77.019zM31.133 123.176l59.403-98.794h.527l59.403 98.809H31.133z\" fill=\"currentColor\"></path>\n</svg>",
+        "onBackground": "dark"
+      }
+    ],
+    "mascot": {
+      "name": "Aro",
+      "personality": "Aro keeps every apartment guest-ready and every revenue forecast clear, welcoming people in without ever getting in the way.",
+      "images": [
+        {
+          "expression": "main",
+          "path": "brand/mascot/candidates/r1-1.png"
+        }
+      ]
+    },
+    "imagery": [
+      "Pair warm, sunlit European architectural and interior photography—minimalist plaster facades, bright Altbau living spaces, and natural greenery—against the stark #161616 dark canvas.",
+      "Present software capabilities through clean, light-mode Arbio Portal dashboard mockups floating over soft pastel green-and-pink blurred photographic backdrops inside 20px-rounded frames.",
+      "Include candid, natural-light lifestyle portraits of relaxed guests and smiling team members to balance AI automation with human hospitality.",
+      "Crop all showcase photography and UI cards cleanly with 20px border radii and zero drop shadows."
+    ]
+  },
+  "voice": {
+    "traits": [
+      "Direct",
+      "Confident",
+      "Pragmatic",
+      "Hospitable",
+      "Data-driven"
+    ],
+    "do": [
+      "Write headlines as short, rhythmic two-part statements separated by periods.",
+      "Ground AI and revenue claims in concrete operational metrics such as percentage yield gains, response speed, or unit counts.",
+      "Contrast the stress of manual property management with the clarity and relief of automated operations plus live dashboard transparency.",
+      "Use plain, modern German with natural hospitality and PropTech terms like Revenue Management, Dashboard, and Self-Check-in."
+    ],
+    "dont": [
+      "Do not use bloated corporate jargon or vague buzzwords without explaining the concrete owner or guest benefit.",
+      "Do not mix formal Sie and informal du forms within the same customer journey.",
+      "Do not portray AI as cold or replacing hospitality—always pair automation with human teams and genuine guest care."
+    ],
+    "examples": [
+      "Willkommen zu jeder Zeit. In jeder Sprache.",
+      "Deine Apartments. Unser Job. Dein Ertrag.",
+      "KI und Team übernehmen. Dein Umsatz steigt. Im Schnitt 10 % mehr Ertrag pro Apartment.",
+      "Ein Hotelzimmer ist kein Zuhause. Ein Apartment schon."
+    ]
+  },
+  "rules": [
+    {
+      "id": "r1",
+      "area": "color",
+      "text": "Set primary page backgrounds to #161616 and elevated dark surfaces to #212121, keeping surfaces completely flat without drop shadows.",
+      "source": "extracted",
+      "confidence": 0.98,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r2",
+      "area": "color",
+      "text": "Style primary CTA buttons with #ffffff fill and #121212 text, and secondary CTA buttons with #2f2f2f fill and #ffffff text.",
+      "source": "extracted",
+      "confidence": 0.97,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r3",
+      "area": "color",
+      "text": "Use #939393 for muted metadata and secondary labels on #161616 or #212121 surfaces, and reserve #ddf299 strictly for sparse brand highlights.",
+      "source": "extracted",
+      "confidence": 0.88,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r4",
+      "area": "typography",
+      "text": "Use Haas Grot Disp at weight 400 for display headlines (64px/48px), section headers (40px H2 at 1.0 line-height, 24px H3 at 1.2 line-height), and primary marketing copy (18px).",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r5",
+      "area": "typography",
+      "text": "Set all primary and secondary CTA button labels in uppercase Monument Grotesk Mono at 14px weight 400 inside an 8px-radius container with 16px horizontal padding.",
+      "source": "extracted",
+      "confidence": 0.97,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r6",
+      "area": "typography",
+      "text": "Use Inter Variable at weight 400 for compact interface chrome, top announcement banners (14px), and dense utility text (16px base with 1.5 line-height).",
+      "source": "extracted",
+      "confidence": 0.92,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r7",
+      "area": "layout",
+      "text": "Derive all layout spacing from a 4px base grid (--spacing: 0.25rem) and apply 20px border radii (--radius-card) to feature cards and media frames, 8px to buttons, and 6px to small controls.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r8",
+      "area": "layout",
+      "text": "Open dark landing heroes with generous negative space above an oversized #ffffff Arbio wordmark paired beside a short two-line positioning statement, followed immediately by a horizontal strip of 20px-rounded visual cards.",
+      "source": "extracted",
+      "confidence": 0.94,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r9",
+      "area": "logo",
+      "text": "Render the geometric Arbio wordmark in solid #ffffff on #161616 backgrounds with clear architectural proportions and no outlines, gradients, or shadows.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r10",
+      "area": "imagery",
+      "text": "Alternate warm sunlit architectural and interior photographs with clean light-mode SaaS dashboard mockups over soft pastel blurred backdrops inside 20px-rounded containers.",
+      "source": "extracted",
+      "confidence": 0.92,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r11",
+      "area": "motion",
+      "text": "Apply 150ms transitions with cubic-bezier(0.4, 0, 0.2, 1) to interactive hover and button states, and 300ms with cubic-bezier(0, 0, 0.2, 1) to larger UI reveals.",
+      "source": "extracted",
+      "confidence": 0.96,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r12",
+      "area": "voice",
+      "text": "Structure major headlines as terse, parallel sentence fragments separated by periods (e.g., 'Smartere Preise. Stärkerer Umsatz.') and substantiate claims with concrete figures.",
+      "source": "extracted",
+      "confidence": 0.93,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r13",
+      "area": "voice",
+      "text": "Address German-speaking owners, operators, and guests consistently with informal 'du' across landing pages, navigation promos, and editorial articles.",
+      "source": "extracted",
+      "confidence": 0.82,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r14",
+      "area": "voice",
+      "text": "Use calm, plain phrasing with zero exclamation marks, superlatives, or urgent imperatives.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r15",
+      "area": "layout",
+      "text": "Include 0 bullet points, keep total card copy under 25 words, and apply at least 32px internal padding.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r16",
+      "area": "layout",
+      "text": "Set card border-radius to 24px, inner element radius to 16px, and button border-radius to 9999px.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r17",
+      "area": "color",
+      "text": "Set card background to #FFFFFF with #111111 text, applying the brand accent color exclusively to the CTA button fill.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    }
+  ],
+  "examples": [],
+  "audit": [
+    {
+      "kind": "drift",
+      "area": "color",
+      "finding": "Near-duplicate dark grays split secondary surfaces and controls across perceptually identical hex values.",
+      "evidence": "Color cluster #2f2f2f (0.004 weight, --color-dark-20 / --background-button-secondary) and #303030 (0.001 weight, --color-dark-10 / --background-inverse / --background-thumbnail) differ by 1 RGB unit; CSS variables also define --color-dark-40: #2c2c2c.",
+      "suggestion": "Consolidate #303030 and #2c2c2c into the canonical #2f2f2f secondary dark token across thumbnails, icons, and inverse containers."
+    },
+    {
+      "kind": "conflict",
+      "area": "typography",
+      "finding": "The homepage semantic H1 tag is styled far smaller than H2, H3, and editorial body copy.",
+      "evidence": "Measured h1 is 16px Inter Variable (24px line-height), whereas h2 is 40px Haas Grot Disp, h3 is 24px Haas Grot Disp, body is 32px, and measured fontSizes reach 48px (8.9%) and 64px (1%).",
+      "suggestion": "Assign the H1 element to the main hero headline at 48px–64px in Haas Grot Disp and demote small 16px utility or banner text to paragraph or span elements."
+    },
+    {
+      "kind": "conflict",
+      "area": "voice",
+      "finding": "German copy inconsistently switches between informal 'du' and formal 'Sie/Ihre' across core navigation and magazine content.",
+      "evidence": "Homepage and product pages use 'du' ('KI für dein PMS', 'Deine Apartments. Unser Job. Dein Ertrag.'), while the navigation card uses 'Full-Service Lösung für Ihre Ferien-Immobilie' and several magazine posts use 'Ihres Portfolios' and 'Ihrer Airbnb-Unterkunft'.",
+      "suggestion": "Standardize navigation promotional cards and editorial articles on informal 'du' to align with the flagship brand voice."
+    },
+    {
+      "kind": "drift",
+      "area": "layout",
+      "finding": "Button styling and large card radii exhibit minor token leakage outside the primary system.",
+      "evidence": "The top announcement banner is implemented as a button with 0px radius, Inter Variable 14px, and 10px 16px padding—unlike all other buttons (8px radius, Monument Grotesk Mono 14px, 0px 16px padding); large radii also split between 20px (57.6% weight) and 24px (3.4% weight).",
+      "suggestion": "Separate announcement banners from button component styles and unify 24px cards onto the canonical 20px (--radius-card) radius."
+    },
+    {
+      "kind": "intentional",
+      "area": "color",
+      "finding": "Flat, shadow-free dark minimalism acts as an editorial frame for warm hospitality photography and bright white product UI.",
+      "evidence": "99.3% of background area is #161616 (82.1%) and #212121 (17.2%) with 92.1% #ffffff text and zero visible drop shadows (only transparent inset reset measured).",
+      "suggestion": "Maintain the crisp shadow-free monochrome shell and continue letting natural-light photography, white UI cards, and sparse #ddf299 accents supply warmth and visual energy."
+    }
+  ],
+  "taste": [
+    {
+      "axis": "tone",
+      "choice": "a",
+      "label": "Calm",
+      "rule": "Use calm, plain phrasing with zero exclamation marks, superlatives, or urgent imperatives."
+    },
+    {
+      "axis": "density",
+      "choice": "a",
+      "label": "Airy",
+      "rule": "Include 0 bullet points, keep total card copy under 25 words, and apply at least 32px internal padding."
+    },
+    {
+      "axis": "shape",
+      "choice": "a",
+      "label": "Soft",
+      "rule": "Set card border-radius to 24px, inner element radius to 16px, and button border-radius to 9999px."
+    },
+    {
+      "axis": "color",
+      "choice": "a",
+      "label": "Restrained",
+      "rule": "Set card background to #FFFFFF with #111111 text, applying the brand accent color exclusively to the CTA button fill."
+    }
+  ],
+  "version": "1.0",
+  "parentVersion": null,
+  "createdAt": "2026-11-29T07:33:01.321Z"
+}

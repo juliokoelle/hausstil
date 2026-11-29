@@ -268,7 +268,7 @@
       "text": "Reserve #22c55e (Terminal Green) sparingly and exclusively for primary call-to-action elements (paired with #09090b text on solid #22c55e fills, or #22c55e text/borders on #09090b), while keeping all other UI elements monochrome.",
       "source": "corrected",
       "confidence": 1,
-      "sinceVersion": "1.5"
+      "sinceVersion": "1.0"
     }
   ],
   "examples": [],
@@ -310,7 +310,7 @@
     }
   ],
   "taste": [],
-  "version": "1.6",
-  "parentVersion": "1.5",
-  "createdAt": "2026-11-28T21:06:37.844Z"
+  "version": "1.0",
+  "parentVersion": null,
+  "createdAt": "2026-11-29T07:33:05.431Z"
 }

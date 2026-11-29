@@ -1,0 +1,73 @@
+{
+  "mascot": {
+    "name": "Otto",
+    "concept": "The cantilevered bar-and-curve geometry from F13's own brand mark stood upright as a compact architectural figure.",
+    "personality": "Unflappable, exact, and economical—never adds a stroke that does not carry structural weight.",
+    "why": "Otto translates the exact two-part top bar and sweeping quarter-arc of F13's navbar mark into a self-contained silhouette that remains immediately legible at 32 pixels. Its single Signal Yellow corner micro-square and stark Ink Black mass mirror F13's own coordinate grid accents and high-contrast typographic hierarchy.",
+    "chosen": "a",
+    "options": [
+      {
+        "id": "a",
+        "name": "Otto",
+        "concept": "The cantilevered bar-and-curve geometry from F13's own brand mark stood upright as a compact architectural figure.",
+        "why": "Otto translates the exact two-part top bar and sweeping quarter-arc of F13's navbar mark into a self-contained silhouette that remains immediately legible at 32 pixels. Its single Signal Yellow corner micro-square and stark Ink Black mass mirror F13's own coordinate grid accents and high-contrast typographic hierarchy.",
+        "personality": "Unflappable, exact, and economical—never adds a stroke that does not carry structural weight.",
+        "file": "brand/mascot/candidates/r1-1.png"
+      },
+      {
+        "id": "b",
+        "name": "Vera",
+        "concept": "A poised editable Bezier anchor node with balanced horizontal tangent handles.",
+        "why": "Because F13 trains models to generate natively editable SVGs rather than flat rasters, the anchor point and control handles are the foundational primitive engineers and designers inspect first. Vera mirrors the site's 1px technical framing and sparse focal highlights by pairing open hairline geometry with a single yellow active handle.",
+        "personality": "Calm, inspectable, and exact—always aligned to the grid and ready to adjust without distortion.",
+        "file": "brand/mascot/candidates/r1-2.png"
+      },
+      {
+        "id": "c",
+        "name": "Arno",
+        "concept": "A calm geometric Berlin hooded crow constructed strictly from tangent arcs and exact planar cuts.",
+        "why": "Hooded crows are an unmistakable fixture of F13's home city of Berlin and naturally carry the lab's exact Ink Black, Drafting Gray, and Canvas White palette with one sharp Signal Yellow focal point. Their quiet spatial intelligence and watchful stillness match F13's understated, matter-of-fact engineering culture.",
+        "personality": "Quietly observant, sharp-eyed, and composed—notices every misaligned coordinate before anyone else speaks.",
+        "file": "brand/mascot/candidates/r1-3.png"
+      }
+    ]
+  },
+  "visuals": [
+    {
+      "id": "f13-vector-models-product-sheet",
+      "title": "F13 Vector Graphics AI Models product sheet",
+      "kind": "sheet",
+      "request": "Product sheet diagram of F13 Vector Graphics AI Models: the product name in the center with 4 feature callouts around it: Fast generation: delivers responses in seconds; True-to-spec accuracy: faithful to data and specifications; Design-system grounding: returns consistent on-brand material; Clean SVG output: editable vector elements usable anywhere.\n\nAccent color #ffcf22 for emphasis. Design system of F13: primary #000000, background #ffffff, cards #f0f0f0, lines #8c8c8c, danger #ff1f17. Fonts: saans for headings and body text, ui-monospace for numbers and code. Corner radius 0px, pill-shaped tags. Tone: precise, matter-of-fact, technical; calm, airy, crisp, restrained.",
+      "basedOn": "company.products[0] (F13 Vector Graphics AI Models name and features), company.positioning.differentiators, and company.messaging.claims",
+      "checkScore": 100,
+      "file": "visuals/f13-vector-models-product-sheet.svg"
+    },
+    {
+      "id": "f13-vector-generation-workflow",
+      "title": "How F13 Vector Graphics AI Models work",
+      "kind": "flow",
+      "request": "Flowchart of how F13 Vector Graphics AI Models works: Choose Developer API or Web platform -> Input prompt, image, or design file -> Add user data and design system -> F13 model generates in seconds -> Output clean editable SVG -> Branch into three options: Inspect and revise vector elements; Embed in AI assistants; Use in products and documents.\n\nAccent color #ffcf22 for emphasis. Design system of F13: primary #000000, background #ffffff, cards #f0f0f0, lines #8c8c8c, danger #ff1f17. Fonts: saans for headings and body text, ui-monospace for numbers and code. Corner radius 0px, pill-shaped tags. Tone: precise, matter-of-fact, technical; calm, airy, crisp, restrained.",
+      "basedOn": "company.products[0] (F13 Vector Graphics AI Models), company.products[1] (Developer API and Web Platform Early Access), company.positioning.differentiators, and company.messaging.pillars",
+      "checkScore": 100,
+      "file": "visuals/f13-vector-generation-workflow.svg"
+    },
+    {
+      "id": "f13-berlin-headquarters-map",
+      "title": "Map of F13 headquarters in Berlin, Germany",
+      "kind": "map",
+      "request": "Map of Germany marking Berlin as F13 headquarters and foundational AI lab.\n\nAccent color #ffcf22 for emphasis. Design system of F13: primary #000000, background #ffffff, cards #f0f0f0, lines #8c8c8c, danger #ff1f17. Fonts: saans for headings and body text, ui-monospace for numbers and code. Corner radius 0px, pill-shaped tags. Tone: precise, matter-of-fact, technical; calm, airy, crisp, restrained.",
+      "basedOn": "oneLine, company.overview.headquarters (Berlin, Germany), and company.positioning.outsideView",
+      "checkScore": 100,
+      "file": "visuals/f13-berlin-headquarters-map.svg"
+    },
+    {
+      "id": "f13-users-and-applications-network",
+      "title": "Who uses F13 Vector Graphics AI Models",
+      "kind": "infographic",
+      "request": "Network diagram of who uses F13 Vector Graphics AI Models for what, with F13 Vector Graphics AI Models in the center: Product builders -> Embed visuals in AI assistants; Developers -> Call models via Developer API; Organizations -> Generate brand-consistent documents and assets; Technical teams -> Build charts and scientific diagrams; Editorial teams -> Create infographics and geospatial visuals.\n\nAccent color #ffcf22 for emphasis. Design system of F13: primary #000000, background #ffffff, cards #f0f0f0, lines #8c8c8c, danger #ff1f17. Fonts: saans for headings and body text, ui-monospace for numbers and code. Corner radius 0px, pill-shaped tags. Tone: precise, matter-of-fact, technical; calm, airy, crisp, restrained.",
+      "basedOn": "company.customers.idealCustomer, company.products[0].features, company.products[1].features, and company.positioning.outsideView",
+      "checkScore": 100,
+      "file": "visuals/f13-users-and-applications-network.svg"
+    }
+  ]
+}

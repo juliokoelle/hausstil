@@ -1,0 +1,462 @@
+{
+  "overview": {
+    "whatTheyDo": {
+      "text": "Arbio provides full-service management, AI-supported revenue management, and a free AI chat portal for vacation properties and short-term rentals, alongside partnership and succession solutions for property managers and fully equipped European apartments for guests.",
+      "source": "https://arbio.com/magazin",
+      "confidence": 0.95
+    },
+    "category": {
+      "text": "AI-native property management and short-term rental hospitality company (PropTech).",
+      "source": "https://dealroom.co/companies/arbio",
+      "confidence": 0.95
+    },
+    "mission": {
+      "text": "To redefine the short-term rental industry across Europe by uniting hospitality and technology—delivering seamless, reliable stays that feel unique for travelers while unlocking smarter growth for owners and managers through software, service, and AI-driven solutions.",
+      "source": "https://www.linkedin.com/company/arbio-group",
+      "confidence": 0.95
+    },
+    "founded": {
+      "text": "2022, by childhood friends Constantin Schröder and Paul Bäumler (note: investor Atlantic Labs lists 2021).",
+      "source": "https://www.eu-startups.com/2025/10/german-proptech-startup-arbio-raises-e31-million-to-build-europes-first-ai-native-platform-for-holiday-rentals",
+      "confidence": 0.85
+    },
+    "headquarters": {
+      "text": "Berlin, Germany (legal entity: Arbio Group GmbH).",
+      "source": "https://tavily.com/knowledge/company/F5LaksQf8Snu",
+      "confidence": 0.95
+    },
+    "stage": {
+      "text": "Series A — raised $36 million (€31 million) in October 2025 led by Eurazeo, with participation from OpenOcean, Atlantic Labs, and angel investors, bringing total funding to over $45 million.",
+      "source": "https://dealroom.co/companies/arbio",
+      "confidence": 0.95
+    }
+  },
+  "products": [
+    {
+      "name": "Full Service",
+      "description": "Complete end-to-end management of vacation properties with Arbio as a partner.",
+      "features": [
+        "Operations management",
+        "Guest communication and care",
+        "Pricing management",
+        "Accounting",
+        "Reporting"
+      ],
+      "source": "https://arbio.com/magazin"
+    },
+    {
+      "name": "Berlin Full-Service Local Management",
+      "description": "Localized full-service short-term rental administration tailored to municipal rules, booking channels, and on-site hospitality.",
+      "features": [
+        "Property registration under local short-term rental regulations (e.g., Berlin Zweckentfremdungsrecht)",
+        "Listing creation and maintenance on Airbnb, Booking.com, and other portals",
+        "Dynamic pricing based on season, events, and demand",
+        "Coordination of cleaning, guest service, and key handover",
+        "Regular financial statements, live booking/availability access, and owner control over blocks and prices"
+      ],
+      "source": "https://arbio.com/magazin/professionell-vermieten-statt-selbst-verwalten-warum-es-sich-in-berlin-lohnt-loszulassen"
+    },
+    {
+      "name": "Revenue Management",
+      "description": "AI-supported revenue management service paired with Arbio's team to increase revenue and profit for vacation properties.",
+      "features": [
+        "AI-supported dynamic pricing and yield optimization",
+        "Dedicated revenue management team",
+        "Profit and occupancy optimization"
+      ],
+      "source": "https://arbio.com/magazin"
+    },
+    {
+      "name": "Arbio Portal",
+      "description": "Free AI chat portal for property management systems (PMS) designed to help hosts run vacation rentals smarter and surface portfolio insights.",
+      "features": [
+        "AI chat connected to your PMS",
+        "On-demand queries for prices, occupancy, and performance",
+        "Free access"
+      ],
+      "source": "https://arbio.com/magazin"
+    },
+    {
+      "name": "Profit Pilot Dashboard",
+      "description": "Real-time owner dashboard providing full transparency into Arbio's AI-assisted revenue steering, pricing logic, campaigns, and portal optimization.",
+      "features": [
+        "Real-time performance tracking",
+        "Agentic Pricing Transparency showing live market-data rationale behind daily rate changes",
+        "Forward-forecast visibility",
+        "Live visibility into campaign planning and portal optimization"
+      ],
+      "source": "https://arbio.com/magazin/das-profit-pilot-dashboard-volle-transparenz-in-die-echtzeit-steuerung-ihres-portfolios"
+    },
+    {
+      "name": "ROI Calculator (ROI-Rechner)",
+      "description": "Self-serve calculator allowing vacation rental and serviced apartment operators to estimate the financial impact of professional revenue management in under five minutes.",
+      "features": [
+        "Portfolio-size-based real-time revenue calculation",
+        "No form or sales call required",
+        "Planned competitor comparisons and region-adjusted benchmarking"
+      ],
+      "source": "https://arbio.com/magazin/lohnt-sich-professionelles-revenue-management-jetzt-selbst-durchrechnen"
+    },
+    {
+      "name": "Nachfolge & Partnerschaft (Succession & Partnership)",
+      "description": "Solutions for existing short-term rental property managers to either transition their business through succession ('Nachfolge') or co-manage and scale operations with Arbio ('Partnerschaft').",
+      "features": [
+        "Business succession and portfolio takeover ('Nachfolge')",
+        "Co-management partnership ('Partnerschaft')",
+        "Process simplification and operational scaling"
+      ],
+      "source": "https://arbio.com/magazin"
+    },
+    {
+      "name": "Arbio Guest Apartments",
+      "description": "Fully equipped vacation apartments across Europe positioned for travelers to arrive and feel at home rather than just staying overnight.",
+      "features": [
+        "Fully equipped apartments across Europe",
+        "Online apartment search and reservation management",
+        "Arrival and stay support"
+      ],
+      "source": "https://arbio.com/magazin"
+    }
+  ],
+  "pricing": {
+    "model": {
+      "text": "Free access to Arbio Portal (AI chat for PMS) alongside demo- and consultation-led commercial offerings for Full Service, Revenue Management, Partnership, and Succession; exact management fees or revenue-share percentages are not publicly listed.",
+      "source": "https://arbio.com/magazin",
+      "confidence": 0.9
+    },
+    "plans": [
+      {
+        "name": "Arbio Portal",
+        "price": "Free (\"Jetzt kostenlos nutzen\" / \"Dein kostenloser KI-Chat\")",
+        "includes": "AI chat for your PMS with insights on pricing, occupancy, and performance.",
+        "source": "https://arbio.com/magazin"
+      },
+      {
+        "name": "ROI Calculator (ROI-Rechner)",
+        "price": "Free (no form, no sales call)",
+        "includes": "Real-time calculation of potential revenue management impact based on portfolio size.",
+        "source": "https://arbio.com/magazin/lohnt-sich-professionelles-revenue-management-jetzt-selbst-durchrechnen"
+      },
+      {
+        "name": "Full Service",
+        "price": "Not publicly listed (Demo required)",
+        "includes": "Complete vacation property management covering operations, guests, pricing, accounting, and reporting.",
+        "source": "https://arbio.com/magazin"
+      },
+      {
+        "name": "Revenue Management",
+        "price": "Not publicly listed (Demo required)",
+        "includes": "AI-supported revenue management with Arbio's team to increase revenue and profit.",
+        "source": "https://arbio.com/magazin"
+      }
+    ]
+  },
+  "customers": {
+    "idealCustomer": {
+      "text": "Vacation property and apartment owners ('Eigentümer'), existing short-term rental property managers ('Verwalter') seeking to scale operations or plan succession, and leisure or business travelers ('Gäste') looking for fully equipped apartments across Europe.",
+      "source": "https://arbio.com/magazin",
+      "confidence": 0.95
+    },
+    "named": [
+      {
+        "name": "Andrea K.",
+        "detail": "Property owner in Bavaria ('Eigentümerin, Bayern'); switched from another manager and reported more bookings, faster guest response times, and transparent numbers.",
+        "source": "https://arbio.com/"
+      },
+      {
+        "name": "Markus W.",
+        "detail": "Owner of 8 apartments in Berlin ('Eigentümer, 8 Apartments Berlin'); moved from weekly manual pricing to thousands of daily adjustments and reported a 22% increase in daily rates with no extra time invested.",
+        "source": "https://arbio.com/"
+      },
+      {
+        "name": "Hendrik Kuhlmann",
+        "detail": "Apartment owner; used Arbio to exit several earlier vacation apartments to realign his portfolio with growth strategies while taking profits.",
+        "source": "https://arbio.com/"
+      },
+      {
+        "name": "Rebecca",
+        "detail": "Guest in Vienna; praised the spacious, well-equipped apartment and direct Metro and tram access.",
+        "source": "https://arbio.com/"
+      },
+      {
+        "name": "Maria",
+        "detail": "Family guest; praised the bright, comfortable, well-equipped apartment, U-Bahn location, and flexible self-check-in without coordination.",
+        "source": "https://arbio.com/"
+      }
+    ],
+    "proofPoints": [
+      {
+        "text": "Over 500,000 guests hosted.",
+        "source": "https://arbio.com/",
+        "confidence": 0.95
+      },
+      {
+        "text": "Over 2,000 apartments managed.",
+        "source": "https://arbio.com/",
+        "confidence": 0.95
+      },
+      {
+        "text": "Over 400,000 working hours saved.",
+        "source": "https://arbio.com/",
+        "confidence": 0.95
+      },
+      {
+        "text": "Presence across 20 locations.",
+        "source": "https://arbio.com/",
+        "confidence": 0.95
+      },
+      {
+        "text": "Over 50 businesses acquired/taken over.",
+        "source": "https://arbio.com/",
+        "confidence": 0.95
+      },
+      {
+        "text": "Over 60 employees reported on company website.",
+        "source": "https://arbio.com/",
+        "confidence": 0.95
+      },
+      {
+        "text": "71 employees listed on LinkedIn.",
+        "source": "https://www.linkedin.com/company/arbio-group",
+        "confidence": 0.9
+      },
+      {
+        "text": "Average of 10% more yield per apartment.",
+        "source": "https://arbio.com/",
+        "confidence": 0.9
+      },
+      {
+        "text": "Customer testimonial (Markus W., 8 apartments in Berlin) reporting a 22% increase in daily rates.",
+        "source": "https://arbio.com/",
+        "confidence": 0.9
+      },
+      {
+        "text": "Raised $36 million (€31 million) Series A in October 2025, bringing total funding to over $45 million.",
+        "source": "https://dealroom.co/companies/arbio",
+        "confidence": 0.95
+      }
+    ]
+  },
+  "positioning": {
+    "differentiators": [
+      {
+        "text": "Full-stack AI-native operating system combined with local hospitality teams: AI automates pricing optimization (using data from sources such as Booking.com and Google), guest communication, accounting, and channel distribution while local teams execute cleaning and maintenance.",
+        "source": "https://vestbee.com/insights/articles/arbio-secures-36-m",
+        "confidence": 0.9
+      },
+      {
+        "text": "Real-time operational and pricing transparency via the Profit Pilot Dashboard ('Agentic Pricing Transparency'), contrasting with traditional property managers who only send end-of-month reports and leave owners flying blind.",
+        "source": "https://arbio.com/magazin/das-profit-pilot-dashboard-volle-transparenz-in-die-echtzeit-steuerung-ihres-portfolios",
+        "confidence": 0.95
+      },
+      {
+        "text": "Instant multilingual guest communication answered in seconds in the guest's language and the property's tone.",
+        "source": "https://arbio.com/",
+        "confidence": 0.95
+      },
+      {
+        "text": "Active M&A and succession model with over 50 property management businesses taken over, giving operators a structured exit or partnership path.",
+        "source": "https://arbio.com/",
+        "confidence": 0.95
+      },
+      {
+        "text": "Operates short-term and vacation rentals under commercial hospitality licences across Germany, Austria, and the UK.",
+        "source": "https://dealroom.co/companies/arbio",
+        "confidence": 0.85
+      },
+      {
+        "text": "Flexible engagement options spanning a free PMS AI chat portal, standalone AI-supported revenue management, full-service management, and manager partnerships.",
+        "source": "https://arbio.com/magazin",
+        "confidence": 0.95
+      }
+    ],
+    "competitors": [
+      {
+        "name": "HostEasy",
+        "detail": "Manages vacation rentals using AI and human teams, covering guest communication and cleaner coordination.",
+        "source": "https://www.cbinsights.com/company/arbio-group/alternatives-competitors"
+      },
+      {
+        "name": "Atlia",
+        "detail": "Specializes in short-term rental management services including guest communication, cleaning, maintenance, pricing strategies, and owner reporting.",
+        "source": "https://www.cbinsights.com/company/arbio-group/alternatives-competitors"
+      },
+      {
+        "name": "Fairly",
+        "detail": "Operates in real estate and hospitality with a platform for property listing, calendar synchronization, rates management, and communication.",
+        "source": "https://www.cbinsights.com/company/arbio-group/alternatives-competitors"
+      },
+      {
+        "name": "Turno",
+        "detail": "Listed by CB Insights as an alternative/competitor in short-term rental operations.",
+        "source": "https://www.cbinsights.com/company/arbio-group/alternatives-competitors"
+      },
+      {
+        "name": "Hostaway",
+        "detail": "Listed on G2 as the top overall software alternative to Arbio Portal, rated ~4.8 stars.",
+        "source": "https://www.g2.com/products/arbio-portal/competitors/alternatives"
+      },
+      {
+        "name": "Hospitable.com",
+        "detail": "Listed on G2 as a software alternative to Arbio Portal.",
+        "source": "https://www.g2.com/products/arbio-portal/competitors/alternatives"
+      },
+      {
+        "name": "Rent Manager",
+        "detail": "Listed on G2 as a property management software alternative to Arbio Portal.",
+        "source": "https://www.g2.com/products/arbio-portal/competitors/alternatives"
+      }
+    ],
+    "outsideView": [
+      {
+        "text": "Eurazeo Investment Director Elise Stern states that Arbio is 'pioneering the AI-native model in one of Europe’s largest and least digitised service sectors.'",
+        "source": "https://www.proptechbuzz.com/news/arbio-ai-native-holiday-rental-platform",
+        "confidence": 0.95
+      },
+      {
+        "text": "Investor Atlantic Labs describes Arbio as 'an AI-powered property manager for alternative accommodations' that 'significantly boosts revenue and profitability for property owners while ensuring guests enjoy exceptional stays - delivering unmatched results through intelligent automation.'",
+        "source": "https://atlantic.vc/portfolio/arbio",
+        "confidence": 0.95
+      },
+      {
+        "text": "EU-Startups portrays Arbio as building 'Europe’s first AI-native platform for holiday rentals,' addressing operational pain points for owners and management companies in a potential $20 billion European market.",
+        "source": "https://www.eu-startups.com/2025/10/german-proptech-startup-arbio-raises-e31-million-to-build-europes-first-ai-native-platform-for-holiday-rentals",
+        "confidence": 0.9
+      },
+      {
+        "text": "Dealroom characterizes Arbio as a Berlin-based venture-backed AI-native property management and hospitality company pairing a full-stack AI operating system with local teams and strategic acquisitions.",
+        "source": "https://dealroom.co/companies/arbio",
+        "confidence": 0.9
+      },
+      {
+        "text": "Vestbee highlights Arbio's combination of full-stack property management with AI that pulls daily market data from Booking.com and Google to boost occupancy and revenue.",
+        "source": "https://vestbee.com/insights/articles/arbio-secures-36-m",
+        "confidence": 0.9
+      }
+    ]
+  },
+  "people": [
+    {
+      "name": "Constantin Schröder",
+      "role": "Co-Founder and CEO",
+      "source": "https://www.proptechbuzz.com/news/arbio-ai-native-holiday-rental-platform"
+    },
+    {
+      "name": "Paul Bäumler",
+      "role": "Co-Founder",
+      "source": "https://www.linkedin.com/company/arbio-group"
+    },
+    {
+      "name": "Artur Schreiber",
+      "role": "Chief Operating Officer",
+      "source": "https://www.linkedin.com/company/arbio-group"
+    },
+    {
+      "name": "Lukas Gittinger",
+      "role": "CFO",
+      "source": "https://www.linkedin.com/company/arbio-group"
+    },
+    {
+      "name": "Julia Strothmann",
+      "role": "Author / Writer (Arbio Magazin)",
+      "source": "https://arbio.com/magazin/airbnb-in-wien-vermieten-genehmigung-regeln-tipps-2025"
+    }
+  ],
+  "messaging": {
+    "pillars": [
+      {
+        "title": "Instant, Multilingual Hospitality",
+        "message": "Guest inquiries are answered in seconds in the guest's language and the property's tone, eliminating night shifts and leaving more time for genuine hospitality.",
+        "source": "https://arbio.com/"
+      },
+      {
+        "title": "Smarter AI Pricing & Higher Yields",
+        "message": "AI and Arbio's revenue team manage prices, channels, and rankings to replace guesswork with data-driven yield growth—averaging 10% more yield per apartment.",
+        "source": "https://arbio.com/"
+      },
+      {
+        "title": "Full Real-Time Transparency",
+        "message": "Arbio steers revenue and operations while owners see every live metric, forecast, and AI pricing rationale in the Profit Pilot Dashboard—eliminating the blind flight of monthly reports.",
+        "source": "https://arbio.com/magazin/das-profit-pilot-dashboard-volle-transparenz-in-die-echtzeit-steuerung-ihres-portfolios"
+      },
+      {
+        "title": "Full-Service Freedom & Scalable Partnerships",
+        "message": "Property owners hand over daily chores while keeping full control ('Alles aus einer Hand. Ein Ansprechpartner. Volle Kontrolle.'), and property managers can simplify processes, scale, or plan succession.",
+        "source": "https://arbio.com/eigentuemer-full-service"
+      },
+      {
+        "title": "Apartments That Feel Like Home",
+        "message": "Travelers get seamless, fully equipped European apartments where they can arrive and feel at home rather than just staying in a hotel room.",
+        "source": "https://arbio.com/arbio-fuer-gaeste"
+      }
+    ],
+    "wordsTheyUse": [
+      "Smartere Preise. Stärkerer Umsatz.",
+      "Smarte Operations, starke Erträge",
+      "echte Gastfreundschaft",
+      "volle Transparenz",
+      "Echtzeit-Steuerung",
+      "Agentic Pricing Transparency",
+      "Profit Pilot Dashboard",
+      "AI-native",
+      "KI-gestützt",
+      "Alles aus einer Hand",
+      "Ankommen statt nur übernachten",
+      "Prozesse vereinfachen. Betrieb skalieren",
+      "Willkommen zu jeder Zeit"
+    ],
+    "wordsTheyAvoid": [
+      "disruptive",
+      "revolutionary",
+      "game-changing",
+      "synergy",
+      "bleeding-edge",
+      "world-class",
+      "guaranteed returns",
+      "budget"
+    ],
+    "claims": [
+      {
+        "text": "Guest inquiries are answered in seconds, in the guest's language, and in the tone of the host's house.",
+        "source": "https://arbio.com/",
+        "confidence": 0.95
+      },
+      {
+        "text": "Owners achieve an average of 10% more yield per apartment.",
+        "source": "https://arbio.com/",
+        "confidence": 0.9
+      },
+      {
+        "text": "Over 500,000 guests hosted, 2,000+ apartments managed, 400,000+ working hours saved, 20 locations, and 50+ businesses taken over.",
+        "source": "https://arbio.com/",
+        "confidence": 0.95
+      },
+      {
+        "text": "Berlin apartment owner Markus W. increased daily rates by 22% with thousands of daily price adjustments and no extra time invested.",
+        "source": "https://arbio.com/",
+        "confidence": 0.9
+      },
+      {
+        "text": "The Profit Pilot Dashboard gives full real-time transparency into performance tracking, AI-driven pricing decisions, and forward forecasts.",
+        "source": "https://arbio.com/magazin/das-profit-pilot-dashboard-volle-transparenz-in-die-echtzeit-steuerung-ihres-portfolios",
+        "confidence": 0.95
+      },
+      {
+        "text": "The ROI Calculator delivers a portfolio-specific revenue management calculation in under five minutes with no form or sales call.",
+        "source": "https://arbio.com/magazin/lohnt-sich-professionelles-revenue-management-jetzt-selbst-durchrechnen",
+        "confidence": 0.95
+      }
+    ]
+  },
+  "openQuestions": [
+    "What are the exact fee structures, revenue-share/commission percentages, onboarding fees, and contract lengths for Full Service, Revenue Management, and Manager Partnerships?",
+    "What are the minimum unit counts, revenue thresholds, or property criteria required for owners to qualify for Full Service vs. Revenue Management, or for operators seeking acquisition ('Nachfolge')?",
+    "What is the complete list of all 20 operating locations? Sources mention Germany, Austria, and the UK, plus cities including Berlin, Hamburg, Leipzig, Vienna, Graz, Freiburg, Krefeld, Augsburg, and Zell am See (with Budapest partially truncated on Instagram).",
+    "Which specific PMS platforms, OTAs, smart locks, and accounting systems integrate with Arbio Portal and the Profit Pilot Dashboard?",
+    "Was Arbio officially founded in 2021 (per Atlantic Labs) or 2022 (per EU-Startups, Vestbee, and Tavily)?",
+    "What is the methodology, sample size, and baseline period behind the 'average 10% more yield per apartment' claim?",
+    "What are the contractual SLAs for guest response times, on-site maintenance, cleaning quality, and owner payout schedules?",
+    "How does Arbio monetize or limit usage of the free Arbio Portal AI chat?",
+    "What is Arbio's exact UK market presence and English-language offering given that the primary website copy is in German?"
+  ]
+}

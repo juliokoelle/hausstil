@@ -1,0 +1,27 @@
+{
+  "hero": {
+    "eyebrow": "KARLSRUHE SECCO MATE",
+    "headline": "50 % Secco. 50 % Mate. 100 % SATE.",
+    "sub": "Für deinen Abend. 5,4 % vol. Genuss ab 16 Jahren · Bitte verantwortungsvoll genießen.",
+    "cta": "Trink SATE"
+  },
+  "social": {
+    "headline": "Chardonnay-Secco trifft echten Mate für deinen Späti.",
+    "body": "Regional abgefüllt, natürliches Koffein, 5,4 % vol. Genuss ab 16 Jahren · Bitte verantwortungsvoll genießen.",
+    "tag": "KARLSRUHE"
+  },
+  "email": {
+    "subject": "Dein SATE",
+    "preheader": "Chardonnay-Secco, echter Mate, natürliches Koffein.",
+    "headline": "Vier Studenten aus Karlsruhe.",
+    "body": "5,4 % vol. Genuss ab 16 Jahren · Bitte verantwortungsvoll genießen.",
+    "cta": "Store Finder"
+  },
+  "key": "e976b8adfb4df0d8",
+  "version": "1.1",
+  "check": {
+    "verdict": "on-brand",
+    "fit": 88,
+    "summary": "Verdict: on-brand. Exact checks 100/100. Tone and fit 88/100 (confidence 0.90): Includes the 5,4 % vol alcohol and 16+ responsible-drinking disclosures, but omits the mandatory caffeine disclosure required by the brand guidelines. Fix: Add a concise caffeine mention (e.g., 'Mit natürlichem Koffein.') alongside the 5,4 % vol and 16+ notice. The fragmented phrases ('Chardonnay-Secco, echter Mate, natürliches Koffein. / Vier Studenten aus Karlsruhe.') feel slightly telegraphic rather than conversational. Fix: Connect the ingredients and founder story in a short, plain sentence while keeping it under 25 words (e.g., 'Wir sind vier Studenten aus Karlsruhe und bringen Chardonnay-Secco mit echtem Mate und natürlichem Koffein in deinen Späti.')."
+  }
+}

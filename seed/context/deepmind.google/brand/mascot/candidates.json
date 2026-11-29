@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Vela",
+    "concept": "A soft-sculpted four-pointed star character born directly from the Gemini spark mark in Google DeepMind's navigation.",
+    "why": "It brings to life the four-pointed Gemini spark featured alongside Google DeepMind's flagship models in the site's top bar. Its light-filled, translucent silhouette directly echoes the brand's liquid glass material and luminous blue-to-white atmospheric hero fields.",
+    "personality": "Calm, perceptive, and quietly ambitious, approaching complex questions with clear focus and luminous curiosity.",
+    "form": "A plump, rounded four-pointed curved star with broad concave sides and softly inflated tips, balanced upright and roughly as wide as it is tall. Its single distinctive detail is a gentle upward elongation of the top point that gives it an attentive posture.",
+    "rendering": "Soft 3D translucent liquid glass with zero grain, smooth optical refraction, airy backlighting, crisp bright specular highlights along the upper curves, and a soft luminous inner glow.",
+    "face": "Two crisp vertical pill eyes in Obsidian Ink placed symmetrically near the center, with no mouth.",
+    "colors": "Gemini Blue (#3186ff) through the lower body and core, blending smoothly into Frontier Cyan (#2daeb8) along the outer curves, Pure White (#ffffff) luminous specular highlights and upper rim glow, and Obsidian Ink (#121317) for the vertical pill eyes.",
+    "id": "r1-1",
+    "round": 1,
+    "createdAt": "2026-11-28T22:19:14.933Z",
+    "file": "brand/mascot/candidates/r1-1.png",
+    "raw": "brand/mascot/candidates/r1-1.raw.jpg"
+  },
+  {
+    "name": "Tori",
+    "concept": "A sculptural folded-ribbon character inspired by the continuous scientific folds of AlphaFold and neural architecture.",
+    "why": "Its continuous folded arch directly evokes the three-dimensional protein structures of Google DeepMind's Nobel-recognized AlphaFold breakthroughs and the interconnected nature of frontier AI research. The open, airy geometry reflects the lab's measured, human-centered clarity while using the vivid blue-cyan gradient strictly as a focused accent inside the fold.",
+    "personality": "Methodical, warm, and deeply inquisitive, finding elegant structure inside the world's hardest scientific puzzles.",
+    "form": "A single thick, rounded cylindrical ribbon looped into a compact upright arch whose smooth lower ends curve slightly inward to form a stable base around a small central oval opening. Its single distinctive detail is a continuous half-turn twist along the upper crest where the outer face flows into the inner curve.",
+    "rendering": "Soft 3D satin-matte sculptural ceramic on the outer loop paired with a smooth, grain-free frosted liquid-glass finish along the inner folded surface, lit by clean, airy studio top-light and soft ambient bounce.",
+    "face": "Two calm, shallow upward-curving arc eyes in Obsidian Ink resting cleanly across the smooth upper brow, with no mouth.",
+    "colors": "Tonal Mist (#f8f9fc) and Pure White (#ffffff) across the outer sculptural arch, Cool Hairline (#e6eaf0) soft edge shading, vivid Gemini Blue (#3186ff) transitioning into Frontier Cyan (#2daeb8) along the luminous inner folded curve, and Obsidian Ink (#121317) for the arc eyes.",
+    "id": "r1-2",
+    "round": 1,
+    "createdAt": "2026-11-28T22:19:14.934Z",
+    "file": "brand/mascot/candidates/r1-2.png",
+    "raw": "brand/mascot/candidates/r1-2.raw.jpg"
+  },
+  {
+    "name": "Lark",
+    "concept": "A poised, simplified sky-bird character that embodies Google DeepMind's airy, horizon-scanning scientific optimism.",
+    "why": "A calm, buoyant bird naturally belongs in the bright blue atmospheric sky of Google DeepMind's homepage and captures the lab's ambitious drive to explore new frontiers for humanity. Its crisp dark crown and bright body mirror the exact visual contrast of Obsidian Ink headlines and solid pill buttons placed over luminous white and blue surfaces.",
+    "personality": "Clear-eyed, buoyant, and poised, looking steadily toward the horizon to guide frontier discoveries in service of humanity.",
+    "form": "A compact, plump teardrop-shaped bird with a broad rounded chest, a smoothly domed head, and wings tucked cleanly into an unbroken oval torso that tapers back into a short, slightly lifted rounded tail. Its single distinctive detail is a single soft crescent wing crease curving gently along its flank.",
+    "rendering": "Crisp flat-luminous vector illustration with smooth, grain-free atmospheric gradient blends and delicate frosted-glass edge translucency, matching the clean geometric precision of Google Sans Flex and the site's light fields.",
+    "face": "Two attentive circular dot eyes in Pure White set cleanly into the dark crown, flanking a tiny smooth rounded triangular beak in Gemini Blue.",
+    "colors": "Obsidian Ink (#121317) for the smooth domed head-cap, Pure White (#ffffff) for the circular dot eyes and airy chest, Tonal Mist (#f8f9fc) blending into vivid Gemini Blue (#3186ff) and Frontier Cyan (#2daeb8) across the swept wing and tail, Cool Hairline (#e6eaf0) along the subtle wing crease, and Gemini Blue (#3186ff) for the tiny rounded beak.",
+    "id": "r1-3",
+    "round": 1,
+    "createdAt": "2026-11-28T22:19:14.934Z",
+    "file": "brand/mascot/candidates/r1-3.png",
+    "raw": "brand/mascot/candidates/r1-3.raw.jpg"
+  }
+]

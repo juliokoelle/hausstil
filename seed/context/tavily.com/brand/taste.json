@@ -1,0 +1,218 @@
+{
+  "pairs": [
+    {
+      "axis": "tone",
+      "ask": "Which voice feels more like you?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Calm",
+          "description": "Uses calm, plain language that states capabilities directly without hype.",
+          "rule": "Write neutral, declarative copy with 0 exclamation marks, 0 superlatives, and sentences under 16 words.",
+          "preview": {
+            "headline": "Reliable web access for AI agents",
+            "sub": "Retrieve live web data, extract relevant content, and return structured chunks for factual reasoning.",
+            "cta": "Read the docs",
+            "bullets": [],
+            "bg": "#fffcf6",
+            "text": "#3c3a39",
+            "accent": "#1f1e1e",
+            "font": "'Suisse Intl', system-ui, sans-serif",
+            "radius": 10,
+            "weight": 500,
+            "size": 28,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        },
+        {
+          "id": "b",
+          "label": "Bold",
+          "description": "Uses bold, energetic phrasing with strong verbs to project confidence.",
+          "rule": "Lead headlines and CTAs with active imperative verbs, emphasize direct outcomes, and eliminate passive or hedging phrasing.",
+          "preview": {
+            "headline": "Power your agents with live web truth",
+            "sub": "Stop hallucinations fast with real-time retrieval, clean extraction, and model-ready chunks built for AI.",
+            "cta": "Start building now",
+            "bullets": [],
+            "bg": "#fffcf6",
+            "text": "#3c3a39",
+            "accent": "#1f1e1e",
+            "font": "'Suisse Intl', system-ui, sans-serif",
+            "radius": 10,
+            "weight": 800,
+            "size": 36,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        }
+      ]
+    },
+    {
+      "axis": "density",
+      "ask": "How much should one screen say?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Airy",
+          "description": "Presents a single focused message with generous breathing room and no bullets.",
+          "rule": "Include 0 bullet points, keep subtext to 1 sentence of at most 12 words, and maintain at least 24px internal card padding.",
+          "preview": {
+            "headline": "Live web data, structured for models",
+            "sub": "Give your AI agents clean, factual context from the live web.",
+            "cta": "Explore Tavily",
+            "bullets": [],
+            "bg": "#fffcf6",
+            "text": "#3c3a39",
+            "accent": "#1f1e1e",
+            "font": "'Suisse Intl', system-ui, sans-serif",
+            "radius": 10,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        },
+        {
+          "id": "b",
+          "label": "Dense",
+          "description": "Packs three concrete technical capabilities into scannable bullets for quick evaluation.",
+          "rule": "Include exactly 3 concise bullet points of 4 to 7 words each, listing verifiable product behaviors with 8px vertical spacing.",
+          "preview": {
+            "headline": "The web access layer for AI agents",
+            "sub": "Built to ground agent reasoning in real-time web facts.",
+            "cta": "View API specs",
+            "bullets": [
+              "Retrieves live web data on demand",
+              "Extracts relevant page content cleanly",
+              "Returns structured, model-ready text chunks"
+            ],
+            "bg": "#fffcf6",
+            "text": "#3c3a39",
+            "accent": "#1f1e1e",
+            "font": "'Suisse Intl', system-ui, sans-serif",
+            "radius": 10,
+            "weight": 600,
+            "size": 24,
+            "density": "dense",
+            "fill": "restrained"
+          }
+        }
+      ]
+    },
+    {
+      "axis": "shape",
+      "ask": "Which shapes feel like you?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Soft",
+          "description": "Uses generously rounded corners on the card and button for a softer feel.",
+          "rule": "Set card border-radius to 20px–24px, button border-radius to 9999px, and avoid sharp 90-degree corners.",
+          "preview": {
+            "headline": "Web context agents can trust",
+            "sub": "Tavily retrieves live pages, extracts key content, and chunks it for accurate model reasoning.",
+            "cta": "Get API key",
+            "bullets": [],
+            "bg": "#fffcf6",
+            "text": "#3c3a39",
+            "accent": "#1f1e1e",
+            "font": "'Suisse Intl', system-ui, sans-serif",
+            "radius": 22,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        },
+        {
+          "id": "b",
+          "label": "Crisp",
+          "description": "Uses sharp, crisp corners on the card and button for technical precision.",
+          "rule": "Set card border-radius to 0px–2px, button border-radius to 0px–2px, and apply crisp 1px solid borders.",
+          "preview": {
+            "headline": "Web context agents can trust",
+            "sub": "Tavily retrieves live pages, extracts key content, and chunks it for accurate model reasoning.",
+            "cta": "Get API key",
+            "bullets": [],
+            "bg": "#fffcf6",
+            "text": "#3c3a39",
+            "accent": "#1f1e1e",
+            "font": "'Suisse Intl', system-ui, sans-serif",
+            "radius": 2,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        }
+      ]
+    },
+    {
+      "axis": "color",
+      "ask": "How much color do you show?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Restrained",
+          "description": "Keeps the card surface neutral and reserves the brand color strictly for the button.",
+          "rule": "Use a #FFFFFF or #F8FAFC card surface, #0F172A text, a 1px #E2E8F0 border, and apply the brand color only to the CTA button.",
+          "preview": {
+            "headline": "Factual web retrieval for AI",
+            "sub": "Deliver clean, chunked live web content so agents reason without hallucinating.",
+            "cta": "Try Tavily",
+            "bullets": [],
+            "bg": "#fffcf6",
+            "text": "#3c3a39",
+            "accent": "#1f1e1e",
+            "font": "'Suisse Intl', system-ui, sans-serif",
+            "radius": 10,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        },
+        {
+          "id": "b",
+          "label": "Vivid",
+          "description": "Fills the entire card background with the brand color for high visual impact.",
+          "rule": "Fill 100% of the card surface with the primary brand color, set body text to #FFFFFF, and style the CTA as #FFFFFF with brand-colored text.",
+          "preview": {
+            "headline": "Factual web retrieval for AI",
+            "sub": "Deliver clean, chunked live web content so agents reason without hallucinating.",
+            "cta": "Try Tavily",
+            "bullets": [],
+            "bg": "#fffcf6",
+            "text": "#3c3a39",
+            "accent": "#1f1e1e",
+            "font": "'Suisse Intl', system-ui, sans-serif",
+            "radius": 10,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "vivid"
+          }
+        }
+      ]
+    }
+  ],
+  "picks": [
+    {
+      "axis": "tone",
+      "optionId": "a"
+    },
+    {
+      "axis": "density",
+      "optionId": "a"
+    },
+    {
+      "axis": "shape",
+      "optionId": "a"
+    },
+    {
+      "axis": "color",
+      "optionId": "a"
+    }
+  ]
+}

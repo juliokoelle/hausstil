@@ -1,0 +1,218 @@
+{
+  "pairs": [
+    {
+      "axis": "tone",
+      "ask": "Which voice feels more like you?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Calm",
+          "description": "Uses calm, plain, and understated language without promotional hype.",
+          "rule": "Write headlines and body copy in plain declarative sentences; avoid exclamation marks, superlatives, and action-heavy verbs.",
+          "preview": {
+            "headline": "Reliable tools for business communication.",
+            "sub": "Connect voice, messaging, and video in one platform alongside identity verification and contact center software.",
+            "cta": "Learn more",
+            "bullets": [],
+            "bg": "#ffffff",
+            "text": "#313131",
+            "accent": "#000000",
+            "font": "'system-ui', system-ui, sans-serif",
+            "radius": 0,
+            "weight": 500,
+            "size": 28,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        },
+        {
+          "id": "b",
+          "label": "Bold",
+          "description": "Uses bold, energetic, and confident language to drive immediate momentum.",
+          "rule": "Lead with strong action verbs in headlines and CTAs, emphasizing enterprise scale and unified platform power.",
+          "preview": {
+            "headline": "Power every customer conversation globally.",
+            "sub": "Unite APIs, contact centers, and fraud prevention to transform voice, video, and messaging at scale.",
+            "cta": "Start building",
+            "bullets": [],
+            "bg": "#ffffff",
+            "text": "#313131",
+            "accent": "#000000",
+            "font": "'system-ui', system-ui, sans-serif",
+            "radius": 0,
+            "weight": 800,
+            "size": 36,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        }
+      ]
+    },
+    {
+      "axis": "density",
+      "ask": "How much should one screen say?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Airy",
+          "description": "Focuses on a single core message with generous whitespace and zero bullet points.",
+          "rule": "Limit the card to 1 headline, 1 subheadline under 16 words, 1 CTA, and 0 bullets with at least 24px vertical spacing.",
+          "preview": {
+            "headline": "One platform for business communication.",
+            "sub": "Bring Communications APIs, unified communications, and contact center software together for your global enterprise.",
+            "cta": "Explore platform",
+            "bullets": [],
+            "bg": "#ffffff",
+            "text": "#313131",
+            "accent": "#000000",
+            "font": "'system-ui', system-ui, sans-serif",
+            "radius": 0,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        },
+        {
+          "id": "b",
+          "label": "Dense",
+          "description": "Packs multiple concrete platform capabilities into scannable bullet points for quick evaluation.",
+          "rule": "Include exactly 3 concise bullet points (max 7 words each) listing verified platform capabilities alongside the headline, subheadline, and CTA.",
+          "preview": {
+            "headline": "Complete enterprise communications and security.",
+            "sub": "Combine core communication channels with built-in network data and security tools.",
+            "cta": "View capabilities",
+            "bullets": [
+              "Communications APIs and unified communications",
+              "Voice, messaging, chat, and video channels",
+              "Fraud prevention and identity verification"
+            ],
+            "bg": "#ffffff",
+            "text": "#313131",
+            "accent": "#000000",
+            "font": "'system-ui', system-ui, sans-serif",
+            "radius": 0,
+            "weight": 600,
+            "size": 24,
+            "density": "dense",
+            "fill": "restrained"
+          }
+        }
+      ]
+    },
+    {
+      "axis": "shape",
+      "ask": "Which shapes feel like you?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Soft",
+          "description": "Applies soft, generously rounded corners to create an approachable, modern card container.",
+          "rule": "Set the card container border-radius to 24px and the CTA button border-radius to 9999px.",
+          "preview": {
+            "headline": "Connect across voice, video, and chat.",
+            "sub": "Use Vonage Communications APIs and contact center software with built-in mobile network data.",
+            "cta": "See solutions",
+            "bullets": [],
+            "bg": "#ffffff",
+            "text": "#313131",
+            "accent": "#000000",
+            "font": "'system-ui', system-ui, sans-serif",
+            "radius": 22,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        },
+        {
+          "id": "b",
+          "label": "Crisp",
+          "description": "Uses crisp, sharp corners to convey technical precision and structured clarity.",
+          "rule": "Set the card container border-radius to 0px (max 2px) and the CTA button border-radius to 0px.",
+          "preview": {
+            "headline": "Connect across voice, video, and chat.",
+            "sub": "Use Vonage Communications APIs and contact center software with built-in mobile network data.",
+            "cta": "See solutions",
+            "bullets": [],
+            "bg": "#ffffff",
+            "text": "#313131",
+            "accent": "#000000",
+            "font": "'system-ui', system-ui, sans-serif",
+            "radius": 2,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        }
+      ]
+    },
+    {
+      "axis": "color",
+      "ask": "How much color do you show?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Restrained",
+          "description": "Keeps the card background neutral and reserves the brand accent strictly for the primary button.",
+          "rule": "Use a #FFFFFF or #F8F9FA card background with #111111 text, applying the brand color exclusively to the CTA button fill.",
+          "preview": {
+            "headline": "Secure global communication in one place.",
+            "sub": "Deliver unified communications, contact center tools, and identity verification from a single enterprise platform.",
+            "cta": "Get started",
+            "bullets": [],
+            "bg": "#ffffff",
+            "text": "#313131",
+            "accent": "#000000",
+            "font": "'system-ui', system-ui, sans-serif",
+            "radius": 0,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        },
+        {
+          "id": "b",
+          "label": "Vivid",
+          "description": "Fills the entire card surface with the brand color for high visual impact.",
+          "rule": "Fill 100% of the card background with the primary brand color, pairing it with #FFFFFF text and a high-contrast inverted CTA button.",
+          "preview": {
+            "headline": "Secure global communication in one place.",
+            "sub": "Deliver unified communications, contact center tools, and identity verification from a single enterprise platform.",
+            "cta": "Get started",
+            "bullets": [],
+            "bg": "#ffffff",
+            "text": "#313131",
+            "accent": "#000000",
+            "font": "'system-ui', system-ui, sans-serif",
+            "radius": 0,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "vivid"
+          }
+        }
+      ]
+    }
+  ],
+  "picks": [
+    {
+      "axis": "tone",
+      "optionId": "a"
+    },
+    {
+      "axis": "density",
+      "optionId": "a"
+    },
+    {
+      "axis": "shape",
+      "optionId": "b"
+    },
+    {
+      "axis": "color",
+      "optionId": "a"
+    }
+  ]
+}

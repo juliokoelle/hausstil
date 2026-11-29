@@ -1,0 +1,27 @@
+{
+  "hero": {
+    "eyebrow": "/web access for agents",
+    "headline": "Live web search and extraction for AI agents",
+    "sub": "Retrieve structured, chunked web data so software systems reason over facts.",
+    "cta": "Explore API docs"
+  },
+  "social": {
+    "headline": "Structured web retrieval built for production AI agents",
+    "body": "Tavily extracts live web content and chunks it for models. Security layers block PII leakage and prompt injection.",
+    "tag": "/retrieval-stack"
+  },
+  "email": {
+    "subject": "Structured web retrieval for production AI agents",
+    "preheader": "Use search, extract, crawl, and research endpoints with predictable latency.",
+    "headline": "Grounded web context without model hallucinations",
+    "body": "Tavily retrieves live web data and returns chunked content for models. Validation layers block PII leakage, prompt injection, and malicious sources.",
+    "cta": "Read the docs"
+  },
+  "key": "3e846a70924cf4a9",
+  "version": "1.1",
+  "check": {
+    "verdict": "on-brand",
+    "fit": 82,
+    "summary": "Verdict: on-brand. Exact checks 100/100. Tone and fit 82/100 (confidence 0.88): All three pieces omit verifiable metrics, benchmark rankings, rate limits, and credit pricing, leaving claims like 'predictable latency' and 'without model hallucinations' unsubstantiated against the 'Evidence-driven' trait and metric-backed prose rule. Fix: Add concrete proof points—such as p95 latency figures, Company Search Benchmark results, customer metrics, or explicit per-request credit costs—especially in the email body and landing hero. The lowercase slash-prefixed label '/retrieval-stack' is placed at the end of the post like a hashtag instead of introducing a section or opening the copy as an eyebrow. Fix: Move '/retrieval-stack' to the top as a lead-in eyebrow before the headline, or remove it if the social format does not use section eyebrows. Under the heading 'Grounded web context without model hallucinations', the copy runs two sentences totaling 21 words, exceeding the rule to keep subtext to 1 sentence of at most 12 words. Fix: Condense the subtext under that heading into a single declarative sentence of 12 words or fewer, or separate the security validation detail into its own labeled section."
+  }
+}

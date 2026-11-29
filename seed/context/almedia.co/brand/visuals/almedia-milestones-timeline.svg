@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" width="640" height="160" role="img" aria-labelledby="dv9dc44d-t dv9dc44d-d" font-family="'DM Sans', Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dv9dc44d-t">Almedia milestones</title>
+<desc id="dv9dc44d-d">Timeline: Almedia milestones. 4 events from 2020 to 2026: 2020: Founded in Berlin without VC; 2025: FT1000: 3rd fastest-growing European company; 2026: #1 AppsFlyer Global iOS Gaming platform; 2026: Freecash reaches #2 US App Store.</desc>
+<rect width="640" height="160" fill="#ffffff" data-role="background"/>
+<!--Title--><g data-part="title" data-role="title"><title>Title</title>
+<text x="320" y="31.4" font-size="15" font-weight="500" fill="#0c2a4b" text-anchor="middle" data-role="title">Almedia milestones</text>
+</g>
+<g transform="translate(20 78)"><!--Time axis--><g data-part="x-axis" data-role="axis"><title>Time axis</title>
+<path d="M0 0L594 0" fill="none" stroke="#0c2a4b" stroke-width="1.5"/>
+<path d="M600 0L593 2.75L593 -2.75Z" fill="#0c2a4b"/>
+</g><!--2020: Founded in Berlin without VC--><circle cx="75" cy="0" r="4.5" fill="#0021f3" stroke="#0c2a4b" stroke-width="1" data-part="founded-in-berlin-without-vc" data-role="point"><title>2020: Founded in Berlin without VC</title></circle><!--2025: FT1000: 3rd fastest-growing European company--><circle cx="225" cy="0" r="4.5" fill="#0021f3" stroke="#0c2a4b" stroke-width="1" data-part="ft1000-3rd-fastest-growing-european-company" data-role="point"><title>2025: FT1000: 3rd fastest-growing European company</title></circle><!--2026: #1 AppsFlyer Global iOS Gaming platform--><circle cx="375" cy="0" r="4.5" fill="#0021f3" stroke="#0c2a4b" stroke-width="1" data-part="1-appsflyer-global-ios-gaming-platform" data-role="point"><title>2026: #1 AppsFlyer Global iOS Gaming platform</title></circle><!--2026: Freecash reaches #2 US App Store--><circle cx="525" cy="0" r="4.5" fill="#0021f3" stroke="#0c2a4b" stroke-width="1" data-part="freecash-reaches-2-us-app-store" data-role="point"><title>2026: Freecash reaches #2 US App Store</title></circle><!--2020: Founded in Berlin without VC--><g data-part="founded-in-berlin-without-vc" data-role="value"><title>2020: Founded in Berlin without VC</title>
+<text x="75" y="-9.03" font-size="11" fill="#61758a" text-anchor="middle" data-role="value">2020</text>
+</g><!--2020: Founded in Berlin without VC--><g data-part="founded-in-berlin-without-vc" data-role="label"><title>2020: Founded in Berlin without VC</title>
+<text x="75" y="21.97" font-size="11" font-weight="500" fill="#0c2a4b" text-anchor="middle" data-role="label">Founded in</text>
+<text x="75" y="35.97" font-size="11" font-weight="500" fill="#0c2a4b" text-anchor="middle" data-role="label">Berlin without VC</text>
+</g><!--2025: FT1000: 3rd fastest-growing European company--><g data-part="ft1000-3rd-fastest-growing-european-company" data-role="value"><title>2025: FT1000: 3rd fastest-growing European company</title>
+<text x="225" y="-9.03" font-size="11" fill="#61758a" text-anchor="middle" data-role="value">2025</text>
+</g><!--2025: FT1000: 3rd fastest-growing European company--><g data-part="ft1000-3rd-fastest-growing-european-company" data-role="label"><title>2025: FT1000: 3rd fastest-growing European company</title>
+<text x="225" y="21.97" font-size="11" font-weight="500" fill="#0c2a4b" text-anchor="middle" data-role="label">FT1000: 3rd</text>
+<text x="225" y="35.97" font-size="11" font-weight="500" fill="#0c2a4b" text-anchor="middle" data-role="label">fastest-growing</text>
+<text x="225" y="49.97" font-size="11" font-weight="500" fill="#0c2a4b" text-anchor="middle" data-role="label">European company</text>
+</g><!--2026: #1 AppsFlyer Global iOS Gaming platform--><g data-part="1-appsflyer-global-ios-gaming-platform" data-role="value"><title>2026: #1 AppsFlyer Global iOS Gaming platform</title>
+<text x="375" y="-9.03" font-size="11" fill="#61758a" text-anchor="middle" data-role="value">2026</text>
+</g><!--2026: #1 AppsFlyer Global iOS Gaming platform--><g data-part="1-appsflyer-global-ios-gaming-platform" data-role="label"><title>2026: #1 AppsFlyer Global iOS Gaming platform</title>
+<text x="375" y="21.97" font-size="11" font-weight="500" fill="#0c2a4b" text-anchor="middle" data-role="label">#1 AppsFlyer Global</text>
+<text x="375" y="35.97" font-size="11" font-weight="500" fill="#0c2a4b" text-anchor="middle" data-role="label">iOS Gaming platform</text>
+</g><!--2026: Freecash reaches #2 US App Store--><g data-part="freecash-reaches-2-us-app-store" data-role="value"><title>2026: Freecash reaches #2 US App Store</title>
+<text x="525" y="-9.03" font-size="11" fill="#61758a" text-anchor="middle" data-role="value">2026</text>
+</g><!--2026: Freecash reaches #2 US App Store--><g data-part="freecash-reaches-2-us-app-store" data-role="label"><title>2026: Freecash reaches #2 US App Store</title>
+<text x="525" y="21.97" font-size="11" font-weight="500" fill="#0c2a4b" text-anchor="middle" data-role="label">Freecash reaches</text>
+<text x="525" y="35.97" font-size="11" font-weight="500" fill="#0c2a4b" text-anchor="middle" data-role="label">#2 US App Store</text>
+</g></g>
+</svg>

@@ -1,0 +1,82 @@
+{
+  "mascot": {
+    "name": "Aro",
+    "concept": "A soft-cornered little standing house character born directly from the pitched-roof silhouette of the capital A in Arbio's wordmark.",
+    "personality": "Aro keeps every apartment guest-ready and every revenue forecast clear, welcoming people in without ever getting in the way.",
+    "why": "The Arbio wordmark already hides a distinctive flat-peaked gable house inside its first letter, making Aro an unmistakable visual extension of the brand rather than an added decoration. Its calm, airy proportions echo the 20px-rounded UI cards and sunlit European apartments Arbio manages for owners and travelers across Europe.",
+    "chosen": "a",
+    "options": [
+      {
+        "id": "a",
+        "name": "Aro",
+        "concept": "A soft-cornered little standing house character born directly from the pitched-roof silhouette of the capital A in Arbio's wordmark.",
+        "why": "The Arbio wordmark already hides a distinctive flat-peaked gable house inside its first letter, making Aro an unmistakable visual extension of the brand rather than an added decoration. Its calm, airy proportions echo the 20px-rounded UI cards and sunlit European apartments Arbio manages for owners and travelers across Europe.",
+        "personality": "Aro keeps every apartment guest-ready and every revenue forecast clear, welcoming people in without ever getting in the way.",
+        "file": "brand/mascot/candidates/r1-1.png"
+      },
+      {
+        "id": "b",
+        "name": "Kleo",
+        "concept": "A softly rounded European apartment key character representing seamless check-ins and full-service property care.",
+        "why": "Managing vacation rentals and handing over reliable, home-like stays across Europe centers on a single universal object: the apartment key. Kleo turns that everyday hospitality symbol into a calm, tactile companion for Arbio's free AI chat portal, owner dashboards, and guest touchpoints.",
+        "personality": "Direct, dependable, and always prepared, Kleo handles the operational details behind every stay so owners earn more and guests feel right at home.",
+        "file": "brand/mascot/candidates/r1-2.png"
+      },
+      {
+        "id": "c",
+        "name": "Mina",
+        "concept": "A calm, perched European house martin inspired by the migratory birds that return reliably to sunlit eaves and plaster homes across Europe.",
+        "why": "European house martins naturally wear Arbio's stark monochrome contrast while symbolizing effortless travel, trustworthy homing instincts, and an elevated view over every property in a portfolio. Mina balances Arbio's data-driven AI revenue management with the warm, airy hospitality guests expect from a thoughtfully run European apartment.",
+        "personality": "Observant and effortlessly composed, Mina spots booking patterns early and guides every guest smoothly to a comfortable stay.",
+        "file": "brand/mascot/candidates/r1-3.png"
+      }
+    ]
+  },
+  "visuals": [
+    {
+      "id": "arbio-full-service-sheet",
+      "title": "Arbio Full Service product overview",
+      "kind": "sheet",
+      "request": "Product sheet diagram of Arbio Full Service: the product name in the center with four feature callouts around it: Operations management: local cleaning and maintenance teams; Guest communication: instant replies in guest language; Pricing management: AI-supported dynamic rate optimization; Accounting and reporting: live transparency via Profit Pilot Dashboard.\n\nAccent color #ddf299 for emphasis. Design system of Arbio: background #161616, cards #212121, secondary #2f2f2f, primary #ffffff, secondary text #939393, text #121212. Fonts: Haas Grot Disp for display, Inter Variable for body text, Monument Grotesk Mono for numbers and code. Corner radius 8px, pill-shaped tags. Tone: Direct, Confident, Pragmatic; calm, airy, soft, restrained.",
+      "basedOn": "Full Service product features (operations management, guest communication and care, pricing management, accounting, reporting), Profit Pilot Dashboard real-time transparency, local teams executing cleaning and maintenance, and instant multilingual guest communication.",
+      "checkScore": 100,
+      "file": "visuals/arbio-full-service-sheet.svg"
+    },
+    {
+      "id": "arbio-full-service-flow",
+      "title": "How Arbio Full Service works",
+      "kind": "flow",
+      "request": "Flowchart of how Arbio Full Service works: Register property under local rules -> Publish listings on booking portals -> Optimize daily rates with AI -> Answer guest inquiries in seconds -> Coordinate cleaning and key handover -> Review live performance and statements.\n\nAccent color #ddf299 for emphasis. Design system of Arbio: background #161616, cards #212121, secondary #2f2f2f, primary #ffffff, secondary text #939393, text #121212. Fonts: Haas Grot Disp for display, Inter Variable for body text, Monument Grotesk Mono for numbers and code. Corner radius 8px, pill-shaped tags. Tone: Direct, Confident, Pragmatic; calm, airy, soft, restrained.",
+      "basedOn": "Berlin Full-Service Local Management workflow (municipal registration, Airbnb and Booking.com listings, dynamic pricing, cleaning and key handover coordination, financial statements and live access), instant guest replies, and Profit Pilot Dashboard tracking.",
+      "checkScore": 100,
+      "file": "visuals/arbio-full-service-flow.svg"
+    },
+    {
+      "id": "vacation-rental-matrix",
+      "title": "Arbio positioning in vacation rental management",
+      "kind": "matrix",
+      "request": "2x2 matrix of vacation rental management, horizontal axis from software tools to full-service teams, vertical axis from standard workflows to AI-native automation: Arbio top right; HostEasy upper right; Atlia bottom right; Hostaway bottom left.\n\nAccent color #ddf299 for emphasis. Design system of Arbio: background #161616, cards #212121, secondary #2f2f2f, primary #ffffff, secondary text #939393, text #121212. Fonts: Haas Grot Disp for display, Inter Variable for body text, Monument Grotesk Mono for numbers and code. Corner radius 8px, pill-shaped tags. Tone: Direct, Confident, Pragmatic; calm, airy, soft, restrained.",
+      "basedOn": "Arbio positioning as a full-stack AI-native operating system with local hospitality teams, alongside competitor profiles for HostEasy (AI and human teams for guest communication and cleaner coordination), Atlia (short-term rental management services), and Hostaway (software alternative to Arbio Portal).",
+      "checkScore": 100,
+      "file": "visuals/vacation-rental-matrix.svg"
+    },
+    {
+      "id": "arbio-europe-map",
+      "title": "Arbio European headquarters and operating markets",
+      "kind": "map",
+      "request": "Map of Europe marking Berlin, Germany as company headquarters and local market; Bavaria, Germany as managed property region; Vienna, Austria as guest apartment and licensed market; United Kingdom as licensed hospitality market.\n\nAccent color #ddf299 for emphasis. Design system of Arbio: background #161616, cards #212121, secondary #2f2f2f, primary #ffffff, secondary text #939393, text #121212. Fonts: Haas Grot Disp for display, Inter Variable for body text, Monument Grotesk Mono for numbers and code. Corner radius 8px, pill-shaped tags. Tone: Direct, Confident, Pragmatic; calm, airy, soft, restrained.",
+      "basedOn": "Headquarters in Berlin, Germany and Berlin Full-Service Local Management, commercial hospitality licences across Germany, Austria, and the UK, property owner Andrea K. in Bavaria, and guest Rebecca in Vienna.",
+      "checkScore": 100,
+      "file": "visuals/arbio-europe-map.svg"
+    },
+    {
+      "id": "arbio-users-network",
+      "title": "Who uses Arbio and for what",
+      "kind": "infographic",
+      "request": "Network diagram of who uses Arbio for what, with Arbio in the center: Property owners -> delegate operations and boost yield; Property managers -> scale portfolios or plan succession; Leisure and business travelers -> stay in equipped European apartments. Named customers: Andrea K., Markus W., Hendrik Kuhlmann, Rebecca, Maria.\n\nAccent color #ddf299 for emphasis. Design system of Arbio: background #161616, cards #212121, secondary #2f2f2f, primary #ffffff, secondary text #939393, text #121212. Fonts: Haas Grot Disp for display, Inter Variable for body text, Monument Grotesk Mono for numbers and code. Corner radius 8px, pill-shaped tags. Tone: Direct, Confident, Pragmatic; calm, airy, soft, restrained.",
+      "basedOn": "Ideal customer groups (vacation property owners, short-term rental property managers using partnership or succession, and leisure or business travelers using Arbio Guest Apartments) and the five named customers.",
+      "checkScore": 100,
+      "file": "visuals/arbio-users-network.svg"
+    }
+  ]
+}

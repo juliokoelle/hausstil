@@ -1,0 +1,445 @@
+{
+  "identity": {
+    "slug": "distillabs",
+    "name": "distil labs",
+    "oneLine": "Automated post-training platform turning data and traces into fast, private specialist small models.",
+    "audience": "AI engineers, ML teams, and technical founders replacing costly general-purpose LLM APIs with fast, private, task-specific small language models.",
+    "sourceUrl": "https://distillabs.ai/",
+    "extends": null
+  },
+  "tokens": {
+    "colors": [
+      {
+        "hex": "#10131b",
+        "name": "Obsidian Canvas",
+        "role": "background",
+        "usage": "Primary page canvas background (--bg) and dark label text on filled accent buttons (--on-fill).",
+        "source": "site"
+      },
+      {
+        "hex": "#1c1f26",
+        "name": "Slate Surface",
+        "role": "surface",
+        "usage": "Elevated dark container, card, and panel backgrounds (--surface).",
+        "source": "site"
+      },
+      {
+        "hex": "#142038",
+        "name": "Deep Navy",
+        "role": "secondary",
+        "usage": "Secondary dark blue section surfaces and cool dark anchor for hero gradient visuals (--navy).",
+        "source": "site"
+      },
+      {
+        "hex": "#99c7ff",
+        "name": "Ice Blue",
+        "role": "primary",
+        "usage": "Primary CTA pill fills, outlined CTA button borders, and navigation wordmark color (--accent).",
+        "source": "site"
+      },
+      {
+        "hex": "#eb6748",
+        "name": "Ember Coral",
+        "role": "accent",
+        "usage": "High-contrast warm accent used in hero gradient artwork and focal highlights (--ember).",
+        "source": "site"
+      },
+      {
+        "hex": "#ffffff",
+        "name": "Pure Ink",
+        "role": "text",
+        "usage": "Primary headings, body copy, navigation links, outlined button labels, and schematic linework (--ink).",
+        "source": "site"
+      },
+      {
+        "hex": "#a3a3a3",
+        "name": "Muted Ash",
+        "role": "muted",
+        "usage": "Secondary metadata, subdued labels, and low-emphasis supporting text (--ink-muted).",
+        "source": "site"
+      },
+      {
+        "hex": "#282b32",
+        "name": "Grid Hairline",
+        "role": "border",
+        "usage": "1px structural dividers, navigation bottom border, and inset card outlines (--grid).",
+        "source": "site"
+      }
+    ],
+    "typography": {
+      "families": [
+        {
+          "name": "PP Neue Machina-dd47409f0955f9fa",
+          "role": "heading",
+          "fallback": "Arial, sans-serif, ui-sans-serif, system-ui, sans-serif"
+        },
+        {
+          "name": "TT Commons Classic-2942f37aa6c881be",
+          "role": "body",
+          "fallback": "Arial, sans-serif, ui-sans-serif, system-ui, sans-serif"
+        },
+        {
+          "name": "ui-monospace",
+          "role": "mono",
+          "fallback": "SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace"
+        }
+      ],
+      "scale": [
+        {
+          "name": "h1",
+          "sizePx": 61.92,
+          "weight": 400,
+          "lineHeight": 1.04,
+          "letterSpacing": "-0.6192px"
+        },
+        {
+          "name": "h2",
+          "sizePx": 44,
+          "weight": 400,
+          "lineHeight": 1.12,
+          "letterSpacing": "normal"
+        },
+        {
+          "name": "h3",
+          "sizePx": 36,
+          "weight": 400,
+          "lineHeight": 1.08,
+          "letterSpacing": "normal"
+        },
+        {
+          "name": "body",
+          "sizePx": 21,
+          "weight": 400,
+          "lineHeight": 1.4,
+          "letterSpacing": "normal"
+        },
+        {
+          "name": "small",
+          "sizePx": 14,
+          "weight": 400,
+          "lineHeight": 1.43,
+          "letterSpacing": "normal"
+        },
+        {
+          "name": "caption",
+          "sizePx": 12,
+          "weight": 400,
+          "lineHeight": 1.33,
+          "letterSpacing": "normal"
+        }
+      ]
+    },
+    "spacing": {
+      "basePx": 4,
+      "scale": [
+        4,
+        8,
+        12,
+        16,
+        22,
+        32,
+        48,
+        72
+      ]
+    },
+    "radii": {
+      "smallPx": 4,
+      "mediumPx": 14,
+      "largePx": 14,
+      "pill": true
+    },
+    "gradients": [],
+    "material": {
+      "glass": false,
+      "grain": true
+    },
+    "motion": {
+      "easing": [
+        {
+          "name": "default",
+          "value": "cubic-bezier(0.4, 0, 0.2, 1)"
+        },
+        {
+          "name": "standard",
+          "value": "ease"
+        },
+        {
+          "name": "exit",
+          "value": "ease-out"
+        },
+        {
+          "name": "emphasized",
+          "value": "cubic-bezier(0.6, 0.1, 0.2, 1)"
+        }
+      ],
+      "durationsMs": [
+        {
+          "name": "fast",
+          "ms": 150
+        },
+        {
+          "name": "base",
+          "ms": 200
+        },
+        {
+          "name": "moderate",
+          "ms": 350
+        },
+        {
+          "name": "slow",
+          "ms": 450
+        }
+      ],
+      "principle": "Crisp, utilitarian 150ms–200ms state transitions paired with calm orbital motion that reinforces technical precision without visual distraction."
+    }
+  },
+  "assets": {
+    "logos": [
+      {
+        "kind": "svg",
+        "svg": "<svg width=\"185\" height=\"24\" viewBox=\"0 0 123 16\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-label=\"distil labs\" role=\"img\"><path d=\"M4.90323 15.4322C1.52258 15.4322 0.103226 12.9289 0.103226 9.987C0.103226 7.04506 1.52258 4.56764 4.90323 4.56764C8.28387 4.56764 8.28387 5.65151 8.87742 6.73538V0.0515137H12.4129V15.2257H8.87742V13.2386C8.23226 14.4257 7.07097 15.4322 4.90323 15.4322ZM3.63871 9.987C3.63871 11.5612 4.61936 12.3096 6.27097 12.3096C7.92258 12.3096 8.85161 11.5354 8.85161 9.987C8.85161 8.43861 7.87097 7.69022 6.27097 7.69022C4.67097 7.69022 3.63871 8.46442 3.63871 9.987ZM14.1677 15.2257V12.1031H17.1097V7.89668H14.5548V4.77409H18.5806C19.7161 4.77409 20.3871 5.34184 20.3871 6.50313V12.1031H23.329V15.2257H14.1935H14.1677ZM16.4129 2.09022C16.4129 0.903127 17.2129 0.309578 18.4774 0.309578C19.7419 0.309578 20.5935 0.87732 20.5935 2.09022C20.5935 3.30313 19.7161 3.87087 18.4774 3.87087C17.2387 3.87087 16.4129 3.30313 16.4129 2.09022ZM29.9097 15.4322C26.2452 15.4322 24.3871 14.0902 24.3871 11.458H27.9484C27.9484 12.4902 28.5677 12.9547 30.0129 12.9547C31.4581 12.9547 31.4065 12.7225 31.4065 12.2322C31.4065 11.7418 31.1484 11.6644 30.6323 11.5096L27.3548 10.6322C26.2452 10.3483 24.7226 9.54829 24.7226 7.69022C24.7226 5.83216 26.529 4.59345 29.5226 4.59345C32.5161 4.59345 34.8387 5.88377 34.8387 8.4128H31.3032C31.3032 7.53538 30.7613 7.07087 29.5484 7.07087C28.3355 7.07087 28.2581 7.32893 28.2581 7.74184C28.2581 8.15474 28.6194 8.36119 29.2903 8.51603L31.7161 9.08377C33.3936 9.47087 34.9677 10.2709 34.9677 12.2838C34.9677 14.2967 33.3419 15.4322 29.9355 15.4322H29.9097ZM45.8323 12.1031V15.2257H40.2065C39.0452 15.2257 38.4 14.5805 38.4 13.4193V7.89668H35.871V4.77409H38.4V2.91603L41.9355 1.80635V4.77409H45.3936V7.89668H41.9355V12.1289H45.8065L45.8323 12.1031ZM47.3807 15.2257V12.1031H50.3226V7.89668H47.7677V4.77409H51.7936C52.929 4.77409 53.6 5.34184 53.6 6.50313V12.1031H56.5419V15.2257H47.4065H47.3807ZM49.6258 2.09022C49.6258 0.903127 50.4258 0.309578 51.6903 0.309578C52.9548 0.309578 53.8065 0.87732 53.8065 2.09022C53.8065 3.30313 52.929 3.87087 51.6903 3.87087C50.4516 3.87087 49.6258 3.30313 49.6258 2.09022ZM57.729 15.2257V12.1031H60.6194V3.14829H58.0903V0.0515137H62.3742C63.5097 0.0515137 64.1548 0.645062 64.1548 1.78055V12.1031H67.0452V15.2257H57.7032H57.729ZM74.0387 15.2257V12.1031H76.929V3.14829H74.4V0.0515137H78.6839C79.8194 0.0515137 80.4645 0.645062 80.4645 1.78055V12.1031H83.3549V15.2257H74.0129H74.0387ZM84.5678 12.387C84.5678 10.5805 85.6258 9.49668 88.8258 9.16119L92 8.7999C92 7.71603 91.4581 7.27732 90.0645 7.27732C88.671 7.27732 88.1807 7.81926 88.1548 8.74829H84.8258C84.8774 6.0128 87.3549 4.56764 90.2194 4.56764C93.0839 4.56764 95.5613 5.85797 95.5613 9.23861V12.1031H97.0581V15.2257H94.6581C93.6516 15.2257 93.0581 14.658 93.0581 13.6257V12.5676C92.5936 14.116 91.4581 15.4064 88.4387 15.4064C85.4194 15.4064 84.5678 13.4193 84.5678 12.3612V12.387ZM88.0258 11.7676C88.0258 12.4386 88.6452 12.6193 89.3161 12.6193C90.7871 12.6193 91.9742 11.8451 91.9742 10.5805L89.4452 10.9418C88.5161 11.0967 88 11.1999 88 11.7676H88.0258ZM98.5548 15.2257V0.0515137H102.09V6.787C102.658 5.70313 103.768 4.56764 106.065 4.56764C109.445 4.56764 110.865 7.04506 110.865 9.987C110.865 12.9289 109.445 15.4322 106.065 15.4322C102.684 15.4322 102.735 14.4257 102.09 13.2128V15.2257H98.5548ZM102.116 9.987C102.116 11.6128 102.994 12.3096 104.697 12.3096C106.4 12.3096 107.329 11.587 107.329 9.987C107.329 8.387 106.426 7.69022 104.697 7.69022C102.968 7.69022 102.116 8.387 102.116 9.987ZM117.806 15.4322C114.142 15.4322 112.284 14.0902 112.284 11.458H115.845C115.845 12.4902 116.465 12.9547 117.91 12.9547C119.355 12.9547 119.303 12.7225 119.303 12.2322C119.303 11.7418 119.045 11.6644 118.529 11.5096L115.252 10.6322C114.142 10.3483 112.619 9.54829 112.619 7.69022C112.619 5.83216 114.426 4.59345 117.419 4.59345C120.413 4.59345 122.735 5.88377 122.735 8.4128H119.2C119.2 7.53538 118.658 7.07087 117.445 7.07087C116.232 7.07087 116.155 7.32893 116.155 7.74184C116.155 8.15474 116.516 8.36119 117.187 8.51603L119.613 9.08377C121.29 9.47087 122.865 10.2709 122.865 12.2838C122.865 14.2967 121.239 15.4322 117.832 15.4322H117.806Z\" fill=\"currentColor\"></path></svg>",
+        "onBackground": "dark"
+      }
+    ],
+    "mascot": {
+      "name": "Tilo",
+      "personality": "Strips away everything extraneous until only high-accuracy signal remains.",
+      "images": [
+        {
+          "expression": "main",
+          "path": "brand/mascot/candidates/r1-1.png"
+        }
+      ]
+    },
+    "imagery": [
+      "Use heavily film-grained atmospheric gradient canvases blending deep navy (#142038), ice blue (#99c7ff), and warm ember (#eb6748) for hero and CTA visuals instead of stock photography.",
+      "Overlay ultra-clean 1px white (#ffffff) geometric diagrams and circular flywheel schematics directly over grained gradient backdrops to illustrate model training loops.",
+      "Render partner and customer logos strictly in flat monochrome light gray inside uniform 1px #282b32 grid cells.",
+      "Anchor editorial and blog visuals in empirical benchmark charts, CLI snippets, and YAML configuration examples rather than decorative 3D renders."
+    ]
+  },
+  "voice": {
+    "traits": [
+      "empirical",
+      "direct",
+      "engineering-first",
+      "unsentimental",
+      "confident"
+    ],
+    "do": [
+      "Lead with hard benchmarks, exact parameter counts, latency thresholds, and transparent cost calculations.",
+      "Always write the company name in lowercase as 'distil labs', including at the start of sentences.",
+      "Frame value around model ownership, speed, privacy, and measurable accuracy over rented frontier APIs.",
+      "Explain technical pipelines plainly—traces, synthetic data, evals, and quantization—without marketing fluff."
+    ],
+    "dont": [
+      "Never capitalize the brand name as 'Distil Labs' or 'DistilLabs'.",
+      "Avoid vague AI hype adjectives like 'magical', 'revolutionary', or 'next-gen' without benchmark evidence.",
+      "Do not obscure pricing or evaluation assumptions; state hardware, token counts, and test caveats openly.",
+      "Avoid bloated enterprise jargon where concrete engineering verbs ('ship', 'replace', 'retrain', 'own') fit."
+    ],
+    "examples": [
+      "Your harness and data become a model no competitor can rent.",
+      "Knowunity's model scored 93%, against 81% for the API it replaced, at 68% lower cost.",
+      "An auto-research agent builds your first model in 1 day. A retrain takes about 80 minutes.",
+      "Ingest, understand, replace: one loop, and none of it is plumbing you build yourself."
+    ]
+  },
+  "rules": [
+    {
+      "id": "r1",
+      "area": "color",
+      "text": "Use #10131b for the base page canvas, #1c1f26 for elevated card surfaces, and 1px #282b32 borders instead of drop shadows to define hierarchy.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r2",
+      "area": "color",
+      "text": "Style primary CTA pills with #99c7ff fill and #10131b text, and secondary outlined CTA pills with transparent fill, 1px #99c7ff border, and #ffffff text.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r3",
+      "area": "color",
+      "text": "Restrict #eb6748 to warm gradient accents and focal highlights; never apply it to body text or standard UI controls.",
+      "source": "extracted",
+      "confidence": 0.85,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r4",
+      "area": "typography",
+      "text": "Set all H1–H3 headings in PP Neue Machina at weight 400 with tight line heights (1.04–1.12), applying -0.6192px letter-spacing on H1 at 61.92px.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r5",
+      "area": "typography",
+      "text": "Use TT Commons Classic for body copy (21px lead at 1.4 line-height; 16px default UI), navigation links, and weight-500 buttons, and ui-monospace for CLI and YAML code.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r6",
+      "area": "layout",
+      "text": "Constrain primary page sections to 1290px max width with responsive horizontal padding of max(16px, 4vw), 22px grid gaps, and a 72px header bar.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r7",
+      "area": "layout",
+      "text": "Apply 999px pill radii to all action buttons, 14px radii to media and feature cards, and 4px radii strictly to compact micro-badges.",
+      "source": "extracted",
+      "confidence": 0.9,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r8",
+      "area": "imagery",
+      "text": "Use pre-rendered film-grained gradient backdrops (#142038 to #99c7ff to #eb6748) overlaid with 1px #ffffff technical schematics for hero and CTA artwork.",
+      "source": "extracted",
+      "confidence": 0.9,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r9",
+      "area": "imagery",
+      "text": "Display customer and partner logos strictly in flat monochrome gray inside uniform 1px #282b32 grid cells.",
+      "source": "extracted",
+      "confidence": 0.9,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r10",
+      "area": "logo",
+      "text": "Place the lowercase 'distil labs' slab wordmark only on dark surfaces (#10131b or #1c1f26), rendered in #99c7ff in navigation or #ffffff in footers.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r11",
+      "area": "motion",
+      "text": "Keep interactive hover and focus transitions brisk at 150ms–200ms with cubic-bezier(0.4, 0, 0.2, 1) or ease, reserving 350ms–450ms for larger reveals.",
+      "source": "extracted",
+      "confidence": 0.85,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r12",
+      "area": "voice",
+      "text": "Always lowercase the brand name as 'distil labs' and substantiate capability claims with concrete metrics such as accuracy, parameter count, latency, or cost ratio.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r13",
+      "area": "voice",
+      "text": "Lead headlines with strong action verbs and explicitly highlight replacing frontier LLMs with faster, cheaper specialists.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r14",
+      "area": "layout",
+      "text": "Render 0 bullet points, keep total card copy under 25 words, and apply at least 32px internal card padding.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r15",
+      "area": "layout",
+      "text": "Set card container border-radius to 20px-24px and CTA button border-radius to 12px or 9999px.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r16",
+      "area": "color",
+      "text": "Set card background to neutral (#FFFFFF or #F8FAFC) with dark neutral text and apply the brand color exclusively to the CTA button fill.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    }
+  ],
+  "examples": [],
+  "audit": [
+    {
+      "kind": "intentional",
+      "area": "color",
+      "finding": "The dark neutral cluster (#10131b, #1c1f26, #282b32) is an intentional three-tier dark-mode elevation system rather than accidental duplication.",
+      "evidence": "Measured color cluster #1c1f26 (0.791), #282b32 (0.143), and #10131b (0.009) maps one-to-one to CSS tokens --surface, --grid, and --bg.",
+      "suggestion": "Keep all three tokens documented strictly by structural role (canvas, surface, hairline border) so engineers do not interchange them."
+    },
+    {
+      "kind": "drift",
+      "area": "color",
+      "finding": "Secondary gray text and un-tokenized utility shades introduce minor palette sprawl outside the core neutral scale.",
+      "evidence": "Text splits across #d4d4d4 (0.106, --ink-soft) and #a3a3a3 (0.057, --ink-muted), alongside translucent #ffffff1f (0.008) and unused Tailwind defaults --color-green-300 / --color-green-900.",
+      "suggestion": "Standardize secondary copy onto #a3a3a3 (--ink-muted) where contrast allows, name translucent surface overlays explicitly, and remove unused default Tailwind green tokens."
+    },
+    {
+      "kind": "drift",
+      "area": "typography",
+      "finding": "Body and UI typography fragments into nine closely spaced sizes between 12px and 21px.",
+      "evidence": "Measured fontSizes include 12px (0.031), 14px (0.034), 15px (0.092), 16px (0.254), 17px (0.14), 18px (0.139), 19px (0.013), 20px (0.152), and 21px (0.034), with CTAs alternating between 16px and 17px.",
+      "suggestion": "Consolidate body and control sizes to four canonical steps (12px caption, 14px small, 16px UI/body, 21px lead) and eliminate 1px increments."
+    },
+    {
+      "kind": "conflict",
+      "area": "motion",
+      "finding": "Live transition rules diverge from the stylesheet's declared motion tokens.",
+      "evidence": "CSS declares --default-transition-timing-function: cubic-bezier(.4, 0, .2, 1) and 0.15s, but measured elements mostly run generic ease (0.8) across six durations (0.15s, 0.2s, 0.35s, 0.45s, 0.6s, 1.6s) plus a single cubic-bezier(0.6, 0.1, 0.2, 1) (0.025).",
+      "suggestion": "Unify micro-interactions on the declared cubic-bezier(0.4, 0, 0.2, 1) curve at 150ms–200ms and trim ad-hoc durations above 450ms unless tied to continuous orbital animations."
+    },
+    {
+      "kind": "drift",
+      "area": "layout",
+      "finding": "Custom card corner radius competes with a near-duplicate Tailwind radius variable.",
+      "evidence": "Primary --radius is 14px (measured weight 0.469), while Tailwind's --radius-xl is also present at 0.75rem (12px).",
+      "suggestion": "Align --radius-xl to 14px (0.875rem) so all rectangular cards and panels share one exact corner curvature."
+    }
+  ],
+  "taste": [
+    {
+      "axis": "tone",
+      "choice": "b",
+      "label": "Bold",
+      "rule": "Lead headlines with strong action verbs and explicitly highlight replacing frontier LLMs with faster, cheaper specialists."
+    },
+    {
+      "axis": "density",
+      "choice": "a",
+      "label": "Airy",
+      "rule": "Render 0 bullet points, keep total card copy under 25 words, and apply at least 32px internal card padding."
+    },
+    {
+      "axis": "shape",
+      "choice": "a",
+      "label": "Soft",
+      "rule": "Set card container border-radius to 20px-24px and CTA button border-radius to 12px or 9999px."
+    },
+    {
+      "axis": "color",
+      "choice": "a",
+      "label": "Restrained",
+      "rule": "Set card background to neutral (#FFFFFF or #F8FAFC) with dark neutral text and apply the brand color exclusively to the CTA button fill."
+    }
+  ],
+  "version": "1.0",
+  "parentVersion": null,
+  "createdAt": "2026-11-29T07:33:02.704Z"
+}

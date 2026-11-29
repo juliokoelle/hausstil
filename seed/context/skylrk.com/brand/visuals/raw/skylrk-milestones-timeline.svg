@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" width="640" height="160" role="img" aria-labelledby="dvb165e7-t dvb165e7-d" font-family="Saans, 'Helvetica Neue', Helvetica, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dvb165e7-t">SKYLRK milestones</title>
+<desc id="dvb165e7-d">Timeline: SKYLRK milestones. 5 events from Dec 2023 to 18 Sep 2026: Dec 2023: Slides and sneakers first teased; 2024: SKYLRK Holdings founded; 10 Jul 2025: Official launch with inaugural drop; Aug 2026: Audio expansion with wired earbuds; 18 Sep 2026: Reached Drop 12 on Instagram.</desc>
+<rect width="640" height="160" fill="#ffffff" data-role="background"/>
+<!--Title--><g data-part="title" data-role="title"><title>Title</title>
+<text x="320" y="31.4" font-size="15" font-weight="500" fill="#000000" text-anchor="middle" data-role="title">SKYLRK milestones</text>
+</g>
+<g transform="translate(20 85)"><!--Time axis--><g data-part="x-axis" data-role="axis"><title>Time axis</title>
+<path d="M0 0L594 0" fill="none" stroke="#000000" stroke-width="1.5"/>
+<path d="M600 0L593 2.75L593 -2.75Z" fill="#000000"/>
+</g><!--Dec 2023: Slides and sneakers first teased--><circle cx="60" cy="0" r="4.5" fill="#677f90" stroke="#000000" stroke-width="1" data-part="slides-and-sneakers-first-teased" data-role="point"><title>Dec 2023: Slides and sneakers first teased</title></circle><!--2024: SKYLRK Holdings founded--><circle cx="180" cy="0" r="4.5" fill="#677f90" stroke="#000000" stroke-width="1" data-part="skylrk-holdings-founded" data-role="point"><title>2024: SKYLRK Holdings founded</title></circle><!--10 Jul 2025: Official launch with inaugural drop--><circle cx="300" cy="0" r="4.5" fill="#677f90" stroke="#000000" stroke-width="1" data-part="official-launch-with-inaugural-drop" data-role="point"><title>10 Jul 2025: Official launch with inaugural drop</title></circle><!--Aug 2026: Audio expansion with wired earbuds--><circle cx="420" cy="0" r="4.5" fill="#677f90" stroke="#000000" stroke-width="1" data-part="audio-expansion-with-wired-earbuds" data-role="point"><title>Aug 2026: Audio expansion with wired earbuds</title></circle><!--18 Sep 2026: Reached Drop 12 on Instagram--><circle cx="540" cy="0" r="4.5" fill="#677f90" stroke="#000000" stroke-width="1" data-part="reached-drop-12-on-instagram" data-role="point"><title>18 Sep 2026: Reached Drop 12 on Instagram</title></circle><!--Dec 2023: Slides and sneakers first teased--><g data-part="slides-and-sneakers-first-teased" data-role="value"><title>Dec 2023: Slides and sneakers first teased</title>
+<text x="60" y="-9.03" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="value">Dec 2023</text>
+</g><!--Dec 2023: Slides and sneakers first teased--><g data-part="slides-and-sneakers-first-teased" data-role="label"><title>Dec 2023: Slides and sneakers first teased</title>
+<text x="60" y="21.97" font-size="11" font-weight="500" fill="#000000" text-anchor="middle" data-role="label">Slides and sneakers</text>
+<text x="60" y="35.97" font-size="11" font-weight="500" fill="#000000" text-anchor="middle" data-role="label">first teased</text>
+</g><!--2024: SKYLRK Holdings founded--><g data-part="skylrk-holdings-founded" data-role="value"><title>2024: SKYLRK Holdings founded</title>
+<text x="180" y="-9.03" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="value">2024</text>
+</g><!--2024: SKYLRK Holdings founded--><g data-part="skylrk-holdings-founded" data-role="label"><title>2024: SKYLRK Holdings founded</title>
+<text x="180" y="21.97" font-size="11" font-weight="500" fill="#000000" text-anchor="middle" data-role="label">SKYLRK Holdings</text>
+<text x="180" y="35.97" font-size="11" font-weight="500" fill="#000000" text-anchor="middle" data-role="label">founded</text>
+</g><!--10 Jul 2025: Official launch with inaugural drop--><g data-part="official-launch-with-inaugural-drop" data-role="value"><title>10 Jul 2025: Official launch with inaugural drop</title>
+<text x="300" y="-9.03" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="value">10 Jul 2025</text>
+</g><!--10 Jul 2025: Official launch with inaugural drop--><g data-part="official-launch-with-inaugural-drop" data-role="label"><title>10 Jul 2025: Official launch with inaugural drop</title>
+<text x="300" y="21.97" font-size="11" font-weight="500" fill="#000000" text-anchor="middle" data-role="label">Official launch with</text>
+<text x="300" y="35.97" font-size="11" font-weight="500" fill="#000000" text-anchor="middle" data-role="label">inaugural drop</text>
+</g><!--Aug 2026: Audio expansion with wired earbuds--><g data-part="audio-expansion-with-wired-earbuds" data-role="value"><title>Aug 2026: Audio expansion with wired earbuds</title>
+<text x="420" y="-9.03" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="value">Aug 2026</text>
+</g><!--Aug 2026: Audio expansion with wired earbuds--><g data-part="audio-expansion-with-wired-earbuds" data-role="label"><title>Aug 2026: Audio expansion with wired earbuds</title>
+<text x="420" y="21.97" font-size="11" font-weight="500" fill="#000000" text-anchor="middle" data-role="label">Audio expansion</text>
+<text x="420" y="35.97" font-size="11" font-weight="500" fill="#000000" text-anchor="middle" data-role="label">with wired earbuds</text>
+</g><!--18 Sep 2026: Reached Drop 12 on Instagram--><g data-part="reached-drop-12-on-instagram" data-role="value"><title>18 Sep 2026: Reached Drop 12 on Instagram</title>
+<text x="540" y="-9.03" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="value">18 Sep 2026</text>
+</g><!--18 Sep 2026: Reached Drop 12 on Instagram--><g data-part="reached-drop-12-on-instagram" data-role="label"><title>18 Sep 2026: Reached Drop 12 on Instagram</title>
+<text x="540" y="21.97" font-size="11" font-weight="500" fill="#000000" text-anchor="middle" data-role="label">Reached Drop</text>
+<text x="540" y="35.97" font-size="11" font-weight="500" fill="#000000" text-anchor="middle" data-role="label">12 on Instagram</text>
+</g></g>
+</svg>

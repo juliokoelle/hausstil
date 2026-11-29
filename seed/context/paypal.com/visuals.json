@@ -1,0 +1,91 @@
+{
+  "mascot": {
+    "name": "Palo",
+    "concept": "A compact, upright companion built from two slightly offset overlapping rounded slabs, inspired by the paired duality of PayPal's name and double-layered mark.",
+    "personality": "Ready when you are—direct, steady, and built to move your money forward without getting in the way.",
+    "why": "PayPal connects two sides of every transaction—sender and receiver, consumer and merchant—and has long anchored its identity in paired, overlapping geometry. Turning that two-part connection into a steady figure fits naturally beside the company's monochrome wordmark, high-contrast checkout headers, and flat utility panels.",
+    "chosen": "a",
+    "options": [
+      {
+        "id": "a",
+        "name": "Palo",
+        "concept": "A compact, upright companion built from two slightly offset overlapping rounded slabs, inspired by the paired duality of PayPal's name and double-layered mark.",
+        "why": "PayPal connects two sides of every transaction—sender and receiver, consumer and merchant—and has long anchored its identity in paired, overlapping geometry. Turning that two-part connection into a steady figure fits naturally beside the company's monochrome wordmark, high-contrast checkout headers, and flat utility panels.",
+        "personality": "Ready when you are—direct, steady, and built to move your money forward without getting in the way.",
+        "file": "brand/mascot/candidates/r1-1.png"
+      },
+      {
+        "id": "b",
+        "name": "Tuck",
+        "concept": "A standing, compact folded digital wallet with a single action-blue card corner neatly tucked into its top pocket.",
+        "why": "PayPal centers its product around a do-it-all digital wallet for everyday shopping, pooling funds, earning rewards, saving, pay-over-time plans, and managing cryptocurrency online and in stores. Making the wallet itself an approachable, grounded character turns balances and checkout flows into something immediately familiar and reassuring.",
+        "personality": "Everything you need to pay, save, and check out, kept right in one place and ready to go.",
+        "file": "brand/mascot/candidates/r1-2.png"
+      },
+      {
+        "id": "c",
+        "name": "Wren",
+        "concept": "A compact, poised homing swift built from high-contrast monochrome shapes that represents fast, reliable delivery of funds anywhere.",
+        "why": "PayPal moves money directly across consumers, merchants, enterprises, and developer checkout APIs where speed and dependability matter equally. A calm, alert courier bird captures that action-oriented pragmatism and global reach without relying on literal currency clichés.",
+        "personality": "Fast when you send, steady until it lands—no detours, no guesswork.",
+        "file": "brand/mascot/candidates/r1-3.png"
+      }
+    ]
+  },
+  "visuals": [
+    {
+      "id": "paypal-digital-wallet-sheet",
+      "title": "PayPal Digital Wallet product sheet",
+      "kind": "sheet",
+      "request": "Product sheet diagram of PayPal Digital Wallet: the product name in the center with four feature callouts around it: Peer-to-Peer Transfers: Send, request, and pool money; Online and In-Store Checkout: Pay online or tap in stores; Shopping Offers and Rewards: Load merchant offers and track packages; Encrypted Payment Privacy: Protect full financial information.\n\nAccent color #0066ff for emphasis. Design system of PayPal: primary #000000, background #ffffff, cards #f5f5f5, secondary text #666666, lines #cccccc. Fonts: system-ui for headings and body text. Corner radius 8px. Tone: Direct, Reassuring, Action-oriented; bold, airy, crisp, restrained.",
+      "basedOn": "company.overview.whatTheyDo, company.products (PayPal Digital Wallet & Peer-to-Peer Payments, PayPal Checkout & Rewards, PayPal Debit Card), messaging.pillars",
+      "checkScore": 100,
+      "file": "visuals/paypal-digital-wallet-sheet.svg"
+    },
+    {
+      "id": "paypal-digital-wallet-flow",
+      "title": "How PayPal Digital Wallet works",
+      "kind": "flow",
+      "request": "Flowchart of how PayPal Digital Wallet works: Open PayPal Digital Wallet -> Load merchant shopping offers -> Select payment option (Checkout online with PayPal, Tap PayPal Debit Card in store, or Use Pay Over Time) -> Encrypt payment without sharing financial info -> Track packages on the go -> Roll rewards into PayPal Savings.\n\nAccent color #0066ff for emphasis. Design system of PayPal: primary #000000, background #ffffff, cards #f5f5f5, secondary text #666666, lines #cccccc. Fonts: system-ui for headings and body text. Corner radius 8px. Tone: Direct, Reassuring, Action-oriented; bold, airy, crisp, restrained.",
+      "basedOn": "company.products (PayPal Digital Wallet & Peer-to-Peer Payments, PayPal Checkout & Rewards, PayPal Debit Card, PayPal Pay Over Time & Special Financing, PayPal Savings)",
+      "checkScore": 100,
+      "file": "visuals/paypal-digital-wallet-flow.svg"
+    },
+    {
+      "id": "digital-payments-competitive-matrix",
+      "title": "PayPal position in digital payments",
+      "kind": "matrix",
+      "request": "2x2 matrix of digital payments, horizontal axis from Consumer focus to Business focus, vertical axis from Narrow feature set to Broad product suite: PayPal top center; Cash App top left; Zelle bottom left; Stripe top right; Wave bottom right.\n\nAccent color #0066ff for emphasis. Design system of PayPal: primary #000000, background #ffffff, cards #f5f5f5, secondary text #666666, lines #cccccc. Fonts: system-ui for headings and body text. Corner radius 8px. Tone: Direct, Reassuring, Action-oriented; bold, airy, crisp, restrained.",
+      "basedOn": "positioning.differentiators, positioning.competitors (Cash App, Zelle, Stripe, Wave), positioning.outsideView",
+      "checkScore": 100,
+      "file": "visuals/digital-payments-competitive-matrix.svg"
+    },
+    {
+      "id": "paypal-headquarters-map",
+      "title": "PayPal United States headquarters map",
+      "kind": "map",
+      "request": "Map of the United States marking San Jose, California as PayPal global headquarters.\n\nAccent color #0066ff for emphasis. Design system of PayPal: primary #000000, background #ffffff, cards #f5f5f5, secondary text #666666, lines #cccccc. Fonts: system-ui for headings and body text. Corner radius 8px. Tone: Direct, Reassuring, Action-oriented; bold, airy, crisp, restrained.",
+      "basedOn": "company.overview.headquarters",
+      "checkScore": 100,
+      "file": "visuals/paypal-headquarters-map.svg"
+    },
+    {
+      "id": "paypal-milestones-timeline",
+      "title": "PayPal key company milestones",
+      "kind": "timeline",
+      "request": "Timeline of PayPal milestones: March 1, 2000 Founded from Confinity and X.com; 2000 Surpassed one million users; 2002 Raised $70.2 million in IPO; 2025 Reached US$33.2 billion in revenue.\n\nAccent color #0066ff for emphasis. Design system of PayPal: primary #000000, background #ffffff, cards #f5f5f5, secondary text #666666, lines #cccccc. Fonts: system-ui for headings and body text. Corner radius 8px. Tone: Direct, Reassuring, Action-oriented; bold, airy, crisp, restrained.",
+      "basedOn": "company.overview.founded, company.overview.stage, customers.proofPoints",
+      "checkScore": 100,
+      "file": "visuals/paypal-milestones-timeline.svg"
+    },
+    {
+      "id": "paypal-users-network",
+      "title": "Who uses PayPal and for what",
+      "kind": "infographic",
+      "request": "Network diagram of who uses PayPal for what, with PayPal in the center: Everyday shoppers -> Shop online and earn rewards; Friends and families -> Send, request, and pool money; Direct deposit users -> Get paid early and save money; Businesses and merchants -> Accept checkout and manage invoicing; Developers and enterprises -> Integrate APIs, SDKs, and Braintree. Named customers: Adidas, Sony, Instacart, Ticketmaster, eBay.\n\nAccent color #0066ff for emphasis. Design system of PayPal: primary #000000, background #ffffff, cards #f5f5f5, secondary text #666666, lines #cccccc. Fonts: system-ui for headings and body text. Corner radius 8px. Tone: Direct, Reassuring, Action-oriented; bold, airy, crisp, restrained.",
+      "basedOn": "customers.idealCustomer, customers.named (Adidas, Sony, Instacart, Ticketmaster, eBay), company.products (PayPal Digital Wallet, PayPal Checkout & Rewards, PayPal Direct Deposit, PayPal Savings, PayPal Developer Platform & Business Commerce Solutions)",
+      "checkScore": 100,
+      "file": "visuals/paypal-users-network.svg"
+    }
+  ]
+}

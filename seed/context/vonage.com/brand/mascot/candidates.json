@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Vea",
+    "concept": "A poised geometric twin-blade companion born from the asymmetric split-V angle of the Vonage monogram.",
+    "why": "Vonage's identity centers on its split black V mark (Vonage_V_Logo_Black.svg), where two angled strokes lean together across an open gap. Turning that exact split geometry into a balanced character captures how Vonage unifies separate Communications APIs, unified communications, and contact centers into one cohesive platform.",
+    "personality": "Direct, composed, and quietly energetic—built to bridge two sides of a connection with total clarity.",
+    "form": "A compact, upright two-part wedge figure with softly rounded corners tapering toward a balanced rounded base. A shorter angled left wing leans toward a taller, broader right torso across a narrow open cleft, forming an asymmetrical V-shaped silhouette; its sole distinctive detail is a straight diagonal bevel slicing the upper tip of the shorter wing.",
+    "rendering": "Flat lineless vector illustration crafted with solid opaque fills, precision edges, and completely even flat lighting—no outlines, no gradients, no drop shadows, and no glass or grain.",
+    "face": "Two small, evenly spaced vertical pill eyes positioned calmly on the upper face of the taller right torso, with no mouth.",
+    "colors": "Vonage Black #000000 for the taller primary right torso, Charcoal Ink #313131 for the shorter angled left wing, Pure White #ffffff for the vertical pill eyes and the open negative-space cleft, and Hairline Gray #d9d9d9 for the narrow diagonal bevel on the wing tip.",
+    "id": "r1-1",
+    "round": 1,
+    "createdAt": "2026-11-28T23:07:04.442Z",
+    "file": "brand/mascot/candidates/r1-1.png",
+    "raw": "brand/mascot/candidates/r1-1.raw.jpg"
+  },
+  {
+    "name": "Pip",
+    "concept": "A tactile, pocket-sized dialogue tile inspired by the speech bubble at the core of every Vonage voice, chat, and messaging exchange.",
+    "why": "Vonage powers programmable omnichannel conversations across voice, messaging, chat, and video, and uses stylized speech-bubble and device vectors like Conversation.svg to explain its products. Sculpting that core dialogue bubble into a calm, physical companion makes enterprise communications APIs feel immediately approachable for developers and IT teams.",
+    "personality": "Clear, attentive, and dependable—always ready to deliver the signal cleanly on the first try.",
+    "form": "A compact, slightly wide rounded-square speech tile with a short triangular pointer tucked along its lower-left edge so the body rests upright with a subtle forward tilt. Its proportions are chunky and unified so the silhouette holds clearly at 32 pixels, with a single recessed horizontal pill-shaped acoustic slot centered on the top rim as its one distinctive detail.",
+    "rendering": "Soft architectural 3D rendered like an unglazed matte-ceramic hardware object, featuring smooth chamfered edges and calm diffused overhead studio light with restrained neutral tonal modeling and zero gloss, glass, grain, or decorative gradients.",
+    "face": "Two neat circular dot eyes spaced comfortably apart across the upper-center face, paired with a tiny, understated curved-line smile.",
+    "colors": "Pure White #ffffff for the main matte sculpted body, Vonage Black #000000 for the circular dot eyes and minimal smile, Charcoal Ink #313131 for the recessed top acoustic slot and subtle underside contact shadow, and Hairline Gray #d9d9d9 along the fine edge chamfers and gentle matte tonal transitions.",
+    "id": "r1-2",
+    "round": 1,
+    "createdAt": "2026-11-28T23:07:04.443Z",
+    "file": "brand/mascot/candidates/r1-2.png",
+    "raw": "brand/mascot/candidates/r1-2.raw.jpg"
+  },
+  {
+    "name": "Mori",
+    "concept": "A calm, watchful minimalist owl embodying Vonage's clarity, reliability, and quiet vigilance across global communications and security.",
+    "why": "Alongside voice, video, and messaging APIs, Vonage protects global businesses through fraud prevention, identity verification, and mobile network intelligence. A composed monochrome owl rendered in precise linework bridges Vonage's developer-friendly Pictograms_2019_* visual system with the steady trust expected by enterprise IT leaders.",
+    "personality": "Calm, perceptive, and solution-oriented—keeping complex global systems effortless, secure, and clear.",
+    "form": "A compact, upright oval owl body with smooth tucked wings hugging its sides, a flat resting base with no visible legs, and two small pointed ear tufts rising evenly from the crown. Its silhouette is round-shouldered and self-contained for 32-pixel legibility, with a single shallow chevron seam across the upper chest as its one distinctive detail.",
+    "rendering": "Airy technical monoline vector illustration inspired by architectural pictograms and developer UI frames, combining crisp uniform-weight linework, open unshaded space, selective solid ink fills, and completely flat lighting with no gradients, shadows, glass, or grain.",
+    "face": "Two level half-circle eyes with straight horizontal upper lids resting steadily on either side of a tiny downward-pointing triangular beak, with no mouth.",
+    "colors": "Pure White #ffffff for the open body and face canvas, Charcoal Ink #313131 for the uniform outer contour lines, tucked wing outlines, and small triangular beak, Vonage Black #000000 for the solid half-circle eyes and pointed ear-tuft tips, and Hairline Gray #d9d9d9 for the fine geometric chevron seam across the chest.",
+    "id": "r1-3",
+    "round": 1,
+    "createdAt": "2026-11-28T23:07:04.443Z",
+    "file": "brand/mascot/candidates/r1-3.png",
+    "raw": "brand/mascot/candidates/r1-3.raw.jpg"
+  }
+]

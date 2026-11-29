@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 307" width="640" height="307" role="img" aria-labelledby="dvec6eec-t dvec6eec-d" font-family="'Google Sans Flex', Arial, Helvetica, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dvec6eec-t">Artificial intelligence market by provider type and focus</title>
+<desc id="dvec6eec-d">Matrix diagram: Artificial intelligence market by provider type and focus. 2 rows by 2 columns; columns (Market focus): Language and enterprise models, Science and world models; rows (Provider type): Frontier AI labs, Specialized AI providers. Frontier AI labs · Language and enterprise models: OpenAI, Anthropic. Frontier AI labs · Science and world models: Google DeepMind. Specialized AI providers · Language and enterprise models: Cohere. Specialized AI providers · Science and world models: World Labs.</desc>
+<rect width="640" height="307" fill="#ffffff" data-role="background"/>
+<!--Title--><g data-part="title" data-role="title"><title>Title</title>
+<text x="320" y="31.4" font-size="15" font-weight="500" fill="#121317" text-anchor="middle" data-role="title">Artificial intelligence market by provider type and focus</text>
+</g>
+<!--Frontier AI labs · Language and enterprise models--><g data-part="frontier-ai-labs-language-and-enterprise-models"><title>Frontier AI labs · Language and enterprise models</title>
+<rect x="147.2" y="88" width="236.4" height="99.29" fill="#ffffff"/>
+<circle cx="161.2" cy="105" r="1.6" fill="#121317" data-role="leader"/>
+<text x="167.2" y="108.97" font-size="11" fill="#121317" data-role="label">OpenAI</text>
+<circle cx="161.2" cy="122" r="1.6" fill="#121317" data-role="leader"/>
+<text x="167.2" y="125.97" font-size="11" fill="#121317" data-role="label">Anthropic</text>
+</g>
+<!--Frontier AI labs · Science and world models--><g data-part="frontier-ai-labs-science-and-world-models"><title>Frontier AI labs · Science and world models</title>
+<rect x="383.6" y="88" width="236.4" height="99.29" fill="#e6f0ff"/>
+<circle cx="397.6" cy="105" r="1.6" fill="#121317" data-role="leader"/>
+<text x="403.6" y="108.97" font-size="11" font-weight="500" fill="#121317" data-role="label">Google DeepMind</text>
+</g>
+<!--Specialized AI providers · Language and enterprise models--><g data-part="specialized-ai-providers-language-and-enterprise-models"><title>Specialized AI providers · Language and enterprise models</title>
+<rect x="147.2" y="187.29" width="236.4" height="99.29" fill="#ffffff"/>
+<circle cx="161.2" cy="204.29" r="1.6" fill="#121317" data-role="leader"/>
+<text x="167.2" y="208.25" font-size="11" fill="#121317" data-role="label">Cohere</text>
+</g>
+<!--Specialized AI providers · Science and world models--><g data-part="specialized-ai-providers-science-and-world-models"><title>Specialized AI providers · Science and world models</title>
+<rect x="383.6" y="187.29" width="236.4" height="99.29" fill="#ffffff"/>
+<circle cx="397.6" cy="204.29" r="1.6" fill="#121317" data-role="leader"/>
+<text x="403.6" y="208.25" font-size="11" fill="#121317" data-role="label">World Labs</text>
+</g>
+<!--Gridlines--><g data-part="gridlines" data-role="grid"><title>Gridlines</title>
+<line x1="383.6" y1="88" x2="383.6" y2="286.58" stroke="#a0a1a2" stroke-width="0.75" stroke-dasharray="0.1 3.5" stroke-linecap="round"/>
+<line x1="147.2" y1="187.29" x2="620" y2="187.29" stroke="#a0a1a2" stroke-width="0.75" stroke-dasharray="0.1 3.5" stroke-linecap="round"/>
+</g>
+<!--Frontier AI labs · Science and world models--><g data-part="frontier-ai-labs-science-and-world-models"><title>Frontier AI labs · Science and world models</title>
+<rect x="383.6" y="88" width="236.4" height="99.29" fill="none" stroke="#121317" stroke-width="1.5"/>
+</g>
+<!--Gridlines--><g data-part="gridlines" data-role="grid"><title>Gridlines</title>
+<rect x="147.2" y="88" width="472.8" height="198.58" fill="none" stroke="#121317" stroke-width="1.5"/>
+</g>
+<!--Columns: Market focus--><g data-part="x-axis"><title>Columns: Market focus</title>
+<text x="383.6" y="59.47" font-size="11" fill="#121317" text-anchor="middle" data-role="axis-title">Market focus</text>
+<text x="265.4" y="76.97" font-size="11" font-weight="500" fill="#121317" text-anchor="middle" data-role="tick">Language and enterprise models</text>
+<text x="501.8" y="76.97" font-size="11" font-weight="500" fill="#121317" text-anchor="middle" data-role="tick">Science and world models</text>
+</g>
+<!--Rows: Provider type--><g data-part="y-axis"><title>Rows: Provider type</title>
+<text x="20" y="59.47" font-size="11" fill="#121317" data-role="axis-title">Provider type</text>
+<text x="139.2" y="141.61" font-size="11" font-weight="500" fill="#121317" text-anchor="end" data-role="tick">Frontier AI labs</text>
+<text x="139.2" y="240.9" font-size="11" font-weight="500" fill="#121317" text-anchor="end" data-role="tick">Specialized AI providers</text>
+</g>
+</svg>

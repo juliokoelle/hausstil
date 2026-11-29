@@ -1,0 +1,27 @@
+{
+  "hero": {
+    "eyebrow": "Audit quality agents",
+    "headline": "Traceable audit quality under your control",
+    "sub": "Review IFRS disclosures and ISA (UK) 315 work with traceable outputs.",
+    "cta": "Request a briefing"
+  },
+  "social": {
+    "headline": "Standards-aligned quality checks with full auditor control",
+    "body": "Cortea helps financial and IT audit teams review work, identify issues, and build traceable audit trails aligned with IFRS and ISA (UK) 315.",
+    "tag": "Audit Quality"
+  },
+  "email": {
+    "subject": "Consistent, traceable review across your audit engagements",
+    "preheader": "White Box AI quality checks grounded in auditing standards.",
+    "headline": "Use AI in audits with regulatory confidence",
+    "body": "Cortea equips partners and engagement teams with White Box quality agents to review work, check disclosures, and produce traceable audit trails while keeping auditors in control.",
+    "cta": "Schedule a briefing"
+  },
+  "key": "63a396fc29f14d8b",
+  "version": "1.1",
+  "check": {
+    "verdict": "on-brand",
+    "fit": 85,
+    "summary": "Verdict: on-brand. Exact checks 100/100. Tone and fit 85/100 (confidence 0.90): \"Use AI in audits with regulatory confidence\" implies a regulatory assurance that edges toward a vague promise unable to withstand regulatory scrutiny, unlike the brand's more measured example (\"help audit firms use AI with confidence\"). Fix: Change the headline to \"Use AI in audits with confidence\" or \"Use AI in audits with full reviewability\". The rules require keeping subcopy to one sentence under 16 words, but the social post body is 23 words and the email body is 27 words. Fix: Tighten the social post to under 16 words (e.g., \"Review IFRS and ISA (UK) 315 work with traceable audit trails.\") and trim the email subcopy to one concise sentence under 16 words. Both pieces repeat key terms across headline and subcopy (\"Traceable ... traceable outputs\" in the landing hero; \"Standards-aligned ... aligned with\" in the social post), reducing crispness. Fix: Replace \"traceable outputs\" in the hero with \"verifiable audit trails\" and change the social post headline to \"Quality checks with full auditor control\". \"White Box\" is written without quotation marks (\"White Box AI\", \"White Box quality agents\"), whereas the brand guidelines consistently style it in quotes (\"White Box\"). Fix: Format both instances as \"White Box\" to match the brand's established terminology."
+  }
+}

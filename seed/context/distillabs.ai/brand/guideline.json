@@ -1,0 +1,520 @@
+{
+  "key": "c32cd76aa7686b93",
+  "version": "1.2",
+  "generatedAt": "2026-11-28T23:15:05.003Z",
+  "guideline": {
+    "core": {
+      "claim": "Build the model your competitors cannot rent",
+      "claimIsTheirs": true,
+      "idea": "distil labs turns raw production traces into compact, private specialist models that teams own outright and run at a fraction of frontier LLM cost.",
+      "values": [
+        {
+          "name": "Ownership",
+          "meaning": "Customers keep the trained weights, deploy on any runtime, and never depend on a rented frontier API.",
+          "showsAs": "Headlines lead with control and defensibility; visuals center a closed 'Your model' loop with no third-party cloud symbols."
+        },
+        {
+          "name": "Precision",
+          "meaning": "Strip away general-purpose bloat until a narrow model hits or beats frontier accuracy on bounded tasks.",
+          "showsAs": "1px #282b32 grid hairlines, 1px #ffffff technical schematics, and exact parameter, cost, and latency ratios."
+        },
+        {
+          "name": "Speed",
+          "meaning": "Post-training is automated from trace to endpoint—one day for a first model, roughly 80 minutes for a retrain.",
+          "showsAs": "Brisk 150ms–200ms UI transitions, short declarative sentences, and scannable benchmark tables over long narratives."
+        },
+        {
+          "name": "Candor",
+          "meaning": "State hardware, evaluation assumptions, and task boundaries plainly without AI hype.",
+          "showsAs": "Lowercase unpretentious wordmark, monochrome partner grids, and CLI/YAML artifacts instead of decorative 3D renders."
+        }
+      ],
+      "metaphors": [
+        "A fractional distillation column stripping away general-purpose noise until only high-accuracy task signal remains.",
+        "A closed orbital flywheel where every cycle of data, training, deployment, and evaluation sharpens the next model weight.",
+        "A darkroom exposure where raw heat (#eb6748) and cold optical precision (#99c7ff) fuse into a durable print.",
+        "A blueprint schematic drafted in 1px white ink on an obsidian workbench."
+      ],
+      "register": {
+        "between": [
+          "precision engineering blueprint",
+          "analog darkroom print"
+        ],
+        "explanation": "It pairs the cold structural rigor of 1px schematics, hairlines, and benchmark numbers with the tactile warmth of heavily film-grained atmospheric gradients."
+      },
+      "verdict": "The core visual contrast—obsidian surfaces, hairline grids, PP Neue Machina display cuts, and grained coral-to-ice flywheel artwork—is distinctive and immediately credible to ML engineers. Execution is currently undermined by CSS drift: nine competing body font sizes between 12px and 21px, un-tokenized secondary grays (#d4d4d4 leaking beside #a3a3a3), and mismatched card radii (12px vs 14px) and easing curves. Locking these down to the canonical token system turns a sharp site into a repeatable design language."
+    },
+    "color": {
+      "roles": [
+        {
+          "hex": "#10131b",
+          "name": "Obsidian Canvas",
+          "job": "Primary page canvas background and high-contrast label ink inside Ice Blue (#99c7ff) filled buttons.",
+          "onLight": "#10131b",
+          "onDark": null,
+          "never": [
+            "Never use as foreground body text on #1c1f26 or #142038.",
+            "Never replace with pure #000000 black."
+          ]
+        },
+        {
+          "hex": "#1c1f26",
+          "name": "Slate Surface",
+          "job": "Elevated dark container fill for cards, code blocks, and structural panels.",
+          "onLight": null,
+          "onDark": "#1c1f26",
+          "never": [
+            "Never use as the base page background.",
+            "Never separate from #10131b with drop shadows instead of a 1px #282b32 border."
+          ]
+        },
+        {
+          "hex": "#142038",
+          "name": "Deep Navy",
+          "job": "Cool dark anchor for grained atmospheric gradient visuals and secondary blue feature bands.",
+          "onLight": null,
+          "onDark": "#142038",
+          "never": [
+            "Never substitute for #1c1f26 on standard UI cards.",
+            "Never pair with #a3a3a3 for small text below 16px."
+          ]
+        },
+        {
+          "hex": "#99c7ff",
+          "name": "Ice Blue",
+          "job": "Primary interactive signal for filled CTA pills, outlined CTA borders, focus indicators, and the navigation wordmark.",
+          "onLight": null,
+          "onDark": "#99c7ff",
+          "never": [
+            "Never place #ffffff text on a #99c7ff fill.",
+            "Never apply to long body paragraphs or decorative icons."
+          ]
+        },
+        {
+          "hex": "#eb6748",
+          "name": "Ember Coral",
+          "job": "Warm energy highlight strictly reserved for film-grained hero/CTA gradient fields and focal diagram accents.",
+          "onLight": null,
+          "onDark": "#eb6748",
+          "never": [
+            "Never use for body text, navigation links, or standard CTA buttons.",
+            "Never use as a flat solid card background."
+          ]
+        },
+        {
+          "hex": "#ffffff",
+          "name": "Pure Ink",
+          "job": "Primary foreground color for headlines, body copy, navigation links, outlined CTA labels, footer wordmark, and 1px schematics.",
+          "onLight": null,
+          "onDark": "#ffffff",
+          "never": [
+            "Never use as a full-page or card background surface in product or marketing UI.",
+            "Never dilute with ad-hoc opacity hacks instead of using #a3a3a3."
+          ]
+        },
+        {
+          "hex": "#a3a3a3",
+          "name": "Muted Ash",
+          "job": "Subdued metadata, captions, secondary labels, and flat monochrome partner logos.",
+          "onLight": null,
+          "onDark": "#a3a3a3",
+          "never": [
+            "Never use for primary headlines or CTA button labels.",
+            "Never split into un-tokenized intermediate grays like #d4d4d4."
+          ]
+        },
+        {
+          "hex": "#282b32",
+          "name": "Grid Hairline",
+          "job": "1px structural rules for navigation dividers, card outlines, and partner logo matrix cells.",
+          "onLight": null,
+          "onDark": "#282b32",
+          "never": [
+            "Never render thicker than 1px for structural framing.",
+            "Never use as a text color."
+          ]
+        }
+      ],
+      "ratio": [
+        {
+          "label": "Obsidian Canvas (#10131b)",
+          "percent": 52
+        },
+        {
+          "label": "Slate Surface (#1c1f26) & Grid Hairline (#282b32)",
+          "percent": 18
+        },
+        {
+          "label": "Pure Ink (#ffffff) & Muted Ash (#a3a3a3)",
+          "percent": 14
+        },
+        {
+          "label": "Deep Navy (#142038) & Ember Coral (#eb6748) artwork",
+          "percent": 10
+        },
+        {
+          "label": "Ice Blue (#99c7ff)",
+          "percent": 6
+        }
+      ],
+      "gradients": [
+        {
+          "name": "Atmospheric Distillation Field",
+          "use": "Pre-rendered, heavily film-grained canvas blending #142038 (top-left anchor) through #99c7ff (lower sweep) to #eb6748 (upper-right glow); restricted to hero visual containers and high-impact CTA panels beneath 1px #ffffff schematics."
+        }
+      ],
+      "forbidden": [
+        "Light-mode white (#ffffff) or off-white card surfaces on marketing pages.",
+        "Glassmorphism, backdrop blur, or translucent neon glow borders.",
+        "Generic AI purple/violet gradients or multi-color rainbow badges.",
+        "Full-color partner logos inside the monochrome logo grid.",
+        "Un-tokenized utility greens or stray gray steps outside #a3a3a3 and #282b32.",
+        "Using #eb6748 for error banners, body copy, or interactive button fills."
+      ]
+    },
+    "type": {
+      "families": [
+        {
+          "name": "PP Neue Machina",
+          "role": "heading",
+          "why": "Ink-trap geometry and crisp mechanical terminals give H1–H3 headlines an engineered hardware feel without heavy bold weights."
+        },
+        {
+          "name": "TT Commons Classic",
+          "role": "body",
+          "why": "Neutral geometric proportions keep 16px–21px technical copy, navigation items, and pill CTAs legible and uncluttered."
+        },
+        {
+          "name": "ui-monospace",
+          "role": "mono",
+          "why": "Anchors CLI commands, YAML configs, model IDs, and benchmark figures in native developer tooling clarity."
+        }
+      ],
+      "levels": [
+        {
+          "name": "H1 Display",
+          "sizePx": 61.92,
+          "lineHeight": 1.04,
+          "weight": 400,
+          "use": "Hero headlines only, set in PP Neue Machina with -0.6192px letter-spacing."
+        },
+        {
+          "name": "H2 Section",
+          "sizePx": 44,
+          "lineHeight": 1.12,
+          "weight": 400,
+          "use": "Major page section titles in PP Neue Machina."
+        },
+        {
+          "name": "H3 Subhead",
+          "sizePx": 36,
+          "lineHeight": 1.08,
+          "weight": 400,
+          "use": "Feature column headings and architectural callouts in PP Neue Machina."
+        },
+        {
+          "name": "Lead Body",
+          "sizePx": 21,
+          "lineHeight": 1.4,
+          "weight": 400,
+          "use": "Hero subheads and introductory section summaries in TT Commons Classic."
+        },
+        {
+          "name": "UI / Body",
+          "sizePx": 16,
+          "lineHeight": 1.5,
+          "weight": 400,
+          "use": "Default paragraph copy, navigation links, and pill CTA labels (weight 500 on buttons) in TT Commons Classic."
+        },
+        {
+          "name": "Small",
+          "sizePx": 14,
+          "lineHeight": 1.43,
+          "weight": 400,
+          "use": "Diagram node labels, card metadata, and compact CLI snippets."
+        },
+        {
+          "name": "Caption",
+          "sizePx": 12,
+          "lineHeight": 1.33,
+          "weight": 400,
+          "use": "Chart axes, evaluation caveats, legal footers, and diagram sub-annotations."
+        }
+      ],
+      "treatments": [
+        "Always set 'distil labs' in strict lowercase in body copy and headlines, even at the beginning of a sentence.",
+        "Pair H1–H3 headings in #ffffff with Lead Body copy in #ffffff or #a3a3a3—never color individual headline words in #eb6748.",
+        "Set inline model names, parameter counts, and CLI flags in ui-monospace at 0.92em inside TT Commons Classic paragraphs.",
+        "Use weight 500 in TT Commons Classic exclusively for pill CTA buttons so interactive labels stay crisp at 16px."
+      ],
+      "limits": [
+        "Never use bold (600–700) weights on PP Neue Machina headings; scale size, not weight.",
+        "Never introduce 1px incremental sizes (15px, 17px, 18px, 19px, 20px) between the canonical steps.",
+        "Never set body paragraphs wider than 62 characters or above 21px.",
+        "Never apply uppercase tracking to PP Neue Machina display headlines."
+      ]
+    },
+    "form": {
+      "grid": "4px base unit scaling through 4, 8, 12, 16, 22, 32, 48, and 72px inside a 1290px max-width container with max(16px, 4vw) horizontal padding and 22px column gaps.",
+      "radii": [
+        {
+          "part": "Action pills (primary & secondary CTAs)",
+          "px": 999
+        },
+        {
+          "part": "Hero artwork, media & feature cards",
+          "px": 14
+        },
+        {
+          "part": "Compact micro-badges & cell corner icons",
+          "px": 4
+        },
+        {
+          "part": "Logo matrix cells & full-bleed structural sections",
+          "px": 0
+        }
+      ],
+      "shadow": "Never use drop shadows to establish dark-mode elevation; separate #10131b and #1c1f26 planes strictly with 1px #282b32 hairlines.",
+      "focus": "2px solid #99c7ff outline with 2px offset on #10131b or #1c1f26 surfaces so keyboard focus stays high-contrast on both filled and outlined controls.",
+      "layout": [
+        "Fix the top navigation bar at 72px height with a 1px #282b32 bottom border, left-aligned #99c7ff slab wordmark, centered links, and right-aligned pill CTAs.",
+        "Give feature and content cards at least 32px internal padding, concise copy under 25 words, and zero bullet-point lists inside summary cards.",
+        "Render customer and partner logos strictly in flat monochrome #a3a3a3 centered inside uniform 1px #282b32 grid cells with 4px-radius corner micro-badges where interactive.",
+        "Align all rectangular card containers to 14px radius and remove competing 12px Tailwind defaults."
+      ]
+    },
+    "motion": {
+      "curves": [
+        {
+          "name": "default",
+          "value": "cubic-bezier(0.4, 0, 0.2, 1)",
+          "use": "Primary curve for all button hovers, border highlights, link fades, and focus transitions."
+        },
+        {
+          "name": "emphasized",
+          "value": "cubic-bezier(0.6, 0.1, 0.2, 1)",
+          "use": "Larger structural reveals, panel expansions, and flywheel step highlights."
+        },
+        {
+          "name": "exit",
+          "value": "ease-out",
+          "use": "Closing popovers, dismissing modals, and collapsing drawers."
+        }
+      ],
+      "durations": [
+        {
+          "name": "fast",
+          "ms": 150,
+          "use": "Link color shifts, micro-badge hovers, and focus ring appearances."
+        },
+        {
+          "name": "base",
+          "ms": 200,
+          "use": "CTA pill state transitions, arrow nudges, and card border highlights."
+        },
+        {
+          "name": "moderate",
+          "ms": 350,
+          "use": "Accordion reveals, tab content switches, and diagram state changes."
+        },
+        {
+          "name": "slow",
+          "ms": 450,
+          "use": "Maximum duration for section entrance animations and modal transitions."
+        }
+      ],
+      "behaviors": [
+        "Keep all interactive hover and focus changes between 150ms and 200ms on cubic-bezier(0.4, 0, 0.2, 1); strip ad-hoc ease durations over 450ms.",
+        "Reserve slow, continuous linear or calm orbital motion strictly for flywheel schematic diagrams illustrating the training loop.",
+        "Never bounce, overshoot, parallax-scroll text columns, or animate layout-shifting font weights.",
+        "Respect prefers-reduced-motion by freezing orbital schematics in their resting five-node geometry and collapsing transitions to instant state swaps."
+      ]
+    },
+    "voice": {
+      "character": "A staff ML systems engineer who respects your time, shows the eval numbers first, and hates rented-API lock-in.",
+      "address": [
+        {
+          "channel": "Website & landing pages",
+          "form": "Direct second-person ('you', 'your model', 'your harness') with imperative engineering verbs."
+        },
+        {
+          "channel": "Docs & CLI",
+          "form": "Second-person task instructions paired with copy-pasteable commands, exact file paths, and explicit defaults."
+        },
+        {
+          "channel": "Benchmarks & blog",
+          "form": "First-person plural ('we') for methodology and caveats, third-person empirical framing for results."
+        },
+        {
+          "channel": "Transactional & product UI",
+          "form": "Terse status statements naming the exact model, job stage, duration, and next action."
+        }
+      ],
+      "rules": [
+        "Always write 'distil labs' in lowercase, including at the start of sentences and headings.",
+        "Back capability claims with concrete numbers—accuracy percentages, parameter counts, cost ratios, or training times.",
+        "Lead headlines with decisive verbs ('Build', 'Ship', 'Replace', 'Own', 'Retrain') anchored on replacing frontier LLMs with faster, cheaper specialists.",
+        "Name the real pipeline components plainly—traces, synthetic data, evals, quantization, vLLM, Ollama—instead of abstract platform buzzwords.",
+        "State hardware, token budgets, and benchmark boundaries openly whenever citing performance gains."
+      ],
+      "banned": [
+        "Distil Labs",
+        "DistilLabs",
+        "AGI",
+        "revolutionary",
+        "magical",
+        "game-changing",
+        "next-gen",
+        "disruptive",
+        "synergy",
+        "all-in-one AI"
+      ],
+      "examples": [
+        {
+          "situation": "Hero subhead",
+          "line": "distil labs generates the data, evals and environments for you, so you can ship specialist models 10x faster."
+        },
+        {
+          "situation": "Customer benchmark proof",
+          "line": "Knowunity's model scored 93%, against 81% for the API it replaced, at 68% lower cost."
+        },
+        {
+          "situation": "Empty state in dashboard",
+          "line": "No traces ingested yet. Connect an OpenAI-compatible proxy or upload 50 examples to start your first distillation run."
+        },
+        {
+          "situation": "Training completion notice",
+          "line": "Retrain finished in 78 minutes. Eval accuracy reached 94.2% on 1,200 held-out traces—ready to deploy to vLLM or hosted endpoint."
+        },
+        {
+          "situation": "Error message",
+          "line": "Dataset validation failed on line 412: missing tool_call schema. Fix the JSONL record and re-run distil eval."
+        }
+      ]
+    },
+    "not": [
+      "Not a glowing purple-neon AI startup chasing AGI hype or generic futuristic 3D spheres.",
+      "Not a light-mode SaaS template with soft drop shadows, pastel cards, and stock office photography.",
+      "Not a black-box managed API pitching vague 'magic' while hiding eval sets, hardware specs, or weights.",
+      "Not enterprise consultant prose padded with filler nouns, bullet-stuffed cards, or unsubstantiated superlatives.",
+      "Not capitalized—never 'Distil Labs' or 'DistilLabs' in copy, UI, or documentation."
+    ]
+  },
+  "concept": {
+    "derivation": "Tilo takes its name and form from the final drop of condensate left after knowledge distillation strips a bloated frontier model down to a fast, private specialist. By pairing that condensed droplet with distil labs' signature 1px white orbital schematic and film-grained Ice Blue-to-Ember lighting, the character directly embodies the brand's model factory rather than acting as a generic AI mascot.",
+    "anatomy": {
+      "silhouette": "A single smooth, symmetrical teardrop with a softly rounded apex and a full spherical base, collared around its upper neck by a razor-thin 1px white elliptical ring that passes across the front and behind the tip, with no limbs, joints, or external attachments.",
+      "face": "Two vertical capsule eyes set symmetrically in the lower-center belly; Tilo never gets a mouth, eyebrows, nose, pupils, sclera, blush marks, or expressive creases.",
+      "proportions": "A 4:5 width-to-height droplet where the rounded lower body spans roughly 65% of total height and the tapered neck fills the top 35%; the horizontal orbital ring sits one-quarter down from the apex at roughly 55% of the droplet's widest span, and each capsule eye holds a 1:2.4 width-to-height ratio spaced about 1.6 eye-widths apart.",
+      "colors": "Heavy film-grained atmospheric shading built strictly from distil labs' palette: Ice Blue (#99c7ff) illuminates the front body and apex, Deep Navy (#142038) anchors the lower-left and underside shadow volume, Ember Coral (#eb6748) is confined to a crisp warm rim highlight grazing the right flank, Pure Ink (#ffffff) draws the 1px orbital ring, and Obsidian Canvas (#10131b) fills the two capsule eyes."
+    },
+    "forms": [
+      {
+        "name": "Glyph",
+        "job": "Act as a flat monochrome status stamp inside CLI output, browser favicons, and compact endpoint badges where grain and linework would collapse.",
+        "size": "16 to 24 px"
+      },
+      {
+        "name": "Avatar",
+        "job": "Identify the automated post-training and auto-research agent in trace logs, evaluation digests, and GitHub or Slack bot replies.",
+        "size": "32 to 48 px"
+      },
+      {
+        "name": "Spot",
+        "job": "Anchor empty workspaces, pipeline completion panels, and technical documentation callouts with full atmospheric materiality.",
+        "size": "96 to 180 px"
+      },
+      {
+        "name": "Hero",
+        "job": "Serve as the singular focal object inside 1px white flywheel schematics on major release headers and model-factory milestone screens.",
+        "size": "240 to 420 px"
+      }
+    ],
+    "states": [
+      {
+        "name": "Idle",
+        "when": "Default resting state when a hosted or self-hosted specialist endpoint is healthy or a workspace awaits traces.",
+        "expression": "Vertical capsule eyes sit centered at their baseline 1:2.4 proportion, the 1px white ring rests completely level at 0 degrees around the neck, and the Ember Coral right rim holds steady."
+      },
+      {
+        "name": "Ingesting",
+        "when": "Streaming raw production traces or generating curated synthetic training sets prior to fine-tuning.",
+        "expression": "Both capsule eyes shift 8% upward toward the tapered apex and narrow horizontally by 15%, while the 1px white ring tilts 8 degrees and glides 4% lower down the neck."
+      },
+      {
+        "name": "Distilling",
+        "when": "The auto-research agent is actively post-training, quantizing weights, or running an 80-minute retrain loop.",
+        "expression": "Eyes compress vertically into dense, centered lozenges, the droplet body tightens 3% inward horizontally to signal compression, and the level white ring carries a single 2px Pure Ink bead in slow continuous orbit."
+      },
+      {
+        "name": "Evaluating",
+        "when": "Running empirical benchmark comparisons between the candidate small language model and the frontier API it replaces.",
+        "expression": "Capsule eyes maintain exact baseline height while stepping 12% right, holding, then stepping 12% left in crisp 200ms intervals as the white ring tilts 6 degrees opposite the gaze."
+      },
+      {
+        "name": "Verified",
+        "when": "A specialist model clears target accuracy, latency, and cost thresholds and is ready to deploy or export.",
+        "expression": "Eyes stretch 10% taller for a single crisp 200ms beat before returning to baseline, the 1px white ring lifts 4% closer to the apex, and the Ember Coral rim brightens by 15% along the right contour."
+      },
+      {
+        "name": "Blocked",
+        "when": "Trace ingestion fails schema checks, eval accuracy regresses below threshold, or an endpoint returns an error.",
+        "expression": "Both capsule eyes flatten vertically to 45% of standard height into compact horizontal bars, the white ring tilts sharply 14 degrees off-axis, and the Ember Coral rim drops out completely leaving only cool Deep Navy and Ice Blue."
+      }
+    ],
+    "rules": [
+      "Render a maximum of one Tilo per viewport or screen; never tile, cluster, or pair multiple droplets across card grids.",
+      "Never place Tilo behind or overlapping body copy, CLI snippets, YAML configurations, or benchmark charts, and maintain clear space equal to at least half of its body width on every side.",
+      "Enforce strict size floors: never use the grained and ringed forms below 32 px, and never render any form below 16 px.",
+      "Place Tilo exclusively on dark brand surfaces (#10131b Obsidian Canvas or #1c1f26 Slate Surface), never on white cards and never locked up beside the lowercase distil labs wordmark as a logo mark.",
+      "Own Ember Coral (#eb6748) solely as Tilo's thin right-edge rim highlight; never flood the droplet fill with coral or introduce off-palette accent colors.",
+      "Keep Tilo completely out of pricing tables, security and privacy compliance specs, monochrome customer logo grids, and legal or enterprise procurement views where raw metrics should stand unmediated."
+    ],
+    "motion": [
+      "Tilo remains completely still at least 85% of its time on screen, animating only to register real pipeline transitions or confirm an active distillation run.",
+      "Blinking is rare and mechanical—occurring once every 7 to 12 seconds as a single 150ms vertical scale-to-zero and return on cubic-bezier(0.4, 0, 0.2, 1), never cute double-blinks.",
+      "All eye shifts, ring tilts, and state changes follow distil labs' utilitarian cubic-bezier(0.4, 0, 0.2, 1) easing at 150ms to 200ms, reserving cubic-bezier(0.6, 0.1, 0.2, 1) at 350ms to 450ms for major completion reveals and keeping orbital",
+      "Tilo never bounces, squashes-and-stretches cartoonishly, wobbles on hover, waves, spins its body, or tracks the user's cursor across the screen."
+    ],
+    "scenes": [
+      {
+        "place": "Live auto-research training monitor",
+        "what": "Sits in Spot form inside the dark pipeline panel beside the 80-minute retrain progress schematic, stepping cleanly from Ingesting to Distilling to Verified as trace curation, fine-tuning, and eval gates clear."
+      },
+      {
+        "place": "Empty trace workspace",
+        "what": "Anchors the first-run Obsidian Canvas view before production traces or task YAML files are uploaded, holding a calm Idle state above a single Ice Blue CTA pill without extra decorative graphics."
+      },
+      {
+        "place": "Automated CLI and PR eval digests",
+        "what": "Appears at Avatar or Glyph size beside benchmark summary tables posted by the auto-research agent, marking accuracy and cost-reduction reports as machine-verified without competing with the numbers."
+      }
+    ]
+  },
+  "states": [
+    {
+      "name": "Idle",
+      "file": "brand/mascot/states/1-idle.png"
+    },
+    {
+      "name": "Ingesting",
+      "file": "brand/mascot/states/2-ingesting.png"
+    },
+    {
+      "name": "Distilling",
+      "file": "brand/mascot/states/3-distilling.png"
+    },
+    {
+      "name": "Evaluating",
+      "file": "brand/mascot/states/4-evaluating.png"
+    },
+    {
+      "name": "Verified",
+      "file": "brand/mascot/states/5-verified.png"
+    },
+    {
+      "name": "Blocked",
+      "file": "brand/mascot/states/6-blocked.png"
+    }
+  ]
+}

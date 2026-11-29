@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380" role="img" aria-labelledby="dv4c74af-t dv4c74af-d" font-family="'Newgrotesk', Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dv4c74af-t">Aikido Security Platform features</title>
+<desc id="dv4c74af-d">Network diagram: Aikido Security Platform features. 5 nodes, 4 links. Aikido Security Platform includes Code Security; Aikido Security Platform includes Cloud Security; Aikido Security Platform includes Aikido Attack; Aikido Security Platform includes AutoFix Pull Requests.</desc>
+<rect width="640" height="380" fill="#111111" data-role="background"/>
+<!--Title--><g data-part="title" data-role="title"><title>Title</title>
+<text x="320" y="31.4" font-size="15" font-weight="500" fill="#ffffff" text-anchor="middle" data-role="title">Aikido Security Platform features</text>
+</g>
+<!--Legend--><g data-part="legend" data-role="legend"><title>Legend</title>
+<!--Legend: includes--><g data-part="legend-1" data-role="legend"><title>Legend: includes</title>
+<line x1="290.05" y1="54" x2="304.05" y2="54" stroke="#ffffff" stroke-width="1.5"/>
+<text x="309.05" y="57.96" font-size="11" fill="#ffffff" data-role="legend">includes</text>
+</g>
+</g>
+<g transform="translate(90.63 73.4)"><g><!--Aikido Security Platform includes Code Security--><g data-part="aikido-security-platform.code-security"><title>Aikido Security Platform includes Code Security</title>
+<path d="M309 142.96L344.54 142.93" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+</g><!--Aikido Security Platform includes Cloud Security--><g data-part="aikido-security-platform.cloud-security"><title>Aikido Security Platform includes Cloud Security</title>
+<path d="M239.49 127L237.46 63.2" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+</g><!--Aikido Security Platform includes Aikido Attack--><g data-part="aikido-security-platform.aikido-attack"><title>Aikido Security Platform includes Aikido Attack</title>
+<path d="M171 143.06L135.2 143.09" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+</g><!--Aikido Security Platform includes AutoFix Pull Requests--><g data-part="aikido-security-platform.autofix-pull-requests"><title>Aikido Security Platform includes AutoFix Pull Requests</title>
+<path d="M239.52 159L237.61 223.01" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+</g></g><!--Aikido Security Platform--><g data-part="aikido-security-platform"><title>Aikido Security Platform</title><rect x="171" y="127" width="138" height="32" fill="#6551f3" stroke="#ffffff" stroke-width="1.5"/><text x="240" y="146.96" font-size="11" fill="#ffffff" text-anchor="middle" data-role="label">Aikido Security Platform</text></g><!--Code Security (SAST, SCA, secrets, and DAST)--><g data-part="code-security"><title>Code Security (SAST, SCA, secrets, and DAST)</title><rect x="348.74" y="113.4" width="110" height="59" fill="#111111" stroke="#ffffff" stroke-width="1.5"/><text x="403.74" y="133.86" font-size="11" fill="#ffffff" text-anchor="middle" data-role="label">Code Security</text><text x="403.74" y="146.86" font-size="11" fill="#acacac" text-anchor="middle" data-role="caption">SAST, SCA,</text><text x="403.74" y="159.86" font-size="11" fill="#acacac" text-anchor="middle" data-role="caption">secrets, and DAST</text></g><!--Cloud Security (CSPM, IaC, containers, and Kubernetes)--><g data-part="cloud-security"><title>Cloud Security (CSPM, IaC, containers, and Kubernetes)</title><rect x="170.39" y="0" width="132" height="59" fill="#111111" stroke="#ffffff" stroke-width="1.5"/><text x="236.39" y="20.47" font-size="11" fill="#ffffff" text-anchor="middle" data-role="label">Cloud Security</text><text x="236.39" y="33.47" font-size="11" fill="#acacac" text-anchor="middle" data-role="caption">CSPM, IaC, containers,</text><text x="236.39" y="46.47" font-size="11" fill="#acacac" text-anchor="middle" data-role="caption">and Kubernetes</text></g><!--Aikido Attack (Autonomous whitebox AI pentesting)--><g data-part="aikido-attack"><title>Aikido Attack (Autonomous whitebox AI pentesting)</title><rect x="0" y="113.64" width="131" height="59" fill="#111111" stroke="#ffffff" stroke-width="1.5"/><text x="65.5" y="134.11" font-size="11" fill="#ffffff" text-anchor="middle" data-role="label">Aikido Attack</text><text x="65.5" y="147.11" font-size="11" fill="#acacac" text-anchor="middle" data-role="caption">Autonomous whitebox</text><text x="65.5" y="160.11" font-size="11" fill="#acacac" text-anchor="middle" data-role="caption">AI pentesting</text></g><!--AutoFix Pull Requests (Automated fixes and reachability filtering)--><g data-part="autofix-pull-requests"><title>AutoFix Pull Requests (Automated fixes and reachability filtering)</title><rect x="173.61" y="227.2" width="126" height="59" fill="#111111" stroke="#ffffff" stroke-width="1.5"/><text x="236.61" y="247.67" font-size="11" fill="#ffffff" text-anchor="middle" data-role="label">AutoFix Pull Requests</text><text x="236.61" y="260.67" font-size="11" fill="#acacac" text-anchor="middle" data-role="caption">Automated fixes and</text><text x="236.61" y="273.67" font-size="11" fill="#acacac" text-anchor="middle" data-role="caption">reachability filtering</text></g><!--Aikido Security Platform includes Code Security--><g data-part="aikido-security-platform.code-security"><title>Aikido Security Platform includes Code Security</title>
+<path d="M348.74 142.93L341.74 145.69L341.73 140.19Z" fill="#ffffff"/>
+</g><!--Aikido Security Platform includes Cloud Security--><g data-part="aikido-security-platform.cloud-security"><title>Aikido Security Platform includes Cloud Security</title>
+<path d="M237.33 59L240.3 65.91L234.8 66.08Z" fill="#ffffff"/>
+</g><!--Aikido Security Platform includes Aikido Attack--><g data-part="aikido-security-platform.aikido-attack"><title>Aikido Security Platform includes Aikido Attack</title>
+<path d="M131 143.09L138 140.33L138 145.83Z" fill="#ffffff"/>
+</g><!--Aikido Security Platform includes AutoFix Pull Requests--><g data-part="aikido-security-platform.autofix-pull-requests"><title>Aikido Security Platform includes AutoFix Pull Requests</title>
+<path d="M237.49 227.2L234.95 220.13L240.44 220.29Z" fill="#ffffff"/>
+</g></g>
+</svg>

@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Otto",
+    "concept": "The cantilevered bar-and-curve geometry from F13's own brand mark stood upright as a compact architectural figure.",
+    "why": "Otto translates the exact two-part top bar and sweeping quarter-arc of F13's navbar mark into a self-contained silhouette that remains immediately legible at 32 pixels. Its single Signal Yellow corner micro-square and stark Ink Black mass mirror F13's own coordinate grid accents and high-contrast typographic hierarchy.",
+    "personality": "Unflappable, exact, and economical—never adds a stroke that does not carry structural weight.",
+    "form": "A compact upright geometric figure with a roughly 5:4 height-to-width silhouette, composed of a straight overhanging top slab separated by a narrow horizontal slot from a sweeping quarter-circle body resting on a flat base, with a single tiny square block perched on the outer corner of the top slab.",
+    "rendering": "Flat Swiss-modernist vector art with razor-sharp mathematical Bezier edges, solid uniform matte fills, zero outlines, zero gradients, and flat even lighting with no shadows.",
+    "face": "Two small solid circular Canvas White #ffffff dot eyes set cleanly into the upper dark torso just beneath the horizontal brow slot, with no mouth.",
+    "colors": "Ink Black #000000 for the overhanging cap and sweeping curved torso, Canvas White #ffffff for the narrow dividing slot and two circular dot eyes, and Signal Yellow #ffcf22 exclusively for the single tiny square block on the upper corner.",
+    "id": "r1-1",
+    "round": 1,
+    "createdAt": "2026-11-28T22:37:47.478Z",
+    "file": "brand/mascot/candidates/r1-1.png",
+    "raw": "brand/mascot/candidates/r1-1.raw.jpg"
+  },
+  {
+    "name": "Vera",
+    "concept": "A poised editable Bezier anchor node with balanced horizontal tangent handles.",
+    "why": "Because F13 trains models to generate natively editable SVGs rather than flat rasters, the anchor point and control handles are the foundational primitive engineers and designers inspect first. Vera mirrors the site's 1px technical framing and sparse focal highlights by pairing open hairline geometry with a single yellow active handle.",
+    "personality": "Calm, inspectable, and exact—always aligned to the grid and ready to adjust without distortion.",
+    "form": "A compact centered square body with sharp 90-degree corners and a 3:2 overall width-to-height silhouette, distinguished by a taut horizontal bar extending symmetrically from its upper sides into two solid circular handles on the left and right.",
+    "rendering": "Technical monoline SVG drafting diagram using uniform-weight crisp vector strokes over flat unshaded surfaces, sharp 90-degree joins, zero gradients, zero textures, and no cast shadows.",
+    "face": "Two slim vertical Ink Black #000000 pill eyes centered neatly inside the open square body like precision cursor ticks, with no mouth.",
+    "colors": "Canvas White #ffffff for the square body interior, Drafting Gray #f0f0f0 for a thin horizontal lower inset band inside the square, Ink Black #000000 for the square perimeter stroke, vertical pill eyes, and left circular handle, Hairline Gray #8c8c8c for the horizontal tangent arms, and Signal Yellow #ffcf22 strictly for the right circular handle.",
+    "id": "r1-2",
+    "round": 1,
+    "createdAt": "2026-11-28T22:37:47.480Z",
+    "file": "brand/mascot/candidates/r1-2.png",
+    "raw": "brand/mascot/candidates/r1-2.raw.jpg"
+  },
+  {
+    "name": "Arno",
+    "concept": "A calm geometric Berlin hooded crow constructed strictly from tangent arcs and exact planar cuts.",
+    "why": "Hooded crows are an unmistakable fixture of F13's home city of Berlin and naturally carry the lab's exact Ink Black, Drafting Gray, and Canvas White palette with one sharp Signal Yellow focal point. Their quiet spatial intelligence and watchful stillness match F13's understated, matter-of-fact engineering culture.",
+    "personality": "Quietly observant, sharp-eyed, and composed—notices every misaligned coordinate before anyone else speaks.",
+    "form": "A compact upright bird silhouette with a roughly 5:4 height-to-width proportion, built from a circular head flowing seamlessly into an arched triangular torso, two symmetrical curved folded wings flush against its sides, and a level flat base with no protruding legs; its single distinctive detail is a small, sharp downward-pointing equilateral triangle centered on the front of its head as a beak.",
+    "rendering": "Hard-edge modular geometric vector construction in the German architectural pictogram tradition, formed exclusively from abutting flat matte color blocks meeting at exact mathematical tangents, with zero outlines, zero gradients, and flat uniform lighting.",
+    "face": "Two crisp hollow Canvas White #ffffff circular ring eyes with solid Ink Black #000000 centers resembling precision alignment reticles, positioned directly above the tiny triangular beak.",
+    "colors": "Ink Black #000000 for the round head and symmetrical folded side wings, Drafting Gray #f0f0f0 for the central geometric chest plane, Canvas White #ffffff for the two crisp circular ring eyes, and Signal Yellow #ffcf22 solely for the tiny sharp triangular beak.",
+    "id": "r1-3",
+    "round": 1,
+    "createdAt": "2026-11-28T22:37:47.480Z",
+    "file": "brand/mascot/candidates/r1-3.png",
+    "raw": "brand/mascot/candidates/r1-3.raw.jpg"
+  }
+]

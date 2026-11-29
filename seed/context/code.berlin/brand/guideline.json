@@ -1,0 +1,478 @@
+{
+  "key": "a6313e0d2d9f5e43",
+  "version": "1.2",
+  "generatedAt": "2026-11-28T23:46:22.978Z",
+  "guideline": {
+    "core": {
+      "claim": "The university for the digital pioneers of tomorrow",
+      "claimIsTheirs": true,
+      "idea": "CODE replaces passive university lectures with self-directed, project-based teams embedded inside Berlin's tech ecosystem.",
+      "values": [
+        {
+          "name": "Curiosity",
+          "meaning": "Students shape dynamic curricula each semester instead of following rigid lecture tracks.",
+          "showsAs": "Direct second-person questions, open project pathways, and Karo's inquisitive problem-solving persona."
+        },
+        {
+          "name": "Building",
+          "meaning": "Theory matters only when tested through real software, digital products, and partner projects.",
+          "showsAs": "Sharp 0px/2px geometry, uppercase DM Mono technical indexes, and literal action-verb CTAs."
+        },
+        {
+          "name": "Community",
+          "meaning": "Professors work as mentors alongside an international student body and 50+ Berlin tech partners.",
+          "showsAs": "Candid, zero-radius documentary photography of real collaborative campus spaces rather than staged portraits."
+        },
+        {
+          "name": "Agency",
+          "meaning": "Entrepreneurial ownership, resilience, and adaptability prepare students for a fast-changing digital world.",
+          "showsAs": "Restrained monochrome surfaces that focus attention on single, high-salience Volt Lime (#c9fe6e) actions."
+        }
+      ],
+      "metaphors": [
+        "The C<>DE angle-bracket wordmark frames the university as a live code editor where ideas compile into working products.",
+        "Uppercase DM Mono degree rows with hairline dividers read like a clean command-line directory of builders' tracks.",
+        "Sharp zero-radius photography backed by flat Volt Lime and Orchid Violet blocks recalls modular architecture and printed technical manuals.",
+        "Custom geometric Neoform SVGs turn study disciplines into interlocking structural components."
+      ],
+      "register": {
+        "between": [
+          "Engineering design studio",
+          "Accredited academic catalog"
+        ],
+        "explanation": "It takes architectural restraint, sharp monochrome grids, and direct builder language from an engineering design studio, while keeping the structural clarity and transparent degree credentials of an academic catalog."
+      },
+      "verdict": "The core system is sharp and unmistakable: monumental light-weight DM Sans Variable headlines, uppercase DM Mono indexes, and disciplined achromatic neutrals make Volt Lime (#c9fe6e) actions immediate. Execution currently drifts where pure black (#000000) and cool third-party greys leak into the palette, H3 duplicates H2 at 54px, and small radii split across 3px, 4px, and 5px. Most critically, an unbranded Usercentrics consent overlay blocks the above-the-fold hero with default blue links and generic sans-serif typography, breaking visual authority on first load."
+    },
+    "color": {
+      "roles": [
+        {
+          "hex": "#c9fe6e",
+          "name": "Volt Lime",
+          "job": "Signals primary interactive actions, active toggles, and high-salience accent borders.",
+          "onLight": "#c9fe6e",
+          "onDark": "#c9fe6e",
+          "never": [
+            "Never use for body copy, headlines, or text links on light grounds.",
+            "Never pair with #ffffff text; always set foreground labels in #111111.",
+            "Never flood full-bleed page sections with #c9fe6e."
+          ]
+        },
+        {
+          "hex": "#8170ef",
+          "name": "Orchid Violet",
+          "job": "Provides secondary graphic contrast behind hero media and highlighted feature blocks.",
+          "onLight": "#8170ef",
+          "onDark": "#8170ef",
+          "never": [
+            "Never use for primary CTA buttons or competing interactive controls.",
+            "Never set small text in #8170ef on #f4f4f4 or #111111 surfaces."
+          ]
+        },
+        {
+          "hex": "#ffffff",
+          "name": "Pure White",
+          "job": "Serves as the default light page canvas, elevated card surface, and emphatic text on dark sections.",
+          "onLight": "#ffffff",
+          "onDark": "#ffffff",
+          "never": [
+            "Never layer white cards on white canvases without a 1px #c6c6c6 border.",
+            "Never place #ffffff text inside #c9fe6e controls."
+          ]
+        },
+        {
+          "hex": "#f4f4f4",
+          "name": "Chalk Grey",
+          "job": "Creates recessed light surfaces, degree-list section headers, and standard body copy on dark sections.",
+          "onLight": "#f4f4f4",
+          "onDark": "#f4f4f4",
+          "never": [
+            "Never substitute cool-tinted third-party greys for #f4f4f4.",
+            "Never use #f4f4f4 as text on #ffffff backgrounds."
+          ]
+        },
+        {
+          "hex": "#111111",
+          "name": "Carbon Black",
+          "job": "Anchors high-contrast dark sections, 80% modal scrims, primary headings, and CTA ink on light grounds.",
+          "onLight": "#111111",
+          "onDark": null,
+          "never": [
+            "Never split dark ink or dark surfaces between #111111 and pure #000000.",
+            "Never place the dark C<>DE wordmark on #111111 backgrounds."
+          ]
+        },
+        {
+          "hex": "#444444",
+          "name": "Graphite Ink",
+          "job": "Sets readable long-form body copy and program descriptions on light backgrounds.",
+          "onLight": "#444444",
+          "onDark": null,
+          "never": [
+            "Never use #444444 for text or icons on #111111 dark backgrounds.",
+            "Never use for hero H1 headlines that require full #111111 punch."
+          ]
+        },
+        {
+          "hex": "#787878",
+          "name": "Muted Slate",
+          "job": "Renders secondary labels, metadata, and de-emphasized mono intro copy on light surfaces.",
+          "onLight": "#787878",
+          "onDark": null,
+          "never": [
+            "Never use for primary interactive labels or long-form editorial copy.",
+            "Never use on #111111 dark grounds where contrast falls below AA; switch to #c6c6c6 or #f4f4f4."
+          ]
+        },
+        {
+          "hex": "#c6c6c6",
+          "name": "Hairline Grey",
+          "job": "Draws crisp 1px structural borders, list dividers, and muted UI icons on dark grounds.",
+          "onLight": "#c6c6c6",
+          "onDark": "#c6c6c6",
+          "never": [
+            "Never use #c6c6c6 for readable text on #ffffff or #f4f4f4 grounds.",
+            "Never thicken standard structural dividers beyond 1px."
+          ]
+        }
+      ],
+      "ratio": [],
+      "gradients": [],
+      "forbidden": [
+        "Pure black (#000000) for buttons, links, or text; always consolidate onto #111111.",
+        "Cool-tinted legacy or third-party greys (such as #f5f6f7 or #2c3034) that clash with CODE's achromatic neutral scale.",
+        "Default browser royal-blue links or unstyled third-party consent banner palettes.",
+        "Color gradients, frosted glassmorphism, or film-grain overlays on any surface.",
+        "Volt Lime (#c9fe6e) text on #ffffff or #f4f4f4 backgrounds."
+      ]
+    },
+    "type": {
+      "families": [
+        {
+          "name": "DM Sans Variable",
+          "role": "Display headings and editorial body copy",
+          "why": "Handles monumental light-weight 96px statements with tight negative tracking while staying crisp and scannable at 16px–18px reading sizes."
+        },
+        {
+          "name": "DM Mono",
+          "role": "Buttons, uppercase hero intros, degree indexes, and technical metadata",
+          "why": "Signals software engineering precision and cleanly separates interactive controls and academic catalog rows from editorial prose."
+        }
+      ],
+      "levels": [
+        {
+          "name": "Display (H1)",
+          "sizePx": 96,
+          "lineHeight": 1.1,
+          "weight": 300,
+          "use": "Hero page headline in DM Sans Variable with -2.4px letter-spacing; strictly one per page."
+        },
+        {
+          "name": "Section Heading (H2)",
+          "sizePx": 54,
+          "lineHeight": 1.2,
+          "weight": 400,
+          "use": "Major section titles in DM Sans Variable with -1.08px letter-spacing."
+        },
+        {
+          "name": "Subheading (H3)",
+          "sizePx": 24,
+          "lineHeight": 1.25,
+          "weight": 500,
+          "use": "Card titles, learning-pillar headings, and sub-section headers in DM Sans Variable (replaces the conflicting 54px H3)."
+        },
+        {
+          "name": "Body",
+          "sizePx": 18,
+          "lineHeight": 1.5,
+          "weight": 400,
+          "use": "Standard running paragraphs and program descriptions in DM Sans Variable."
+        },
+        {
+          "name": "Small / Mono Index",
+          "sizePx": 16,
+          "lineHeight": 1.5,
+          "weight": 400,
+          "use": "Secondary prose in DM Sans Variable, or uppercase hero intro summaries and degree-list rows in DM Mono."
+        },
+        {
+          "name": "UI Control / Caption",
+          "sizePx": 12,
+          "lineHeight": 1,
+          "weight": 500,
+          "use": "DM Mono buttons (weight 400 on #c9fe6e CTAs, weight 500 on transparent links), filter tags, and metadata captions."
+        }
+      ],
+      "treatments": [
+        "Two-tone uppercase mono intro: Set hero intro paragraphs in 12px–16px uppercase DM Mono using #787878 base ink with key builder nouns (ENGINEERS, DESIGNERS, ENTREPRENEURS) elevated to #111111.",
+        "Catalog degree rows: Pair uppercase DM Mono program titles and degree credentials (B.SC., B.A., M.SC.) with 1px #c6c6c6 dividers and right-aligned directional chevrons.",
+        "Architectural light display: Keep 96px H1 headlines at weight 300 with -2.4px tracking so large type feels engineered rather than heavy.",
+        "Wordmark lockup separation: Reserve the C<>DE angle-bracket glyph exclusively for the official SVG wordmarks; write CODE in plain uppercase inside body text."
+      ],
+      "limits": [
+        "Never set H3 at 54px or use off-scale outlier sizes like 15px or 44px; snap all type strictly to the 12, 16, 18, 24, 54, and 96px scale.",
+        "Never set multi-paragraph editorial copy in DM Mono; cap uppercase DM Mono blocks at three short lines.",
+        "Never allow third-party widgets or consent dialogs to fall back to generic system sans-serif fonts.",
+        "Never insert emoji characters into H1–H3 headings, navigation items, or button labels."
+      ]
+    },
+    "form": {
+      "grid": "4px base spacing unit (scale: 4, 8, 12, 16, 20, 40, 64, 80, 100, 128px) inside an 87.5rem (1400px) main container (1920px max page width) with a 128px header, 64px horizontal section padding, 100px vertical section padding, and 40px block g",
+      "radii": [
+        {
+          "part": "Media frames, video embeds, content cards, and transparent links",
+          "px": 0
+        },
+        {
+          "part": "Primary #c9fe6e CTA buttons",
+          "px": 2
+        },
+        {
+          "part": "Form inputs, modals, and compact UI containers",
+          "px": 4
+        },
+        {
+          "part": "Status pills and switch toggles",
+          "px": 9999
+        }
+      ],
+      "shadow": "No drop shadows on standard cards or containers; separate hierarchy with #ffffff on #f4f4f4 surface contrast and 1px #c6c6c6 borders, using an 80% #111111 backdrop scrim only behind blocking modals.",
+      "focus": "2px solid #111111 outline with 2px offset on light grounds (#ffffff, #f4f4f4), switching to 2px solid #c9fe6e outline with 2px offset on #111111 dark grounds.",
+      "layout": [
+        "Normalize all stray 3px and 5px corners to 4px so every component uses strictly 0px, 2px, 4px, or 9999px.",
+        "Pad filled #c9fe6e CTA buttons and transparent DM Mono action links uniformly at 10px 12px 10px 14px.",
+        "Keep summary cards crisp and scannable: 0px container radius, 1px #c6c6c6 border, <= 20px internal padding, and at most 3 factual bullet points (<= 8 words each).",
+        "Switch cleanly between the dark C<>DE wordmark on #ffffff/#f4f4f4 grounds and the light wordmark on #111111 grounds, and theme third-party overlays (including Usercentrics) to match."
+      ]
+    },
+    "motion": {
+      "curves": [
+        {
+          "name": "default",
+          "value": "ease-in-out",
+          "use": "Section reveals, layout transitions, and media block entrances."
+        },
+        {
+          "name": "standard",
+          "value": "cubic-bezier(0.4, 0, 0.2, 1)",
+          "use": "Button hover states, focus rings, degree-row hovers, and menu toggles."
+        },
+        {
+          "name": "spring",
+          "value": "cubic-bezier(0.34, 1.56, 0.64, 1)",
+          "use": "Switch toggles and small Neoform SVG micro-interactions."
+        }
+      ],
+      "durations": [
+        {
+          "name": "fast",
+          "ms": 200,
+          "use": "Hover fills, link color shifts, and focus outline transitions."
+        },
+        {
+          "name": "normal",
+          "ms": 300,
+          "use": "Toggle switches, modal fades, and degree-list disclosures."
+        },
+        {
+          "name": "slow",
+          "ms": 600,
+          "use": "Section reveals and major layout state transitions."
+        }
+      ],
+      "behaviors": [
+        "Pair brisk 200ms–300ms standard-eased control feedback with a deliberate 600ms ease-in-out cadence for section reveals.",
+        "Animate only opacity and transform on entrance transitions so grid geometry stays locked without layout shift.",
+        "Never apply parallax scrolling, continuous floating animations, or spring overshoot to headlines, cards, or the 128px header.",
+        "Honor prefers-reduced-motion by reducing 600ms spatial reveals to instant opacity transitions."
+      ]
+    },
+    "voice": {
+      "character": "A sharp, pragmatic Berlin builder-mentor who speaks peer-to-peer and turns curiosity straight into working projects.",
+      "address": [
+        {
+          "channel": "Website & Program Pages",
+          "form": "Direct second-person ('you') as an ambitious peer, builder, and digital pioneer."
+        },
+        {
+          "channel": "Admissions & Academic Information",
+          "form": "Direct second-person ('you') backed by exact degree titles (B.Sc., B.A., M.Sc., M.A., MBA) and transparent accreditation facts."
+        },
+        {
+          "channel": "Industry & Partner Pages",
+          "form": "Collaborative first-person plural ('we') connecting student project teams with Berlin's tech ecosystem."
+        }
+      ],
+      "rules": [
+        "Lead headlines and CTAs with active verbs and clear outcomes (Start your application, Get a campus tour, Events calendar).",
+        "Ground every ambitious statement in concrete proof: project-based learning, professors as mentors, dynamic curricula, or 50+ industry partners.",
+        "State degree credentials and accreditation status plainly alongside practical career outcomes.",
+        "Keep dense summaries scannable: limit feature cards to 3 concise factual bullets of 8 words or fewer.",
+        "Avoid stiff lecture-hall academic jargon and unsubstantiated startup hype alike."
+      ],
+      "banned": [
+        "lectures",
+        "rote memorization",
+        "elite",
+        "world-class",
+        "guaranteed placement",
+        "AI-powered",
+        "cheap"
+      ],
+      "examples": [
+        {
+          "situation": "Hero headline",
+          "line": "The university for the digital pioneers of tomorrow"
+        },
+        {
+          "situation": "Learning model summary",
+          "line": "We empower students with self-directed learning guided by professors as mentors."
+        },
+        {
+          "situation": "Primary application CTA",
+          "line": "Start your application"
+        },
+        {
+          "situation": "Degree card overview",
+          "line": "Build real software, digital products, and ventures with peers from 50+ partner projects in Berlin."
+        },
+        {
+          "situation": "Form validation error",
+          "line": "Enter a valid email address so we can send your campus tour confirmation."
+        },
+        {
+          "situation": "Accreditation note",
+          "line": "Earn an accredited B.Sc., B.A., or M.Sc.; state recognition for our new MBA program is in progress."
+        }
+      ]
+    },
+    "not": [
+      "Traditional university heritage aesthetics with coats of arms, serif headlines, ivy clichés, or stiff bureaucratic copy.",
+      "Soft SaaS startup styling with heavy drop shadows, neon gradients, frosted glass cards, or generic 16px rounded corners.",
+      "Staged corporate stock photography of models posing around empty screens.",
+      "Unbranded third-party overlays with royal-blue links, pure #000000 buttons, and default system fonts.",
+      "Buzzword-heavy claims detached from real student projects, mentors, or verified academic credentials."
+    ]
+  },
+  "concept": {
+    "derivation": "Karo comes directly from the opposing angle brackets in the C<>DE wordmark, closing them around a central diamond—German \"Karo\"—in the same sharp geometric vocabulary as CODE's Neoform program icons. Turning an empty code tag into a standing, self-directed companion makes the character unmistakably theirs: a modular partner built to pair up and turn open questions into working projects.",
+    "anatomy": {
+      "silhouette": "A crisp, zero-radius horizontal hexagon built from two heavy outer angle brackets (< and >) with flat top and bottom edges, standing on two right-angled L-shaped legs whose feet point outward left and right, with no arms or neck.",
+      "face": "Two vertical Pure White (#ffffff) rectangular bar eyes—read like terminal cursors—centered inside the dark diamond core; it never gets a mouth, eyebrows, pupils, nose, blush, or curved features.",
+      "proportions": "The hexagonal torso sits at roughly a 4:3 width-to-height ratio above legs measuring one-third of the torso height, with the central diamond spanning half the total width, uniform bracket stroke weights, sharp 0px corners everywhere, and a deliberate vertical Volt Lime break on the top-left shoulder that keeps the geometry from feeling sterile.",
+      "colors": "Carbon Black (#111111) forms the outer bracket shell, inner diamond core, and L-shaped legs; Volt Lime (#c9fe6e) fills the twin inner chevron bands; Pure White (#ffffff) is reserved strictly for the two vertical bar eyes, while Orchid Violet (#8170ef) and gradients are never applied to Karo."
+    },
+    "forms": [
+      {
+        "name": "Glyph",
+        "job": "Act as a compact system badge in student portal tabs, project commit markers, and compact UI labels by cropping strictly to the diamond core and twin bar eyes without legs.",
+        "size": "16 to 28 px"
+      },
+      {
+        "name": "Companion",
+        "job": "Anchor focused digital moments—empty states, application milestones, and onboarding prompts—as the full-body standing figure.",
+        "size": "48 to 96 px"
+      },
+      {
+        "name": "Standee",
+        "job": "Serve as a crisp editorial accent on event slides, campus wayfinding cards, and degree-finder intro blocks alongside DM Mono metadata.",
+        "size": "120 to 240 px"
+      },
+      {
+        "name": "Sticker",
+        "job": "Live as a physical, zero-radius chamfered die-cut mark on Berlin campus laptops, orientation kits, and partner hackathon gear.",
+        "size": "40 to 80 mm physical"
+      }
+    ],
+    "states": [
+      {
+        "name": "Idle",
+        "when": "Default resting presence on portal welcome panels, quiet helper cards, or orientation signposts.",
+        "expression": "Both Pure White vertical bar eyes sit centered and evenly spaced inside the Carbon Black diamond, the outer brackets stay tightly nested around the Volt Lime chevrons, and both L-shaped feet rest flat on the baseline."
+      },
+      {
+        "name": "Curious",
+        "when": "A prospective student opens the degree explorer, expands a learning-concept prompt, or starts a new project brief.",
+        "expression": "Both bar eyes shift horizontally toward the adjacent copy with the leading eye elongated 20 percent taller, the hexagonal torso tilts 4 degrees toward the top-left lime break, and the trailing foot lifts slightly off the baseline."
+      },
+      {
+        "name": "Pairing",
+        "when": "Students match into interdisciplinary project teams, book a professor-mentor slot, or RSVP for a Berlin campus tour.",
+        "expression": "The outer Carbon Black brackets slide outward by one stroke-width to reveal wider Volt Lime chevron bands, the two vertical eyes separate slightly to read open and attentive, and both feet plant firmly on the baseline."
+      },
+      {
+        "name": "Working",
+        "when": "The system is validating an application step, saving a dynamic semester plan, or syncing project data.",
+        "expression": "The twin bar eyes blink alternately in a crisp terminal-cursor beat while the left and right Volt Lime chevrons step subtly inward and outward in opposition, with the legs held completely still."
+      },
+      {
+        "name": "Shipped",
+        "when": "A real milestone lands—submitted Bachelor's or Master's application, completed assessment challenge, or confirmed event seat.",
+        "expression": "The entire body rises cleanly one foot-height above the baseline with legs aligned straight down, the outer brackets open slightly to brighten the Volt Lime chevrons, and both vertical bar eyes shift upward toward the top point of the diamond."
+      },
+      {
+        "name": "Blocked",
+        "when": "Form validation catches a missing credential, a filter returns zero modules, or a visitor hits a 404 route.",
+        "expression": "The outer brackets clamp inward to pinch the Volt Lime chevrons to narrow slivers, the left bar eye drops 20 percent lower than the right in a crisp asymmetric stagger, and the torso sits lower over shortened legs."
+      }
+    ],
+    "rules": [
+      "Show at most one Karo per viewport or printed spread; never group multiple Karos into crowds, teams, or decorative patterns.",
+      "Never render full-body Karo below 48 px; switch to the legless Glyph form between 16 and 28 px, and omit Karo completely below 16 px.",
+      "Keep Karo strictly off candid campus photography, headlines, body copy, and the C<>DE wordmark, maintaining at least half a torso-width of clean #ffffff, #f4f4f4, or #111111 clear space.",
+      "Preserve Karo's exact three-color palette (#111111, #c9fe6e, #ffffff) and 0px corners; never recolor the chevrons in Orchid Violet (#8170ef), never add drop shadows or gradients, and separate Karo from #c9fe6e CTA buttons so it never compet",
+      "Keep Karo completely out of legal disclosures, Usercentrics consent modals, state accreditation footnotes, tuition contracts, and primary hero imagery of real students.",
+      "Never dress Karo in props or costumes (no graduation caps, headphones, laptops, or seasonal accessories) and never attach speech bubbles or emoji reactions."
+    ],
+    "motion": [
+      "Keep Karo completely at rest for at least 85 percent of its time on screen, triggering motion only on deliberate state transitions or user actions.",
+      "In idle states, allow only a single sharp cursor-style blink—scaling the twin #ffffff bar eyes vertically to 0 and back in 200ms—every 6 to 9 seconds, never in sync with adjacent UI motion.",
+      "Drive structural pose shifts and bracket expansions with CODE's 600ms ease-in-out cadence, and reserve brisk 200ms to 300ms cubic-bezier(0.4, 0, 0.2, 1) timing for eye shifts, blinks, and hover tilts.",
+      "Never apply rubbery squash-and-stretch, idle bouncing, waving, walking cycles, or continuous looping animations outside an active Working state."
+    ],
+    "scenes": [
+      {
+        "place": "Application submission confirmation",
+        "what": "Appears at Companion scale in the Shipped state inside a 0px-radius #ffffff card with a 1px #c6c6c6 border, paired with three concise DM Mono next-step bullets and a single #c9fe6e CTA."
+      },
+      {
+        "place": "Dynamic curriculum explorer empty filter",
+        "what": "Rests in the Curious state on a #f4f4f4 Chalk Grey surface when a student's custom semester filter matches no courses, directing attention to a clean reset action."
+      },
+      {
+        "place": "Berlin campus orientation & project pitch day",
+        "what": "Stands as a crisp Standee in the Pairing state on check-in signage and die-cut laptop stickers next to QR codes that match incoming students with mentors and project tables."
+      },
+      {
+        "place": "404 page and broken route fallback",
+        "what": "Holds the Blocked state against a clean #ffffff canvas above a sharp DM Mono status line and direct links back to Bachelor's programs, Master's programs, and the campus events calendar."
+      }
+    ]
+  },
+  "states": [
+    {
+      "name": "Idle",
+      "file": "brand/mascot/states/1-idle.png"
+    },
+    {
+      "name": "Curious",
+      "file": "brand/mascot/states/2-curious.png"
+    },
+    {
+      "name": "Pairing",
+      "file": "brand/mascot/states/3-pairing.png"
+    },
+    {
+      "name": "Working",
+      "file": "brand/mascot/states/4-working.png"
+    },
+    {
+      "name": "Shipped",
+      "file": "brand/mascot/states/5-shipped.png"
+    },
+    {
+      "name": "Blocked",
+      "file": "brand/mascot/states/6-blocked.png"
+    }
+  ]
+}

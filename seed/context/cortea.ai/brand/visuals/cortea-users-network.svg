@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 619" width="640" height="619" role="img" aria-labelledby="dv3f9891-t dv3f9891-d" font-family="'ABC Diatype', Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dv3f9891-t">Who uses Cortea and for what</title>
+<desc id="dv3f9891-d">Network diagram: Who uses Cortea and for what. 10 nodes, 9 links, 2 groups. Financial auditors validate financial data and disclosures Cortea; IT auditors review system docs and controls Cortea; Statutory audit teams review reports before sign-off Cortea; Audit engagement teams coordinate requests and milestones Cortea; dhpg uses Cortea; PSP Munich uses Cortea; Forvis Mazars uses Cortea; ETL Wirtschaftsprüfung uses Cortea; GVB uses Cortea.</desc>
+<rect width="640" height="619" fill="#fdfcf8" data-role="background"/>
+<!--Title--><g data-part="title" data-role="title"><title>Title</title>
+<text x="320" y="31.4" font-size="15" font-weight="500" fill="#151514" text-anchor="middle" data-role="title">Who uses Cortea and for what</text>
+</g>
+<!--Legend--><g data-part="legend" data-role="legend"><title>Legend</title>
+<!--Legend: Audit roles--><g data-part="group-audit-roles" data-role="legend"><title>Legend: Audit roles</title>
+<rect x="226.9" y="49.5" width="9" height="9" fill="#e6e5e1" stroke="#151514" stroke-width="1"/>
+<text x="241.4" y="57.96" font-size="11" fill="#151514" data-role="legend">Audit roles</text>
+</g>
+<!--Legend: Named customers--><g data-part="group-named-customers" data-role="legend"><title>Legend: Named customers</title>
+<rect x="308.5" y="49.5" width="9" height="9" fill="#dad9d6" stroke="#151514" stroke-width="1"/>
+<text x="323" y="57.96" font-size="11" fill="#151514" data-role="legend">Named customers</text>
+</g>
+</g>
+<g transform="translate(20 73.14)"><g><!--Financial auditors validate financial data and disclosures Cortea--><g data-part="financial-auditors.cortea"><title>Financial auditors validate financial data and disclosures Cortea</title>
+<path d="M289.51 121.4L303.95 160.01M319.65 202.01L332.62 236.68" fill="none" stroke="#151514" stroke-width="1.5"/>
+</g><!--IT auditors review system docs and controls Cortea--><g data-part="it-auditors.cortea"><title>IT auditors review system docs and controls Cortea</title>
+<path d="M367.79 409.35L361.99 377.36M356.72 348.36L343.73 276.75" fill="none" stroke="#151514" stroke-width="1.5"/>
+</g><!--Statutory audit teams review reports before sign-off Cortea--><g data-part="statutory-audit-teams.cortea"><title>Statutory audit teams review reports before sign-off Cortea</title>
+<path d="M97.65 144.66L173.96 179.9M236.76 208.9L309.26 242.39" fill="none" stroke="#151514" stroke-width="1.5"/>
+</g><!--Audit engagement teams coordinate requests and milestones Cortea--><g data-part="audit-engagement-teams.cortea"><title>Audit engagement teams coordinate requests and milestones Cortea</title>
+<path d="M414.17 32L386.69 115.31M372.83 157.31L346.67 236.63" fill="none" stroke="#151514" stroke-width="1.5"/>
+</g><!--dhpg uses Cortea--><g data-part="dhpg.cortea"><title>dhpg uses Cortea</title>
+<path d="M195.27 309.44L239.67 293.24M268.67 282.66L309.13 267.9" fill="none" stroke="#151514" stroke-width="1.5"/>
+</g><!--PSP Munich uses Cortea--><g data-part="psp-munich.cortea"><title>PSP Munich uses Cortea</title>
+<path d="M461.65 169.27L423.13 196.94M400.86 212.94L365.76 238.17" fill="none" stroke="#151514" stroke-width="1.5"/>
+</g><!--Forvis Mazars uses Cortea--><g data-part="forvis-mazars.cortea"><title>Forvis Mazars uses Cortea</title>
+<path d="M265.85 493.71L292.42 408.85M297.43 392.85L333.81 276.62" fill="none" stroke="#151514" stroke-width="1.5"/>
+</g><!--ETL Wirtschaftsprüfung uses Cortea--><g data-part="etl-wirtschaftsprufung.cortea"><title>ETL Wirtschaftsprüfung uses Cortea</title>
+<path d="M479.5 324.98L437.79 304.53M408.79 290.31L370.85 271.7" fill="none" stroke="#151514" stroke-width="1.5"/>
+</g><!--GVB uses Cortea--><g data-part="gvb.cortea"><title>GVB uses Cortea</title>
+<path d="M552 255.91L474.04 256.17M445.04 256.26L371.28 256.51" fill="none" stroke="#151514" stroke-width="1.5"/>
+</g></g><!--Cortea--><g data-part="cortea"><title>Cortea</title><rect x="313.08" y="240.62" width="54" height="32" fill="#163449" stroke="#151514" stroke-width="1.5"/><text x="340.08" y="260.58" font-size="11" fill="#fdfcf8" text-anchor="middle" data-role="label">Cortea</text></g><!--Financial auditors, Audit roles--><g data-part="financial-auditors"><title>Financial auditors, Audit roles</title><rect x="230.53" y="89.4" width="106" height="32" fill="#e6e5e1" stroke="#151514" stroke-width="1.5"/><text x="283.53" y="109.36" font-size="11" fill="#151514" text-anchor="middle" data-role="label">Financial auditors</text></g><!--IT auditors, Audit roles--><g data-part="it-auditors"><title>IT auditors, Audit roles</title><rect x="334.69" y="409.35" width="72" height="32" fill="#e6e5e1" stroke="#151514" stroke-width="1.5"/><text x="370.69" y="429.32" font-size="11" fill="#151514" text-anchor="middle" data-role="label">IT auditors</text></g><!--Statutory audit teams, Audit roles--><g data-part="statutory-audit-teams"><title>Statutory audit teams, Audit roles</title><rect x="0" y="112.66" width="126" height="32" fill="#e6e5e1" stroke="#151514" stroke-width="1.5"/><text x="63" y="132.62" font-size="11" fill="#151514" text-anchor="middle" data-role="label">Statutory audit teams</text></g><!--Audit engagement teams, Audit roles--><g data-part="audit-engagement-teams"><title>Audit engagement teams, Audit roles</title><rect x="346.94" y="0" width="145" height="32" fill="#e6e5e1" stroke="#151514" stroke-width="1.5"/><text x="419.44" y="19.97" font-size="11" fill="#151514" text-anchor="middle" data-role="label">Audit engagement teams</text></g><!--dhpg, Named customers--><g data-part="dhpg"><title>dhpg, Named customers</title><rect x="147.27" y="302.19" width="48" height="32" fill="#dad9d6" stroke="#151514" stroke-width="1.5"/><text x="171.27" y="322.16" font-size="11" fill="#151514" text-anchor="middle" data-role="label">dhpg</text></g><!--PSP Munich, Named customers--><g data-part="psp-munich"><title>PSP Munich, Named customers</title><rect x="443.92" y="137.27" width="80" height="32" fill="#dad9d6" stroke="#151514" stroke-width="1.5"/><text x="483.92" y="157.23" font-size="11" fill="#151514" text-anchor="middle" data-role="label">PSP Munich</text></g><!--Forvis Mazars, Named customers--><g data-part="forvis-mazars"><title>Forvis Mazars, Named customers</title><rect x="216.84" y="493.71" width="88" height="32" fill="#dad9d6" stroke="#151514" stroke-width="1.5"/><text x="260.84" y="513.68" font-size="11" fill="#151514" text-anchor="middle" data-role="label">Forvis Mazars</text></g><!--ETL Wirtschaftsprüfung, Named customers--><g data-part="etl-wirtschaftsprufung"><title>ETL Wirtschaftsprüfung, Named customers</title><rect x="443.63" y="324.98" width="137" height="32" fill="#dad9d6" stroke="#151514" stroke-width="1.5"/><text x="512.13" y="344.94" font-size="11" fill="#151514" text-anchor="middle" data-role="label">ETL Wirtschaftsprüfung</text></g><!--GVB, Named customers--><g data-part="gvb"><title>GVB, Named customers</title><rect x="552" y="239.83" width="48" height="32" fill="#dad9d6" stroke="#151514" stroke-width="1.5"/><text x="576" y="259.79" font-size="11" fill="#151514" text-anchor="middle" data-role="label">GVB</text></g><!--Financial auditors validate financial data and disclosures Cortea--><g data-part="financial-auditors.cortea"><title>Financial auditors validate financial data and disclosures Cortea</title>
+<path d="M334.09 240.62L329.06 235.02L334.22 233.1Z" fill="#151514"/>
+</g><!--IT auditors review system docs and controls Cortea--><g data-part="it-auditors.cortea"><title>IT auditors review system docs and controls Cortea</title>
+<path d="M342.98 272.62L346.93 279.01L341.52 279.99Z" fill="#151514"/>
+</g><!--Statutory audit teams review reports before sign-off Cortea--><g data-part="statutory-audit-teams.cortea"><title>Statutory audit teams review reports before sign-off Cortea</title>
+<path d="M313.08 244.15L305.57 243.71L307.87 238.72Z" fill="#151514"/>
+</g><!--Audit engagement teams coordinate requests and milestones Cortea--><g data-part="audit-engagement-teams.cortea"><title>Audit engagement teams coordinate requests and milestones Cortea</title>
+<path d="M345.35 240.62L344.93 233.11L350.16 234.83Z" fill="#151514"/>
+</g><!--dhpg uses Cortea--><g data-part="dhpg.cortea"><title>dhpg uses Cortea</title>
+<path d="M313.08 266.46L307.44 271.45L305.56 266.28Z" fill="#151514"/>
+</g><!--PSP Munich uses Cortea--><g data-part="psp-munich.cortea"><title>PSP Munich uses Cortea</title>
+<path d="M362.35 240.62L366.43 234.3L369.64 238.76Z" fill="#151514"/>
+</g><!--Forvis Mazars uses Cortea--><g data-part="forvis-mazars.cortea"><title>Forvis Mazars uses Cortea</title>
+<path d="M335.07 272.62L335.6 280.12L330.35 278.47Z" fill="#151514"/>
+</g><!--ETL Wirtschaftsprüfung uses Cortea--><g data-part="etl-wirtschaftsprufung.cortea"><title>ETL Wirtschaftsprüfung uses Cortea</title>
+<path d="M367.08 269.85L374.57 270.47L372.15 275.41Z" fill="#151514"/>
+</g><!--GVB uses Cortea--><g data-part="gvb.cortea"><title>GVB uses Cortea</title>
+<path d="M367.08 256.53L374.07 253.75L374.08 259.25Z" fill="#151514"/>
+</g><!--Financial auditors validate financial data and disclosures Cortea--><g data-part="financial-auditors.cortea" data-role="label"><title>Financial auditors validate financial data and disclosures Cortea</title>
+<text x="311.8" y="171.97" font-size="11" fill="#151514" text-anchor="middle" stroke="#fdfcf8" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">validate</text>
+<text x="311.8" y="184.97" font-size="11" fill="#151514" text-anchor="middle" stroke="#fdfcf8" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">financial data</text>
+<text x="311.8" y="197.97" font-size="11" fill="#151514" text-anchor="middle" stroke="#fdfcf8" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">and disclosures</text>
+</g><!--IT auditors review system docs and controls Cortea--><g data-part="it-auditors.cortea" data-role="label"><title>IT auditors review system docs and controls Cortea</title>
+<text x="359.35" y="360.33" font-size="11" fill="#151514" text-anchor="middle" stroke="#fdfcf8" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">review system</text>
+<text x="359.35" y="373.33" font-size="11" fill="#151514" text-anchor="middle" stroke="#fdfcf8" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">docs and controls</text>
+</g><!--Statutory audit teams review reports before sign-off Cortea--><g data-part="statutory-audit-teams.cortea" data-role="label"><title>Statutory audit teams review reports before sign-off Cortea</title>
+<text x="205.36" y="191.87" font-size="11" fill="#151514" text-anchor="middle" stroke="#fdfcf8" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">review reports</text>
+<text x="205.36" y="204.87" font-size="11" fill="#151514" text-anchor="middle" stroke="#fdfcf8" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">before sign-off</text>
+</g><!--Audit engagement teams coordinate requests and milestones Cortea--><g data-part="audit-engagement-teams.cortea" data-role="label"><title>Audit engagement teams coordinate requests and milestones Cortea</title>
+<text x="379.76" y="127.27" font-size="11" fill="#151514" text-anchor="middle" stroke="#fdfcf8" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">coordinate</text>
+<text x="379.76" y="140.27" font-size="11" fill="#151514" text-anchor="middle" stroke="#fdfcf8" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">requests and</text>
+<text x="379.76" y="153.27" font-size="11" fill="#151514" text-anchor="middle" stroke="#fdfcf8" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">milestones</text>
+</g><!--dhpg uses Cortea--><g data-part="dhpg.cortea" data-role="label"><title>dhpg uses Cortea</title>
+<text x="254.17" y="291.92" font-size="11" fill="#151514" text-anchor="middle" stroke="#fdfcf8" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">uses</text>
+</g><!--PSP Munich uses Cortea--><g data-part="psp-munich.cortea" data-role="label"><title>PSP Munich uses Cortea</title>
+<text x="412" y="208.91" font-size="11" fill="#151514" text-anchor="middle" stroke="#fdfcf8" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">uses</text>
+</g><!--Forvis Mazars uses Cortea--><g data-part="forvis-mazars.cortea" data-role="label"><title>Forvis Mazars uses Cortea</title>
+<text x="294.92" y="404.82" font-size="11" fill="#151514" text-anchor="middle" stroke="#fdfcf8" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">uses</text>
+</g><!--ETL Wirtschaftsprüfung uses Cortea--><g data-part="etl-wirtschaftsprufung.cortea" data-role="label"><title>ETL Wirtschaftsprüfung uses Cortea</title>
+<text x="423.29" y="301.38" font-size="11" fill="#151514" text-anchor="middle" stroke="#fdfcf8" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">uses</text>
+</g><!--GVB uses Cortea--><g data-part="gvb.cortea" data-role="label"><title>GVB uses Cortea</title>
+<text x="459.54" y="260.18" font-size="11" fill="#151514" text-anchor="middle" stroke="#fdfcf8" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">uses</text>
+</g></g>
+</svg>

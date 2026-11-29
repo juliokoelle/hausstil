@@ -1,0 +1,27 @@
+{
+  "hero": {
+    "eyebrow": "distil labs post-training",
+    "headline": "Replace frontier LLMs with faster, cheaper specialists.",
+    "sub": "Turn production traces into private small models. Knowunity hit 93% accuracy versus 81% for its frontier API at 68% lower cost.",
+    "cta": "Ship your model"
+  },
+  "social": {
+    "headline": "Replace rented frontier APIs with faster, cheaper specialist models.",
+    "body": "distil labs turns traces into private small models in 1 day. Knowunity scored 93% versus 81% API accuracy at 68% lower cost.",
+    "tag": "Post-Training"
+  },
+  "email": {
+    "subject": "Replace frontier LLMs at 68% lower cost",
+    "preheader": "distil labs builds private specialist models in 1 day from production traces.",
+    "headline": "Replace costly frontier LLMs with faster, cheaper specialists.",
+    "body": "distil labs turns traces into private small models in 1 day; retrains take about 80 minutes. Knowunity scored 93% versus 81% API accuracy at 68% lower cost.",
+    "cta": "Own your model"
+  },
+  "key": "e41622b605ac7868",
+  "version": "1.1",
+  "check": {
+    "verdict": "on-brand",
+    "fit": 88,
+    "summary": "Verdict: on-brand. Exact checks 100/100. Tone and fit 88/100 (confidence 0.90): All three pieces claim 'faster, cheaper' and 'small models', and while cost (68% lower) and accuracy (93% vs 81%) are backed by numbers, there is no latency threshold, speed metric, or parameter count to substantiate 'faster' or 'small'. Fix: Add concrete latency or throughput figures and exact parameter counts (for example, specifying model size like 8B and response latency in ms or tokens/sec) alongside the accuracy and cost benchmarks. The preview/opening line ('distil labs builds private specialist models in 1 day from production traces.') and body copy ('distil labs turns traces into private small models in 1 day; retrains take about 80 minutes.') repeat the same '1 day' and 'traces' claim back-to-back, which weakens the direct, unsentimental tone. Fix: Consolidate the repetitive lines so the opening states the core mechanism (e.g., production traces, synthetic data, evals, and quantization) and the body covers the 1-day build and 80-minute retrain cadence without repeating the same sentence structure."
+  }
+}

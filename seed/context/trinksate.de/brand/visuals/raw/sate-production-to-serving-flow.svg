@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 449" width="640" height="449" role="img" aria-labelledby="dva334db-t dva334db-d" font-family="Saans, 'Helvetica Neue', Helvetica, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dva334db-t">How SATE – Secco Mate works</title>
+<desc id="dva334db-d">Flowchart: How SATE – Secco Mate works. 8 steps. Source regional Chardonnay secco → Blend 50% secco and 50% mate; Blend 50% secco and 50% mate → Bottle with regional partners; Bottle with regional partners → Bars and clubs, Spätis and shops, Home consumption; Bars and clubs → Chill 0.33 L bottle; Spätis and shops → Chill 0.33 L bottle; Home consumption → Chill 0.33 L bottle; Chill 0.33 L bottle → Enjoy by ages 16+.</desc>
+<rect width="640" height="449" fill="#ffffff" data-role="background"/>
+<!--Title--><g data-part="title" data-role="title"><title>Title</title>
+<text x="320" y="31.4" font-size="15" font-weight="500" fill="#000000" text-anchor="middle" data-role="title">How SATE – Secco Mate works</text>
+</g>
+<g transform="translate(109 49)"><g stroke-linejoin="miter"><!--Source regional Chardonnay secco → Blend 50% secco and 50% mate--><g data-part="source-regional-chardonnay-secco.blend-50-secco-and-50-mate"><title>Source regional Chardonnay secco → Blend 50% secco and 50% mate</title>
+<path d="M211 44L211 69.8" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Blend 50% secco and 50% mate → Bottle with regional partners--><g data-part="blend-50-secco-and-50-mate.bottle-with-regional-partners"><title>Blend 50% secco and 50% mate → Bottle with regional partners</title>
+<path d="M211 120L211 145.8" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Bottle with regional partners → Bars and clubs--><g data-part="bottle-with-regional-partners.bars-and-clubs"><title>Bottle with regional partners → Bars and clubs</title>
+<path d="M211 196L211 208L61 208L61 221.8" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Bottle with regional partners → Spätis and shops--><g data-part="bottle-with-regional-partners.spatis-and-shops"><title>Bottle with regional partners → Spätis and shops</title>
+<path d="M211 208L211 221.8" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Bottle with regional partners → Home consumption--><g data-part="bottle-with-regional-partners.home-consumption"><title>Bottle with regional partners → Home consumption</title>
+<path d="M211 208L361 208L361 221.8" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Bars and clubs → Chill 0.33 L bottle--><g data-part="bars-and-clubs.chill-0-33-l-bottle"><title>Bars and clubs → Chill 0.33 L bottle</title>
+<path d="M61 258L61 270L211 270L211 283.8" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Spätis and shops → Chill 0.33 L bottle--><g data-part="spatis-and-shops.chill-0-33-l-bottle"><title>Spätis and shops → Chill 0.33 L bottle</title>
+<path d="M211 258L211 270" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Home consumption → Chill 0.33 L bottle--><g data-part="home-consumption.chill-0-33-l-bottle"><title>Home consumption → Chill 0.33 L bottle</title>
+<path d="M361 258L361 270L211 270" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Chill 0.33 L bottle → Enjoy by ages 16+--><g data-part="chill-0-33-l-bottle.enjoy-by-ages-16"><title>Chill 0.33 L bottle → Enjoy by ages 16+</title>
+<path d="M211 320L211 345.8" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g></g><!--Source regional Chardonnay secco--><g data-part="source-regional-chardonnay-secco"><title>Source regional Chardonnay secco</title><rect x="150.5" y="0" width="121" height="44" rx="22" fill="#ffcf22" stroke="#000000" stroke-width="1.5"/><text x="211" y="18.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Source regional</text><text x="211" y="32.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Chardonnay secco</text></g><!--Blend 50% secco and 50% mate--><g data-part="blend-50-secco-and-50-mate"><title>Blend 50% secco and 50% mate</title><rect x="150" y="74" width="122" height="46" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="211" y="93.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Blend 50% secco</text><text x="211" y="107.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">and 50% mate</text></g><!--Bottle with regional partners--><g data-part="bottle-with-regional-partners"><title>Bottle with regional partners</title><rect x="150" y="150" width="122" height="46" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="211" y="169.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Bottle with</text><text x="211" y="183.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">regional partners</text></g><!--Bars and clubs--><g data-part="bars-and-clubs"><title>Bars and clubs</title><rect x="0" y="226" width="122" height="32" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="61" y="245.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Bars and clubs</text></g><!--Spätis and shops--><g data-part="spatis-and-shops"><title>Spätis and shops</title><rect x="150" y="226" width="122" height="32" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="211" y="245.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Spätis and shops</text></g><!--Home consumption--><g data-part="home-consumption"><title>Home consumption</title><rect x="300" y="226" width="122" height="32" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="361" y="245.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Home consumption</text></g><!--Chill 0.33 L bottle--><g data-part="chill-0-33-l-bottle"><title>Chill 0.33 L bottle</title><rect x="150" y="288" width="122" height="32" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="211" y="307.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Chill 0.33 L bottle</text></g><!--Enjoy by ages 16+--><g data-part="enjoy-by-ages-16"><title>Enjoy by ages 16+</title><rect x="152" y="350" width="118" height="30" rx="15" fill="#ffcf22" stroke="#000000" stroke-width="1.5"/><text x="211" y="368.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Enjoy by ages 16+</text></g><!--Source regional Chardonnay secco → Blend 50% secco and 50% mate--><g data-part="source-regional-chardonnay-secco.blend-50-secco-and-50-mate"><title>Source regional Chardonnay secco → Blend 50% secco and 50% mate</title>
+<path d="M211 74L208.25 67L213.75 67Z" fill="#000000"/>
+</g><!--Blend 50% secco and 50% mate → Bottle with regional partners--><g data-part="blend-50-secco-and-50-mate.bottle-with-regional-partners"><title>Blend 50% secco and 50% mate → Bottle with regional partners</title>
+<path d="M211 150L208.25 143L213.75 143Z" fill="#000000"/>
+</g><!--Bottle with regional partners → Bars and clubs--><g data-part="bottle-with-regional-partners.bars-and-clubs"><title>Bottle with regional partners → Bars and clubs</title>
+<path d="M61 226L58.25 219L63.75 219Z" fill="#000000"/>
+</g><!--Bottle with regional partners → Spätis and shops--><g data-part="bottle-with-regional-partners.spatis-and-shops"><title>Bottle with regional partners → Spätis and shops</title>
+<path d="M211 226L208.25 219L213.75 219Z" fill="#000000"/>
+</g><!--Bottle with regional partners → Home consumption--><g data-part="bottle-with-regional-partners.home-consumption"><title>Bottle with regional partners → Home consumption</title>
+<path d="M361 226L358.25 219L363.75 219Z" fill="#000000"/>
+</g><!--Home consumption → Chill 0.33 L bottle--><g data-part="home-consumption.chill-0-33-l-bottle"><title>Home consumption → Chill 0.33 L bottle</title>
+<path d="M211 288L208.25 281L213.75 281Z" fill="#000000"/>
+</g><!--Chill 0.33 L bottle → Enjoy by ages 16+--><g data-part="chill-0-33-l-bottle.enjoy-by-ages-16"><title>Chill 0.33 L bottle → Enjoy by ages 16+</title>
+<path d="M211 350L208.25 343L213.75 343Z" fill="#000000"/>
+</g></g>
+</svg>

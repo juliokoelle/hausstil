@@ -1,0 +1,27 @@
+{
+  "hero": {
+    "eyebrow": "Global communications platform",
+    "headline": "One platform. Connected journeys.",
+    "sub": "Engage your customers across RCS, WhatsApp, SMS, Voice, Video, and Email with APIs, unified communications, and contact center tools.",
+    "cta": "Try it free"
+  },
+  "social": {
+    "headline": "Clear pricing. Trusted global scale.",
+    "body": "Engage your customers across RCS, SMS, WhatsApp, and Voice with transparent usage-based pricing. More than 100,000 businesses rely on Vonage.",
+    "tag": "Communications APIs"
+  },
+  "email": {
+    "subject": "Reach your customers on their preferred channels",
+    "preheader": "Pay only for what you use with Vonage, part of Ericsson.",
+    "headline": "Built for developers. Ready for enterprise.",
+    "body": "With programmable APIs and Ericsson network intelligence, you can reach customers across RCS, SMS, WhatsApp, Voice, Video, and Email while preventing fraud and verifying identities.",
+    "cta": "Explore API docs"
+  },
+  "key": "b264cb548d10394e",
+  "version": "1.1",
+  "check": {
+    "verdict": "on-brand",
+    "fit": 91,
+    "summary": "Verdict: on-brand. Exact checks 100/100. Tone and fit 91/100 (confidence 0.90): The eyebrow 'Global communications platform' omits Vonage's required positioning as an 'enterprise' platform and 'part of Ericsson', and 'contact center tools' softens the standard 'Contact Centers' / 'contact center solutions' terminology. Fix: Update the eyebrow or subheadline to reflect the full positioning, such as 'Global enterprise communications platform — part of Ericsson' and 'contact center solutions'. The post ends abruptly with the standalone label 'Communications APIs' instead of a clear, solution-oriented CTA or developer outcome, and the copy leans slightly repetitive with 'Engage your customers' mirroring the landing hero. Fix: Replace the trailing 'Communications APIs' tag with a clear CTA (such as 'Explore Communications APIs' or 'Try it free') and vary the opening phrasing to keep social copy fresh. Both pieces promote 'transparent usage-based pricing' and 'Pay only for what you use' without noting that carrier or per-channel fees may apply separately. Fix: Where space permits (especially in the email body or footer), add a brief clarifier or ensure the linked destination clearly breaks down messaging, voice, and carrier fees."
+  }
+}

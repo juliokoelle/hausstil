@@ -1,0 +1,395 @@
+{
+  "overview": {
+    "whatTheyDo": {
+      "text": "Reonic is an AI operating system and all-in-one platform for renewable energy installers to plan solar projects, create competitive proposals, close deals, and manage installations from start to finish.",
+      "source": "https://reonic.com/",
+      "confidence": 0.95
+    },
+    "category": {
+      "text": "B2B SaaS provider of renewable energy software covering solar installation management, heat pump installation management, and customer relationship management.",
+      "source": "https://tavily.com/knowledge/company/S3caz64fA4uq",
+      "confidence": 0.85
+    },
+    "mission": {
+      "text": "Empower renewable energy installers to establish themselves as drivers behind the energy transition by helping them digitize processes and manage growing industry complexity.",
+      "source": "https://pulse2.com/reonic-climate-tech-saas-company-raises-e13-million",
+      "confidence": 0.85
+    },
+    "founded": {
+      "text": "Founded in 2021 in Augsburg, Bavaria, Germany.",
+      "source": "https://www.eu-startups.com/2024/09/german-climate-tech-reonic-raises-e13-million-to-integrate-renewables-into-households-and-businesses",
+      "confidence": 0.95
+    },
+    "headquarters": {
+      "text": "Augsburg, Germany (Ladehofstraße 13, 86150 Augsburg).",
+      "source": "https://pitchbook.com/profiles/company/510155-29",
+      "confidence": 0.8
+    },
+    "stage": {
+      "text": "Privately held Series A climate tech startup; raised €13 million in September 2024 led by Northzone with participation from existing investors Point Nine and Puzzle Ventures.",
+      "source": "https://www.eu-startups.com/2024/09/german-climate-tech-reonic-raises-e13-million-to-integrate-renewables-into-households-and-businesses",
+      "confidence": 0.95
+    }
+  },
+  "products": [
+    {
+      "name": "Core Software",
+      "description": "All-in-one core platform combining CRM, solar design, proposals, installation management, customer self-service, mobile field operations, and time tracking for renewable energy installers.",
+      "features": [
+        "Lead generation",
+        "Sales (proposals, pricing, and digital signatures)",
+        "Solar project design (3D roof planning with module layout)",
+        "Energy simulation",
+        "Installation management (project status tracking and task management)",
+        "CRM (contacts, pipelines, and deal tracking)",
+        "Self-service customer portal",
+        "Time tracking by project and team"
+      ],
+      "source": "https://reonic.com/"
+    },
+    {
+      "name": "Native AI & Open API",
+      "description": "Built-in conversational AI, WhatsApp assistants, autonomous agents, and an open API to automate repetitive workflows and integrate external systems.",
+      "features": [
+        "WhatsApp Lead Assistant",
+        "Conversational AI Chat to control Reonic and generate proposals",
+        "Autonomous AI Agents (follow up on open leads, draft follow-up emails, update CRM, schedule technical visits)",
+        "Smart WhatsApp Assistant to manage operations and assign tasks via WhatsApp",
+        "Planning Assistant",
+        "Open API and webhooks covering contacts, tasks, offers, notes, calendar, tags, users, teams, files, components, requests, installations, and invoicing"
+      ],
+      "source": "https://reonic.com/"
+    },
+    {
+      "name": "Operational Services",
+      "description": "Managed services designed to take over bureaucracy, technical surveys, grid registration, and financing so installation teams can focus on selling and installing.",
+      "features": [
+        "Drone-based 3D roof photogrammetry surveys",
+        "Grid registration (homologation)",
+        "Financing support"
+      ],
+      "source": "https://reonic.com/"
+    },
+    {
+      "name": "Reonic Mobile App (iOS and Android)",
+      "description": "Mobile companion app for field teams on iPhone, iPad, and Android phones and tablets providing on-site project data and calculation tools.",
+      "features": [
+        "Calendar, requests, offers, notes, and files",
+        "Heat-load calculation",
+        "On-site project data and field documentation tools"
+      ],
+      "source": "https://docs.reonic.com/"
+    }
+  ],
+  "pricing": {
+    "model": {
+      "text": "B2B SaaS model.",
+      "source": "https://tavily.com/knowledge/company/S3caz64fA4uq",
+      "confidence": 0.85
+    },
+    "plans": []
+  },
+  "customers": {
+    "idealCustomer": {
+      "text": "Renewable energy installers (particularly solar installers) seeking a single AI-enabled platform to plan projects, build competitive proposals, close deals, and manage end-to-end installations.",
+      "source": "https://reonic.com/",
+      "confidence": 0.95
+    },
+    "named": [
+      {
+        "name": "ASETech",
+        "detail": "Featured as a customer reference logo on Reonic's Brazilian solar homepage.",
+        "source": "https://reonic.com/"
+      },
+      {
+        "name": "Cipriani",
+        "detail": "Featured as a customer reference logo on Reonic's Brazilian solar homepage.",
+        "source": "https://reonic.com/"
+      },
+      {
+        "name": "Comel",
+        "detail": "Featured as a customer reference logo on Reonic's Brazilian solar homepage.",
+        "source": "https://reonic.com/"
+      },
+      {
+        "name": "Cordial",
+        "detail": "Featured as a customer reference logo on Reonic's Brazilian solar homepage.",
+        "source": "https://reonic.com/"
+      },
+      {
+        "name": "Da Roz",
+        "detail": "Featured as a customer reference logo on Reonic's Brazilian solar homepage.",
+        "source": "https://reonic.com/"
+      },
+      {
+        "name": "Deluna",
+        "detail": "Featured as a customer reference logo on Reonic's Brazilian solar homepage.",
+        "source": "https://reonic.com/"
+      },
+      {
+        "name": "Iluminix",
+        "detail": "Featured as a customer reference logo on Reonic's Brazilian solar homepage.",
+        "source": "https://reonic.com/"
+      },
+      {
+        "name": "Padrao Solar",
+        "detail": "Featured as a customer reference logo on Reonic's Brazilian solar homepage.",
+        "source": "https://reonic.com/"
+      },
+      {
+        "name": "Prosol Tech",
+        "detail": "Featured as a customer reference logo on Reonic's Brazilian solar homepage.",
+        "source": "https://reonic.com/"
+      },
+      {
+        "name": "So Conecta",
+        "detail": "Featured as a customer reference logo on Reonic's Brazilian solar homepage.",
+        "source": "https://reonic.com/"
+      }
+    ],
+    "proofPoints": [
+      {
+        "text": "Reonic states that more than 3,000 renewable energy companies use its platform (as reported by SectorPunk).",
+        "source": "https://sectorpunk.com/en/reviews/reonic",
+        "confidence": 0.75
+      },
+      {
+        "text": "Rated 'Great' with a 4.2 out of 5 TrustScore across 35 reviews on Trustpilot.",
+        "source": "https://www.trustpilot.com/review/reonic.de",
+        "confidence": 0.9
+      },
+      {
+        "text": "Tripled its revenue in the six months leading up to its Series A funding announcement.",
+        "source": "https://www.spinlab.co/news/reonic-series-a-funding",
+        "confidence": 0.8
+      },
+      {
+        "text": "Scored 7.7/10 by SectorPunk and ranked #1 ('Best For: Budget') in its 2026 renewable energy software company overview.",
+        "source": "https://sectorpunk.com/en/rankings/best-renewable-energy-software-development-companies-2026",
+        "confidence": 0.7
+      },
+      {
+        "text": "Has 17,906 followers on LinkedIn.",
+        "source": "https://tavily.com/knowledge/company/S3caz64fA4uq",
+        "confidence": 0.75
+      },
+      {
+        "text": "Ranked 35th among 526 active competitors on Tracxn.",
+        "source": "https://tracxn.com/d/companies/reonic/__WaVBVaMNtjJXvwhwACPGMo3f3j7Ul8KlumAzqqiXIhQ",
+        "confidence": 0.7
+      }
+    ]
+  },
+  "positioning": {
+    "differentiators": [
+      {
+        "text": "Unified AI operating system that brings CRM, 3D solar design, proposals, installation management, mobile app, and native AI agents together in one platform.",
+        "source": "https://reonic.com/",
+        "confidence": 0.95
+      },
+      {
+        "text": "Native WhatsApp integration enabling installers to manage leads, tasks, and day-to-day business directly through WhatsApp.",
+        "source": "https://reonic.com/",
+        "confidence": 0.9
+      },
+      {
+        "text": "Pairs software with done-for-you services including drone 3D photogrammetry, grid registration, and financing support to remove administrative overhead.",
+        "source": "https://reonic.com/",
+        "confidence": 0.9
+      },
+      {
+        "text": "Accessibility for installers and energy retailers: combines PV simulation, battery storage modeling, heat pump planning, and EV charging integration in an intuitive tool usable by non-technical sales reps during customer visits.",
+        "source": "https://sectorpunk.com/en/reviews/reonic",
+        "confidence": 0.8
+      },
+      {
+        "text": "White-label capability allowing energy utilities to deploy Reonic's platform under their own brand to their installer networks.",
+        "source": "https://sectorpunk.com/en/reviews/reonic",
+        "confidence": 0.8
+      }
+    ],
+    "competitors": [
+      {
+        "name": "autarc",
+        "detail": "Listed as a suggested similar software vendor on Trustpilot (autarc.energy), rated 4.7 across 73 reviews compared to Reonic's 4.2 across 35 reviews.",
+        "source": "https://www.trustpilot.com/review/reonic.de"
+      },
+      {
+        "name": "HERO Software",
+        "detail": "Listed as a suggested similar software vendor on Trustpilot (hero-software.de), rated 3.9 across 83 reviews.",
+        "source": "https://www.trustpilot.com/review/reonic.de"
+      },
+      {
+        "name": "Heizreport",
+        "detail": "Listed as a suggested similar software vendor on Trustpilot (heizreport.de), rated 4.6 across 2.1K reviews.",
+        "source": "https://www.trustpilot.com/review/reonic.de"
+      },
+      {
+        "name": "SolarLogics",
+        "detail": "Reonic is listed as a competing alternative to SolarLogics on SourceForge for solar and renewable installation workflows.",
+        "source": "https://sourceforge.net/software/product/SolarLogics/alternatives"
+      },
+      {
+        "name": "3E",
+        "detail": "Ranked #2 (score 7.9) in SectorPunk's 2026 list and positioned as 'Mid-Range', whereas Reonic is ranked #1 (score 7.7) and positioned as 'Budget'.",
+        "source": "https://sectorpunk.com/en/rankings/best-renewable-energy-software-development-companies-2026"
+      },
+      {
+        "name": "Gridx",
+        "detail": "Ranked #3 (score 8.0) in SectorPunk's 2026 list, focused on smart energy management and EV charging.",
+        "source": "https://sectorpunk.com/en/rankings/best-renewable-energy-software-development-companies-2026"
+      },
+      {
+        "name": "Schneider Electric",
+        "detail": "Ranked #4 (score 8.4) in SectorPunk's 2026 list and positioned for Enterprise buyers, contrasting with Reonic's focus on installers.",
+        "source": "https://sectorpunk.com/en/rankings/best-renewable-energy-software-development-companies-2026"
+      },
+      {
+        "name": "SAP",
+        "detail": "Ranked #5 (score 8.2) in SectorPunk's 2026 list and positioned for Enterprise and Digital Transformation rather than SME installers.",
+        "source": "https://sectorpunk.com/en/rankings/best-renewable-energy-software-development-companies-2026"
+      }
+    ],
+    "outsideView": [
+      {
+        "text": "SectorPunk rates Reonic 7.7/10 and highlights its accessibility compared to complex enterprise utility platforms, noting its multi-technology planning and white-label distribution channel for utilities.",
+        "source": "https://sectorpunk.com/en/reviews/reonic",
+        "confidence": 0.8
+      },
+      {
+        "text": "SectorPunk's 2026 ranking categorizes Reonic as 'Best For: Budget' among renewable energy software companies.",
+        "source": "https://sectorpunk.com/en/rankings/best-renewable-energy-software-development-companies-2026",
+        "confidence": 0.75
+      },
+      {
+        "text": "European startup press describes Reonic as a German climate tech SaaS startup helping SME independent installers digitize workflows and tackle growing complexity in renewable energy deployment.",
+        "source": "https://www.eu-startups.com/2024/09/german-climate-tech-reonic-raises-e13-million-to-integrate-renewables-into-households-and-businesses",
+        "confidence": 0.9
+      },
+      {
+        "text": "SourceForge characterizes Reonic as a cloud-based platform for residential and commercial solar, storage, EV charging, and heat-pump installers covering inquiry through handover, including AI lead scoring and meeting summaries.",
+        "source": "https://sourceforge.net/software/product/SolarLogics/alternatives",
+        "confidence": 0.8
+      },
+      {
+        "text": "Startbase reports that Reonic plans European expansion starting with France and aims to expand its product scope into procurement, payment, and financing services.",
+        "source": "https://www.startbase.com/news/climate-tech-startup-reonic-sammelt-13-mio-euro-in-series-a-runde-ein",
+        "confidence": 0.85
+      },
+      {
+        "text": "On Trustpilot, Reonic holds a claimed profile (since September 2024) with a 4.2/5 'Great' rating from 35 reviews.",
+        "source": "https://www.trustpilot.com/review/reonic.de",
+        "confidence": 0.9
+      }
+    ]
+  },
+  "people": [
+    {
+      "name": "Tristan Menzinger",
+      "role": "Co-founder",
+      "source": "https://pulse2.com/reonic-climate-tech-saas-company-raises-e13-million"
+    },
+    {
+      "name": "Lars-Manuel Schneider",
+      "role": "Co-founder",
+      "source": "https://pulse2.com/reonic-climate-tech-saas-company-raises-e13-million"
+    },
+    {
+      "name": "Udo Sill",
+      "role": "Co-founder",
+      "source": "https://pulse2.com/reonic-climate-tech-saas-company-raises-e13-million"
+    }
+  ],
+  "messaging": {
+    "pillars": [
+      {
+        "title": "All-in-One AI Operating System",
+        "message": "Everything renewable energy installers need in a single platform with integrated AI, from lead generation and 3D solar design to proposals, CRM, and installation management.",
+        "source": "https://reonic.com/"
+      },
+      {
+        "title": "Native AI and Autonomous Workflows",
+        "message": "Interact with tools via chat or WhatsApp, automate repetitive work, and let autonomous AI agents follow up on leads, update the CRM, and schedule technical visits.",
+        "source": "https://reonic.com/"
+      },
+      {
+        "title": "Eliminating Bureaucracy Through Services",
+        "message": "Reonic takes care of drone photogrammetry, grid registration, and financing bureaucracy so installation teams can focus on selling and installing more.",
+        "source": "https://reonic.com/"
+      },
+      {
+        "title": "Empowering Independent SME Installers",
+        "message": "Built to help small and medium-sized installers manage growing industry complexity, digitize business processes, and drive the energy transition.",
+        "source": "https://pulse2.com/reonic-climate-tech-saas-company-raises-e13-million"
+      }
+    ],
+    "wordsTheyUse": [
+      "AI operating system",
+      "renewable energy installers",
+      "all-in-one platform",
+      "native AI",
+      "AI agents",
+      "3D roof planning",
+      "photogrammetry",
+      "energy simulation",
+      "grid registration",
+      "customer-ready solar offers",
+      "field teams",
+      "WhatsApp assistant",
+      "open API",
+      "energy transition"
+    ],
+    "wordsTheyAvoid": [
+      "disruptive",
+      "revolutionary",
+      "game-changer",
+      "enterprise-only",
+      "synergy",
+      "magic",
+      "hyper-scale",
+      "Web3"
+    ],
+    "claims": [
+      {
+        "text": "Provides everything renewable energy installers need in a single platform with integrated AI.",
+        "source": "https://reonic.com/",
+        "confidence": 0.95
+      },
+      {
+        "text": "Helps installers plan solar projects, create more competitive proposals, close more deals, and manage the entire installation from start to finish.",
+        "source": "https://reonic.com/",
+        "confidence": 0.95
+      },
+      {
+        "text": "AI agents execute tasks autonomously, including following up on open leads, drafting follow-up emails, updating the CRM, and scheduling technical visits.",
+        "source": "https://reonic.com/",
+        "confidence": 0.9
+      },
+      {
+        "text": "Handles bureaucracy, grid registration, and financing so installer teams can focus on selling and installing more.",
+        "source": "https://reonic.com/",
+        "confidence": 0.9
+      },
+      {
+        "text": "Photogrammetry turns overlapping drone images into highly accurate 3D models for faster, more precise PV design and professional, customer-ready solar offers.",
+        "source": "https://docs.reonic.com/",
+        "confidence": 0.95
+      },
+      {
+        "text": "Used by more than 3,000 renewable energy companies (as cited from reonic.com by SectorPunk).",
+        "source": "https://sectorpunk.com/en/reviews/reonic",
+        "confidence": 0.75
+      }
+    ]
+  },
+  "openQuestions": [
+    "What are Reonic's pricing plans, subscription tiers, per-seat or usage fees, and add-on service prices (for photogrammetry, grid registration, and financing)?",
+    "Which countries and languages are actively supported today, and how do product features and services differ across Germany, France, the UK, and Brazil?",
+    "What are the specific executive titles (e.g., CEO, CTO, COO) of co-founders Tristan Menzinger, Lars-Manuel Schneider, and Udo Sill, and who leads other key departments?",
+    "What is Reonic's official current headquarters address, team size, and revenue? (Sources conflict: PitchBook lists Ladehofstraße 13, Augsburg and 160 employees; ZoomInfo lists Provinostr. 52, Augsburg and $20M revenue; Tracxn lists 181 employees; Tavily lists Berlin as HQ; SpinLab cited a 20-person team and a second office in Berlin in 2024.)",
+    "Which specific third-party software integrations (accounting, ERP, CRM, lead providers, component databases, and financing partners) are available out of the box?",
+    "What is the current status and commercial structure of Reonic's white-label offering for energy utilities and its planned procurement, payment, and financing services?",
+    "What security, privacy, and GDPR compliance certifications apply to Reonic's platform, AI agents, and WhatsApp Business integration?",
+    "What verified customer case studies and quantifiable ROI metrics (such as time saved per proposal or close-rate improvement) can agents cite in outreach?"
+  ]
+}

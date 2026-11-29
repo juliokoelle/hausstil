@@ -1,0 +1,484 @@
+{
+  "overview": {
+    "whatTheyDo": {
+      "text": "Tavily provides the web access layer for AI agents, retrieving live web data, extracting relevant content, and returning it structured and chunked for models so agents can reason over facts without hallucinating.",
+      "source": "https://tavily.com/",
+      "confidence": 0.98
+    },
+    "category": {
+      "text": "Real-time agentic web access and production-grade retrieval stack for AI agents.",
+      "source": "https://tavily.com/",
+      "confidence": 0.95
+    },
+    "mission": {
+      "text": "Onboard the next billion AI agents to the web.",
+      "source": "https://techcrunch.com/2025/08/06/tavily-raises-25m-to-connect-ai-agents-to-the-web",
+      "confidence": 0.9
+    },
+    "founded": {
+      "text": "Founded in 2024 (described as 'last year' in August 2025) by Rotem Weiss, evolving from the open-source GPT Researcher project he created in 2023; some third-party trackers list 2023.",
+      "source": "https://techcrunch.com/2025/08/06/tavily-raises-25m-to-connect-ai-agents-to-the-web",
+      "confidence": 0.85
+    },
+    "headquarters": {
+      "text": "Headquartered in New York, NY, with additional offices in Tel Aviv and Abu Dhabi.",
+      "source": "https://www.newswire.com/news/tavily-raises-25-million-to-power-the-internet-of-agents-22618566",
+      "confidence": 0.95
+    },
+    "stage": {
+      "text": "Series A; raised $25 million in total funding, including a $20 million Series A announced August 6, 2025, led by Insight Partners and Alpha Wave Global.",
+      "source": "https://www.newswire.com/news/tavily-raises-25-million-to-power-the-internet-of-agents-22618566",
+      "confidence": 0.98
+    }
+  },
+  "products": [
+    {
+      "name": "Tavily Web Access & Search API (Tavily Search)",
+      "description": "A production-grade retrieval stack that retrieves live web data, extracts relevant content, and returns it structured and chunked for AI models and agents.",
+      "features": [
+        "Real-time web search",
+        "Intelligent caching and indexing for predictable latency",
+        "Structured and chunked outputs for LLMs",
+        "Security, privacy, and content validation layers blocking PII leakage, prompt injection, and malicious sources"
+      ],
+      "source": "https://tavily.com/"
+    },
+    {
+      "name": "Tavily Extract API",
+      "description": "An extraction API that retrieves and parses web page content directly from one or more specified URLs rather than discovering them via a search query.",
+      "features": [
+        "Direct URL content fetching and parsing",
+        "Multi-URL extraction",
+        "PDF URL extraction support",
+        "Haystack integration via TavilyFetcher"
+      ],
+      "source": "https://docs.haystack.deepset.ai/reference/integrations-tavily"
+    },
+    {
+      "name": "Tavily for Microsoft 365 Copilot (Search, Extract, Map, and Crawl)",
+      "description": "Brings real-time web intelligence into Microsoft 365 Copilot with search, extraction, mapping, and crawling capabilities purpose-built for AI agents.",
+      "features": [
+        "Configurable search depth",
+        "Per-domain filtering and time-range filtering",
+        "Full-page markdown extraction",
+        "Site mapping and natural-language-guided crawling",
+        "OAuth sign-in with 1,000 free monthly credits"
+      ],
+      "source": "https://marketplace.microsoft.com/product/office/WA200010953"
+    },
+    {
+      "name": "Tavily Plugin for Claude Code & Tavily Research",
+      "description": "A suite of search, extraction, crawling, mapping, and research skills powered by the Tavily CLI that brings real-time web intelligence into Claude Code.",
+      "features": [
+        "/tavily-search skill",
+        "/tavily-extract skill",
+        "/tavily-crawl skill",
+        "/tavily-map skill",
+        "/tavily-research skill for competitive research with citations"
+      ],
+      "source": "https://claude.com/marketplace/plugins/tavily"
+    },
+    {
+      "name": "Tavily Company Data & Developer SDKs",
+      "description": "Structured company record retrieval turning a company domain into a profile, alongside Python and JavaScript SDKs and keyless trial access.",
+      "features": [
+        "Company identity (name, website, legal name, headquarters, LinkedIn page, founded year)",
+        "Social profiles, LinkedIn follower count, and general contact email",
+        "Funding, financials, and acquisitions data",
+        "Product keywords and technology stack",
+        "Web traffic, site rank, bounce rate, employee review score, and open roles",
+        "Industry, SIC and NAICS codes, and public/private classification",
+        "Python SDK, JavaScript SDK, and Try Tavily Without an API Key"
+      ],
+      "source": "https://docs.tavily.com/documentation/best-practices/company-data"
+    },
+    {
+      "name": "Tavily OpenClaw Plugin",
+      "description": "Official OpenClaw plugin (@openclaw/tavily-plugin) exposing Tavily search and extraction tools to AI applications.",
+      "features": [
+        "tavily_search tool (30s default timeout)",
+        "tavily_extract tool (60s default timeout)",
+        "Configurable API key and base URL override"
+      ],
+      "source": "https://docs.openclaw.ai/tools/tavily"
+    },
+    {
+      "name": "Tavily Hermes Marketplace Plugin",
+      "description": "Day-one certified plugin on Hermes Marketplace by NousResearch providing web search for Hermes Agents.",
+      "features": [
+        "CLI installation via hermes plugins install tavily-plugin",
+        "Fast, accurate web search for Hermes Agent workflows"
+      ],
+      "source": "https://x.com/tavilyai"
+    }
+  ],
+  "pricing": {
+    "model": {
+      "text": "Simple credit-based model with a free tier (1,000 credits/month), monthly subscription plans ($0.0075 to $0.005 per credit), pay-as-you-go billing ($0.008 per credit once plan limits are reached or per usage), and custom enterprise pricing.",
+      "source": "https://docs.tavily.com/documentation/api-credits",
+      "confidence": 0.99
+    },
+    "plans": [
+      {
+        "name": "Researcher",
+        "price": "Free",
+        "includes": "1,000 credits per month",
+        "source": "https://docs.tavily.com/documentation/api-credits"
+      },
+      {
+        "name": "Project",
+        "price": "$30",
+        "includes": "4,000 credits per month ($0.0075 per credit)",
+        "source": "https://docs.tavily.com/documentation/api-credits"
+      },
+      {
+        "name": "Bootstrap",
+        "price": "$100",
+        "includes": "15,000 credits per month ($0.0067 per credit)",
+        "source": "https://docs.tavily.com/documentation/api-credits"
+      },
+      {
+        "name": "Startup",
+        "price": "$220",
+        "includes": "38,000 credits per month ($0.0058 per credit)",
+        "source": "https://docs.tavily.com/documentation/api-credits"
+      },
+      {
+        "name": "Growth",
+        "price": "$500",
+        "includes": "100,000 credits per month ($0.005 per credit)",
+        "source": "https://docs.tavily.com/documentation/api-credits"
+      },
+      {
+        "name": "Pay as you go",
+        "price": "$0.008 / Credit",
+        "includes": "Per usage ($0.008 per credit; charges per credit once a plan's credit limit is reached)",
+        "source": "https://docs.tavily.com/documentation/api-credits"
+      },
+      {
+        "name": "Enterprise",
+        "price": "Custom",
+        "includes": "Custom credits per month, custom pricing and volume",
+        "source": "https://docs.tavily.com/documentation/api-credits"
+      }
+    ]
+  },
+  "customers": {
+    "idealCustomer": {
+      "text": "Developers, analysts, researchers, and enterprise AI teams who need fresh, verifiable web information to complement enterprise data or pull structured content from specific pages or sites on demand for AI agents.",
+      "source": "https://marketplace.microsoft.com/product/office/WA200010953",
+      "confidence": 0.9
+    },
+    "named": [
+      {
+        "name": "Rox",
+        "detail": "Featured customer case study: cut account research from a week to seconds with Tavily.",
+        "source": "https://tavily.com/"
+      },
+      {
+        "name": "Cohere",
+        "detail": "Fast-growing tech firm using Tavily's agentic search platform.",
+        "source": "https://www.newswire.com/news/tavily-raises-25-million-to-power-the-internet-of-agents-22618566"
+      },
+      {
+        "name": "Groq",
+        "detail": "Fast-growing tech firm using Tavily's agentic search platform.",
+        "source": "https://www.newswire.com/news/tavily-raises-25-million-to-power-the-internet-of-agents-22618566"
+      },
+      {
+        "name": "MongoDB",
+        "detail": "Enterprise client using Tavily's suite of tools so its agents can search, crawl, and extract structured insights from public and private sources.",
+        "source": "https://techcrunch.com/2025/08/06/tavily-raises-25m-to-connect-ai-agents-to-the-web"
+      },
+      {
+        "name": "Writer",
+        "detail": "Enterprise client using Tavily's suite of tools so its agents can search, crawl, and extract structured insights from public and private sources.",
+        "source": "https://techcrunch.com/2025/08/06/tavily-raises-25m-to-connect-ai-agents-to-the-web"
+      }
+    ],
+    "proofPoints": [
+      {
+        "text": "Over 1 million monthly downloads since launch.",
+        "source": "https://www.newswire.com/news/tavily-raises-25-million-to-power-the-internet-of-agents-22618566",
+        "confidence": 0.9
+      },
+      {
+        "text": "Serving leading Fortune 500 companies alongside fast-growing tech firms like Cohere and Groq.",
+        "source": "https://www.newswire.com/news/tavily-raises-25-million-to-power-the-internet-of-agents-22618566",
+        "confidence": 0.85
+      },
+      {
+        "text": "Helped Rox cut account research from a week to seconds.",
+        "source": "https://tavily.com/",
+        "confidence": 0.85
+      },
+      {
+        "text": "Reported 100% description accuracy, up from 20%.",
+        "source": "https://tavily.com/",
+        "confidence": 0.8
+      },
+      {
+        "text": "Ranked first among 9 evaluated providers on Tavily's Company Search Benchmark.",
+        "source": "https://tavily.com/blog",
+        "confidence": 0.85
+      },
+      {
+        "text": "Raised $25 million in total funding, including a $20 million Series A led by Insight Partners and Alpha Wave Global.",
+        "source": "https://www.calcalistech.com/ctechnews/article/bj9q00tgdee",
+        "confidence": 0.95
+      },
+      {
+        "text": "Originated from GPT Researcher, an open-source project that gained nearly 20,000 GitHub stars.",
+        "source": "https://techcrunch.com/2025/08/06/tavily-raises-25m-to-connect-ai-agents-to-the-web",
+        "confidence": 0.9
+      },
+      {
+        "text": "Day-one certified plugin on Hermes Marketplace by NousResearch.",
+        "source": "https://x.com/tavilyai",
+        "confidence": 0.95
+      }
+    ]
+  },
+  "positioning": {
+    "differentiators": [
+      {
+        "text": "Purpose-built for AI agents: returns structured, chunked, information-dense web data rather than raw search links so models reason over facts without hallucinating.",
+        "source": "https://tavily.com/",
+        "confidence": 0.95
+      },
+      {
+        "text": "Built-in security, privacy, and content validation layers that block PII leakage, prompt injection, and malicious sources.",
+        "source": "https://tavily.com/",
+        "confidence": 0.95
+      },
+      {
+        "text": "Production-grade retrieval stack combining real-time search, intelligent caching, and indexing to keep latency predictable as traffic grows.",
+        "source": "https://tavily.com/",
+        "confidence": 0.95
+      },
+      {
+        "text": "All-in-one enterprise web access layer uniting high-performance search, web page extraction, and intelligent crawling across organizational data and the public web.",
+        "source": "https://www.insightpartners.com/ideas/tavily-raises-25-million-to-power-the-internet-of-agents",
+        "confidence": 0.9
+      },
+      {
+        "text": "Beats Exa when developers want cleaned full-page content per result in one predictable API call.",
+        "source": "https://keirolabs.cloud/blog/tavily-alternatives-2026",
+        "confidence": 0.8
+      },
+      {
+        "text": "Larger free monthly credit allowance (1,000 credits/month) compared to newer competitors like Linkup.",
+        "source": "https://www.tinyfish.ai/blog/tavily-alternatives",
+        "confidence": 0.8
+      }
+    ],
+    "competitors": [
+      {
+        "name": "Exa",
+        "detail": "Semantic-search rival priced at $7.00 per 1,000 search requests (pure pay-as-you-go); beats Tavily on conceptual queries, while Tavily beats Exa for cleaned full-page content per result in one predictable call.",
+        "source": "https://keirolabs.cloud/blog/tavily-alternatives-2026"
+      },
+      {
+        "name": "Parallel",
+        "detail": "Nearest rival alongside Exa; outperformed Tavily on short facts and multi-hop questions in a third-party benchmark and tied with Tavily on recent events.",
+        "source": "https://www.linkedin.com/pulse/should-your-ai-agent-replace-tavily-best-alternatives-priced-llqqe"
+      },
+      {
+        "name": "Brave Search API",
+        "detail": "Offers its own independent search index at a flat $5 per 1,000 searches and tied with Tavily on recent events in paired tests.",
+        "source": "https://www.linkedin.com/pulse/should-your-ai-agent-replace-tavily-best-alternatives-priced-llqqe"
+      },
+      {
+        "name": "Firecrawl",
+        "detail": "Scraping platform competing alongside search; can act on a page before extracting it and re-run checks on a schedule, two things Tavily does not do.",
+        "source": "https://aimultiple.com/tavily-alternatives"
+      },
+      {
+        "name": "Linkup",
+        "detail": "Rated by Doolpa (84/100) as a privacy-native, accuracy-first alternative to Tavily and Exa, though its deep search is expensive at €50 per 1,000 queries, its PAYG tier has no SLA, and its free tier refreshes more slowly than Tavily's.",
+        "source": "https://www.tinyfish.ai/blog/tavily-alternatives"
+      },
+      {
+        "name": "Perplexity Search API",
+        "detail": "AI search API that searches its own index and returns page text and cited answers, differing from Tavily in search options and page-text pricing.",
+        "source": "https://aimultiple.com/tavily-alternatives"
+      },
+      {
+        "name": "You.com",
+        "detail": "AI search API that searches its own index and returns page text and cited answers, differing from Tavily in search options and page-text pricing.",
+        "source": "https://aimultiple.com/tavily-alternatives"
+      },
+      {
+        "name": "Bright Data",
+        "detail": "Returns Google SERP results (requiring a second request for page text) and offers scheduled/interactive scraping tools, a 5K/month free tier, and pay-per-success pricing.",
+        "source": "https://aimultiple.com/tavily-alternatives"
+      },
+      {
+        "name": "SerpApi",
+        "detail": "Google SERP API that answered the most multi-hop questions in a third-party comparison, though slower at roughly 8 seconds per search.",
+        "source": "https://www.linkedin.com/pulse/should-your-ai-agent-replace-tavily-best-alternatives-priced-llqqe"
+      },
+      {
+        "name": "fastCRW",
+        "detail": "Self-hostable alternative positioning itself as faster, broader, and better aligned with scaled AI-agent retrieval stacks than Tavily.",
+        "source": "https://fastcrw.com/blog/best-tavily-alternatives"
+      },
+      {
+        "name": "Serper",
+        "detail": "Lower-cost alternative for teams that only need raw search output without full retrieval or extraction.",
+        "source": "https://fastcrw.com/blog/best-tavily-alternatives"
+      },
+      {
+        "name": "Keirolabs",
+        "detail": "Lower-cost alternative offering a /search/lite endpoint priced at $0.03 to $0.10 per 1,000 searches on a plan.",
+        "source": "https://keirolabs.cloud/blog/tavily-alternatives-2026"
+      },
+      {
+        "name": "Nimble",
+        "detail": "Scraping platform alongside search that acts on a page before extracting it and re-runs checks on a schedule, unlike Tavily.",
+        "source": "https://aimultiple.com/tavily-alternatives"
+      },
+      {
+        "name": "Olostep",
+        "detail": "Scraping platform alongside search that acts on a page before extracting it and re-runs checks on a schedule, unlike Tavily.",
+        "source": "https://aimultiple.com/tavily-alternatives"
+      }
+    ],
+    "outsideView": [
+      {
+        "text": "Tech press describes Tavily as aiming to build 'the Google of AI agents' and notes its rapid adoption to over a million monthly downloads among Fortune 500 companies and AI leaders.",
+        "source": "https://www.calcalistech.com/ctechnews/article/bj9q00tgdee",
+        "confidence": 0.9
+      },
+      {
+        "text": "TechCrunch highlights Tavily's transition from the viral consumer open-source project GPT Researcher to an enterprise-focused platform emphasizing governance, risk, and compliance.",
+        "source": "https://techcrunch.com/2025/08/06/tavily-raises-25m-to-connect-ai-agents-to-the-web",
+        "confidence": 0.9
+      },
+      {
+        "text": "In an independent third-party benchmark, Exa outperformed Tavily on short facts, recent events, and multi-hop questions, and Parallel beat Tavily on short facts and multi-hop questions, while Tavily tied Parallel and Brave on recent events.",
+        "source": "https://www.linkedin.com/pulse/should-your-ai-agent-replace-tavily-best-alternatives-priced-llqqe",
+        "confidence": 0.85
+      },
+      {
+        "text": "Competitor and comparison sites view Tavily as a solid default search API for cleaned full-page content in one predictable call, with a generous free tier.",
+        "source": "https://keirolabs.cloud/blog/tavily-alternatives-2026",
+        "confidence": 0.85
+      },
+      {
+        "text": "Third-party reviews note that builders look for alternatives when credit pricing becomes costly at high daily volume (such as 50,000 requests/day) or when requirements outgrow Tavily's accuracy or search-focused scope.",
+        "source": "https://www.tinyfish.ai/blog/tavily-alternatives",
+        "confidence": 0.8
+      },
+      {
+        "text": "AIMultiple notes Tavily does not offer pay-per-success billing, pre-extraction page interactions, or scheduled re-run checks.",
+        "source": "https://aimultiple.com/tavily-alternatives",
+        "confidence": 0.85
+      }
+    ]
+  },
+  "people": [
+    {
+      "name": "Rotem Weiss",
+      "role": "Founder & CEO",
+      "source": "https://www.newswire.com/news/tavily-raises-25-million-to-power-the-internet-of-agents-22618566"
+    },
+    {
+      "name": "Assaf Elovic",
+      "role": "Co-founder",
+      "source": "https://www.newswire.com/news/tavily-raises-25-million-to-power-the-internet-of-agents-22618566"
+    },
+    {
+      "name": "Yuval Rozio",
+      "role": "Co-founder (in his capacity as Managing Director at Alpha Wave Global, which incubated Tavily)",
+      "source": "https://www.newswire.com/news/tavily-raises-25-million-to-power-the-internet-of-agents-22618566"
+    }
+  ],
+  "messaging": {
+    "pillars": [
+      {
+        "title": "Ground Models with Fresh Web Context",
+        "message": "Retrieve live web data, extract relevant content, and return it structured and chunked for models so agents reason over facts without hallucinating.",
+        "source": "https://tavily.com/"
+      },
+      {
+        "title": "Production-Grade Retrieval Stack",
+        "message": "Real-time search, intelligent caching, and indexing keep latency predictable as traffic grows.",
+        "source": "https://tavily.com/"
+      },
+      {
+        "title": "Enterprise Security & Content Validation",
+        "message": "Requests pass through security, privacy, and content validation layers that block PII leakage, prompt injection, and malicious sources.",
+        "source": "https://tavily.com/"
+      },
+      {
+        "title": "Purpose-Built Web Intelligence for AI Agents",
+        "message": "Deliver information-dense, agent-ready results with configurable search, full-page markdown extraction, mapping, and natural-language-guided crawling through a single developer-friendly layer.",
+        "source": "https://marketplace.microsoft.com/product/office/WA200010953"
+      }
+    ],
+    "wordsTheyUse": [
+      "the web access layer for agents",
+      "ground models with fresh web context",
+      "agentic web access",
+      "production-grade retrieval stack",
+      "structured and chunked",
+      "without hallucinating",
+      "real-time search",
+      "predictable latency",
+      "content validation",
+      "real-time web intelligence",
+      "information-dense, agent-ready results",
+      "credit-based model"
+    ],
+    "wordsTheyAvoid": [
+      "revolutionary",
+      "disruptive",
+      "game-changing",
+      "synergy",
+      "magic",
+      "turnkey",
+      "world-class",
+      "next-generation"
+    ],
+    "claims": [
+      {
+        "text": "Tavily ranks first among the 9 evaluated providers on Tavily's Company Search Benchmark.",
+        "source": "https://tavily.com/blog",
+        "confidence": 0.85
+      },
+      {
+        "text": "Rox cut account research from a week to seconds with Tavily.",
+        "source": "https://tavily.com/",
+        "confidence": 0.85
+      },
+      {
+        "text": "100% description accuracy, up from 20%.",
+        "source": "https://tavily.com/",
+        "confidence": 0.8
+      },
+      {
+        "text": "Requests pass through security, privacy, and content validation layers that block PII leakage, prompt injection, and malicious sources.",
+        "source": "https://tavily.com/",
+        "confidence": 0.9
+      },
+      {
+        "text": "Over a million monthly downloads since launch, serving leading Fortune 500 companies.",
+        "source": "https://www.newswire.com/news/tavily-raises-25-million-to-power-the-internet-of-agents-22618566",
+        "confidence": 0.85
+      }
+    ]
+  },
+  "openQuestions": [
+    "What are the exact API credit costs per request for Tavily Search (basic vs. advanced), Tavily Extract, Tavily Map, Tavily Crawl, and Tavily Research?",
+    "What are the rate limits, latency SLAs, uptime guarantees, and support response times across Free, monthly, pay-as-you-go, and Enterprise tiers?",
+    "Which security and compliance certifications does Tavily hold (e.g., SOC 2 Type II, ISO 27001, GDPR, HIPAA), and what are its data retention and zero-data-retention policies?",
+    "What is Tavily's current employee headcount, executive leadership beyond the three co-founders, and the current operational roles of Assaf Elovic and Yuval Rozio?",
+    "How does Tavily connect to and index private enterprise/organizational data sources alongside the public web, and which enterprise connectors are supported?",
+    "What are the exact eligibility requirements, credit grants, and terms of the Tavily for Startups program and VC partnerships?",
+    "What is the full methodology, benchmark dataset, and list of the 9 evaluated providers in Tavily's Company Search Benchmark?",
+    "Has Tavily raised any additional funding or updated its valuation or milestones since the August 2025 Series A announcement?",
+    "What is the official founding date (2023 GPT Researcher origin vs. 2024 company incorporation/incubation)?",
+    "Does Tavily offer VPC, on-premise, or self-hosted deployment options for Enterprise customers?"
+  ]
+}

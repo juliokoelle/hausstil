@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 451" width="640" height="451" role="img" aria-labelledby="dv6d26b7-t dv6d26b7-d" font-family="Saans, 'Helvetica Neue', Helvetica, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dv6d26b7-t">Who uses {Tech: Europe} and for what</title>
+<desc id="dv6d26b7-d">Network diagram: Who uses {Tech: Europe} and for what. 11 nodes, 11 links, 2 groups. {Tech: Europe} helps build ventures at Ventures at The Sandbox; Technical founders use {Tech: Europe}; Engineers use {Tech: Europe}; Engineers ship at Hackathons; Engineers browse Jobs; AI and tech companies use {Tech: Europe}; AI and tech companies hire Builders; AI and tech companies sponsor Events; Investors and operators use {Tech: Europe}; Investors and operators connect with Technical founders; Named customers are named customers of {Tech: Europe}.</desc>
+<rect width="640" height="451" fill="#ffffff" data-role="background"/>
+<!--Title--><g data-part="title" data-role="title"><title>Title</title>
+<text x="320" y="31.4" font-size="15" font-weight="500" fill="#000000" text-anchor="middle" data-role="title">Who uses {Tech: Europe} and for what</text>
+</g>
+<!--Legend--><g data-part="legend" data-role="legend"><title>Legend</title>
+<!--Legend: Community--><g data-part="group-community" data-role="legend"><title>Legend: Community</title>
+<rect x="235.4" y="49.5" width="9" height="9" fill="#ebebeb" stroke="#000000" stroke-width="1"/>
+<text x="249.9" y="57.96" font-size="11" fill="#000000" data-role="legend">Community</text>
+</g>
+<!--Legend: Organizations--><g data-part="group-organizations" data-role="legend"><title>Legend: Organizations</title>
+<rect x="322.21" y="49.5" width="9" height="9" fill="#d9d9d9" stroke="#000000" stroke-width="1"/>
+<text x="336.71" y="57.96" font-size="11" fill="#000000" data-role="legend">Organizations</text>
+</g>
+</g>
+<g transform="translate(32.13 73.22)"><g><!--{Tech: Europe} helps build ventures at Ventures at The Sandbox--><g data-part="tech-europe.ventures-at-the-sandbox"><title>{Tech: Europe} helps build ventures at Ventures at The Sandbox</title>
+<path d="M291.63 169.93L279.31 180.18M244.45 209.18L235.36 216.75" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Technical founders use {Tech: Europe}--><g data-part="technical-founders.tech-europe"><title>Technical founders use {Tech: Europe}</title>
+<path d="M296.86 32L302.02 76.97M303.86 92.97L308.55 133.76" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Engineers use {Tech: Europe}--><g data-part="engineers.tech-europe"><title>Engineers use {Tech: Europe}</title>
+<path d="M341.42 226.78L332.85 206.36M326.14 190.36L319.2 173.8" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Engineers ship at Hackathons--><g data-part="engineers.hackathons"><title>Engineers ship at Hackathons</title>
+<path d="M341.95 258.78L337.1 271.34M330.92 287.34L327.58 295.98" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Engineers browse Jobs--><g data-part="engineers.jobs"><title>Engineers browse Jobs</title>
+<path d="M364.48 258.78L390.43 284.17M406.78 300.17L429.73 322.62" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--AI and tech companies use {Tech: Europe}--><g data-part="ai-and-tech-companies.tech-europe"><title>AI and tech companies use {Tech: Europe}</title>
+<path d="M375.92 109.6L370.2 113.5M346.72 129.5L337.81 135.57" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--AI and tech companies hire Builders--><g data-part="ai-and-tech-companies.builders"><title>AI and tech companies hire Builders</title>
+<path d="M465.9 90.52L474.33 90.13M499.33 88.98L511.55 88.41" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--AI and tech companies sponsor Events--><g data-part="ai-and-tech-companies.events"><title>AI and tech companies sponsor Events</title>
+<path d="M404.86 77.6L407.76 69.11M413.22 53.11L416.9 42.3" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Investors and operators use {Tech: Europe}--><g data-part="investors-and-operators.tech-europe"><title>Investors and operators use {Tech: Europe}</title>
+<path d="M217.43 90.44L240.6 106.19M264.15 122.19L283.84 135.57" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Investors and operators connect with Technical founders--><g data-part="investors-and-operators.technical-founders"><title>Investors and operators connect with Technical founders</title>
+<path d="M221.57 58.44L226.95 55.34M254.63 39.34L263.69 34.1" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Named customers are named customers of {Tech: Europe}--><g data-part="named-customers.tech-europe"><title>Named customers are named customers of {Tech: Europe}</title>
+<path d="M148 154.62L170.93 154.52M241.93 154.22L260.66 154.14" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g></g><!--{Tech: Europe}--><g data-part="tech-europe"><title>{Tech: Europe}</title><rect x="264.86" y="137.93" width="92" height="32" fill="#22c55e" stroke="#000000" stroke-width="1.5"/><text x="310.86" y="157.9" font-size="11" fill="#000000" text-anchor="middle" data-role="label">{Tech: Europe}</text></g><!--Technical founders, Community--><g data-part="technical-founders"><title>Technical founders, Community</title><rect x="238.02" y="0" width="114" height="32" fill="#ebebeb" stroke="#000000" stroke-width="1.5"/><text x="295.02" y="19.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Technical founders</text></g><!--Ventures at The Sandbox--><g data-part="ventures-at-the-sandbox"><title>Ventures at The Sandbox</title><rect x="140.89" y="219.43" width="144" height="32" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="212.89" y="239.4" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Ventures at The Sandbox</text></g><!--Engineers, Community--><g data-part="engineers"><title>Engineers, Community</title><rect x="313.63" y="226.78" width="69" height="32" fill="#ebebeb" stroke="#000000" stroke-width="1.5"/><text x="348.13" y="246.75" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Engineers</text></g><!--Hackathons--><g data-part="hackathons"><title>Hackathons</title><rect x="280.39" y="299.9" width="79" height="32" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="319.89" y="319.86" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Hackathons</text></g><!--Jobs--><g data-part="jobs"><title>Jobs</title><rect x="425.08" y="325.56" width="48" height="32" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="449.08" y="345.53" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Jobs</text></g><!--AI and tech companies, Organizations--><g data-part="ai-and-tech-companies"><title>AI and tech companies, Organizations</title><rect x="332.9" y="77.6" width="133" height="32" fill="#d9d9d9" stroke="#000000" stroke-width="1.5"/><text x="399.4" y="97.57" font-size="11" fill="#000000" text-anchor="middle" data-role="label">AI and tech companies</text></g><!--Builders--><g data-part="builders"><title>Builders</title><rect x="515.74" y="70.83" width="60" height="32" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="545.74" y="90.79" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Builders</text></g><!--Events--><g data-part="events"><title>Events</title><rect x="397.22" y="6.33" width="53" height="32" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="423.72" y="26.29" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Events</text></g><!--Investors and operators, Community--><g data-part="investors-and-operators"><title>Investors and operators, Community</title><rect x="125.89" y="58.44" width="136" height="32" fill="#ebebeb" stroke="#000000" stroke-width="1.5"/><text x="193.89" y="78.41" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Investors and operators</text></g><!--Named customers (Google DeepMind, OpenAI, Anthropic, Stripe, Nebius, Lovable, Attio, Peec AI, dltHub, VEED), Organizations--><g data-part="named-customers"><title>Named customers (Google DeepMind, OpenAI, Anthropic, Stripe, Nebius, Lovable, Attio, Peec AI, dltHub, VEED), Organizations</title><rect x="0" y="112.43" width="148" height="85" fill="#d9d9d9" stroke="#000000" stroke-width="1.5"/><text x="74" y="132.9" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Named customers</text><text x="74" y="145.9" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">Google DeepMind,</text><text x="74" y="158.9" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">OpenAI, Anthropic, Stripe,</text><text x="74" y="171.9" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">Nebius, Lovable, Attio,</text><text x="74" y="184.9" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">Peec AI, dltHub, VEED</text></g><!--{Tech: Europe} helps build ventures at Ventures at The Sandbox--><g data-part="tech-europe.ventures-at-the-sandbox"><title>{Tech: Europe} helps build ventures at Ventures at The Sandbox</title>
+<path d="M232.13 219.43L235.75 212.84L239.27 217.07Z" fill="#000000"/>
+</g><!--Technical founders use {Tech: Europe}--><g data-part="technical-founders.tech-europe"><title>Technical founders use {Tech: Europe}</title>
+<path d="M309.03 137.93L305.49 131.29L310.96 130.66Z" fill="#000000"/>
+</g><!--Engineers use {Tech: Europe}--><g data-part="engineers.tech-europe"><title>Engineers use {Tech: Europe}</title>
+<path d="M317.57 169.93L322.82 175.32L317.75 177.45Z" fill="#000000"/>
+</g><!--Engineers ship at Hackathons--><g data-part="engineers.hackathons"><title>Engineers ship at Hackathons</title>
+<path d="M326.07 299.9L326.03 292.38L331.16 294.36Z" fill="#000000"/>
+</g><!--Engineers browse Jobs--><g data-part="engineers.jobs"><title>Engineers browse Jobs</title>
+<path d="M432.73 325.56L425.8 322.63L429.65 318.7Z" fill="#000000"/>
+</g><!--AI and tech companies use {Tech: Europe}--><g data-part="ai-and-tech-companies.tech-europe"><title>AI and tech companies use {Tech: Europe}</title>
+<path d="M334.34 137.93L338.58 131.72L341.68 136.26Z" fill="#000000"/>
+</g><!--AI and tech companies hire Builders--><g data-part="ai-and-tech-companies.builders"><title>AI and tech companies hire Builders</title>
+<path d="M515.74 88.22L508.88 91.29L508.62 85.79Z" fill="#000000"/>
+</g><!--AI and tech companies sponsor Events--><g data-part="ai-and-tech-companies.events"><title>AI and tech companies sponsor Events</title>
+<path d="M418.26 38.33L418.6 45.84L413.4 44.06Z" fill="#000000"/>
+</g><!--Investors and operators use {Tech: Europe}--><g data-part="investors-and-operators.tech-europe"><title>Investors and operators use {Tech: Europe}</title>
+<path d="M287.32 137.93L279.98 136.27L283.07 131.72Z" fill="#000000"/>
+</g><!--Investors and operators connect with Technical founders--><g data-part="investors-and-operators.technical-founders"><title>Investors and operators connect with Technical founders</title>
+<path d="M267.33 32L262.64 37.88L259.89 33.12Z" fill="#000000"/>
+</g><!--Named customers are named customers of {Tech: Europe}--><g data-part="named-customers.tech-europe"><title>Named customers are named customers of {Tech: Europe}</title>
+<path d="M264.86 154.12L257.87 156.9L257.85 151.4Z" fill="#000000"/>
+</g><!--{Tech: Europe} helps build ventures at Ventures at The Sandbox--><g data-part="tech-europe.ventures-at-the-sandbox" data-role="label"><title>{Tech: Europe} helps build ventures at Ventures at The Sandbox</title>
+<text x="261.88" y="192.15" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">helps build</text>
+<text x="261.88" y="205.15" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">ventures at</text>
+</g><!--Technical founders use {Tech: Europe}--><g data-part="technical-founders.tech-europe" data-role="label"><title>Technical founders use {Tech: Europe}</title>
+<text x="302.94" y="88.93" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use</text>
+</g><!--Engineers use {Tech: Europe}--><g data-part="engineers.tech-europe" data-role="label"><title>Engineers use {Tech: Europe}</title>
+<text x="329.5" y="202.32" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use</text>
+</g><!--Engineers ship at Hackathons--><g data-part="engineers.hackathons" data-role="label"><title>Engineers ship at Hackathons</title>
+<text x="334.01" y="283.3" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">ship at</text>
+</g><!--Engineers browse Jobs--><g data-part="engineers.jobs" data-role="label"><title>Engineers browse Jobs</title>
+<text x="398.61" y="296.14" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">browse</text>
+</g><!--AI and tech companies use {Tech: Europe}--><g data-part="ai-and-tech-companies.tech-europe" data-role="label"><title>AI and tech companies use {Tech: Europe}</title>
+<text x="358.46" y="125.46" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use</text>
+</g><!--AI and tech companies hire Builders--><g data-part="ai-and-tech-companies.builders" data-role="label"><title>AI and tech companies hire Builders</title>
+<text x="486.83" y="93.52" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">hire</text>
+</g><!--AI and tech companies sponsor Events--><g data-part="ai-and-tech-companies.events" data-role="label"><title>AI and tech companies sponsor Events</title>
+<text x="410.49" y="65.07" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">sponsor</text>
+</g><!--Investors and operators use {Tech: Europe}--><g data-part="investors-and-operators.tech-europe" data-role="label"><title>Investors and operators use {Tech: Europe}</title>
+<text x="252.37" y="118.15" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use</text>
+</g><!--Investors and operators connect with Technical founders--><g data-part="investors-and-operators.technical-founders" data-role="label"><title>Investors and operators connect with Technical founders</title>
+<text x="240.79" y="51.3" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">connect with</text>
+</g><!--Named customers are named customers of {Tech: Europe}--><g data-part="named-customers.tech-europe" data-role="label"><title>Named customers are named customers of {Tech: Europe}</title>
+<text x="206.43" y="151.84" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">are named</text>
+<text x="206.43" y="164.84" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">customers of</text>
+</g></g>
+</svg>

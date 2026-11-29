@@ -1,0 +1,30 @@
+# Positioning
+
+_Gradium · generated from https://gradium.ai/ on 2026-11-28 · brand v1.0_
+
+## Differentiators
+
+- Eliminates the traditional latency-versus-accuracy trade-off by delivering ~50ms time-to-first-audio alongside high naturalness, expressivity, and hard-case pronunciation robustness. ([gradium.ai/blog/fastest-robust-tts-model](https://gradium.ai/blog/fastest-robust-tts-model))
+- Founded by Kyutai's founding researchers from Google DeepMind, Meta FAIR, and Jane Street who invented core neural audio codecs and audio language model methods. ([gradium.ai/Gradium%20-%20press%20release%20EN%20final.pdf](https://gradium.ai/Gradium%20-%20press%20release%20EN%20final.pdf))
+- Built in Paris as a European voice AI provider offering EU-pinned processing and European data residency for regulated industries such as healthcare, banking, and support. ([gradium.ai/blog/eden-ai-gradium-partnership](https://gradium.ai/blog/eden-ai-gradium-partnership))
+- Offers both cloud real-time voice APIs and an open-source, on-device TTS model (Phonon) with a fixed per-device license for offline products and high-volume freemium apps. ([gradium.ai/blog/gradium-phonon](https://gradium.ai/blog/gradium-phonon))
+- Supports Pipecat, LiveKit Inference, Vapi, Coval, Eden AI, and WebSocket request multiplexing for rapid integration into voice agent stacks. ([bland.ai/blog/best-tts-for-voice-agents](https://www.bland.ai/blog/best-tts-for-voice-agents))
+
+## Competitors
+
+- **ElevenLabs**: Splits its lineup into separate quality (Eleven v4) and low-latency (Eleven v4 Turbo) models; Gradium claims its single TTS model beats Eleven v4 Turbo on latency while delivering stronger naturalness, expressivity, and hard-case handling (81.0% vs. 65.4% for ElevenLabs v3 on 500 hard-case sentences). ([gradium.ai/blog/fastest-robust-tts-model](https://gradium.ai/blog/fastest-robust-tts-model))
+- **Cartesia**: Competes on real-time phone-agent TTS (Sonic 3.5 / 3.6); Gradium benchmarks head-to-head on 8 kHz phone audio pronunciation and reported 81.0% vs. 75.1% for Cartesia Sonic 3.6 on 500 hard-case sentences. ([bland.ai/blog/gradium-alternatives](https://www.bland.ai/blog/gradium-alternatives))
+- **Google Gemini (gemini-3.5-live-translate)**: Competes on real-time speech translation; Gradium positions Gradium Translate (`s2s-translate`) as achieving a superior BLEU accuracy-latency tradeoff. ([gradium.ai/blog/launching-gradium-translate](https://gradium.ai/blog/launching-gradium-translate))
+- **OpenAI (gpt-realtime-translate / Voice API)**: Competes on live speech translation and voice pipelines; Gradium benchmarks `s2s-translate` against `gpt-realtime-translate`, while reviewers note OpenAI leads on full pipeline capability whereas Gradium excels as a low-latency multilingual speech layer. ([cekura.ai/blogs/best-voice-ai-apis-real-time-audio-processing](https://www.cekura.ai/blogs/best-voice-ai-apis-real-time-audio-processing))
+- **Bland Speech (Bland AI)**: Competes for live phone-call voice agents with per-character pricing and Audio Realism Bench placement, highlighting Gradium's five-language cap and non-rolling monthly credit plans as reasons buyers compare alternatives. ([bland.ai/blog/gradium-alternatives](https://www.bland.ai/blog/gradium-alternatives))
+- **Deepgram & AssemblyAI**: Third-party reviews note Deepgram and AssemblyAI lead on transcription precision, whereas Gradium stands out as a low-latency multilingual speech layer combining TTS, streaming STT, and S2S. ([cekura.ai/blogs/best-voice-ai-apis-real-time-audio-processing](https://www.cekura.ai/blogs/best-voice-ai-apis-real-time-audio-processing))
+- **Inworld & Retell AI**: Reviewers note Inworld leads on pipeline capability and Retell AI offers the fastest path to a working phone agent, whereas Gradium appeals to teams wanting low-latency speech APIs without adopting a full agent platform. ([cekura.ai/blogs/best-voice-ai-apis-real-time-audio-processing](https://www.cekura.ai/blogs/best-voice-ai-apis-real-time-audio-processing))
+- **Voxtral, Piper, and Qwen3-TTS**: Compared alongside Gradium and Phonon in independent developer benchmarks for French latency, local Node inference, and licensing. ([micdrop.dev/blog](https://micdrop.dev/blog))
+
+## How others describe Gradium
+
+- Cekura describes Gradium as standing out as a low-latency multilingual speech layer and notes it is the only platform on its 10-provider voice API list offering on-device TTS. ([cekura.ai/blogs/best-voice-ai-apis-real-time-audio-processing](https://www.cekura.ai/blogs/best-voice-ai-apis-real-time-audio-processing))
+- Bland AI highlights Gradium as best for a sub-50ms published first-audio time in five languages with EU/US data residency and SOC 2 Type 2 / ISO 27001:2022 compliance, while citing its five-language limit, non-rolling monthly credits, and absence from the August 4, 2026 Audio Realism Bench as drawbacks. ([bland.ai/blog/best-tts-for-voice-agents](https://www.bland.ai/blog/best-tts-for-voice-agents))
+- Eden AI characterizes Gradium's focus as narrow and deliberate—real-time voice for live conversation first—and independently verified 70ms first-sound latency including network round trip from France. ([edenai.co/post/gradium-real-time-voice-ai-eden-ai](https://www.edenai.co/post/gradium-real-time-voice-ai-eden-ai))
+- EntrepreneurLoop notes that extending its seed round to over $100M with NVIDIA on the cap table just seven months after launch puts Gradium in rare company in the real-time voice AI sector. ([entrepreneurloop.com/gradium-100m-seed-real-time-voice-ai-nvidia](https://entrepreneurloop.com/gradium-100m-seed-real-time-voice-ai-nvidia))
+- Industry commentary on LinkedIn views NVIDIA's investment as strategic validation of Gradium's audio-native architecture for conversational AI, gaming, agents, and multimodal interfaces. ([linkedin.com/posts/yvonnguyen_gradium-advanced-voice-ai-for-text-to-speech-activity-7480859488342872064-G4qf](https://www.linkedin.com/posts/yvonnguyen_gradium-advanced-voice-ai-for-text-to-speech-activity-7480859488342872064-G4qf))

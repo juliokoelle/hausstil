@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 195" width="640" height="195" role="img" aria-labelledby="dv5b3f4c-t dv5b3f4c-d" font-family="'Inter', 'Inter Fallback', sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dv5b3f4c-t">How Raycast works</title>
+<desc id="dv5b3f4c-d">Flowchart: How Raycast works. 5 steps. Press single hotkey → Open Root Search; Open Root Search → Choose Extension, Notes, or Quick AI; Choose Extension, Notes, or Quick AI → Run actions with local files; Run actions with local files → Complete task without context switching.</desc>
+<rect width="640" height="195" fill="#07080a" data-role="background"/>
+<!--Title--><g data-part="title" data-role="title"><title>Title</title>
+<text x="320" y="31.4" font-size="15" font-weight="500" fill="#ffffff" text-anchor="middle" data-role="title">How Raycast works</text>
+</g>
+<g transform="translate(60 49)"><g stroke-linejoin="miter"><!--Press single hotkey → Open Root Search--><g data-part="press-single-hotkey.open-root-search"><title>Press single hotkey → Open Root Search</title>
+<path d="M152 23L179.8 23" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+</g><!--Open Root Search → Choose Extension, Notes, or Quick AI--><g data-part="open-root-search.choose-extension-notes-or-quick-ai"><title>Open Root Search → Choose Extension, Notes, or Quick AI</title>
+<path d="M336 23L363.8 23" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+</g><!--Choose Extension, Notes, or Quick AI → Run actions with local files--><g data-part="choose-extension-notes-or-quick-ai.run-actions-with-local-files"><title>Choose Extension, Notes, or Quick AI → Run actions with local files</title>
+<path d="M444 46L444 64L76 64L76 83.8" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+</g><!--Run actions with local files → Complete task without context switching--><g data-part="run-actions-with-local-files.complete-task-without-context-switching"><title>Run actions with local files → Complete task without context switching</title>
+<path d="M152 104L186.3 104" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+</g></g><!--Press single hotkey--><g data-part="press-single-hotkey"><title>Press single hotkey</title><rect x="0" y="7" width="152" height="32" fill="#07080a" stroke="#ffffff" stroke-width="1.5"/><text x="76" y="26.97" font-size="11" fill="#ffffff" text-anchor="middle" data-role="label">Press single hotkey</text></g><!--Open Root Search--><g data-part="open-root-search"><title>Open Root Search</title><rect x="184" y="7" width="152" height="32" fill="#07080a" stroke="#ffffff" stroke-width="1.5"/><text x="260" y="26.97" font-size="11" fill="#ffffff" text-anchor="middle" data-role="label">Open Root Search</text></g><!--Choose Extension, Notes, or Quick AI--><g data-part="choose-extension-notes-or-quick-ai"><title>Choose Extension, Notes, or Quick AI</title><rect x="368" y="0" width="152" height="46" fill="#07080a" stroke="#ffffff" stroke-width="1.5"/><text x="444" y="19.97" font-size="11" fill="#ffffff" text-anchor="middle" data-role="label">Choose Extension,</text><text x="444" y="33.97" font-size="11" fill="#ffffff" text-anchor="middle" data-role="label">Notes, or Quick AI</text></g><!--Run actions with local files--><g data-part="run-actions-with-local-files"><title>Run actions with local files</title><rect x="0" y="88" width="152" height="32" fill="#07080a" stroke="#ffffff" stroke-width="1.5"/><text x="76" y="107.97" font-size="11" fill="#ffffff" text-anchor="middle" data-role="label">Run actions with local files</text></g><!--Complete task without context switching--><g data-part="complete-task-without-context-switching"><title>Complete task without context switching</title><rect x="190.5" y="82" width="139" height="44" rx="22" fill="#ff6363" stroke="#ffffff" stroke-width="1.5"/><text x="260" y="100.97" font-size="11" fill="#07080a" text-anchor="middle" data-role="label">Complete task without</text><text x="260" y="114.97" font-size="11" fill="#07080a" text-anchor="middle" data-role="label">context switching</text></g><!--Press single hotkey → Open Root Search--><g data-part="press-single-hotkey.open-root-search"><title>Press single hotkey → Open Root Search</title>
+<path d="M184 23L177 25.75L177 20.25Z" fill="#ffffff"/>
+</g><!--Open Root Search → Choose Extension, Notes, or Quick AI--><g data-part="open-root-search.choose-extension-notes-or-quick-ai"><title>Open Root Search → Choose Extension, Notes, or Quick AI</title>
+<path d="M368 23L361 25.75L361 20.25Z" fill="#ffffff"/>
+</g><!--Choose Extension, Notes, or Quick AI → Run actions with local files--><g data-part="choose-extension-notes-or-quick-ai.run-actions-with-local-files"><title>Choose Extension, Notes, or Quick AI → Run actions with local files</title>
+<path d="M76 88L73.25 81L78.75 81Z" fill="#ffffff"/>
+</g><!--Run actions with local files → Complete task without context switching--><g data-part="run-actions-with-local-files.complete-task-without-context-switching"><title>Run actions with local files → Complete task without context switching</title>
+<path d="M190.5 104L183.5 106.75L183.5 101.25Z" fill="#ffffff"/>
+</g></g>
+</svg>

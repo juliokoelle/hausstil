@@ -1,0 +1,473 @@
+{
+  "key": "904681d60949717f",
+  "version": "1.2",
+  "generatedAt": "2026-11-28T23:27:09.458Z",
+  "guideline": {
+    "core": {
+      "claim": "Deine Apartments. Unser Job. Dein Ertrag.",
+      "claimIsTheirs": true,
+      "idea": "Arbio pairs AI-driven revenue and operations software with local European hospitality teams so property owners earn more with live visibility and travelers stay in homes that run effortlessly.",
+      "values": [
+        {
+          "name": "Clarity",
+          "meaning": "Owners see live pricing decisions, forecasts, and performance in real time instead of waiting for opaque monthly statements.",
+          "showsAs": "High-contrast #ffffff typography on #161616 canvases, light-mode Profit Pilot Dashboard previews, and claims backed by concrete percentages and unit counts."
+        },
+        {
+          "name": "Precision",
+          "meaning": "Software automates thousands of daily price adjustments, channel updates, and instant multilingual replies without operational noise.",
+          "showsAs": "Single-weight 400 typography, uppercase Monument Grotesk Mono controls, a strict 4px spacing grid, and crisp 150ms transitions."
+        },
+        {
+          "name": "Hospitality",
+          "meaning": "Automation handles routine operations so local teams can deliver warm, reliable stays that feel like a home rather than a hotel room.",
+          "showsAs": "Sunlit European architectural and interior photography paired with candid human portraits framed cleanly against the dark interface shell."
+        },
+        {
+          "name": "Composure",
+          "meaning": "The company replaces the stress of manual rental management with calm, full-service reliability from one point of contact.",
+          "showsAs": "Generous negative space, zero drop shadows, short period-separated headlines, and calm copy free of exclamation marks or urgency."
+        }
+      ],
+      "metaphors": [
+        "The capital A in the Arbio wordmark bends vertically below its crossbar to form a pitched roof over straight walls, uniting architecture and shelter in one geometric stroke.",
+        "The #161616 interface acts as a quiet architectural gallery wall that makes sunlit European interiors and bright white software dashboards step forward.",
+        "The Profit Pilot Dashboard operates like a financial cockpit that replaces the blind flight of end-of-month spreadsheets with live instruments.",
+        "An always-open apartment door that welcomes guests in any language at any hour without waking the owner."
+      ],
+      "register": {
+        "between": [
+          "Architectural gallery minimalism",
+          "Warm European hospitality"
+        ],
+        "explanation": "It takes visual discipline, generous dark negative space, and crisp geometric precision from architectural minimalism, and pairs them with sunlit interiors, relaxed human portraits, and direct, welcoming phrasing from European hospitality."
+      },
+      "verdict": "The core visual frame is strong and unmistakable: a shadow-free #161616 shell, a distinctive house-framed geometric wordmark, and sharp contrast between dark editorial chrome and sunlit hospitality photography. Execution drifts in four fixable spots: near-duplicate dark grays dilute #2f2f2f, semantic H1 styling sits below H2 and body sizes, marketing copy switches between informal 'du' and formal 'Sie', and #ddf299 lacks a strict placement boundary. Locking those tokens and voice rules turns a strong site into a cohesive operating system."
+    },
+    "color": {
+      "roles": [
+        {
+          "hex": "#161616",
+          "name": "Obsidian Canvas",
+          "job": "Primary full-bleed page background that frames photography, wordmark, and product mockups.",
+          "onLight": null,
+          "onDark": "#161616",
+          "never": [
+            "Never replace with pure black or gradient fills.",
+            "Never use as a card fill stacked directly on top of another #161616 surface without a #212121 container."
+          ]
+        },
+        {
+          "hex": "#212121",
+          "name": "Charcoal Surface",
+          "job": "Elevated dark container background for section blocks, dark cards, and grouped panels.",
+          "onLight": null,
+          "onDark": "#212121",
+          "never": [
+            "Never add drop shadows to separate #212121 from #161616.",
+            "Never set muted #939393 body paragraphs longer than two lines on #212121."
+          ]
+        },
+        {
+          "hex": "#2f2f2f",
+          "name": "Graphite Control",
+          "job": "Fill for secondary buttons, top announcement strips, and compact interactive controls on dark surfaces.",
+          "onLight": null,
+          "onDark": "#2f2f2f",
+          "never": [
+            "Never substitute near-duplicate dark grays for thumbnails, inverse badges, or hover states.",
+            "Never pair with #121212 text."
+          ]
+        },
+        {
+          "hex": "#ffffff",
+          "name": "Pure White",
+          "job": "Primary foreground ink on dark grounds, hero wordmark fill, primary CTA button fill, and light-mode portal card canvas.",
+          "onLight": "#121212",
+          "onDark": "#ffffff",
+          "never": [
+            "Never apply opacity transparency to simulate muted gray instead of using #939393.",
+            "Never use #ffffff text on #ddf299."
+          ]
+        },
+        {
+          "hex": "#ddf299",
+          "name": "Lime Highlight",
+          "job": "Sparse focal accent for active status markers, keyboard focus outlines, and single high-priority brand highlights.",
+          "onLight": null,
+          "onDark": "#ddf299",
+          "never": [
+            "Never place #ddf299 text, icons, or borders on #ffffff light surfaces.",
+            "Never fill full-width sections or primary marketing backgrounds with #ddf299."
+          ]
+        },
+        {
+          "hex": "#939393",
+          "name": "Muted Ash",
+          "job": "Secondary metadata, captions, timestamps, and subdued labels on #161616 and #212121 surfaces.",
+          "onLight": null,
+          "onDark": "#939393",
+          "never": [
+            "Never use for primary headlines, button labels, or navigation items.",
+            "Never set #939393 text on #ffffff backgrounds where contrast drops below accessibility standards."
+          ]
+        },
+        {
+          "hex": "#121212",
+          "name": "Deep Ink",
+          "job": "High-contrast dark text inside #ffffff primary CTA buttons and light-mode Arbio Portal UI screens.",
+          "onLight": "#121212",
+          "onDark": "#ffffff",
+          "never": [
+            "Never use as a full-page dark background instead of #161616.",
+            "Never place on #212121 or #2f2f2f surfaces."
+          ]
+        }
+      ],
+      "ratio": [],
+      "gradients": [],
+      "forbidden": [
+        "Drop shadows, ambient glows, glassmorphism blurs, or film grain overlays on UI surfaces.",
+        "CSS color gradients on backgrounds, buttons, or typography.",
+        "Near-duplicate unapproved dark grays outside the canonical #161616, #212121, and #2f2f2f steps.",
+        "Lime Highlight (#ddf299) placed on Pure White (#ffffff) surfaces.",
+        "Decorative neon, purple, or electric-blue AI clichés outside the seven-color palette."
+      ]
+    },
+    "type": {
+      "families": [
+        {
+          "name": "Haas Grot Disp",
+          "role": "display",
+          "why": "Provides crisp Swiss architectural poise for large headlines, section titles, and primary marketing copy at a single steady weight."
+        },
+        {
+          "name": "Inter Variable",
+          "role": "body",
+          "why": "Keeps compact interface chrome, top announcement banners, and dense portal data legible at small pixel sizes."
+        },
+        {
+          "name": "Monument Grotesk Mono",
+          "role": "mono",
+          "why": "Gives interactive CTA buttons and technical labels an engineered, instrument-panel precision."
+        }
+      ],
+      "levels": [
+        {
+          "name": "Display",
+          "sizePx": 64,
+          "lineHeight": 1,
+          "weight": 400,
+          "use": "Flagship campaign statements and primary hero headlines in Haas Grot Disp."
+        },
+        {
+          "name": "H1",
+          "sizePx": 48,
+          "lineHeight": 1.05,
+          "weight": 400,
+          "use": "Standard page H1 titles and secondary hero headlines in Haas Grot Disp."
+        },
+        {
+          "name": "H2",
+          "sizePx": 40,
+          "lineHeight": 1,
+          "weight": 400,
+          "use": "Major section headers and rhythmic two-part value propositions in Haas Grot Disp."
+        },
+        {
+          "name": "H3",
+          "sizePx": 24,
+          "lineHeight": 1.2,
+          "weight": 400,
+          "use": "Card titles, positioning sublines beside the wordmark, and feature headers in Haas Grot Disp."
+        },
+        {
+          "name": "Body",
+          "sizePx": 18,
+          "lineHeight": 1.4,
+          "weight": 400,
+          "use": "Primary editorial paragraphs and value explanations in Haas Grot Disp; use 16px Inter Variable at 1.5 line-height only inside dense portal UI."
+        },
+        {
+          "name": "Small / Button",
+          "sizePx": 14,
+          "lineHeight": 1.43,
+          "weight": 400,
+          "use": "Uppercase Monument Grotesk Mono for CTA buttons, and sentence-case Inter Variable for navigation links and announcement strips."
+        },
+        {
+          "name": "Caption",
+          "sizePx": 12,
+          "lineHeight": 1.33,
+          "weight": 400,
+          "use": "Legal notes, chart labels, and subdued #939393 metadata in Inter Variable."
+        }
+      ],
+      "treatments": [
+        "Primary and secondary CTA labels are always set in 14px uppercase Monument Grotesk Mono at weight 400 with 16px horizontal padding.",
+        "The landing hero pairs the oversized #ffffff Arbio wordmark baseline-aligned beside a two-line Haas Grot Disp positioning statement.",
+        "Expandable top-level navigation items append a plain '+' character in #939393 or #ffffff rather than chevron icons.",
+        "Key marketing headlines break into two or three short fragments separated by periods rather than bolding or color-splitting individual words."
+      ],
+      "limits": [
+        "Never assign the semantic H1 tag to 16px utility or banner text; reserve H1 strictly for 48px to 64px Haas Grot Disp page titles.",
+        "Never use bold weights (600-900), italics, or underlines to force emphasis in marketing headlines.",
+        "Never set multi-sentence body paragraphs in Monument Grotesk Mono.",
+        "Never place bullet lists or more than 25 words of copy inside showcase cards."
+      ]
+    },
+    "form": {
+      "grid": "All spacing, padding, and gaps derive from a 4px base unit (0.25rem) using the fixed scale 4, 8, 12, 16, 20, 24, 32, 48, 64, and 96px.",
+      "radii": [
+        {
+          "part": "Small controls, inputs, and icon chips",
+          "px": 6
+        },
+        {
+          "part": "Primary and secondary CTA buttons",
+          "px": 8
+        },
+        {
+          "part": "Feature cards, dashboard frames, and photography containers",
+          "px": 20
+        },
+        {
+          "part": "Compact status badges and filter pills",
+          "px": 9999
+        }
+      ],
+      "shadow": "Never apply drop shadows; separate elevation solely through flat surface steps (#161616 to #212121 to #2f2f2f) and clean 20px-rounded image framing.",
+      "focus": "Apply a 2px solid #ddf299 outline with 2px offset on dark surfaces (#161616, #212121, #2f2f2f) and a 2px solid #121212 outline with 2px offset on #ffffff buttons and light portal cards.",
+      "layout": [
+        "Open landing pages with generous #161616 negative space above the oversized #ffffff Arbio wordmark and its two-line positioning statement, leading directly into a horizontal strip of 20px-rounded visual cards.",
+        "Alternate warm sunlit European architecture and interior photographs with clean light-mode Arbio Portal mockups floating over soft pastel blurred photographic backdrops.",
+        "Apply at least 32px internal padding to content cards and unify all large card corners strictly on 20px without mixing in other large radii.",
+        "Keep the top announcement strip full-bleed at 0px radius as a dedicated banner component rather than styling it with button tokens."
+      ]
+    },
+    "motion": {
+      "curves": [
+        {
+          "name": "standard",
+          "value": "cubic-bezier(0.4, 0, 0.2, 1)",
+          "use": "Interactive state changes including button fills, navigation dropdown toggles, and control hovers."
+        },
+        {
+          "name": "decelerate",
+          "value": "cubic-bezier(0, 0, 0.2, 1)",
+          "use": "Entering modals, accordion panels, and horizontal card strip reveals."
+        }
+      ],
+      "durations": [
+        {
+          "name": "fast",
+          "ms": 150,
+          "use": "Hover fills, focus rings, dropdown arrows, and micro-control feedback."
+        },
+        {
+          "name": "medium",
+          "ms": 300,
+          "use": "Panel expansions, drawer transitions, and section content reveals."
+        }
+      ],
+      "behaviors": [
+        "Buttons transition color and surface contrast smoothly in 150ms without vertical bounce, scale jumps, or shadow expansion.",
+        "Dashboard mockups and photography cards settle cleanly with 300ms ease-out reveals rather than parallax drift or elastic spring physics.",
+        "The hero Arbio wordmark, top announcement strip, and navigation bar never animate continuously or auto-scroll."
+      ]
+    },
+    "voice": {
+      "character": "A sharp, unhurried European hospitality operator who knows the revenue math cold and still makes sure the apartment is warm when the guest arrives.",
+      "address": [
+        {
+          "channel": "Website and landing pages (DE)",
+          "form": "Informal 'du' / 'dein' consistently across owners, property managers, and guests."
+        },
+        {
+          "channel": "Navigation promos and editorial magazine (DE)",
+          "form": "Informal 'du' / 'dein' (replace all legacy formal 'Sie' / 'Ihre' copy)."
+        },
+        {
+          "channel": "Arbio Portal and Profit Pilot Dashboard",
+          "form": "Direct second-person ('du' in German, 'you' in English) focused on clear actions and live metrics."
+        },
+        {
+          "channel": "Guest communications",
+          "form": "Warm, direct 'du' in German or natural 'you' in English, adapting seamlessly to the guest's language."
+        }
+      ],
+      "rules": [
+        "Build major headlines from two or three short, parallel fragments separated by periods.",
+        "Substantiate AI and revenue claims with concrete operational numbers such as percentage yield gains, response times in seconds, or unit counts.",
+        "Write with calm, plain phrasing: use zero exclamation marks, zero superlatives, and zero artificial urgency.",
+        "Pair AI capability with human hospitality teams so technology always reads as relief and transparency rather than cold automation.",
+        "Use natural modern German mixed with accepted hospitality and PropTech terms like Revenue Management, Dashboard, Self-Check-in, and PMS."
+      ],
+      "banned": [
+        "disruptive",
+        "revolutionary",
+        "game-changing",
+        "synergy",
+        "bleeding-edge",
+        "world-class",
+        "guaranteed returns",
+        "budget",
+        "Sie / Ihre (in German customer-facing copy)"
+      ],
+      "examples": [
+        {
+          "situation": "Hero positioning",
+          "line": "KI-Property-Management für Ferienimmobilien."
+        },
+        {
+          "situation": "Revenue claim",
+          "line": "KI und Team übernehmen. Dein Umsatz steigt. Im Schnitt 10 % mehr Ertrag pro Apartment."
+        },
+        {
+          "situation": "Guest stay value proposition",
+          "line": "Ein Hotelzimmer ist kein Zuhause. Ein Apartment schon."
+        },
+        {
+          "situation": "Navigation promo banner",
+          "line": "Full-Service für deine Ferienimmobilie. Ein Ansprechpartner. Volle Kontrolle."
+        },
+        {
+          "situation": "Empty dashboard state",
+          "line": "Noch keine Buchungsdaten vorhanden. Verbinde dein PMS, um Live-Prognosen und Preisempfehlungen im Profit Pilot Dashboard zu sehen."
+        },
+        {
+          "situation": "Error message",
+          "line": "Die Preisaktualisierung konnte nicht gespeichert werden. Prüfe deine Verbindung und versuche es erneut."
+        }
+      ]
+    },
+    "not": [
+      "Not a glowing purple-and-neon AI startup full of abstract 3D blobs, sparkles, and futuristic hype.",
+      "Not a budget travel booking aggregator cluttered with discount badges, red urgency timers, and exclamation marks.",
+      "Not a stiff traditional German Hausverwaltung hiding behind formal 'Sie' letters and end-of-month PDF statements.",
+      "Not a cold software-only tool that treats hospitality as a spreadsheet while forgetting the guest's actual stay.",
+      "Not a glossy SaaS landing page built on drop shadows, glassmorphic cards, and multi-color gradients."
+    ]
+  },
+  "concept": {
+    "derivation": "Aro is drawn directly from the architectural capital A of the Arbio wordmark, whose pitched roof and vertical legs already describe a clean European gable, while its name clips the outer letters of Arbio into a quiet shorthand. Adding two tall window-like eyes, an open threshold, and a pair of grounded boots turns the company's core promise—an apartment that prepares itself and welcomes guests without friction—into a character that belongs exclusively to Arbio.",
+    "anatomy": {
+      "silhouette": "A flat, shadow-free white house icon with softly rounded roof eaves, rounded bottom corners, a centered semicircular doorway cutout at the base, a small detached rounded chimney tab tucked cleanly above the right roof slope, and two stubby outward-pointing L-shaped boots stepping out from either sid",
+      "face": "Two symmetrical vertical pill cutouts placed in the upper center of the facade, reading simultaneously as attentive eyes and tall European apartment windows. Aro never gets a mouth, nose, eyebrows, pupils, blush marks, arms, or hands.",
+      "proportions": "Built inside a stable 1:1 square grid where the pitched roof spans roughly the top third, the boxy facade holds the visual weight, the doorway arch rises about one-fifth of the body height, the boots account for one-sixth of total height, and the chimney sits as a compact one-eighth accent separated from the roofline by a uniform dark gap.",
+      "colors": "Pure White (#ffffff) for the entire roof and facade; Obsidian Canvas (#161616) or Deep Ink (#121212) negative space for the two window eyes, chimney gap, and doorway cutout; Graphite Control (#2f2f2f) for the two boots; and Lime Highlight (#ddf299) strictly reserved for the chimney tab, always presented flat with zero gradients, outlines, or drop shadows."
+    },
+    "forms": [
+      {
+        "name": "Badge",
+        "job": "Signals live AI activity or an automated Arbio touchpoint inside tight navigation bars, browser tabs, and table status indicators without boots.",
+        "size": "16 to 24 px"
+      },
+      {
+        "name": "Avatar",
+        "job": "Identifies Aro as the multilingual assistant inside the free PMS AI chat portal and guest messaging threads, cropped cleanly to the facade and chimney.",
+        "size": "28 to 44 px"
+      },
+      {
+        "name": "Companion",
+        "job": "Anchors empty states, onboarding milestones, and live dashboard sync moments with the full booted silhouette and clear state expressions.",
+        "size": "64 to 120 px"
+      },
+      {
+        "name": "Signoff",
+        "job": "Closes owner welcome emails, ROI calculator summaries, and digital guest arrival guides as a quiet architectural hospitality mark.",
+        "size": "120 to 180 px"
+      }
+    ],
+    "states": [
+      {
+        "name": "Calm",
+        "when": "Default idle state across the Profit Pilot Dashboard and AI chat header when pricing, calendars, and check-ins are on track.",
+        "expression": "Both vertical pill eyes sit centered and evenly spaced, the house body stands plumb, both boots rest flat and level, and the #ddf299 chimney holds its resting gap above the right roof slope."
+      },
+      {
+        "name": "Listening",
+        "when": "A property owner types a question into the AI portal or an incoming guest inquiry arrives for instant translation.",
+        "expression": "Both pill eyes shift slightly toward the message side and lengthen by 10%, the facade tilts 3 degrees toward the text, and the trailing boot lifts 2 px at the heel."
+      },
+      {
+        "name": "Calculating",
+        "when": "The Agentic Pricing engine or ROI calculator processes market rates, Booking.com demand signals, and forward yield forecasts.",
+        "expression": "Both pill eyes compress vertically into two tight vertical bars that alternate a subtle 2 px height pulse, while the #ddf299 chimney rises 3 px along its axis and settles back cleanly."
+      },
+      {
+        "name": "Ready",
+        "when": "An apartment passes turnover prep, self-check-in codes are armed, or an automated pricing update publishes successfully.",
+        "expression": "Both pill eyes shorten into soft upward-arched crescents, the boots plant squarely on the baseline, and the #ddf299 chimney nudges 2 px higher before snapping cleanly into rest."
+      },
+      {
+        "name": "Welcoming",
+        "when": "A traveler opens their digital arrival guide or a new owner completes apartment onboarding.",
+        "expression": "The doorway arch widens slightly by 10%, the eyes round into gentle upward arcs, the facade inclines 4 degrees in a restrained nod, and the right boot steps subtly forward."
+      },
+      {
+        "name": "Flagging",
+        "when": "A calendar conflict, unmapped PMS listing, or maintenance ticket needs quick review from the local team or owner.",
+        "expression": "The left eye holds its full pill height while the right eye shortens into a crisp rounded dot, the boots remain firmly planted, and the #ddf299 chimney shifts 2 px further from the roofline to draw calm attention."
+      }
+    ],
+    "rules": [
+      "Show at most one Aro per viewport or card grid; never repeat the mascot across list items or feature tiles.",
+      "Maintain a minimum size of 24 px for the full booted figure and 16 px for the bootless facade mark; omit the boots entirely below 24 px so the silhouette stays crisp.",
+      "Never place Aro over headlines, revenue numbers, charts, or architectural photography; protect at least half of Aro's width as flat open space on all sides.",
+      "Keep the color hierarchy fixed: Aro owns #ddf299 exclusively on its chimney, never recolors its #ffffff facade into lime, and never wears accessories, hats, or seasonal costumes.",
+      "When placing Aro inside light-mode Arbio Portal surfaces (#ffffff), frame it inside a flat #161616 or #212121 rounded container rather than adding dark strokes around the white house.",
+      "Keep Aro completely off legal contracts, M&A succession pages, financial invoices, and critical failure states such as payment errors or urgent guest incidents."
+    ],
+    "motion": [
+      "Keep Aro completely at rest at least 85% of the time so it behaves like a composed architectural fixture rather than a noisy assistant.",
+      "Use Arbio's exact timing system: 150ms with cubic-bezier(0.4, 0, 0.2, 1) for blinks, eye shifts, and chimney cues, and 300ms with cubic-bezier(0, 0, 0.2, 1) for entrances and pose transitions.",
+      "In idle views, trigger a single calm blink every 7 to 10 seconds by flattening both pill eyes vertically to a 2 px slit for 120ms and returning cleanly to full height.",
+      "Never apply cartoon squash-and-stretch, idle bobbing, walking loops, spins, or floating particles such as sparkles, hearts, or sweat drops."
+    ],
+    "scenes": [
+      {
+        "place": "Profit Pilot Dashboard — Initial Sync and Empty Forecast View",
+        "what": "Stands at 80 px centered above a short single-line status caption while live pricing data ingests, shifting from Calculating to Ready the moment the owner's live forecast populates."
+      },
+      {
+        "place": "Free PMS AI Chat Portal",
+        "what": "Appears as a 32 px bootless Avatar beside AI-drafted multilingual guest replies, calmly distinguishing automated responses from local hospitality team notes."
+      },
+      {
+        "place": "ROI Calculator Summary Panel",
+        "what": "Sits at 96 px in the Calm state inside the dark results header beside the portfolio yield projection, keeping the 10% average uplift feeling transparent and grounded."
+      },
+      {
+        "place": "Mobile Guest Self-Check-in Screen",
+        "what": "Appears at 72 px in the Welcoming state above the apartment address and digital entry code, greeting arriving travelers quietly without competing with access instructions."
+      }
+    ]
+  },
+  "states": [
+    {
+      "name": "Calm",
+      "file": "brand/mascot/states/1-calm.png"
+    },
+    {
+      "name": "Listening",
+      "file": "brand/mascot/states/2-listening.png"
+    },
+    {
+      "name": "Calculating",
+      "file": "brand/mascot/states/3-calculating.png"
+    },
+    {
+      "name": "Ready",
+      "file": "brand/mascot/states/4-ready.png"
+    },
+    {
+      "name": "Welcoming",
+      "file": "brand/mascot/states/5-welcoming.png"
+    },
+    {
+      "name": "Flagging",
+      "file": "brand/mascot/states/6-flagging.png"
+    }
+  ]
+}

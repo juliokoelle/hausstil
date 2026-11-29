@@ -1,0 +1,218 @@
+{
+  "pairs": [
+    {
+      "axis": "tone",
+      "ask": "Which voice feels more like you?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Calm",
+          "description": "Calm, understated, and plain language that states what the software does without hype.",
+          "rule": "Use factual, plain-spoken copy with neutral verbs, avoid exclamation marks and superlatives, and keep sentences under 14 words.",
+          "preview": {
+            "headline": "Software for renewable energy installers",
+            "sub": "Plan solar projects, prepare proposals, and manage installations in one steady workflow.",
+            "cta": "Explore the platform",
+            "bullets": [],
+            "bg": "#fdfdfb",
+            "text": "#1b1d20",
+            "accent": "#1b1d20",
+            "font": "'GeistSans', system-ui, sans-serif",
+            "radius": 10,
+            "weight": 500,
+            "size": 28,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        },
+        {
+          "id": "b",
+          "label": "Bold",
+          "description": "Bold, energetic, and confident phrasing built to convey momentum and decisive results.",
+          "rule": "Lead with strong action verbs, highlight speed and competitive edge, and use confident, forward-leaning phrasing without hedging.",
+          "preview": {
+            "headline": "Run every solar project to win",
+            "sub": "Power your entire workflow from fast project planning and winning proposals to finished installations.",
+            "cta": "Start winning deals",
+            "bullets": [],
+            "bg": "#fdfdfb",
+            "text": "#1b1d20",
+            "accent": "#1b1d20",
+            "font": "'GeistSans', system-ui, sans-serif",
+            "radius": 10,
+            "weight": 800,
+            "size": 36,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        }
+      ]
+    },
+    {
+      "axis": "density",
+      "ask": "How much should one screen say?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Airy",
+          "description": "Airy layout focusing on a single core message with zero bullet points.",
+          "rule": "Render only headline, subheadline, and CTA with 0 bullets, generous vertical spacing (at least 24px between blocks), and card padding of 32px or more.",
+          "preview": {
+            "headline": "One platform for every installation",
+            "sub": "Bring solar planning, proposals, and installation management together in a single AI operating system.",
+            "cta": "See how",
+            "bullets": [],
+            "bg": "#fdfdfb",
+            "text": "#1b1d20",
+            "accent": "#1b1d20",
+            "font": "'GeistSans', system-ui, sans-serif",
+            "radius": 10,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        },
+        {
+          "id": "b",
+          "label": "Dense",
+          "description": "Dense, information-rich card pairing a summary with three concrete capability bullets.",
+          "rule": "Include exactly 3 concise bullet points under the subheadline, tighten vertical block spacing to 8px-12px, and keep card padding compact at 16px-20px.",
+          "preview": {
+            "headline": "End-to-end solar workflow platform",
+            "sub": "An AI operating system built for renewable energy installers from first quote to final handoff.",
+            "cta": "View all features",
+            "bullets": [
+              "Plan solar projects accurately",
+              "Create competitive, deal-closing proposals",
+              "Manage installations start to finish"
+            ],
+            "bg": "#fdfdfb",
+            "text": "#1b1d20",
+            "accent": "#1b1d20",
+            "font": "'GeistSans', system-ui, sans-serif",
+            "radius": 10,
+            "weight": 600,
+            "size": 24,
+            "density": "dense",
+            "fill": "restrained"
+          }
+        }
+      ]
+    },
+    {
+      "axis": "shape",
+      "ask": "Which shapes feel like you?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Soft",
+          "description": "Soft card geometry with generously rounded outer corners and pill-shaped controls.",
+          "rule": "Apply border-radius: 20px to 24px on the card container and border-radius: 9999px (full pill) on the CTA button.",
+          "preview": {
+            "headline": "Built for renewable energy teams",
+            "sub": "Plan projects, send competitive proposals, and track every installation from one operating system.",
+            "cta": "Book a demo",
+            "bullets": [],
+            "bg": "#fdfdfb",
+            "text": "#1b1d20",
+            "accent": "#1b1d20",
+            "font": "'GeistSans', system-ui, sans-serif",
+            "radius": 22,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        },
+        {
+          "id": "b",
+          "label": "Crisp",
+          "description": "Crisp, architectural card geometry with sharp right-angle corners throughout.",
+          "rule": "Apply border-radius: 0px to 2px on both the card container and the CTA button, paired with clean 1px borders.",
+          "preview": {
+            "headline": "Built for renewable energy teams",
+            "sub": "Plan projects, send competitive proposals, and track every installation from one operating system.",
+            "cta": "Book a demo",
+            "bullets": [],
+            "bg": "#fdfdfb",
+            "text": "#1b1d20",
+            "accent": "#1b1d20",
+            "font": "'GeistSans', system-ui, sans-serif",
+            "radius": 2,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        }
+      ]
+    },
+    {
+      "axis": "color",
+      "ask": "How much color do you show?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Restrained",
+          "description": "Restrained neutral palette that reserves the brand accent strictly for the primary button.",
+          "rule": "Use white or light neutral (#FFFFFF or #F8FAFC) for the card background, dark charcoal (#0F172A) for text, and apply the brand color only to the CTA button.",
+          "preview": {
+            "headline": "From proposal to completed installation",
+            "sub": "Close more deals and manage solar projects seamlessly with one AI operating system.",
+            "cta": "Get started",
+            "bullets": [],
+            "bg": "#fdfdfb",
+            "text": "#1b1d20",
+            "accent": "#1b1d20",
+            "font": "'GeistSans', system-ui, sans-serif",
+            "radius": 10,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        },
+        {
+          "id": "b",
+          "label": "Vivid",
+          "description": "Vivid full-bleed card filled with the primary brand color for maximum visual presence.",
+          "rule": "Fill 100% of the card surface with the primary brand color, use high-contrast text meeting WCAG AA, and invert the CTA button surface for clear separation.",
+          "preview": {
+            "headline": "From proposal to completed installation",
+            "sub": "Close more deals and manage solar projects seamlessly with one AI operating system.",
+            "cta": "Get started",
+            "bullets": [],
+            "bg": "#fdfdfb",
+            "text": "#1b1d20",
+            "accent": "#1b1d20",
+            "font": "'GeistSans', system-ui, sans-serif",
+            "radius": 10,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "vivid"
+          }
+        }
+      ]
+    }
+  ],
+  "picks": [
+    {
+      "axis": "tone",
+      "optionId": "b"
+    },
+    {
+      "axis": "density",
+      "optionId": "a"
+    },
+    {
+      "axis": "shape",
+      "optionId": "a"
+    },
+    {
+      "axis": "color",
+      "optionId": "a"
+    }
+  ]
+}

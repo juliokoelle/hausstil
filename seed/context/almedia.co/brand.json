@@ -1,0 +1,427 @@
+{
+  "identity": {
+    "slug": "almedia",
+    "name": "Almedia",
+    "oneLine": "Berlin-based adtech platform powering rewarded user acquisition and mobile app monetization globally.",
+    "audience": "Mobile game studios, app publishers, performance marketers, and consumer brands seeking high-ROAS rewarded user acquisition and non-cannibalizing monetization.",
+    "sourceUrl": "https://almedia.co/",
+    "extends": null
+  },
+  "tokens": {
+    "colors": [
+      {
+        "hex": "#0021f3",
+        "name": "Electric Blue",
+        "role": "primary",
+        "usage": "Primary pill CTAs (Login, Get started), Almedia wave logo mark, hero backdrop silhouettes, and interactive accents (--brand-opaque--blue-500).",
+        "source": "site"
+      },
+      {
+        "hex": "#739ac2",
+        "name": "Steel Blue",
+        "role": "secondary",
+        "usage": "Second-tone emphasis inside split display headlines (e.g. 'with rewards'), muted graphic accents, and secondary section panels (--brand-opaque--teal-400).",
+        "source": "site"
+      },
+      {
+        "hex": "#0c2a4b",
+        "name": "Deep Navy",
+        "role": "text",
+        "usage": "Primary ink for headings, body copy, navigation links, checkmarks, and logotype wordmark; also serves as the dark-section background (--brand-opaque--navy-500).",
+        "source": "site"
+      },
+      {
+        "hex": "#ffffff",
+        "name": "Pure White",
+        "role": "background",
+        "usage": "Default page canvas, floating pill navigation bar, elevated UI metric cards, and inverse text on Electric Blue or Deep Navy surfaces (--color--background).",
+        "source": "site"
+      },
+      {
+        "hex": "#f0efe9",
+        "name": "Warm Alabaster",
+        "role": "surface",
+        "usage": "Soft warm neutral surface and subtle inverse text tone for dark contrast sections (--brand-opaque--beige-50).",
+        "source": "site"
+      },
+      {
+        "hex": "#676a71",
+        "name": "Slate Gray",
+        "role": "muted",
+        "usage": "Secondary metadata, captions, and subdued neutral UI copy (--neutral-opaque--neutral-500).",
+        "source": "site"
+      },
+      {
+        "hex": "#cccfd6",
+        "name": "Mist Gray",
+        "role": "border",
+        "usage": "Hairline borders on the floating pill navigation container, subtle dividers, and secondary neutral fills (--color--background-secondary).",
+        "source": "site"
+      }
+    ],
+    "typography": {
+      "families": [
+        {
+          "name": "Daimito Expanded",
+          "role": "display",
+          "fallback": "Arial, sans-serif"
+        },
+        {
+          "name": "DM Sans",
+          "role": "body",
+          "fallback": "Arial, sans-serif"
+        }
+      ],
+      "scale": [
+        {
+          "name": "display",
+          "sizePx": 120,
+          "weight": 600,
+          "lineHeight": 1,
+          "letterSpacing": "-0.03em"
+        },
+        {
+          "name": "h1",
+          "sizePx": 72,
+          "weight": 600,
+          "lineHeight": 1.1,
+          "letterSpacing": "-2.16px"
+        },
+        {
+          "name": "h2",
+          "sizePx": 50,
+          "weight": 600,
+          "lineHeight": 1.2,
+          "letterSpacing": "-1.5px"
+        },
+        {
+          "name": "h3",
+          "sizePx": 38,
+          "weight": 600,
+          "lineHeight": 1.2,
+          "letterSpacing": "normal"
+        },
+        {
+          "name": "body",
+          "sizePx": 16,
+          "weight": 400,
+          "lineHeight": 1.4,
+          "letterSpacing": "normal"
+        },
+        {
+          "name": "small",
+          "sizePx": 14,
+          "weight": 400,
+          "lineHeight": 1.4,
+          "letterSpacing": "normal"
+        },
+        {
+          "name": "caption",
+          "sizePx": 12,
+          "weight": 400,
+          "lineHeight": 1.3,
+          "letterSpacing": "normal"
+        }
+      ]
+    },
+    "spacing": {
+      "basePx": 4,
+      "scale": [
+        4,
+        8,
+        12,
+        16,
+        20,
+        28,
+        32,
+        40,
+        64,
+        80,
+        120
+      ]
+    },
+    "radii": {
+      "smallPx": 8,
+      "mediumPx": 12,
+      "largePx": 24,
+      "pill": true
+    },
+    "gradients": [],
+    "material": {
+      "glass": false,
+      "grain": false
+    },
+    "motion": {
+      "easing": [
+        {
+          "name": "default",
+          "value": "ease"
+        }
+      ],
+      "durationsMs": [
+        {
+          "name": "fast",
+          "ms": 200
+        },
+        {
+          "name": "default",
+          "ms": 250
+        }
+      ],
+      "principle": "Use crisp, utilitarian ease transitions of 200–250ms for hover states and interactive controls without decorative bounce or lag."
+    }
+  },
+  "assets": {
+    "logos": [
+      {
+        "kind": "svg",
+        "svg": "<svg height=\"100%\" viewBox=\"0 0 175 47\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M163.473 36C159.126 36 156.329 34.3915 156.329 30.8962C156.329 27.4009 159.434 25.4493 163.784 25.4493C166.768 25.4493 168.88 26.5014 170.03 27.5864V26.1025C170.03 22.9174 167.358 21.7726 165.027 21.7726C161.796 21.7726 158.907 23.2564 157.013 25.1751V20.4742C158.967 18.8656 161.858 17.7208 165.71 17.7208C169.563 17.7208 175 19.5468 175 25.7954V35.5114H170.276L169.997 33.129C168.722 34.8622 166.548 35.999 163.472 35.999L163.473 36ZM165.647 32.9355C167.82 32.9355 170.211 32.1936 170.211 30.5851C170.211 28.9765 168.131 28.2954 165.958 28.2954C163.785 28.2954 161.611 28.9765 161.611 30.5851C161.611 32.1936 163.505 32.9355 165.651 32.9355H165.647Z\" fill=\"currentColor\"></path>\n<path d=\"M135.111 36C130.266 36 126.631 32.4728 126.631 26.7198C126.631 20.9668 130.266 17.7178 135.111 17.7178C138.56 17.7178 140.794 19.7293 142.009 21.8334V12.6499H147.101V35.5084H142.195L142.01 31.8555C140.8 33.9597 138.561 36 135.112 36H135.111ZM137.039 31.9762C139.65 31.9762 142.102 30.3996 142.195 26.8405C142.195 23.3133 139.65 21.7646 137.039 21.7646C134.427 21.7646 131.914 23.3123 131.914 26.8405C131.914 30.3687 134.431 31.9762 137.039 31.9762Z\" fill=\"currentColor\"></path>\n<path d=\"M116.46 36C110.434 36 106.459 32.6583 106.459 26.8734C106.459 21.4913 110.28 17.7138 115.902 17.7138C121.804 17.7138 125.22 21.1483 125.001 27.5824H111.77C111.77 30.1822 113.85 31.9762 117.173 31.9762C120.496 31.9762 122.921 30.6778 124.875 29.0982L124.843 33.2746C123.541 34.3266 120.529 36 116.461 36H116.46ZM120.407 24.9856C120.253 22.9742 118.76 21.5512 116.215 21.5512C113.669 21.5512 112.021 23.1916 111.775 24.9856H120.408H120.407Z\" fill=\"currentColor\"></path>\n<path d=\"M74.1834 35.5034V18.2414H78.874L79.0607 21.8015C80.55 19.1728 82.8809 17.7178 85.613 17.7178C88.0986 17.7178 90.3037 18.9554 91.4537 21.8334C93.1287 19.2047 95.2739 17.7178 98.2855 17.7178C101.297 17.7178 104.745 19.5727 104.745 25.204V35.5044H99.6491V25.9739C99.6491 22.7568 97.8802 21.8573 96.1723 21.8573C93.9342 21.8573 92.0117 23.5267 92.0117 26.5293V35.4994H86.9197V25.9689C86.9197 22.7518 85.1509 21.8533 83.4389 21.8533C81.2039 21.8533 79.2783 23.5227 79.2783 26.5253V35.4954H74.1824V35.5034H74.1834Z\" fill=\"currentColor\"></path>\n<path d=\"M66.6067 35.5034V12.6459H71.6986V35.5044H66.6067V35.5034Z\" fill=\"currentColor\"></path>\n<path d=\"M152.067 19.0431C151.2 19.0431 150.359 18.9265 149.557 18.7081V35.5024H154.625V18.6951C153.808 18.9205 152.949 19.0461 152.067 19.0461V19.0421V19.0431Z\" fill=\"currentColor\"></path>\n<path d=\"M152.03 17.3259C153.881 17.3259 155.374 16.1492 155.374 14.6972C155.374 13.2453 153.877 12.0685 152.03 12.0685C150.183 12.0685 148.687 13.2453 148.687 14.6972C148.687 16.1492 150.184 17.3259 152.03 17.3259Z\" fill=\"currentColor\"></path>\n<path d=\"M58.8924 31.5204L60.795 35.5034H65.895L56.7842 15.3305C55.8369 13.2941 54.4244 12.0735 52.947 12.0735C51.4696 12.0735 50.0571 13.3031 49.1098 15.3305L39.999 35.5034H45.099L47.0016 31.5204H58.8934H58.8924ZM57.0098 27.5824H48.8902L52.95 18.4109L57.0098 27.5824Z\" fill=\"currentColor\"></path>\n<path d=\"M27.7639 23.7122C26.7147 23.7122 25.7285 23.9754 24.866 24.4391C26.9333 18.8766 26.7127 13.8296 24.1623 12.6449C21.2914 11.3116 16.5558 15.3753 13.5841 21.7217C10.6134 28.0681 10.5315 34.2937 13.4024 35.627C15.6125 36.6532 18.9276 34.4802 21.6927 30.5302C22.053 33.5518 24.6334 35.8953 27.7639 35.8953C31.1418 35.8953 33.88 33.1679 33.88 29.8042C33.88 26.4406 31.1418 23.7132 27.7639 23.7132V23.7122Z\" fill=\"#0021F3\"></path>\n<path d=\"M17.4931 0.0818647C15.4727 -0.856526 10.0913 6.38035 5.4725 16.2459C0.85371 26.1115 -1.25254 34.8691 0.766864 35.8075C2.78627 36.7459 8.1687 29.509 12.7875 19.6435C17.4063 9.77791 19.5135 1.02026 17.4931 0.0818647Z\" fill=\"#0021F3\"></path>\n</svg>",
+        "onBackground": "light"
+      },
+      {
+        "kind": "img",
+        "src": "https://cdn.prod.website-files.com/6a325fa9e8cad1f84dfc1296/6a3280684cf45003dafd102f_877f7f3ebdbbf60b66cf7f4e935515d3_706f2f156cca9b0a8afd57fe67f36d89279435ee.avif",
+        "onBackground": "light"
+      }
+    ],
+    "mascot": {
+      "name": "Lio",
+      "personality": "Always leaning into the next conversion, turning every user interaction into measurable growth without wasting a frame.",
+      "images": [
+        {
+          "expression": "main",
+          "path": "brand/mascot/candidates/r1-1.png"
+        }
+      ]
+    },
+    "imagery": [
+      "Pair angled 3D mobile device mockups showing vibrant dark-mode Freecash gameplay offers with oversized flat Electric Blue (#0021f3) organic wave shapes echoing the Almedia brand mark.",
+      "Layer clean white B2B analytics cards (install line graphs, campaign toggles with country flags, ROAS gauges, and active offer KPIs) over consumer app screens to connect player engagement with advertiser returns.",
+      "Use tight circular-cropped portraits of real users for social proof strips (e.g., 95M+ High Quality Users) and authentic, bright photography for team culture and lifestyle moments.",
+      "Keep UI iconography minimal and crisp—thin Deep Navy (#0c2a4b) checkmarks and flat solid icons inside circular white badges on CTAs—avoiding 3D clipart or heavy drop shadows."
+    ]
+  },
+  "voice": {
+    "traits": [
+      "Confident",
+      "Data-driven",
+      "Direct",
+      "Performance-focused",
+      "Builder-minded"
+    ],
+    "do": [
+      "Lead with concrete performance proof points such as ROAS lifts, D30 retention benchmarks, ARPU gains, 95M+ users, and $500M paid out.",
+      "Write punchy, imperative headlines and parallel triads that make value immediately scannable.",
+      "Contrast rewarded engagement directly against interruptive legacy ad formats to highlight genuine post-install user motivation.",
+      "Use precise mobile adtech vocabulary (ROAS, LTV, ARPU, D7/D30 retention, CPA, IAA/IAP, Tier 1 & 2 markets) suited to UA managers and studio leads."
+    ],
+    "dont": [
+      "Don't rely on vague adtech buzzwords or hedged claims when verified client uplift numbers are available.",
+      "Don't position rewards as cheap incentivized installs; frame them around long-term player loyalty and measurable LTV.",
+      "Don't bury key benefits in dense prose; keep hero copy structured around a bold split headline and 3-point checkmark lists.",
+      "Don't publish conflicting company scale metrics across pages (such as legacy user or payout counts alongside current figures)."
+    ],
+    "examples": [
+      "Optimize user behavior. Boost LTV. Multiply revenue.",
+      "Users don't see an ad. They complete a task- install the app, reach a milestone, make a purchase - and earn a reward.",
+      "We're a tech-first company that builds intelligent, product-led experiences at the intersection of engineering and rewards innovation.",
+      "Launch in days, not weeks."
+    ]
+  },
+  "rules": [
+    {
+      "id": "r1",
+      "area": "color",
+      "text": "Use #ffffff as the default page canvas, #0c2a4b for primary typography and dark contrast bands, and reserve #0021f3 strictly for primary CTAs, brand marks, and bold hero wave graphics.",
+      "source": "extracted",
+      "confidence": 0.98,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r2",
+      "area": "color",
+      "text": "Highlight the closing phrase of hero display headlines in Steel Blue (#739ac2) against Deep Navy (#0c2a4b) leading text to create visual hierarchy without introducing new weights.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r3",
+      "area": "typography",
+      "text": "Set all h1–h3 display headings in \"Daimito Expanded\", Arial, sans-serif at weight 600, applying -0.03em letter-spacing (-2.16px on 72px H1, -1.5px on 50px H2) and 1.1–1.2 line height.",
+      "source": "extracted",
+      "confidence": 0.98,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r4",
+      "area": "typography",
+      "text": "Set body copy, navigation links, checklists, and button labels in \"DM Sans\", Arial, sans-serif at 16px, weight 400, and 1.4 line height (22.4px); never use Daimito Expanded for body text or buttons.",
+      "source": "extracted",
+      "confidence": 0.97,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r5",
+      "area": "layout",
+      "text": "Contain the primary navigation inside a floating full-pill bar (border-radius: 100vw, max-width: 82rem, 1px hairline border in #cccfd6 or #0c2a4b33) on a #ffffff surface.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r6",
+      "area": "layout",
+      "text": "Style primary buttons as full pills (border-radius: 1440px / 100vw) with #0021f3 fill, #ffffff 16px DM Sans text, 14px 32px padding, and #667af8 hover fill; hero CTAs may include a right-aligned circular #ffffff icon badge.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r7",
+      "area": "layout",
+      "text": "Follow the 4px spacing grid (4, 8, 12, 16, 20, 32, 40, 64, 80, 120px) with 16px standard grid gaps and 80px–120px vertical section padding.",
+      "source": "extracted",
+      "confidence": 0.9,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r8",
+      "area": "logo",
+      "text": "Place the full-color Almedia logo (#0021f3 wave mark + #0c2a4b wordmark) on #ffffff or light backgrounds only; switch to an all-white (#ffffff) monochrome knockout on #0c2a4b dark navy surfaces.",
+      "source": "extracted",
+      "confidence": 0.92,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r9",
+      "area": "imagery",
+      "text": "Compose product visuals by pairing angled mobile mockups of Freecash or Link with crisp white B2B KPI cards and bleeding flat #0021f3 brand-wave shapes.",
+      "source": "extracted",
+      "confidence": 0.9,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r10",
+      "area": "motion",
+      "text": "Animate interactive hover and toggle states using CSS ease timing over 200ms (small elements) or 250ms (buttons and menus), keeping motion crisp and non-distracting.",
+      "source": "extracted",
+      "confidence": 0.92,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r11",
+      "area": "voice",
+      "text": "Anchor B2B claims in quantified advertiser metrics (ROAS, LTV, ARPU, D7/D30 retention) and format hero benefits as 3 concise checkmark lines followed by a single bold unifying punchline.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r12",
+      "area": "voice",
+      "text": "Lead headlines with strong action verbs, emphasize performance outcomes, and use confident, direct phrasing.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r13",
+      "area": "layout",
+      "text": "Display 1 headline, 1 subhead under 14 words, 1 CTA button, and 0 bullet points with at least 32px of internal padding.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r14",
+      "area": "layout",
+      "text": "Set the card container border-radius to 24px and the CTA button border-radius to 9999px.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r15",
+      "area": "color",
+      "text": "Use a #FFFFFF or #F8FAFC card background with #0F172A text, reserving the primary brand color exclusively for the CTA button fill.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    }
+  ],
+  "examples": [],
+  "audit": [
+    {
+      "kind": "drift",
+      "area": "color",
+      "finding": "A near-duplicate dark navy (#0d2a4c) appears alongside the canonical brand navy (#0c2a4b).",
+      "evidence": "Color cluster shows #0c2a4b (weight 0.934, --brand-opaque--navy-500) and #0d2a4c (background weight 0.018), separated by only 1 RGB step.",
+      "suggestion": "Replace all #0d2a4c declarations with --brand-opaque--navy-500 (#0c2a4b)."
+    },
+    {
+      "kind": "drift",
+      "area": "color",
+      "finding": "An untokenized warm off-white text color (#efede7) drifts from the defined beige-50 token (#f0efe9).",
+      "evidence": "Color cluster groups #ffffff (1.272), #efede7 (text weight 0.048), and #f0efe9 (text weight 0.006, --brand-opaque--beige-50); #efede7 is absent from CSS variables.",
+      "suggestion": "Consolidate #efede7 instances onto --brand-opaque--beige-50 (#f0efe9) or #ffffff."
+    },
+    {
+      "kind": "conflict",
+      "area": "typography",
+      "finding": "Rendered desktop heading sizes diverge from the site's CSS typography variables and introduce ad-hoc sizes.",
+      "evidence": "CSS defines --typography--h2: 2.375rem (38px) and --typography--h3: 2rem (32px), whereas computed headings render at h2: 50px and h3: 38px, plus an untokenized 56px size (weight 0.024).",
+      "suggestion": "Synchronize CSS custom properties with the live desktop hierarchy (72px / 50px / 38px) and replace 56px overrides with the standard h2 token."
+    },
+    {
+      "kind": "drift",
+      "area": "color",
+      "finding": "Production CSS retains deleted legacy variable definitions and mixes Freecash neon green with system-success green.",
+      "evidence": "CSS exposes deleted Webflow tokens (--navy-300<deleted...>: #19224c, --orange-300<deleted...>: #657cff, --bg-blue-100<deleted...>: #dee3ff) and --system--success (#00bc70) alongside measured #01d676.",
+      "suggestion": "Purge deleted variable artifacts and formally scope #01d676 to Freecash product sub-brand accents while keeping #00bc70 for Almedia UI success states."
+    },
+    {
+      "kind": "conflict",
+      "area": "voice",
+      "finding": "The /about page serves outdated company metrics and legacy Framer assets that contradict the homepage.",
+      "evidence": "Homepage cites '95M+ Users', '$500M Paid out', and '170+ people', whereas /about lists '12M+ Users', '$91M+ Paid Out to Users', '70+ Current Team', duplicated CTA blocks, and framerusercontent.com imagery.",
+      "suggestion": "Migrate /about onto the current Webflow design system and standardize company-wide proof metrics across every route."
+    },
+    {
+      "kind": "intentional",
+      "area": "layout",
+      "finding": "Full-pill framing paired with oversized 48px container corners defines a crisp, cohesive geometric language.",
+      "evidence": "Measured radii are dominated by 1440px (weight 0.706) and 100% (weight 0.275), matching --border--radius-full: 100vw on the navbar and primary CTA buttons (padding: 14px 32px).",
+      "suggestion": "Preserve full-pill geometry for navigation and buttons while adding a --border--radius-48 token if 48px (weight 0.02) large feature cards remain intentional."
+    }
+  ],
+  "taste": [
+    {
+      "axis": "tone",
+      "choice": "b",
+      "label": "Bold",
+      "rule": "Lead headlines with strong action verbs, emphasize performance outcomes, and use confident, direct phrasing."
+    },
+    {
+      "axis": "density",
+      "choice": "a",
+      "label": "Airy",
+      "rule": "Display 1 headline, 1 subhead under 14 words, 1 CTA button, and 0 bullet points with at least 32px of internal padding."
+    },
+    {
+      "axis": "shape",
+      "choice": "a",
+      "label": "Soft",
+      "rule": "Set the card container border-radius to 24px and the CTA button border-radius to 9999px."
+    },
+    {
+      "axis": "color",
+      "choice": "a",
+      "label": "Restrained",
+      "rule": "Use a #FFFFFF or #F8FAFC card background with #0F172A text, reserving the primary brand color exclusively for the CTA button fill."
+    }
+  ],
+  "version": "1.0",
+  "parentVersion": null,
+  "createdAt": "2026-11-29T07:33:01.043Z"
+}

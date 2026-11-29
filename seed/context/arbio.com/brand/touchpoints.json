@@ -1,0 +1,27 @@
+{
+  "hero": {
+    "eyebrow": "European Vacation Rentals",
+    "headline": "Your apartments. Our team. 10% higher yield.",
+    "sub": "Replace manual management stress with live dashboard clarity, AI pricing, and human guest care for 10% more apartment yield on average.",
+    "cta": "Explore Arbio"
+  },
+  "social": {
+    "headline": "Welcome at any time. In any language.",
+    "body": "A free AI chat portal replies in any language while human teams care for guests, replacing manual work with live dashboard clarity.",
+    "tag": "Hospitality"
+  },
+  "email": {
+    "subject": "10% higher apartment yield without manual stress",
+    "preheader": "Automated pricing, live dashboard clarity, and caring human teams across Europe.",
+    "headline": "Less manual work. 10% more apartment yield.",
+    "body": "Whether you own apartments or partner on a portfolio, Arbio replaces manual stress with live dashboard reporting, AI pricing averaging 10% more yield, and genuine human guest care.",
+    "cta": "Talk to Arbio"
+  },
+  "key": "d9b926acab91686b",
+  "version": "1.1",
+  "check": {
+    "verdict": "fix",
+    "fit": 68,
+    "summary": "Verdict: fix. Exact checks 100/100. Tone and fit 68/100 (confidence 0.80): All three pieces are written in English, whereas the brand voice explicitly specifies plain, modern German with informal 'du' address across landing pages, promos, and editorial copy, and provides no English-market adaptation rules. Fix: Write the German-market versions in plain, modern German using informal 'du' (e.g., 'Deine Apartments. Unser Team. 10 % mehr Ertrag.') or document explicit English localization guidelines if an international rollout is intended. The eyebrow 'European Vacation Rentals' is generic, and the body copy opens with an imperative ('Replace manual management stress...') rather than Arbio's calm, declarative phrasing; total hero copy also runs slightly dense if placed inside a 25-word card limit. Fix: Use a calm declarative contrast instead of an imperative—for example, stating how Arbio replaces manual effort with live dashboard clarity—and verify hero text stays concise if rendered in card layouts. The AI chat portal claim ('replies in any language') lacks a concrete operational metric such as response speed or resolution rate, and the post ends with a stray, unintegrated label ('Hospitality'). Fix: Ground the AI claim with a specific metric like response time (e.g., replies within seconds or under two minutes) and remove or integrate the trailing 'Hospitality' tag into a proper closing statement. The subject, preheader, headline, and body repeat the exact same phrases ('10% higher/more apartment yield', 'manual stress/work', 'live dashboard clarity/reporting', 'human guest care') four times in a row, making the message sound repetitive and robotic rather than direct and hospitable. Fix: Vary the focus across the email hierarchy: use the subject for the core yield benefit, the preheader for operational relief, the headline for the parallel two-part hook, and the body to add concrete portfolio or onboarding detail without repeating identical wording."
+  }
+}

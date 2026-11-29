@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 396" width="640" height="396" role="img" aria-labelledby="dv540324-t dv540324-d" font-family="Saans, 'Helvetica Neue', Helvetica, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dv540324-t">Who uses Reonic and for what</title>
+<desc id="dv540324-d">Network diagram: Who uses Reonic and for what. 7 nodes, 6 links, 3 groups. Solar installers use for 3D roofs and solar offers Reonic; Heat pump installers use for heat loads and job management Reonic; Sales reps use for offers during customer visits Reonic; Field teams use to track site work on mobile app Reonic; Energy utilities use to deploy white-label networks Reonic; Named customers use Reonic.</desc>
+<rect width="640" height="396" fill="#ffffff" data-role="background"/>
+<!--Title--><g data-part="title" data-role="title"><title>Title</title>
+<text x="320" y="31.4" font-size="15" font-weight="500" fill="#000000" text-anchor="middle" data-role="title">Who uses Reonic and for what</text>
+</g>
+<!--Legend--><g data-part="legend" data-role="legend"><title>Legend</title>
+<!--Legend: Platform--><g data-part="group-platform" data-role="legend"><title>Legend: Platform</title>
+<rect x="221.92" y="49.5" width="9" height="9" fill="#ebebeb" stroke="#000000" stroke-width="1"/>
+<text x="236.42" y="57.96" font-size="11" fill="#000000" data-role="legend">Platform</text>
+</g>
+<!--Legend: Users--><g data-part="group-users" data-role="legend"><title>Legend: Users</title>
+<rect x="293.09" y="49.5" width="9" height="9" fill="#d9d9d9" stroke="#000000" stroke-width="1"/>
+<text x="307.59" y="57.96" font-size="11" fill="#000000" data-role="legend">Users</text>
+</g>
+<!--Legend: Customers--><g data-part="group-customers" data-role="legend"><title>Legend: Customers</title>
+<rect x="349.85" y="49.5" width="9" height="9" fill="#a6a6a6" stroke="#000000" stroke-width="1"/>
+<text x="364.35" y="57.96" font-size="11" fill="#000000" data-role="legend">Customers</text>
+</g>
+</g>
+<g transform="translate(86.46 73.29)"><g><!--Solar installers use for 3D roofs and solar offers Reonic--><g data-part="solar-installers.reonic"><title>Solar installers use for 3D roofs and solar offers Reonic</title>
+<path d="M380.53 240.84L347.33 221.55M297.42 192.55L267.85 175.36" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Heat pump installers use for heat loads and job management Reonic--><g data-part="heat-pump-installers.reonic"><title>Heat pump installers use for heat loads and job management Reonic</title>
+<path d="M236.02 267.28L236.3 241.42M236.76 199.42L236.99 177.76" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Sales reps use for offers during customer visits Reonic--><g data-part="sales-reps.reonic"><title>Sales reps use for offers during customer visits Reonic</title>
+<path d="M79 270.42L117.45 242.99M176.33 200.99L211.36 176" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Field teams use to track site work on mobile app Reonic--><g data-part="field-teams.reonic"><title>Field teams use to track site work on mobile app Reonic</title>
+<path d="M64.22 49.96L105.36 75.55M170.36 115.98L207.92 139.35" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Energy utilities use to deploy white-label networks Reonic--><g data-part="energy-utilities.reonic"><title>Energy utilities use to deploy white-label networks Reonic</title>
+<path d="M224.57 49.63L227.5 74.6M232.42 116.6L234.85 137.39" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Named customers use Reonic--><g data-part="named-customers.reonic"><title>Named customers use Reonic</title>
+<path d="M351.49 72L315.72 98.78M294.35 114.78L261.95 139.05" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g></g><!--Reonic, Platform--><g data-part="reonic"><title>Reonic, Platform</title><rect x="210.21" y="141.56" width="54" height="32" fill="#ebebeb" stroke="#000000" stroke-width="1.5"/><text x="237.21" y="161.53" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Reonic</text></g><!--Solar installers, Users--><g data-part="solar-installers"><title>Solar installers, Users</title><rect x="362.56" y="240.84" width="91" height="32" fill="#d9d9d9" stroke="#000000" stroke-width="1.5"/><text x="408.06" y="260.8" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Solar installers</text></g><!--Heat pump installers, Users--><g data-part="heat-pump-installers"><title>Heat pump installers, Users</title><rect x="175.35" y="267.28" width="121" height="32" fill="#d9d9d9" stroke="#000000" stroke-width="1.5"/><text x="235.85" y="287.24" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Heat pump installers</text></g><!--Sales reps, Users--><g data-part="sales-reps"><title>Sales reps, Users</title><rect x="21.57" y="270.42" width="70" height="32" fill="#d9d9d9" stroke="#000000" stroke-width="1.5"/><text x="56.57" y="290.38" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Sales reps</text></g><!--Field teams, Users--><g data-part="field-teams"><title>Field teams, Users</title><rect x="0" y="17.96" width="77" height="32" fill="#d9d9d9" stroke="#000000" stroke-width="1.5"/><text x="38.5" y="37.93" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Field teams</text></g><!--Energy utilities, Users--><g data-part="energy-utilities"><title>Energy utilities, Users</title><rect x="176.7" y="17.63" width="92" height="32" fill="#d9d9d9" stroke="#000000" stroke-width="1.5"/><text x="222.7" y="37.6" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Energy utilities</text></g><!--Named customers (ASETech, Cipriani, Comel, Iluminix, Padrao Solar, Prosol Tech), Customers--><g data-part="named-customers"><title>Named customers (ASETech, Cipriani, Comel, Iluminix, Padrao Solar, Prosol Tech), Customers</title><rect x="332.08" y="0" width="135" height="72" fill="#a6a6a6" stroke="#000000" stroke-width="1.5"/><text x="399.58" y="20.47" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Named customers</text><text x="399.58" y="33.47" font-size="11" fill="#000000" text-anchor="middle" data-role="caption">ASETech, Cipriani,</text><text x="399.58" y="46.47" font-size="11" fill="#000000" text-anchor="middle" data-role="caption">Comel, Iluminix, Padrao</text><text x="399.58" y="59.47" font-size="11" fill="#000000" text-anchor="middle" data-role="caption">Solar, Prosol Tech</text></g><!--Solar installers use for 3D roofs and solar offers Reonic--><g data-part="solar-installers.reonic"><title>Solar installers use for 3D roofs and solar offers Reonic</title>
+<path d="M264.21 173.25L271.65 174.39L268.89 179.15Z" fill="#000000"/>
+</g><!--Heat pump installers use for heat loads and job management Reonic--><g data-part="heat-pump-installers.reonic"><title>Heat pump installers use for heat loads and job management Reonic</title>
+<path d="M237.04 173.56L239.71 180.59L234.21 180.53Z" fill="#000000"/>
+</g><!--Sales reps use for offers during customer visits Reonic--><g data-part="sales-reps.reonic"><title>Sales reps use for offers during customer visits Reonic</title>
+<path d="M214.78 173.56L210.68 179.87L207.49 175.39Z" fill="#000000"/>
+</g><!--Field teams use to track site work on mobile app Reonic--><g data-part="field-teams.reonic"><title>Field teams use to track site work on mobile app Reonic</title>
+<path d="M211.49 141.56L204.09 140.2L207 135.53Z" fill="#000000"/>
+</g><!--Energy utilities use to deploy white-label networks Reonic--><g data-part="energy-utilities.reonic"><title>Energy utilities use to deploy white-label networks Reonic</title>
+<path d="M235.34 141.56L231.8 134.93L237.26 134.29Z" fill="#000000"/>
+</g><!--Named customers use Reonic--><g data-part="named-customers.reonic"><title>Named customers use Reonic</title>
+<path d="M258.58 141.56L262.54 135.17L265.84 139.57Z" fill="#000000"/>
+</g><!--Solar installers use for 3D roofs and solar offers Reonic--><g data-part="solar-installers.reonic" data-role="label"><title>Solar installers use for 3D roofs and solar offers Reonic</title>
+<text x="322.37" y="204.51" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use for 3D roofs</text>
+<text x="322.37" y="217.51" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">and solar offers</text>
+</g><!--Heat pump installers use for heat loads and job management Reonic--><g data-part="heat-pump-installers.reonic" data-role="label"><title>Heat pump installers use for heat loads and job management Reonic</title>
+<text x="236.53" y="211.39" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use for heat</text>
+<text x="236.53" y="224.39" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">loads and job</text>
+<text x="236.53" y="237.39" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">management</text>
+</g><!--Sales reps use for offers during customer visits Reonic--><g data-part="sales-reps.reonic" data-role="label"><title>Sales reps use for offers during customer visits Reonic</title>
+<text x="146.89" y="212.96" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use for offers</text>
+<text x="146.89" y="225.96" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">during</text>
+<text x="146.89" y="238.96" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">customer visits</text>
+</g><!--Field teams use to track site work on mobile app Reonic--><g data-part="field-teams.reonic" data-role="label"><title>Field teams use to track site work on mobile app Reonic</title>
+<text x="137.86" y="86.73" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use to track</text>
+<text x="137.86" y="99.73" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">site work on</text>
+<text x="137.86" y="112.73" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">mobile app</text>
+</g><!--Energy utilities use to deploy white-label networks Reonic--><g data-part="energy-utilities.reonic" data-role="label"><title>Energy utilities use to deploy white-label networks Reonic</title>
+<text x="229.96" y="86.56" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use to deploy</text>
+<text x="229.96" y="99.56" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">white-label</text>
+<text x="229.96" y="112.56" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">networks</text>
+</g><!--Named customers use Reonic--><g data-part="named-customers.reonic" data-role="label"><title>Named customers use Reonic</title>
+<text x="305.04" y="110.75" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use</text>
+</g></g>
+</svg>

@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Tilo",
+    "concept": "A soft-cornered liquid-glass triangle born directly from The Delta's interlocking delta mark.",
+    "why": "It turns The Delta's geometric triangle emblem into a living companion while honoring the brand's signature liquid-glass material and restrained dark palette. Its three converging sides directly mirror how the Berlin-Neukölln campus unites workspace, venture studio, and founder community into a single launchpad.",
+    "personality": "Focused, direct, and built to turn rough ideas into generational companies without wasting a step.",
+    "form": "An upright equilateral triangle with generously rounded corners and a slightly weighted base, roughly 1:1 in height-to-width proportion. Its single distinctive detail is a stepped triangular notch along the lower-right edge.",
+    "rendering": "Smooth 3D liquid glass rendered completely grain-free, with optically clear depth, softly refracted interior edges, and crisp cool studio rim lighting that catches the rounded contours with no floor, frame, or cast shadow.",
+    "face": "Two vertical, softly rounded pill eyes in luminous Pure White suspended calmly near the upper center behind the glass surface, with no mouth.",
+    "colors": "Smoked Deep Indigo (#211e38) glass body deepening naturally to Midnight Navy (#1a182f) along the thicker perimeter, Pure White (#ffffff) vertical pill eyes and specular edge highlights, and a restrained ribbon of Electric Magenta (#e600cf) with a subtle Plum Magenta (#a5008d) interior reflection confined strictly to the carved lower-right notch.",
+    "id": "r1-1",
+    "round": 1,
+    "createdAt": "2026-11-28T23:50:26.542Z",
+    "file": "brand/mascot/candidates/r1-1.png",
+    "raw": "brand/mascot/candidates/r1-1.raw.jpg"
+  },
+  {
+    "name": "Bram",
+    "concept": "A compact, two-story architectural block representing The Delta's Berlin-Neukölln campus building where founders work under one roof.",
+    "why": "The Delta's entire product revolves around physical proximity—800+ members across 200+ companies sharing coworking floors, glass-walled offices, and event spaces where the next answer is one floor away. Giving the campus architecture itself a quiet, tactile presence grounds the brand in its real Berlin-Neukölln headquarters rather than abstract tech clichés.",
+    "personality": "Pragmatic, steady, and always open—the reliable operator who knows every floor and connects the right people fast.",
+    "form": "A squat, rounded rectangular block composed of two stacked tiers—a wider ground story beneath a slightly narrower upper story—with roughly 4:3 width-to-height proportions. Its single distinctive detail is a recessed pill-shaped entrance tab tucked into the lower-right base.",
+    "rendering": "Tactile satin-matte 3D architectural maquette in smooth molded ceramic-vinyl with zero grain, soft diffused studio daylight across its beveled tiers, and a flush glossy dark-glass window band on the upper front, isolated cleanly with no floor or cast shadow.",
+    "face": "Two small, calm circular dot eyes in Pure White set wide inside a flush, pill-shaped Midnight Navy window band across the upper tier, with no mouth.",
+    "colors": "Cool Alabaster (#f7f7fa) lower tier and Pure White (#ffffff) upper tier separated by a fine Slate Lavender (#6d6891) horizontal seam, a Midnight Navy (#1a182f) glossy window band holding Pure White (#ffffff) dot eyes, and Electric Magenta (#e600cf) reserved solely for the pill-shaped entrance tab at the base.",
+    "id": "r1-2",
+    "round": 1,
+    "createdAt": "2026-11-28T23:50:26.543Z",
+    "file": "brand/mascot/candidates/r1-2.png",
+    "raw": "brand/mascot/candidates/r1-2.raw.jpg"
+  },
+  {
+    "name": "Kira",
+    "concept": "A composed, upright Berlin urban fox embodying the sharp, resourceful operator mindset of The Delta's founder community.",
+    "why": "Urban foxes are quiet fixtures around Berlin-Neukölln and Tempelhof—adaptable, alert, and self-reliant builders who navigate the city with calm precision. Kira translates that grounded local spirit into a bold, airy character for ambitious founders, product teams, and investors who value substance over hype.",
+    "personality": "Alert, pragmatic, and quietly ambitious—always two moves ahead and allergic to empty startup theater.",
+    "form": "A seated upright fox composed of a compact teardrop torso, a slightly broad rounded head, and two tall soft-tipped triangular ears in roughly 3:2 height-to-width proportions. Its single distinctive detail is a thick, curved tail tucked tightly around the lower base to form a single closed silhouette.",
+    "rendering": "Crisp, bold flat editorial vector illustration built from clean solid color planes with soft curves, zero outlines, zero gradients, and zero grain, isolated cleanly to match the brand's DM Sans typography and flat high-contrast sections.",
+    "face": "Two calm, observant half-circle eyes with straight, poised upper edges in Pure White paired with a tiny Slate Lavender triangular nose dot, and no mouth.",
+    "colors": "Midnight Navy (#1a182f) body, head, and ears, Deep Indigo (#211e38) tucked tail with a Pure White (#ffffff) tip, Pure White (#ffffff) eyes, Slate Lavender (#6d6891) nose dot, and a single crisp Electric Magenta (#e600cf) accent band separating the tail from its white tip.",
+    "id": "r1-3",
+    "round": 1,
+    "createdAt": "2026-11-28T23:50:26.543Z",
+    "file": "brand/mascot/candidates/r1-3.png",
+    "raw": "brand/mascot/candidates/r1-3.raw.jpg"
+  }
+]

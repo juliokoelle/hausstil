@@ -364,7 +364,7 @@
       "text": "Use calm, declarative phrasing, avoid exclamation marks and superlatives, and keep verbs grounded and literal.",
       "source": "chosen",
       "confidence": 1,
-      "sinceVersion": "1.6"
+      "sinceVersion": "1.0"
     },
     {
       "id": "r14",
@@ -372,7 +372,7 @@
       "text": "Include 0 bullet points, keep subcopy to one sentence of 12 words or fewer, and apply at least 32px internal padding.",
       "source": "chosen",
       "confidence": 1,
-      "sinceVersion": "1.6"
+      "sinceVersion": "1.0"
     },
     {
       "id": "r15",
@@ -380,7 +380,7 @@
       "text": "Apply border-radius: 24px on the card container, 12px on inner badges, and 9999px pill rounding on the CTA button.",
       "source": "chosen",
       "confidence": 1,
-      "sinceVersion": "1.6"
+      "sinceVersion": "1.0"
     },
     {
       "id": "r16",
@@ -388,7 +388,7 @@
       "text": "Set card background to #FAFAFA, text to #111111, borders to #E5E5E5, and apply the brand accent color only to the CTA button.",
       "source": "chosen",
       "confidence": 1,
-      "sinceVersion": "1.6"
+      "sinceVersion": "1.0"
     }
   ],
   "examples": [],
@@ -455,7 +455,7 @@
       "rule": "Set card background to #FAFAFA, text to #111111, borders to #E5E5E5, and apply the brand accent color only to the CTA button."
     }
   ],
-  "version": "1.8",
-  "parentVersion": "1.7",
-  "createdAt": "2026-11-28T20:27:47.357Z"
+  "version": "1.0",
+  "parentVersion": null,
+  "createdAt": "2026-11-29T07:33:04.887Z"
 }

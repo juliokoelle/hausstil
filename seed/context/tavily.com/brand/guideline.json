@@ -1,0 +1,515 @@
+{
+  "key": "7258d4e295bcc1e7",
+  "version": "1.2",
+  "generatedAt": "2026-11-28T22:33:57.183Z",
+  "guideline": {
+    "core": {
+      "claim": "Connect your AI agents to the web",
+      "claimIsTheirs": true,
+      "idea": "The calm, verifiable web access layer that feeds production AI agents fresh, structured facts from the live internet.",
+      "values": [
+        {
+          "name": "Grounding",
+          "meaning": "Agents reason over verified live web facts instead of stale weights or hallucinations.",
+          "showsAs": "Daylight Warm Ivory canvases, natural landscape photography, and benchmark-backed copy."
+        },
+        {
+          "name": "Precision",
+          "meaning": "Raw web pages become cleaned, structured, chunked data in one predictable API call.",
+          "showsAs": "Suisse Intl paired with Suisse Intl Mono, lowercase slash eyebrows, and explicit endpoint tabs."
+        },
+        {
+          "name": "Calm",
+          "meaning": "Production retrieval infrastructure operates with quiet reliability rather than theatrical hype.",
+          "showsAs": "Zero exclamation marks, restrained Pine Teal accents, and generous Warm Ivory breathing room."
+        },
+        {
+          "name": "Protection",
+          "meaning": "Every request passes through security, privacy, and content validation before reaching a model.",
+          "showsAs": "Direct technical disclosures on PII blocking, prompt-injection defense, and transparent credit pricing."
+        }
+      ],
+      "metaphors": [
+        "Three diverging white arrows inside a rounded dark square suggest one API request branching cleanly across live web paths.",
+        "A sunlit winding road through soft-focus green hills dissolves upward into warm ivory paper, framing the open web as clear terrain rather than dark cyberspace.",
+        "A frosted-glass prompt pane floating over daylight turns a complex retrieval stack into a transparent window onto live data.",
+        "Tactile beveled pill buttons echo precision hardware switches built for daily engineering work."
+      ],
+      "register": {
+        "between": [
+          "Warm editorial daylight",
+          "Production engineering rigor"
+        ],
+        "explanation": "It takes paper-like spaciousness and natural photography from editorial print, and pairs them with neutral grotesk typography, monospaced endpoints, and benchmark-driven specificity from systems engineering."
+      },
+      "verdict": "Tavily's Warm Ivory canvas, soft daylight landscape hero, and tactile beveled pills stand out sharply against the dark-mode neon tropes of AI infrastructure. However, small implementation leaks erode that discipline: system Arial appears on the hero Copy setup prompt button, near-duplicate ivory (#fefcf5) and dark charcoal (#211f1e) hexes split surface tokens, radii drift between 100px/999px and 18px/20px, and unused saturated hues sit in global :root variables. Consolidating tokens and enforcing Suisse Intl on every control will lock in a genuinely distinctive technical identity."
+    },
+    "color": {
+      "roles": [
+        {
+          "hex": "#fffcf6",
+          "name": "Warm Ivory",
+          "job": "Serves as the primary page canvas, header background, and inverse text ink on dark buttons and pills.",
+          "onLight": null,
+          "onDark": "#fffcf6",
+          "never": [
+            "Never substitute pure #ffffff or drift hex #fefcf5 for the page canvas.",
+            "Never use Warm Ivory text on Sage Mist (#81b09a) or Soft Stone (#f7f7f5)."
+          ]
+        },
+        {
+          "hex": "#f7f7f5",
+          "name": "Soft Stone",
+          "job": "Separates secondary cards, subtle containers, and low-contrast content sections from the Warm Ivory canvas.",
+          "onLight": "#f7f7f5",
+          "onDark": null,
+          "never": [
+            "Never use Soft Stone as the primary full-page background.",
+            "Never rely on Soft Stone alone without a 1px Parchment Tint (#eaeae2) border where clear containment is needed."
+          ]
+        },
+        {
+          "hex": "#3c3a39",
+          "name": "Warm Charcoal",
+          "job": "Carries all primary body copy, headings, header navigation links, and secondary button labels on light grounds.",
+          "onLight": "#3c3a39",
+          "onDark": null,
+          "never": [
+            "Never substitute pure #000000 for body copy or headings.",
+            "Never place Warm Charcoal text on Obsidian Ink (#1f1e1e) surfaces."
+          ]
+        },
+        {
+          "hex": "#1f1e1e",
+          "name": "Obsidian Ink",
+          "job": "Anchors the Tavily wordmark, active segmented endpoint pills, and high-contrast dark interface controls.",
+          "onLight": "#1f1e1e",
+          "onDark": null,
+          "never": [
+            "Never use drift hex #211f1e in place of #1f1e1e.",
+            "Never flood entire marketing sections with Obsidian Ink."
+          ]
+        },
+        {
+          "hex": "#5f8072",
+          "name": "Pine Teal",
+          "job": "Highlights the accent CTA button and the closing destination phrase of the two-tone hero display headline.",
+          "onLight": "#5f8072",
+          "onDark": "#81b09a",
+          "never": [
+            "Never use Pine Teal for body paragraphs or standard navigation links.",
+            "Never apply Pine Teal to more than one headline phrase or one accent CTA per viewport."
+          ]
+        },
+        {
+          "hex": "#81b09a",
+          "name": "Sage Mist",
+          "job": "Fills the top benchmark announcement bar, text selection highlights, and light botanical accents.",
+          "onLight": "#81b09a",
+          "onDark": "#81b09a",
+          "never": [
+            "Never set small light-colored text on a Sage Mist background; pair it with Warm Charcoal (#3c3a39) or Obsidian Ink (#1f1e1e).",
+            "Never use Sage Mist as a card background across marketing grids."
+          ]
+        },
+        {
+          "hex": "#eaeae2",
+          "name": "Parchment Tint",
+          "job": "Draws 1px hairline borders, header dividers, and muted hover tints on ivory surfaces.",
+          "onLight": "#eaeae2",
+          "onDark": null,
+          "never": [
+            "Never use Parchment Tint for readable text or primary icons.",
+            "Never pair Parchment Tint with harsh cool-gray borders."
+          ]
+        }
+      ],
+      "ratio": [
+        {
+          "label": "Warm Ivory (#fffcf6)",
+          "percent": 76
+        },
+        {
+          "label": "Soft Stone (#f7f7f5) & Parchment Tint (#eaeae2)",
+          "percent": 10
+        },
+        {
+          "label": "Warm Charcoal (#3c3a39)",
+          "percent": 7
+        },
+        {
+          "label": "Obsidian Ink (#1f1e1e)",
+          "percent": 4
+        },
+        {
+          "label": "Pine Teal (#5f8072) & Sage Mist (#81b09a)",
+          "percent": 3
+        }
+      ],
+      "gradients": [
+        {
+          "name": "Primary Charcoal Button",
+          "use": "Primary CTA pill buttons such as Start for free and Log in, paired with a 1px inset top highlight."
+        },
+        {
+          "name": "Teal Action Button",
+          "use": "Header and sales accent CTA pill buttons such as Contact, capped at one per header or CTA group."
+        },
+        {
+          "name": "Secondary Ivory Button",
+          "use": "Secondary tactile pill buttons such as Copy setup prompt on light or frosted surfaces."
+        }
+      ],
+      "forbidden": [
+        "Pure #ffffff page backgrounds or pure #000000 body copy.",
+        "High-saturation :root utility colors (#2677ff, #ff272d, #fdc211, #ff7300, #f49eff) on marketing UI surfaces, buttons, or cards.",
+        "Near-duplicate drift tokens (#fefcf5 and #211f1e) outside canonical #fffcf6 and #1f1e1e.",
+        "Dark-mode landing pages with glowing neon cyan, electric purple, or sci-fi grid backdrops.",
+        "Multi-hue rainbow gradients on headlines, cards, or interactive widgets."
+      ]
+    },
+    "type": {
+      "families": [
+        {
+          "name": "Suisse Intl",
+          "role": "heading and body",
+          "why": "Provides crisp Swiss grotesk structure at weight 500 for headlines and calm, neutral legibility at weight 400 for body copy and controls."
+        },
+        {
+          "name": "Suisse Intl Mono",
+          "role": "mono",
+          "why": "Matches Suisse Intl proportions while clearly distinguishing API endpoints, code blocks, slash eyebrows, and compact technical labels."
+        }
+      ],
+      "levels": [
+        {
+          "name": "Display",
+          "sizePx": 80,
+          "lineHeight": 1,
+          "weight": 500,
+          "use": "Primary hero headline only, set with -1.5px letter-spacing."
+        },
+        {
+          "name": "H1",
+          "sizePx": 56,
+          "lineHeight": 1.05,
+          "weight": 500,
+          "use": "Secondary landing page titles and major product page headers."
+        },
+        {
+          "name": "H2",
+          "sizePx": 42,
+          "lineHeight": 1.1,
+          "weight": 500,
+          "use": "Primary section headings across marketing and benchmark pages."
+        },
+        {
+          "name": "H3",
+          "sizePx": 24,
+          "lineHeight": 1.2,
+          "weight": 500,
+          "use": "Feature card titles, benchmark callout headers, and subsection titles."
+        },
+        {
+          "name": "Body",
+          "sizePx": 16,
+          "lineHeight": 1.5,
+          "weight": 400,
+          "use": "Default prose paragraphs, hero subheadlines, and primary button labels."
+        },
+        {
+          "name": "Small",
+          "sizePx": 14,
+          "lineHeight": 1.3,
+          "weight": 400,
+          "use": "Top navigation links, announcement banner copy, and segmented endpoint tabs."
+        },
+        {
+          "name": "Caption",
+          "sizePx": 13,
+          "lineHeight": 1.4,
+          "weight": 400,
+          "use": "Suisse Intl Mono slash eyebrows, endpoint parameters, and technical metadata (10px–13px)."
+        }
+      ],
+      "treatments": [
+        "Two-tone Display hero headline: opening clause in Warm Charcoal (#3c3a39) and closing destination phrase in Pine Teal (#5f8072).",
+        "Lowercase slash-prefixed section eyebrows (e.g., /benchmarks, /customers) set in Suisse Intl Mono at 13px.",
+        "Announcement bar benchmark links set at 14px in dark ink on Sage Mist (#81b09a) with a 1px underline and trailing right arrow.",
+        "Segmented API mode tabs (search, extract, crawl, research) set in lowercase 14px inside a pill container with Warm Ivory (#fffcf6) text on active Obsidian Ink (#1f1e1e)."
+      ],
+      "limits": [
+        "Never allow system Arial or browser default sans-serif to render on buttons, inputs, or UI chrome.",
+        "Never exceed weight 500 for headings; establish hierarchy through scale and whitespace rather than heavy bolding.",
+        "Never set marketing headlines or pill button labels in all-caps.",
+        "Never tighten body line-height below 1.5 or loosen Display line-height above 1.05."
+      ]
+    },
+    "form": {
+      "grid": "4px base spacing unit (4, 8, 12, 16, 24, 32, 48, 64px scale) anchored to a 1440px max-width desktop container with 64px horizontal page gutters and an 89px navigation header.",
+      "radii": [
+        {
+          "part": "Small icons, tags & code badges",
+          "px": 4
+        },
+        {
+          "part": "Medium inputs & dropdown panels",
+          "px": 10
+        },
+        {
+          "part": "Cards & frosted-glass hero widgets",
+          "px": 20
+        },
+        {
+          "part": "CTA buttons & segmented endpoint tabs",
+          "px": 999
+        }
+      ],
+      "shadow": "Use soft warm shadows built from rgba(11, 9, 7, ...) paired with a 1px top inset highlight (rgba(255, 255, 255, 0.18) on dark pills; #ffffff on ivory pills) strictly on tactile pill buttons and floating frosted-glass widgets; flat cards use",
+      "focus": "2px solid Pine Teal (#5f8072) focus-visible outline offset 2px outside the element, inheriting the control's exact border-radius.",
+      "layout": [
+        "Maintain fluid vertical section spacing of clamp(28px, 2vw + 19px, 48px) and at least 24px internal padding on all cards.",
+        "Keep the 89px header single-row on Warm Ivory (#fffcf6) with unobstructed horizontal breathing room around the dark Tavily logo.",
+        "Dissolve soft-focus daylight landscape photography seamlessly upward into #fffcf6 behind frosted-glass interactive widgets (#fffcf666 fill, 1px light border, 20px radius).",
+        "Eliminate sharp 90-degree corners on cards and controls, and standardize drifted 5px, 18px, and 100px radii onto 4px, 20px, and 999px."
+      ]
+    },
+    "motion": {
+      "curves": [
+        {
+          "name": "default",
+          "value": "ease",
+          "use": "Pill button hover transitions, link underlines, and subtle surface color shifts."
+        },
+        {
+          "name": "standard",
+          "value": "cubic-bezier(0.4, 0, 0.2, 1)",
+          "use": "Segmented endpoint tab switches, active pill movement, and navigation dropdowns."
+        },
+        {
+          "name": "decelerate",
+          "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+          "use": "Interactive result panel reveals, drawers, and larger content expansions."
+        }
+      ],
+      "durations": [
+        {
+          "name": "fast",
+          "ms": 150,
+          "use": "Micro-feedback on icon hover, copy confirmation, and banner dismiss clicks."
+        },
+        {
+          "name": "base",
+          "ms": 200,
+          "use": "Primary and secondary button hover states, tab switches, and menu toggles."
+        },
+        {
+          "name": "medium",
+          "ms": 400,
+          "use": "Frosted widget query response reveals and modal transitions."
+        },
+        {
+          "name": "slow",
+          "ms": 600,
+          "use": "Large section entrances and multi-panel benchmark view transitions."
+        }
+      ],
+      "behaviors": [
+        "Interactive controls snap cleanly in 150–200ms with zero elastic overshoot or bounce.",
+        "The 89px header, Sage Mist announcement bar, and hero landscape backdrop remain visually stable without aggressive parallax or continuous ambient loops.",
+        "Endpoint tab changes animate within the fixed frosted widget frame so surrounding copy never jumps.",
+        "Respect prefers-reduced-motion by replacing 400–600ms panel motion with instant opacity updates."
+      ]
+    },
+    "voice": {
+      "character": "A calm staff retrieval engineer explaining production web-access architecture with verified benchmarks instead of sales hype.",
+      "address": [
+        {
+          "channel": "Website",
+          "form": "Direct second-person ('your AI agents', 'your agent') centered on concrete developer outcomes."
+        },
+        {
+          "channel": "Docs & API Reference",
+          "form": "Concise imperative second-person instructions naming exact endpoints, parameters, and response shapes."
+        },
+        {
+          "channel": "Benchmarks & Releases",
+          "form": "Measured first-person plural ('Today we’re introducing') backed immediately by evaluation tasks and rankings."
+        },
+        {
+          "channel": "Enterprise & Security",
+          "form": "Declarative third-person system statements detailing privacy, PII blocking, and validation layers."
+        }
+      ],
+      "rules": [
+        "Write neutral, declarative sentences under 16 words with zero exclamation marks and zero superlatives.",
+        "Introduce major sections with brief lowercase slash-prefixed eyebrows such as /benchmarks and /customers.",
+        "Keep card subtext to a single sentence of at most 12 words and avoid decorative bullet lists.",
+        "Use exact engineering terms—retrieval stack, structured chunks, predictable latency, PII leakage, prompt injection, and endpoint names—rather than vague marketing abstractions.",
+        "Anchor capability claims to verifiable benchmarks, customer time savings, or explicit monthly credit allowances.",
+        "Describe AI agents as software systems requiring accurate web data; never anthropomorphize them."
+      ],
+      "banned": [
+        "revolutionary",
+        "disruptive",
+        "game-changing",
+        "synergy",
+        "magic",
+        "magical",
+        "turnkey",
+        "world-class",
+        "next-generation"
+      ],
+      "examples": [
+        {
+          "situation": "Hero subheadline",
+          "line": "One secure API for real-time web access."
+        },
+        {
+          "situation": "Endpoint summary",
+          "line": "Extract cleaned full-page markdown from target URLs in one API call."
+        },
+        {
+          "situation": "Security callout",
+          "line": "Validation layers block PII leakage, prompt injection, and malicious sources before ingestion."
+        },
+        {
+          "situation": "Benchmark banner",
+          "line": "Tavily ranks first among nine providers on the Company Search Benchmark."
+        },
+        {
+          "situation": "Rate limit error",
+          "line": "Monthly credit limit reached. Upgrade your plan or wait for the next cycle."
+        },
+        {
+          "situation": "Empty prompt widget",
+          "line": "Enter a query to inspect structured, chunked results from the live web."
+        }
+      ]
+    },
+    "not": [
+      "Not a dark-mode sci-fi AI brand built on glowing neon grids, electric cyan accents, or abstract 3D neural renders.",
+      "Not a hype-driven marketing voice that uses exclamation marks, breathless superlatives, or calls retrieval 'magical'.",
+      "Not a raw HTML scraper that dumps noisy links onto models without cleaning, chunking, and content validation.",
+      "Not a cluttered enterprise interface crowded with saturated rainbow badges, sharp 90-degree tables, or competing CTAs.",
+      "Not an anthropomorphic AI persona; agents are software systems grounded by live, verifiable web data."
+    ]
+  },
+  "concept": {
+    "derivation": "Tavi grows directly out of Tavily's rounded-square three-arrow mark and tactile pill controls, condensing the web access layer into a single dark retrieval block topped with one directional teal pointer. Named as a clipped shorthand for Tavily, it turns the company's work of pulling structured, verified chunks from the live web into a quiet, hardware-like sensor that belongs solely to an evidence-first API.",
+    "anatomy": {
+      "silhouette": "A beveled rounded square echoing Tavily's 20px card geometry, with a crisp top inset highlight, weighted lower edge, and a single rounded-triangle pointer tab rising from the upper-right shoulder like a compass notch or directional cursor. It has no limbs, antennae, tails, or detached floating eleme",
+      "face": "Two horizontal Warm Ivory pill eyes set slightly right of center, each housing a circular Obsidian Ink pupil that tracks along the pill slot like a precision toggle. It never gets a mouth, eyebrows, eyelids, nose, blush, or props.",
+      "proportions": "The body sits on a 1:1 square footprint with corner radii at roughly 22% of its width. The top-right pointer rises 18% above the upper edge across 28% of the top width; each eye pill spans 18% of the body width by 8% of its height, separated by a 9% gap and aligned 42% down from the top.",
+      "colors": "Body graded from Warm Charcoal (#3c3a39) at the upper bevel to Obsidian Ink (#1f1e1e) at the base with a faint top inset rim; pointer tab filled in Pine Teal (#5f8072) with a Sage Mist (#81b09a) edge highlight; eye pills in Warm Ivory (#fffcf6) with Obsidian Ink (#1f1e1e) pupils. Never tinted in saturated primary hues, pure #ffffff, or pure #000000."
+    },
+    "forms": [
+      {
+        "name": "Glyph",
+        "job": "Marks system-generated agent notes, CLI output prefixes, and compact status banners using a flat, highlight-free silhouette.",
+        "size": "16 to 24 px"
+      },
+      {
+        "name": "Avatar",
+        "job": "Identifies Tavily in developer docs, SDK changelog entries, API playground headers, and support replies with full beveled shading.",
+        "size": "28 to 48 px"
+      },
+      {
+        "name": "Companion",
+        "job": "Anchors empty states, API key onboarding cards, and benchmark callouts where live retrieval status needs a calm focal point.",
+        "size": "64 to 120 px"
+      },
+      {
+        "name": "Display",
+        "job": "Stands alone on 404 pages, release announcements, and physical developer swag surrounded by open Warm Ivory canvas.",
+        "size": "160 to 240 px"
+      }
+    ],
+    "states": [
+      {
+        "name": "Idle",
+        "when": "Default resting state on empty playground panels, onboarding cards, and static documentation.",
+        "expression": "The body sits level and squared; both Warm Ivory pill eyes hold Obsidian Ink pupils at the right cap of their tracks, and the Pine Teal pointer rests at its default upper-right angle."
+      },
+      {
+        "name": "Scanning",
+        "when": "An active search, extract, crawl, or research request is retrieving live web sources.",
+        "expression": "Both pupils glide in unison from the left end to the right end of their horizontal pill tracks while the Pine Teal pointer lifts 4% higher along its shoulder axis."
+      },
+      {
+        "name": "Verified",
+        "when": "A query returns grounded chunks, passes content validation, or finishes a benchmark evaluation.",
+        "expression": "Pupils lock dead-center inside the pill tracks, eye pill height opens 10% taller for crisp focus, and the Sage Mist rim along the pointer catches a brighter top edge."
+      },
+      {
+        "name": "Alert",
+        "when": "Security middleware blocks prompt injection, strips PII leakage, or rejects a malicious source.",
+        "expression": "Eye pills compress vertically by 25% into tight horizontal bands with pupils centered; the Pine Teal pointer drops 6% closer to the shoulder while the body remains completely still."
+      },
+      {
+        "name": "Waiting",
+        "when": "Queued crawl jobs, rate-limit windows, or scheduled indexing tasks are pausing for the next interval.",
+        "expression": "Pupils rest at the lower-left inner edge of each pill track and pill height narrows by 15%, keeping the rounded-square body settled and quiet."
+      },
+      {
+        "name": "Empty",
+        "when": "A search returns zero matching sources or a new workspace has not yet fired an API call.",
+        "expression": "Both pupils rest at the far-left cap of their horizontal pills, looking across the open margin, while the silhouette and bevel stay neutral."
+      }
+    ],
+    "rules": [
+      "Limit presence to at most one Tavi per viewport, product screen, or documentation page.",
+      "Respect minimum sizes of 16px for the flat Glyph form and 28px for the beveled Avatar form, never shrinking the eye pills below 2px tall.",
+      "Never place Tavi over body copy, code blocks, JSON responses, or frosted-glass search inputs; preserve clear margin equal to at least half its body width on every side.",
+      "Reserve Pine Teal (#5f8072) and Sage Mist (#81b09a) strictly for the top-right pointer tab; never recolor the charcoal body to teal or apply high-saturation accent colors.",
+      "Keep Tavi out of the 89px navigation header, primary CTA pill buttons, benchmark comparison tables, and legal or compliance notices.",
+      "Place Tavi exclusively on Warm Ivory (#fffcf6) or Soft Stone (#f7f7f5) surfaces—never directly over sunlit landscape photography or unframed Obsidian Ink backgrounds."
+    ],
+    "motion": [
+      "Stay completely at rest at least 90% of the time, moving only on genuine request transitions or subtle ambient blinks.",
+      "Execute pupil glides and blinks in 150–200ms using cubic-bezier(0.4, 0, 0.2, 1) to match Tavily's button and tab control snaps.",
+      "Trigger ambient blinks no more than once every 8 to 14 seconds by collapsing eye pill height to a 2px horizontal line for 150ms without deforming the outer block.",
+      "Reserve 400–600ms cubic-bezier(0.22, 1, 0.36, 1) deceleration curves for panel reveals and pointer settles; Tavi never bounces, squashes, floats, spins, or waves."
+    ],
+    "scenes": [
+      {
+        "place": "API Playground response pane (/search, /extract, /crawl)",
+        "what": "A 72px Companion Tavi rests in the open Soft Stone output panel in its Idle state, shifts to Scanning during an active API call, and settles into Verified as structured markdown chunks appear."
+      },
+      {
+        "place": "Security and content validation log rows",
+        "what": "A 20px flat Glyph Tavi prefixes filtered event rows in its Alert state whenever Tavily blocks a prompt injection payload or strips PII from an extracted page."
+      },
+      {
+        "place": "Zero-results and 404 documentation pages",
+        "what": "A 160px Display Tavi sits alone on Warm Ivory space in its Empty state above a concise Suisse Intl Mono status line and a single pill button returning to /docs."
+      }
+    ]
+  },
+  "states": [
+    {
+      "name": "Idle",
+      "file": "brand/mascot/states/1-idle.png"
+    },
+    {
+      "name": "Scanning",
+      "file": "brand/mascot/states/2-scanning.png"
+    },
+    {
+      "name": "Verified",
+      "file": "brand/mascot/states/3-verified.png"
+    },
+    {
+      "name": "Alert",
+      "file": "brand/mascot/states/4-alert.png"
+    },
+    {
+      "name": "Waiting",
+      "file": "brand/mascot/states/5-waiting.png"
+    },
+    {
+      "name": "Empty",
+      "file": "brand/mascot/states/6-empty.png"
+    }
+  ]
+}

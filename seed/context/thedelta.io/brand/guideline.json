@@ -1,0 +1,486 @@
+{
+  "key": "01dbecef93f41795",
+  "version": "1.2",
+  "generatedAt": "2026-11-28T23:52:53.948Z",
+  "guideline": {
+    "core": {
+      "claim": "The launchpad for the next wave of generational companies.",
+      "claimIsTheirs": true,
+      "idea": "A permanent Berlin startup campus uniting workspace, venture studio, capital, and founder community as performance infrastructure under one roof.",
+      "values": [
+        {
+          "name": "Continuity",
+          "meaning": "Founders stay and scale from a day pass to a custom 12+ office without changing address or losing their community.",
+          "showsAs": "Sequential stage-progression copy and alternating dark-and-light bands that pace long-term growth rather than short-term sprints."
+        },
+        {
+          "name": "Rigor",
+          "meaning": "Venture building and community selection prioritize customer validation, market truth, and execution over polished decks.",
+          "showsAs": "Unadorned numerical proof strips (800+, 200+, 75+, 20k+) and concrete pricing in place of vague coworking adjectives."
+        },
+        {
+          "name": "Utility",
+          "meaning": "Architecture and hospitality exist to speed up decisions and protect founder energy, never for office theatre.",
+          "showsAs": "High-contrast Midnight Navy scrims over candid industrial photography, generous 32px+ card padding, and a sub-2% accent budget."
+        },
+        {
+          "name": "Candor",
+          "meaning": "The brand speaks peer-to-peer with honesty about the hard realities of building companies and matching talent.",
+          "showsAs": "Short, active sentences without hedging, zero bullet bloat in cards, and transparent expectations across studio and workspace copy."
+        }
+      ],
+      "metaphors": [
+        "The interlocking triangle mark stands for delta—both mathematical rate of change and a confluence where founders, talent, and capital meet.",
+        "One roof over every stage frames the Neukölln building as a physical operating system where the next answer sits one floor away.",
+        "Exposed industrial ceilings paired with glass-walled offices signal raw startup execution inside transparent structure.",
+        "A launchpad conveys sustained upward trajectory rather than a three-month accelerator program."
+      ],
+      "register": {
+        "between": [
+          "industrial engineering studio",
+          "private founder club"
+        ],
+        "explanation": "It takes architectural utility, directness, and unvarnished pragmatism from the studio, and high-trust hospitality, permanence, and curated access from the club."
+      },
+      "verdict": "The visual foundation is disciplined and distinctive: an alternating Midnight Navy and Cool Alabaster cadence, candid Berlin campus photography, weight-shifted DM Sans display typography, and an accessible dual-magenta system kept under 2% of viewport area. Execution currently drifts in code—an off-token #1a1830 navy, a rose-shifted CTA shadow, fragmented 1px font-size steps from 11px to 20px with undersized semantic h2s, six unstandardized dark-mode white opacities, an unused JetBrains Mono token, and a root --radius: 0rem variable contradicting the live rounded pill-and-card system. Consolid"
+    },
+    "color": {
+      "roles": [
+        {
+          "hex": "#1a182f",
+          "name": "Midnight Navy",
+          "job": "Primary dark canvas for hero scrims, stats bands, dark sections, and primary ink on light surfaces.",
+          "onLight": "#1a182f",
+          "onDark": null,
+          "never": [
+            "Never substitute the near-duplicate off-token #1a1830.",
+            "Never drop hero photo scrim opacity below 45% over detailed photography."
+          ]
+        },
+        {
+          "hex": "#211e38",
+          "name": "Deep Indigo",
+          "job": "Elevated dark surface for cards, containers, and tonal layering inside Midnight Navy sections.",
+          "onLight": null,
+          "onDark": "#211e38",
+          "never": [
+            "Never use on Cool Alabaster (#f7f7fa) or Pure White (#ffffff) light sections.",
+            "Never use as a text color."
+          ]
+        },
+        {
+          "hex": "#e600cf",
+          "name": "Electric Magenta",
+          "job": "High-contrast brand accent reserved strictly for primary CTA pill fills, dark-surface eyebrows, active accents, and focus rings.",
+          "onLight": "#e600cf",
+          "onDark": "#e600cf",
+          "never": [
+            "Never use for text or eyebrows on light surfaces; use #a5008d instead.",
+            "Never exceed 2% of viewport area.",
+            "Never fill cards, panels, or full sections with it."
+          ]
+        },
+        {
+          "hex": "#a5008d",
+          "name": "Plum Magenta",
+          "job": "Accessible darker magenta for accent text, section eyebrows, and interactive highlights on light backgrounds.",
+          "onLight": "#a5008d",
+          "onDark": null,
+          "never": [
+            "Never place on #1a182f or #211e38 dark canvases.",
+            "Never use as the primary CTA button fill."
+          ]
+        },
+        {
+          "hex": "#f7f7fa",
+          "name": "Cool Alabaster",
+          "job": "Primary light page canvas alternating with Midnight Navy sections to pace long pages.",
+          "onLight": "#f7f7fa",
+          "onDark": null,
+          "never": [
+            "Never use as text on dark surfaces; use #ffffff or #ffffffb3.",
+            "Never place #f7f7fa cards directly on #f7f7fa canvases without #ffffff elevation."
+          ]
+        },
+        {
+          "hex": "#ffffff",
+          "name": "Pure White",
+          "job": "Elevated card surface on light canvases, and primary headline ink, body text, and logo mark on dark surfaces.",
+          "onLight": "#ffffff",
+          "onDark": "#ffffff",
+          "never": [
+            "Never fragment dark-surface white text beyond 100% (#ffffff), 70% (#ffffffb3), and 50% (#ffffff80).",
+            "Never place the white Delta logo mark on light backgrounds."
+          ]
+        },
+        {
+          "hex": "#6d6891",
+          "name": "Slate Lavender",
+          "job": "Secondary body copy, metadata, captions, and subdued supporting text on light surfaces.",
+          "onLight": "#6d6891",
+          "onDark": null,
+          "never": [
+            "Never use for primary headlines on light surfaces; use #1a182f.",
+            "Never use for text on dark #1a182f or #211e38 canvases."
+          ]
+        }
+      ],
+      "ratio": [
+        {
+          "label": "Midnight Navy (#1a182f)",
+          "percent": 30
+        },
+        {
+          "label": "Cool Alabaster (#f7f7fa)",
+          "percent": 25
+        },
+        {
+          "label": "Pure White (#ffffff)",
+          "percent": 22
+        },
+        {
+          "label": "Deep Indigo (#211e38)",
+          "percent": 14
+        },
+        {
+          "label": "Slate Lavender (#6d6891)",
+          "percent": 7
+        },
+        {
+          "label": "Electric Magenta (#e600cf) & Plum Magenta (#a5008d)",
+          "percent": 2
+        }
+      ],
+      "gradients": [],
+      "forbidden": [
+        "Off-token dark navy #1a1830; consolidate all dark fills, ink, borders, and overlays to #1a182f.",
+        "Rose-shifted CTA glow shadows such as rgba(230, 25, 154, 0.45); derive any magenta elevation glow strictly from #e600cf.",
+        "Multi-stop color gradients or decorative background washes; rely on flat palette bands and #1a182f photographic scrims.",
+        "Electric Magenta (#e600cf) rendered as typography on #f7f7fa or #ffffff backgrounds.",
+        "Unstandardized white text alpha values on dark canvases outside 100% (#ffffff), 70% (#ffffffb3), and 50% (#ffffff80)."
+      ]
+    },
+    "type": {
+      "families": [
+        {
+          "name": "DM Sans",
+          "role": "display, heading, body",
+          "why": "Clean geometric sans-serif that holds tight negative tracking at 76px hero display scale while staying legible and utilitarian across UI and editorial copy."
+        },
+        {
+          "name": "JetBrains Mono",
+          "role": "mono",
+          "why": "Technical monospace companion reserved strictly for tabular numeric indices (01, 02), floor tags, or structured metadata; remove from stylesheets where unused."
+        }
+      ],
+      "levels": [
+        {
+          "name": "Display",
+          "sizePx": 76,
+          "lineHeight": 1,
+          "weight": 400,
+          "use": "Full-bleed hero statements set at -2.28px tracking, shifting to 700 bold on the final 2 to 3 key words."
+        },
+        {
+          "name": "H1",
+          "sizePx": 48,
+          "lineHeight": 1.1,
+          "weight": 500,
+          "use": "Primary page titles and secondary hero headlines at -0.02em tracking."
+        },
+        {
+          "name": "H2",
+          "sizePx": 34,
+          "lineHeight": 1.2,
+          "weight": 500,
+          "use": "Major section headings and large typographic proof points (800+, 200+, 75+) at -0.015em tracking."
+        },
+        {
+          "name": "H3",
+          "sizePx": 20,
+          "lineHeight": 1.4,
+          "weight": 500,
+          "use": "Card titles, workspace tier names, and subsection headings."
+        },
+        {
+          "name": "Body",
+          "sizePx": 14,
+          "lineHeight": 1.625,
+          "weight": 400,
+          "use": "Default paragraph copy, hero lead copy, and primary navigation labels."
+        },
+        {
+          "name": "Small",
+          "sizePx": 13,
+          "lineHeight": 1.5,
+          "weight": 400,
+          "use": "Secondary descriptions, compact UI annotations, and footer metadata."
+        },
+        {
+          "name": "Caption",
+          "sizePx": 12,
+          "lineHeight": 1.33,
+          "weight": 500,
+          "use": "Uppercase section eyebrows set at 0.08em tracking directly above Display, H1, or H2 headings."
+        }
+      ],
+      "treatments": [
+        "Weight-shift hero headline: lead with 76px DM Sans Regular (400) and switch to Bold (700) on the final 2 to 3 outcome words (e.g., \"generational companies\").",
+        "Tracked magenta eyebrow: place uppercase 12px DM Sans Medium (500) at 0.08em tracking above section headings in #e600cf on dark canvases and #a5008d on light canvases.",
+        "Unadorned metric proof strip: set verifiable campus counts (800+, 200+, 75+, 20k+) in pure white DM Sans directly on solid #1a182f bands without badges, boxes, or icons."
+      ],
+      "limits": [
+        "Never introduce off-scale 1px increments (11px, 15px, 17px, 18px, 19px); snap every text element to the 7-level scale.",
+        "Never style a semantic h2 smaller than an h3; preserve strict visual and structural hierarchy (H2 34px above H3 20px).",
+        "Never set prose paragraphs or marketing headlines in JetBrains Mono.",
+        "Never use decorative italics, outlined display text, or gradients inside letterforms."
+      ]
+    },
+    "form": {
+      "grid": "4px base unit following the spacing scale [4, 8, 12, 16, 20, 24, 32, 48, 64, 96]px across full-bleed alternating section bands.",
+      "radii": [
+        {
+          "part": "Micro elements (badges, inputs, small indicators)",
+          "px": 4
+        },
+        {
+          "part": "Cards, containers, and interactive stage panels",
+          "px": 20
+        },
+        {
+          "part": "CTA buttons, navigation items, and floating header bar",
+          "px": 9999
+        }
+      ],
+      "shadow": "Surfaces remain flat and rely on tonal contrast (#211e38 on #1a182f; #ffffff on #f7f7fa); reserve drop shadows exclusively for a subtle magenta glow (rgba(230, 0, 207, 0.2) to 0.35) beneath filled #e600cf primary CTA pills.",
+      "focus": "2px solid #e600cf focus ring with 2px offset matching the target border-radius (9999px on pills, 20px on interactive panels), switching to #a5008d where extra contrast is required on light grounds.",
+      "layout": [
+        "Float the primary navigation as a translucent dark pill (#1a182f at ~72% opacity with a 1px rgba(255, 255, 255, 0.2) border) over hero photography, anchoring the white Delta logo left and a single #e600cf CTA pill right.",
+        "Alternate full-bleed Midnight Navy (#1a182f) and Cool Alabaster (#f7f7fa) sections to create clear structural rhythm on long landing pages.",
+        "Pair filled #e600cf primary CTA pills beside transparent ghost pill secondary buttons bordered in 1px rgba(255, 255, 255, 0.3) on dark hero photography.",
+        "Maintain at least 32px internal padding on content cards, use 0 bullet points inside summary cards, and cap card subcopy at 12 words or fewer."
+      ]
+    },
+    "motion": {
+      "curves": [
+        {
+          "name": "standard",
+          "value": "cubic-bezier(0.4, 0, 0.2, 1)",
+          "use": "Button hovers, link transitions, focus states, and navigation interactions."
+        },
+        {
+          "name": "decelerate",
+          "value": "cubic-bezier(0, 0, 0.2, 1)",
+          "use": "Section entrances, interactive stage panels, and container reveals."
+        }
+      ],
+      "durations": [
+        {
+          "name": "fast",
+          "ms": 150,
+          "use": "Hover fills, link color changes, and focus-ring transitions."
+        },
+        {
+          "name": "base",
+          "ms": 200,
+          "use": "Navigation dropdowns, pill state toggles, and compact UI feedback."
+        },
+        {
+          "name": "moderate",
+          "ms": 300,
+          "use": "Tab panel swaps, drawer opens, and interactive stage switches."
+        },
+        {
+          "name": "slow",
+          "ms": 500,
+          "use": "Full-section scroll reveals and large layout transitions."
+        }
+      ],
+      "behaviors": [
+        "Keep all button and navigation feedback crisp at 150ms to 200ms on the standard curve so interactions feel immediate.",
+        "Reserve 300ms to 500ms decelerated motion strictly for panel, stage, and section reveals.",
+        "Never apply spring bounce, looping idle animations, or kinetic text effects to headlines, metrics, or architectural photography."
+      ]
+    },
+    "voice": {
+      "character": "A seasoned Berlin founder-operator who speaks peer-to-peer with calm authority, leads with hard numbers, and has zero patience for startup theatre.",
+      "address": [
+        {
+          "channel": "Website",
+          "form": "Direct second-person (\"you\", \"your team\") paired with active imperatives (\"Book a tour\", \"Find your space\")."
+        },
+        {
+          "channel": "Venture Studio",
+          "form": "Candid peer-to-peer second-person focused on validation, execution speed, and shared accountability."
+        },
+        {
+          "channel": "Campus & Community",
+          "form": "Grounded first-person plural (\"we\", \"at The Delta\") anchored in member progress and live events."
+        }
+      ],
+      "rules": [
+        "Lead with verifiable campus proof, numbers, and pricing (e.g., 800+ members, 200+ companies, From €25 a day, Teams of 2–12).",
+        "Write crisp, rhythmic sentences with parallel structure that trace real progression and outcomes.",
+        "Contrast performance infrastructure and customer validation against superficial perks or hype.",
+        "Use active verbs and direct statements; remove hedging words and AI-polished filler.",
+        "Keep card subcopy at 12 words or fewer and never rely on bulleted perk lists."
+      ],
+      "banned": [
+        "gimmicks",
+        "luxury",
+        "vanity perks",
+        "cold intros",
+        "transactional",
+        "synergy",
+        "world-class",
+        "corporate"
+      ],
+      "examples": [
+        {
+          "situation": "Hero value proposition",
+          "line": "Work alongside 800+ members from 200+ companies, and find the next answer one floor away."
+        },
+        {
+          "situation": "Workspace scaling pitch",
+          "line": "Start with a day pass, take a dedicated desk, then move into your own office as the team grows. Same building, same community, no change of address."
+        },
+        {
+          "situation": "Design philosophy statement",
+          "line": "Great office design isn't decoration, it's infrastructure that shows up in outcomes."
+        },
+        {
+          "situation": "Venture studio application prompt",
+          "line": "Skip the polished deck. Show us the customer problem, what you have tested, and why your team will win."
+        },
+        {
+          "situation": "Form error message",
+          "line": "Enter a valid work email so we can confirm your campus tour."
+        }
+      ]
+    },
+    "not": [
+      "Coworking office theatre—no staged stock smiles, decorative illustrations, novelty perks, or motivational wall slogans.",
+      "A short-term accelerator—never positioned as a three-month cohort with an exit date, but as a permanent building you grow inside.",
+      "A traditional commercial landlord—never bureaucratic, stiff, or focused on square-meter lease jargon over founder outcomes.",
+      "A hype-driven pitch machine—never relies on vague superlatives, oversold startup myths, or AI-polished filler without proof.",
+      "A neon or gradient tech brand—never floods surfaces with Electric Magenta or decorative washes; discipline stays dark navy, alabaster, and <2% accent."
+    ]
+  },
+  "concept": {
+    "derivation": "Born directly from The Delta's interlocking triangle mark and the mathematical delta of change, Tilo is a smoked-glass prism split by a stepped channel that mirrors a startup scaling from day pass to custom office under one roof. Because The Delta rejects coworking theatre in favor of real infrastructure, only they can own a character stripped down to pure architectural geometry, sharp focus, and a single calibrated seam of voltage.",
+    "anatomy": {
+      "silhouette": "A soft-cornered equilateral triangle molded in translucent dark glass, interrupted at the lower right by a crisp stair-stepped channel that separates a smaller triangular corner node from the main mass.",
+      "face": "Strictly two Pure White (#ffffff) vertical capsule eyes centered in the upper-middle plane; Tilo never gets a mouth, eyebrows, pupils, blush, limbs, props, or wearable accessories.",
+      "proportions": "Near-equilateral footprint roughly 1:0.92 width-to-height with generous rounded corners matching the brand's 20px-family softness; the detached lower-right wedge holds about 15% of total mass across a tight uniform seam, and each eye measures roughly 10% of body width at a 1:2.2 height ratio.",
+      "colors": "Midnight Navy (#1a182f) builds the outer bevels and rim shadow; Deep Indigo (#211e38) softened with Slate Lavender (#6d6891) refraction fills the smoked-glass core; Electric Magenta (#e600cf) shaded by Plum Magenta (#a5008d) illuminates only the stepped interior channel; Pure White (#ffffff) belongs exclusively to the two pill eyes."
+    },
+    "forms": [
+      {
+        "name": "Glyph",
+        "job": "Signals system status or active member identity inside compact UI chrome and browser tabs using a flat, borderless vector cut.",
+        "size": "16 to 24 px"
+      },
+      {
+        "name": "Badge",
+        "job": "Anchors interactive touchpoints such as campus Slack bot replies, member portal notifications, and multi-step onboarding progress markers.",
+        "size": "32 to 48 px"
+      },
+      {
+        "name": "Companion",
+        "job": "Carries the full smoked-glass 3D presence inside empty states, desk-booking confirmations, and Venture Studio submission moments.",
+        "size": "72 to 120 px"
+      },
+      {
+        "name": "Totem",
+        "job": "Acts as a sculptural focal object on physical Berlin-Neukölln lobby displays, founder welcome cards, and live campus event title slides.",
+        "size": "180 to 320 px"
+      }
+    ],
+    "states": [
+      {
+        "name": "Steady",
+        "when": "Default resting state on quiet member dashboards, idle check-in kiosks, and neutral empty states.",
+        "expression": "Upright balanced triangle seated flat on its base; white pill eyes centered at full 1:2.2 height; lower-right wedge tucked tight with a calm, even Electric Magenta glow inside the stepped seam."
+      },
+      {
+        "name": "Locked",
+        "when": "Active processing moments such as Venture Studio application checks, talent-matching lookups, or room availability searches.",
+        "expression": "Body leans 3 degrees forward; both pill eyes narrow by 15% horizontally and pull slightly closer together; the stepped channel sharpens to bright #e600cf along its upper ridge."
+      },
+      {
+        "name": "Alert",
+        "when": "Urgent operational prompts such as an expiring office-room reservation, failed check-in, or required form field.",
+        "expression": "Body holds upright and lifts cleanly 4 px off baseline with zero wobble; pill eyes elongate 12% taller; the lower-right triangular wedge shifts 2 px outward to widen the glowing magenta channel."
+      },
+      {
+        "name": "Done",
+        "when": "Concrete founder milestones clear—a day pass is confirmed, an intro is accepted, or a studio application lands.",
+        "expression": "Body sits squarely grounded; both white eyes compress briefly into crisp rounded horizontal bars before returning to full height; a single bright magenta pulse travels upward through the stepped seam."
+      },
+      {
+        "name": "Directing",
+        "when": "Guided onboarding flows, campus floor selectors, or physical wayfinding kiosks steering guests toward a space.",
+        "expression": "Body tilts 4 degrees toward the target action while keeping its base anchored; both eyes slide 10% toward the destination side without changing height; the facing glass bevel catches a crisp white specular highlight."
+      },
+      {
+        "name": "Offline",
+        "when": "Scheduled maintenance screens, after-hours campus quiet mode, or archived workspace views.",
+        "expression": "Body rests completely flat; white pill eyes shorten to half-height capsules at 45% opacity; the stepped seam cools down to subdued Plum Magenta (#a5008d) with no outward glow."
+      }
+    ],
+    "rules": [
+      "Show at most one Tilo per viewport or screen; it acts as a single focused operator, never as a repeating pattern, sticker pack, or crowd.",
+      "Never render the flat Glyph below 16 px or the 3D smoked-glass render below 64 px so the stepped magenta channel never collapses into an indistinct smudge.",
+      "Never place Tilo over, behind, or touching typography, numeric proof points, or hero photography; maintain at least 32 px of clear margin aligned with campus card padding.",
+      "Tilo owns Electric Magenta (#e600cf) strictly inside its stepped seam, keeping total accent coverage inside the brand's <2% viewport budget and never pairing with adjacent glowing magenta elements.",
+      "Keep Tilo off full-bleed Berlin campus photography, pricing breakdowns, and investor proof bands where authentic builders and hard metrics must stand unassisted.",
+      "Stage Tilo on Cool Alabaster (#f7f7fa), Pure White (#ffffff), or Deep Indigo (#211e38) surfaces; when placed on Midnight Navy (#1a182f), retain its subtle Slate Lavender rim highlight so the outer contour stays sharp."
+    ],
+    "motion": [
+      "Keep Tilo completely still at least 85% of the time it is on screen; deliberate restraint separates functional infrastructure from playful coworking gimmicks.",
+      "Blink on an irregular 5-to-8-second cadence by compressing both white pill eyes vertically to 15% height and snapping back in 150ms using standard easing cubic-bezier(0.4, 0, 0.2, 1).",
+      "Animate state shifts, 3-to-4-degree tilts, and the upward magenta seam pulse over 300ms to 400ms using decelerated easing cubic-bezier(0, 0, 0.2, 1) so every motion settles decisively with zero overshoot.",
+      "Never bounce, squash-and-stretch like rubber, spin 360 degrees, loop idle floating bobs, or imitate human gestures."
+    ],
+    "scenes": [
+      {
+        "place": "Member Portal Empty States",
+        "what": "Sits at 96 px in Steady state inside an open conference-room schedule or quiet mentor-matching inbox, anchoring one direct 10-word prompt and a single pill CTA."
+      },
+      {
+        "place": "Berlin-Neukölln Lobby Wayfinding Screens",
+        "what": "Appears as a 240 px Totem on Midnight Navy (#1a182f) check-in displays, shifting into Directing state to point arriving day-pass founders and event attendees to the exact floor."
+      },
+      {
+        "place": "Venture Studio Application Confirmation",
+        "what": "Transitions cleanly from Locked to Done at 80 px the moment a founder submits their company thesis, signaling receipt without fanfare before listing exact review dates."
+      }
+    ]
+  },
+  "states": [
+    {
+      "name": "Steady",
+      "file": "brand/mascot/states/1-steady.png"
+    },
+    {
+      "name": "Locked",
+      "file": "brand/mascot/states/2-locked.png"
+    },
+    {
+      "name": "Alert",
+      "file": "brand/mascot/states/3-alert.png"
+    },
+    {
+      "name": "Done",
+      "file": "brand/mascot/states/4-done.png"
+    },
+    {
+      "name": "Directing",
+      "file": "brand/mascot/states/5-directing.png"
+    },
+    {
+      "name": "Offline",
+      "file": "brand/mascot/states/6-offline.png"
+    }
+  ]
+}

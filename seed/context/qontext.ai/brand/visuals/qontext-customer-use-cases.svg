@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 727" width="640" height="727" role="img" aria-labelledby="dv0be62e-t dv0be62e-d" font-family="'Inter', 'Inter Placeholder', sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dv0be62e-t">Who uses Qontext and for what</title>
+<desc id="dv0be62e-d">Network diagram: Who uses Qontext and for what. 17 nodes, 16 links, 3 groups. Qontext powers AI support assistants; Customer support teams use Qontext; Customer support teams to power AI support assistants; Customer operations teams use Qontext; Customer operations teams to build Additional agents; Engineering teams use Qontext; Engineering teams to power One base; Sales and marketing teams use Qontext; Sales and marketing teams to share Governed customer and process context; Slack workspace teams use Qontext; Slack workspace teams query company context via Qontext Tag; Named customers includes CarOnSale; Named customers includes LIZY; Named customers includes Flink; Named customers includes n8n; Named customers includes FINN.</desc>
+<rect width="640" height="727" fill="#fafafa" data-role="background"/>
+<!--Title--><g data-part="title" data-role="title"><title>Title</title>
+<text x="320" y="31.4" font-size="15" font-weight="500" fill="#000000" text-anchor="middle" data-role="title">Who uses Qontext and for what</text>
+</g>
+<!--Legend--><g data-part="legend" data-role="legend"><title>Legend</title>
+<!--Legend: Teams--><g data-part="group-teams" data-role="legend"><title>Legend: Teams</title>
+<rect x="214.56" y="49.5" width="9" height="9" fill="#e1e1e1" stroke="#000000" stroke-width="1"/>
+<text x="229.06" y="57.96" font-size="11" fill="#000000" data-role="legend">Teams</text>
+</g>
+<!--Legend: Outcomes--><g data-part="group-outcomes" data-role="legend"><title>Legend: Outcomes</title>
+<rect x="276.5" y="49.5" width="9" height="9" fill="#d5d5d5" stroke="#000000" stroke-width="1"/>
+<text x="291" y="57.96" font-size="11" fill="#000000" data-role="legend">Outcomes</text>
+</g>
+<!--Legend: Customers--><g data-part="group-customers" data-role="legend"><title>Legend: Customers</title>
+<rect x="357.21" y="49.5" width="9" height="9" fill="#a3a3a3" stroke="#000000" stroke-width="1"/>
+<text x="371.71" y="57.96" font-size="11" fill="#000000" data-role="legend">Customers</text>
+</g>
+</g>
+<g transform="translate(20 73.38)"><g><!--Qontext powers AI support assistants--><g data-part="qontext.ai-support-assistants"><title>Qontext powers AI support assistants</title>
+<path d="M404.91 215.05L415.71 188.27M422.16 172.27L431.39 149.39" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Customer support teams use Qontext--><g data-part="customer-support-teams.qontext"><title>Customer support teams use Qontext</title>
+<path d="M476.02 207.4L432.47 220.68" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Customer support teams to power AI support assistants--><g data-part="customer-support-teams.ai-support-assistants"><title>Customer support teams to power AI support assistants</title>
+<path d="M508.47 175.4L502.76 170.84M482.73 154.84L474.32 148.12" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Customer operations teams use Qontext--><g data-part="customer-operations-teams.qontext"><title>Customer operations teams use Qontext</title>
+<path d="M321.09 145.7L345.27 172.37M359.77 188.37L381.13 211.94" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Customer operations teams to build Additional agents--><g data-part="customer-operations-teams.additional-agents"><title>Customer operations teams to build Additional agents</title>
+<path d="M301.97 99.7L303.38 80.85M304.59 64.85L305.69 50.19" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Engineering teams use Qontext--><g data-part="engineering-teams.qontext"><title>Engineering teams use Qontext</title>
+<path d="M321.04 208.54L328.95 210.84M352.95 217.82L364.42 221.15" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Engineering teams to power One base--><g data-part="engineering-teams.one-base"><title>Engineering teams to power One base</title>
+<path d="M210.01 205.11L203.92 206.48M153.92 217.7L140.1 220.8" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Sales and marketing teams use Qontext--><g data-part="sales-and-marketing-teams.qontext"><title>Sales and marketing teams use Qontext</title>
+<path d="M342.97 277.56L348.72 272.75M367.8 256.75L376.15 249.75" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Sales and marketing teams to share Governed customer and process context--><g data-part="sales-and-marketing-teams.governed-customer-and-process-context"><title>Sales and marketing teams to share Governed customer and process context</title>
+<path d="M308.59 323.56L306 332.16M301.16 348.16L297.87 359.07" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Slack workspace teams use Qontext--><g data-part="slack-workspace-teams.qontext"><title>Slack workspace teams use Qontext</title>
+<path d="M453.9 300.56L438.94 281.8M426.18 265.8L413.84 250.33" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Slack workspace teams query company context via Qontext Tag--><g data-part="slack-workspace-teams.qontext-tag"><title>Slack workspace teams query company context via Qontext Tag</title>
+<path d="M486.3 332.56L491.01 336.4M526.59 365.4L536.61 373.57" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Named customers includes CarOnSale--><g data-part="named-customers.caronsale"><title>Named customers includes CarOnSale</title>
+<path d="M239.1 557.77L223.44 571.51M205.19 587.51L192.69 598.47" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Named customers includes LIZY--><g data-part="named-customers.lizy"><title>Named customers includes LIZY</title>
+<path d="M238.1 525.77L227.13 516.65M207.89 500.65L200.15 494.21" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Named customers includes Flink--><g data-part="named-customers.flink"><title>Named customers includes Flink</title>
+<path d="M312.85 545.07L341.78 546.79M388.78 549.58L413.52 551.05" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Named customers includes n8n--><g data-part="named-customers.n8n"><title>Named customers includes n8n</title>
+<path d="M265.87 525.77L273.51 511.43M282.04 495.43L287.7 484.8" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Named customers includes FINN--><g data-part="named-customers.finn"><title>Named customers includes FINN</title>
+<path d="M265.47 557.77L269.73 566.16M277.85 582.16L283.38 593.05" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g></g><!--Qontext--><g data-part="qontext"><title>Qontext</title><rect x="368.45" y="215.05" width="60" height="32" fill="#412bcf" stroke="#000000" stroke-width="1.5"/><text x="398.45" y="235.01" font-size="11" fill="#fafafa" text-anchor="middle" data-role="label">Qontext</text></g><!--Customer support teams, Teams--><g data-part="customer-support-teams"><title>Customer support teams, Teams</title><rect x="457" y="175.4" width="143" height="32" fill="#e1e1e1" stroke="#000000" stroke-width="1.5"/><text x="528.5" y="195.37" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Customer support teams</text></g><!--AI support assistants (Sub-second), Outcomes--><g data-part="ai-support-assistants"><title>AI support assistants (Sub-second), Outcomes</title><rect x="381.24" y="99.5" width="122" height="46" fill="#d5d5d5" stroke="#000000" stroke-width="1.5"/><text x="442.24" y="119.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">AI support assistants</text><text x="442.24" y="132.97" font-size="11" fill="#585858" text-anchor="middle" data-role="caption">Sub-second</text></g><!--Customer operations teams, Teams--><g data-part="customer-operations-teams"><title>Customer operations teams, Teams</title><rect x="247.24" y="99.7" width="106" height="46" fill="#e1e1e1" stroke="#000000" stroke-width="1.5"/><text x="300.24" y="119.66" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Customer</text><text x="300.24" y="133.66" font-size="11" fill="#000000" text-anchor="middle" data-role="label">operations teams</text></g><!--Additional agents (Built 75% faster), Outcomes--><g data-part="additional-agents"><title>Additional agents (Built 75% faster), Outcomes</title><rect x="254.73" y="0" width="106" height="46" fill="#d5d5d5" stroke="#000000" stroke-width="1.5"/><text x="307.73" y="20.47" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Additional agents</text><text x="307.73" y="33.47" font-size="11" fill="#585858" text-anchor="middle" data-role="caption">Built 75% faster</text></g><!--Engineering teams, Teams--><g data-part="engineering-teams"><title>Engineering teams, Teams</title><rect x="210.01" y="176.54" width="112" height="32" fill="#e1e1e1" stroke="#000000" stroke-width="1.5"/><text x="266.01" y="196.51" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Engineering teams</text></g><!--One base (Powers ten-plus agents), Outcomes--><g data-part="one-base"><title>One base (Powers ten-plus agents), Outcomes</title><rect x="0" y="213.99" width="136" height="46" fill="#d5d5d5" stroke="#000000" stroke-width="1.5"/><text x="68" y="234.45" font-size="11" fill="#000000" text-anchor="middle" data-role="label">One base</text><text x="68" y="247.45" font-size="11" fill="#585858" text-anchor="middle" data-role="caption">Powers ten-plus agents</text></g><!--Sales and marketing teams, Teams--><g data-part="sales-and-marketing-teams"><title>Sales and marketing teams, Teams</title><rect x="264.04" y="277.56" width="103" height="46" fill="#e1e1e1" stroke="#000000" stroke-width="1.5"/><text x="315.54" y="297.53" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Sales and</text><text x="315.54" y="311.53" font-size="11" fill="#000000" text-anchor="middle" data-role="label">marketing teams</text></g><!--Governed customer and process context, Outcomes--><g data-part="governed-customer-and-process-context"><title>Governed customer and process context, Outcomes</title><rect x="229.71" y="363.09" width="120" height="46" fill="#d5d5d5" stroke="#000000" stroke-width="1.5"/><text x="289.71" y="383.06" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Governed customer</text><text x="289.71" y="397.06" font-size="11" fill="#000000" text-anchor="middle" data-role="label">and process context</text></g><!--Slack workspace teams, Teams--><g data-part="slack-workspace-teams"><title>Slack workspace teams, Teams</title><rect x="399.17" y="300.56" width="135" height="32" fill="#e1e1e1" stroke="#000000" stroke-width="1.5"/><text x="466.67" y="320.52" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Slack workspace teams</text></g><!--Qontext Tag, Outcomes--><g data-part="qontext-tag"><title>Qontext Tag, Outcomes</title><rect x="519" y="376.22" width="81" height="32" fill="#d5d5d5" stroke="#000000" stroke-width="1.5"/><text x="559.5" y="396.19" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Qontext Tag</text></g><!--Named customers--><g data-part="named-customers"><title>Named customers</title><rect x="201.85" y="525.77" width="111" height="32" fill="#fafafa" stroke="#000000" stroke-width="1.5"/><text x="257.35" y="545.74" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Named customers</text></g><!--CarOnSale, Customers--><g data-part="caronsale"><title>CarOnSale, Customers</title><rect x="134.29" y="601.24" width="74" height="32" fill="#a3a3a3" stroke="#000000" stroke-width="1.5"/><text x="171.29" y="621.21" font-size="11" fill="#000000" text-anchor="middle" data-role="label">CarOnSale</text></g><!--LIZY, Customers--><g data-part="lizy"><title>LIZY, Customers</title><rect x="153.68" y="459.53" width="48" height="32" fill="#a3a3a3" stroke="#000000" stroke-width="1.5"/><text x="177.68" y="479.49" font-size="11" fill="#000000" text-anchor="middle" data-role="label">LIZY</text></g><!--Flink, Customers--><g data-part="flink"><title>Flink, Customers</title><rect x="417.71" y="536.73" width="48" height="32" fill="#a3a3a3" stroke="#000000" stroke-width="1.5"/><text x="441.71" y="556.69" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Flink</text></g><!--n8n, Customers--><g data-part="n8n"><title>n8n, Customers</title><rect x="274.2" y="449.09" width="48" height="32" fill="#a3a3a3" stroke="#000000" stroke-width="1.5"/><text x="298.2" y="469.06" font-size="11" fill="#000000" text-anchor="middle" data-role="label">n8n</text></g><!--FINN, Customers--><g data-part="finn"><title>FINN, Customers</title><rect x="269.41" y="596.8" width="48" height="32" fill="#a3a3a3" stroke="#000000" stroke-width="1.5"/><text x="293.41" y="616.76" font-size="11" fill="#000000" text-anchor="middle" data-role="label">FINN</text></g><!--Qontext powers AI support assistants--><g data-part="qontext.ai-support-assistants"><title>Qontext powers AI support assistants</title>
+<path d="M432.96 145.5L432.89 153.02L427.79 150.96Z" fill="#000000"/>
+</g><!--Customer support teams use Qontext--><g data-part="customer-support-teams.qontext"><title>Customer support teams use Qontext</title>
+<path d="M428.45 221.9L434.35 217.23L435.95 222.49Z" fill="#000000"/>
+</g><!--Customer support teams to power AI support assistants--><g data-part="customer-support-teams.ai-support-assistants"><title>Customer support teams to power AI support assistants</title>
+<path d="M471.03 145.5L478.22 147.72L474.79 152.02Z" fill="#000000"/>
+</g><!--Customer operations teams use Qontext--><g data-part="customer-operations-teams.qontext"><title>Customer operations teams use Qontext</title>
+<path d="M383.95 215.05L377.21 211.71L381.29 208.01Z" fill="#000000"/>
+</g><!--Customer operations teams to build Additional agents--><g data-part="customer-operations-teams.additional-agents"><title>Customer operations teams to build Additional agents</title>
+<path d="M306 46L308.22 53.19L302.74 52.77Z" fill="#000000"/>
+</g><!--Engineering teams use Qontext--><g data-part="engineering-teams.qontext"><title>Engineering teams use Qontext</title>
+<path d="M368.45 222.32L360.96 223.01L362.5 217.73Z" fill="#000000"/>
+</g><!--Engineering teams to power One base--><g data-part="engineering-teams.one-base"><title>Engineering teams to power One base</title>
+<path d="M136 221.72L142.23 217.51L143.43 222.87Z" fill="#000000"/>
+</g><!--Sales and marketing teams use Qontext--><g data-part="sales-and-marketing-teams.qontext"><title>Sales and marketing teams use Qontext</title>
+<path d="M379.37 247.05L375.77 253.65L372.24 249.44Z" fill="#000000"/>
+</g><!--Sales and marketing teams to share Governed customer and process context--><g data-part="sales-and-marketing-teams.governed-customer-and-process-context"><title>Sales and marketing teams to share Governed customer and process context</title>
+<path d="M296.65 363.09L296.05 355.6L301.31 357.19Z" fill="#000000"/>
+</g><!--Slack workspace teams use Qontext--><g data-part="slack-workspace-teams.qontext"><title>Slack workspace teams use Qontext</title>
+<path d="M411.22 247.05L417.73 250.8L413.43 254.23Z" fill="#000000"/>
+</g><!--Slack workspace teams query company context via Qontext Tag--><g data-part="slack-workspace-teams.qontext-tag"><title>Slack workspace teams query company context via Qontext Tag</title>
+<path d="M539.87 376.22L532.71 373.93L536.18 369.67Z" fill="#000000"/>
+</g><!--Named customers includes CarOnSale--><g data-part="named-customers.caronsale"><title>Named customers includes CarOnSale</title>
+<path d="M189.53 601.24L192.98 594.56L196.61 598.69Z" fill="#000000"/>
+</g><!--Named customers includes LIZY--><g data-part="named-customers.lizy"><title>Named customers includes LIZY</title>
+<path d="M196.92 491.53L204.06 493.89L200.54 498.12Z" fill="#000000"/>
+</g><!--Named customers includes Flink--><g data-part="named-customers.flink"><title>Named customers includes Flink</title>
+<path d="M417.71 551.3L410.56 553.63L410.89 548.14Z" fill="#000000"/>
+</g><!--Named customers includes n8n--><g data-part="named-customers.n8n"><title>Named customers includes n8n</title>
+<path d="M289.68 481.09L288.81 488.56L283.96 485.98Z" fill="#000000"/>
+</g><!--Named customers includes FINN--><g data-part="named-customers.finn"><title>Named customers includes FINN</title>
+<path d="M285.29 596.8L279.66 591.8L284.57 589.31Z" fill="#000000"/>
+</g><!--Qontext powers AI support assistants--><g data-part="qontext.ai-support-assistants" data-role="label"><title>Qontext powers AI support assistants</title>
+<text x="418.93" y="184.24" font-size="11" fill="#000000" text-anchor="middle" stroke="#fafafa" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">powers</text>
+</g><!--Customer support teams use Qontext--><g data-part="customer-support-teams.qontext" data-role="label"><title>Customer support teams use Qontext</title>
+<text x="455.92" y="230.72" font-size="11" fill="#000000" text-anchor="middle" stroke="#fafafa" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use</text>
+</g><!--Customer support teams to power AI support assistants--><g data-part="customer-support-teams.ai-support-assistants" data-role="label"><title>Customer support teams to power AI support assistants</title>
+<text x="492.75" y="166.81" font-size="11" fill="#000000" text-anchor="middle" stroke="#fafafa" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">to power</text>
+</g><!--Customer operations teams use Qontext--><g data-part="customer-operations-teams.qontext" data-role="label"><title>Customer operations teams use Qontext</title>
+<text x="352.52" y="184.34" font-size="11" fill="#000000" text-anchor="middle" stroke="#fafafa" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use</text>
+</g><!--Customer operations teams to build Additional agents--><g data-part="customer-operations-teams.additional-agents" data-role="label"><title>Customer operations teams to build Additional agents</title>
+<text x="303.99" y="76.81" font-size="11" fill="#000000" text-anchor="middle" stroke="#fafafa" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">to build</text>
+</g><!--Engineering teams use Qontext--><g data-part="engineering-teams.qontext" data-role="label"><title>Engineering teams use Qontext</title>
+<text x="340.95" y="218.3" font-size="11" fill="#000000" text-anchor="middle" stroke="#fafafa" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use</text>
+</g><!--Engineering teams to power One base--><g data-part="engineering-teams.one-base" data-role="label"><title>Engineering teams to power One base</title>
+<text x="178.92" y="216.05" font-size="11" fill="#000000" text-anchor="middle" stroke="#fafafa" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">to power</text>
+</g><!--Sales and marketing teams use Qontext--><g data-part="sales-and-marketing-teams.qontext" data-role="label"><title>Sales and marketing teams use Qontext</title>
+<text x="358.26" y="268.71" font-size="11" fill="#000000" text-anchor="middle" stroke="#fafafa" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use</text>
+</g><!--Sales and marketing teams to share Governed customer and process context--><g data-part="sales-and-marketing-teams.governed-customer-and-process-context" data-role="label"><title>Sales and marketing teams to share Governed customer and process context</title>
+<text x="303.58" y="344.13" font-size="11" fill="#000000" text-anchor="middle" stroke="#fafafa" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">to share</text>
+</g><!--Slack workspace teams use Qontext--><g data-part="slack-workspace-teams.qontext" data-role="label"><title>Slack workspace teams use Qontext</title>
+<text x="432.56" y="277.77" font-size="11" fill="#000000" text-anchor="middle" stroke="#fafafa" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use</text>
+</g><!--Slack workspace teams query company context via Qontext Tag--><g data-part="slack-workspace-teams.qontext-tag" data-role="label"><title>Slack workspace teams query company context via Qontext Tag</title>
+<text x="508.8" y="348.36" font-size="11" fill="#000000" text-anchor="middle" stroke="#fafafa" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">query company</text>
+<text x="508.8" y="361.36" font-size="11" fill="#000000" text-anchor="middle" stroke="#fafafa" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">context via</text>
+</g><!--Named customers includes CarOnSale--><g data-part="named-customers.caronsale" data-role="label"><title>Named customers includes CarOnSale</title>
+<text x="214.32" y="583.47" font-size="11" fill="#000000" text-anchor="middle" stroke="#fafafa" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">includes</text>
+</g><!--Named customers includes LIZY--><g data-part="named-customers.lizy" data-role="label"><title>Named customers includes LIZY</title>
+<text x="217.51" y="512.61" font-size="11" fill="#000000" text-anchor="middle" stroke="#fafafa" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">includes</text>
+</g><!--Named customers includes Flink--><g data-part="named-customers.flink" data-role="label"><title>Named customers includes Flink</title>
+<text x="365.28" y="552.15" font-size="11" fill="#000000" text-anchor="middle" stroke="#fafafa" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">includes</text>
+</g><!--Named customers includes n8n--><g data-part="named-customers.n8n" data-role="label"><title>Named customers includes n8n</title>
+<text x="277.78" y="507.4" font-size="11" fill="#000000" text-anchor="middle" stroke="#fafafa" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">includes</text>
+</g><!--Named customers includes FINN--><g data-part="named-customers.finn" data-role="label"><title>Named customers includes FINN</title>
+<text x="273.79" y="578.13" font-size="11" fill="#000000" text-anchor="middle" stroke="#fafafa" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">includes</text>
+</g></g>
+</svg>

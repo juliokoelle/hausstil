@@ -1,0 +1,27 @@
+{
+  "hero": {
+    "eyebrow": "OFFICIAL WEB STORE",
+    "headline": "LIMITED RELEASE APPAREL",
+    "sub": "FOOTWEAR AND AUDIO ACCESSORIES",
+    "cta": "ENTER STORE"
+  },
+  "social": {
+    "headline": "LIMITED RELEASE DROP",
+    "body": "APPAREL, FOOTWEAR, AUDIO ACCESSORIES",
+    "tag": "[ SKYLRK ]"
+  },
+  "email": {
+    "subject": "[ SKYLRK ] OFFICIAL WEB STORE",
+    "preheader": "LIMITED APPAREL, FOOTWEAR, AUDIO ACCESSORIES",
+    "headline": "NEXT RELEASE NOTIFICATION",
+    "body": "SIGN UP TO BE NEXT ON THE LIST",
+    "cta": "JOIN LIST"
+  },
+  "key": "9b4ab26888c111a1",
+  "version": "1.1",
+  "check": {
+    "verdict": "on-brand",
+    "fit": 78,
+    "summary": "Verdict: on-brand. Exact checks 100/100. Tone and fit 78/100 (confidence 0.72): Pairing 'OFFICIAL WEB STORE' with 'LIMITED RELEASE APPAREL / FOOTWEAR AND AUDIO ACCESSORIES' pushes past the two-to-seven-word concise limit and reads like an explanatory product list rather than enigmatic, zero-filler micro-copy. 'LIMITED RELEASE' also leans slightly promotional. Fix: Strip the category list and 'LIMITED RELEASE' qualifier to keep the hero stark and under seven words, e.g., 'OFFICIAL WEB STORE' paired directly with 'ENTER STORE' or a plain release marker. 'LIMITED RELEASE DROP' relies on hype/release clichés ('LIMITED', 'DROP') rather than plain, deadpan release states, and wrapping the brand name in '[ SKYLRK ]' applies square brackets to the wordmark instead of technical utility selectors or release markers as specified. Fix: Replace 'LIMITED RELEASE DROP' with a plain release or status indicator (e.g., 'RELEASE 01' or 'AVAILABLE NOW') and keep 'SKYLRK' unbracketed, reserving brackets for utility or release tokens. Note that the brand provides limited direct guidance for social formats. Stacking 'LIMITED APPAREL, FOOTWEAR, AUDIO ACCESSORIES', 'NEXT RELEASE NOTIFICATION', and 'SIGN UP TO BE NEXT ON THE LIST' creates redundant filler and repeats 'LIMITED' promotional framing. Additionally, asking recipients of an email to 'JOIN LIST' is contextually redundant unless framed strictly as a waitlist confirmation/prompt. Fix: Remove the product category list and 'NEXT RELEASE NOTIFICATION' header, keeping only the approved 'SIGN UP TO BE NEXT ON THE LIST' prompt and 'JOIN LIST' CTA (or a concise 2–7 word transactional statement). Note that the guidelines also contain conflicting uppercase vs. sentence-case rules for non-UI copy."
+  }
+}

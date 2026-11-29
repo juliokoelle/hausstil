@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Rado",
+    "concept": "A translucent acoustic dome with graduated inner shells and a calm luminous core, drawn directly from the name Gradium.",
+    "why": "Gradium combines the idea of graduated acoustic steps with a quiet radiant core, mirroring how its foundational models layer speech-to-text, voice design, and synthesis into a single low-latency pipeline. Its smoked translucent shell directly echoes the frosted liquid-glass audio players and dark negative space of the Gradium interface.",
+    "personality": "Composed, precise, and always ready with the next turn in milliseconds.",
+    "form": "A compact, rounded bell-shaped pebble slightly wider at the base than the crown, formed by three subtly stepped concentric layers nested smoothly inside one continuous outer contour, with one small spherical core hovering near its center.",
+    "rendering": "Smooth 3D liquid glass with zero grain, crisp refractive edges, subtle internal translucency, and restrained dark-studio rim lighting with no gradients or cast shadows.",
+    "face": "Two sleek horizontal pill eyes floating cleanly just behind the front glass surface, calm and attentive, with no mouth.",
+    "colors": "Translucent Slate Cell #1d1e21 outer body, Hairline Graphite #37383a refractive edges and stepped inner contours, Bright Alabaster #f2f2f2 horizontal eyes, Ice Blue #aed2ff glowing inner core, and a single pinpoint accent glint of Acid Lime #daff52 at the top of the core.",
+    "id": "r1-1",
+    "round": 1,
+    "createdAt": "2026-11-28T22:52:49.542Z",
+    "file": "brand/mascot/candidates/r1-1.png",
+    "raw": "brand/mascot/candidates/r1-1.raw.jpg"
+  },
+  {
+    "name": "Sona",
+    "concept": "A soft three-lobed voice waveform shaped into a calm conversational companion, capturing live audio without resorting to cliché microphone icons.",
+    "why": "Gradium's product centers on natural, real-time spoken interaction—from live translation to expressive text-to-speech—making the sound wave itself the purest physical object of the brand. Its crisp hairline geometry and single live-status dot translate Gradium's clean technical UI and spectral particle demos into a silhouette that still reads clearly at 32 pixels.",
+    "personality": "Direct, articulate, and built to handle the messy pauses and interruptions of real human speech.",
+    "form": "A symmetrical, plump three-lobed voice-wave silhouette made of a tall rounded central capsule flanked by two shorter, snugly joined side capsules that taper softly at the bottom, with one small detached circular pulse hovering near its upper right shoulder.",
+    "rendering": "Crisp flat 2D editorial vector with solid ungrained fills, precise 1px hairline strokes, and clean optical balance with no gradients or drop shadows.",
+    "face": "Two small, steady circular dot eyes paired with a tiny, understated curved mouth centered on the middle capsule.",
+    "colors": "Slate Cell #1d1e21 main body across all three joined capsules, Hairline Graphite #37383a 1px outer border, Bright Alabaster #f2f2f2 eyes and mouth, Ice Blue #aed2ff subtle inner crest accent on the central capsule, and Acid Lime #daff52 strictly on the single hovering live-status dot.",
+    "id": "r1-2",
+    "round": 1,
+    "createdAt": "2026-11-28T22:52:49.543Z",
+    "file": "brand/mascot/candidates/r1-2.png",
+    "raw": "brand/mascot/candidates/r1-2.raw.jpg"
+  },
+  {
+    "name": "Bela",
+    "concept": "A serene, pebble-compact beluga whale—nature's master of nuanced voice and real-time acoustic sensing in deep dark space.",
+    "why": "Belugas communicate effortlessly in dark water using subtle vocal modulation and low-latency acoustic feedback, matching Gradium's focus on expressive, production-ready voice agents and on-device audio models. Its bright alabaster presence stands out calmly against Gradium's Deep Ink canvas while carrying the brand's quiet confidence for developers and enterprises.",
+    "personality": "Quietly intelligent, unhurried, and engineered for clear communication under real-world conditions.",
+    "form": "A plump, compact beluga reduced to a single rounded pebble silhouette with a high, smooth domed forehead, tiny tucked side flippers, and a short curved tail folded neatly against its lower side so the whole outline stays tight and balanced.",
+    "rendering": "Soft 3D designer-toy sculpture with a smooth satin-matte finish, zero grain, diffused airy top lighting, and delicate spectral edge catchlights without surface gradients or cast shadows.",
+    "face": "Two quiet, wide-set vertical pill eyes resting low on the smooth rounded forehead, calm and unhurried, with no mouth.",
+    "colors": "Bright Alabaster #f2f2f2 body, Deep Ink #121314 vertical pill eyes, Muted Ash #7e7e7e gentle underside and flipper-tuck shadow, a thin Ice Blue #aed2ff rim catchlight along the upper forehead, and a subtle Signal Violet #d895ff reflection grazing the tucked tail.",
+    "id": "r1-3",
+    "round": 1,
+    "createdAt": "2026-11-28T22:52:49.543Z",
+    "file": "brand/mascot/candidates/r1-3.png",
+    "raw": "brand/mascot/candidates/r1-3.raw.jpg"
+  }
+]

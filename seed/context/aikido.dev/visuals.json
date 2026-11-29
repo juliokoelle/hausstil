@@ -1,0 +1,82 @@
+{
+  "mascot": {
+    "name": "Tori",
+    "concept": "The Aikido emblem stood up and softened into a grounded, wide-stance guardian figure with a floating horizontal brow bar.",
+    "personality": "Stands its ground, neutralizes real threats with zero wasted motion, and lets you ship without interruption.",
+    "why": "It lifts its exact geometry from Aikido Security's violet header emblem—an arched base supporting a horizontal lintel—so the character feels native to the brand mark from day one. In aikido martial arts, 'tori' is the practitioner who calmly neutralizes an attack, mirroring how Aikido's autonomous platform handles threats across /code, /cloud, /attack, and /protect without slowing engineers down.",
+    "chosen": "a",
+    "options": [
+      {
+        "id": "a",
+        "name": "Tori",
+        "concept": "The Aikido emblem stood up and softened into a grounded, wide-stance guardian figure with a floating horizontal brow bar.",
+        "why": "It lifts its exact geometry from Aikido Security's violet header emblem—an arched base supporting a horizontal lintel—so the character feels native to the brand mark from day one. In aikido martial arts, 'tori' is the practitioner who calmly neutralizes an attack, mirroring how Aikido's autonomous platform handles threats across /code, /cloud, /attack, and /protect without slowing engineers down.",
+        "personality": "Stands its ground, neutralizes real threats with zero wasted motion, and lets you ship without interruption.",
+        "file": "brand/mascot/candidates/r1-1.png"
+      },
+      {
+        "id": "b",
+        "name": "Pax",
+        "concept": "A compact, pillow-edged software build container representing the packages and automated patches teams ship safely to production.",
+        "why": "Aikido Security's core promise is securing everything developers build, ship, and run by verifying code and delivering AutoFix PRs straight through to production. Turning the software package itself into a calm, self-contained mascot avoids cybersecurity clichés like padlocks or shields while reflecting the crisp pill and card architecture of Aikido's product UI.",
+        "personality": "Checks every dependency, patches the real vulnerabilities, and rolls cleanly into production with zero false-positive noise.",
+        "file": "brand/mascot/candidates/r1-2.png"
+      },
+      {
+        "id": "c",
+        "name": "Ren",
+        "concept": "A calm, pebble-smooth seated frog who watches continuously in the background and quietly catches real bugs without drama.",
+        "why": "Aikido Security eliminates alert fatigue by finding genuine vulnerabilities across code, cloud, and runtime and fixing them automatically so developers stay in flow. A deadpan, composed frog captures both the unbothered poise of aikido and the pragmatic engineering craft of snapping up real bugs silently.",
+        "personality": "Watches your stack around the clock, ignores the noise, and clears real bugs before you even switch tabs.",
+        "file": "brand/mascot/candidates/r1-3.png"
+      }
+    ]
+  },
+  "visuals": [
+    {
+      "id": "aikido-platform-sheet",
+      "title": "Aikido Security Platform core capabilities",
+      "kind": "sheet",
+      "request": "Product sheet diagram of Aikido Security Platform: the product name in the center with 4 feature callouts around it: Code Security: SAST, SCA, secrets, and DAST; Cloud Security: CSPM, IaC, containers, and Kubernetes; Aikido Attack: Autonomous whitebox AI pentesting; AutoFix Pull Requests: Automated fixes and reachability filtering.\n\nPrimary color #6551f3 for emphasis. Design system of Aikido Security: text #141031, background #111111, background #ffffff, cards #f5f5f6, secondary text #757575, lines #e5e5e9, success #00c07d. Fonts: Newgrotesk for display and body text, Geist Mono for numbers and code. Corner radius 15px, pill-shaped tags. Tone: Direct, Developer-first, Pragmatic; bold, airy, soft, restrained.",
+      "basedOn": "company.overview.category, company.products (Aikido Security Platform and Aikido Attack), and company.positioning.differentiators",
+      "checkScore": 100,
+      "file": "visuals/aikido-platform-sheet.svg"
+    },
+    {
+      "id": "aikido-autofix-workflow",
+      "title": "How Aikido Security Platform fixes vulnerabilities",
+      "kind": "flow",
+      "request": "Flowchart of how Aikido Security Platform works: Connect read-only APIs in minutes -> Scan code, cloud, and runtime -> Filter unreachable findings and false positives -> Run AI code audit and pentest -> Open repository-aware AutoFix pull request -> Verify fix with automated retesting.\n\nPrimary color #6551f3 for emphasis. Design system of Aikido Security: text #141031, background #111111, background #ffffff, cards #f5f5f6, secondary text #757575, lines #e5e5e9, success #00c07d. Fonts: Newgrotesk for display and body text, Geist Mono for numbers and code. Corner radius 15px, pill-shaped tags. Tone: Direct, Developer-first, Pragmatic; bold, airy, soft, restrained.",
+      "basedOn": "company.products (Aikido Security Platform, Mobile AI Pentesting, Code Security Audit, Aikido Attack), company.positioning.differentiators, and company.messaging.pillars",
+      "checkScore": 100,
+      "file": "visuals/aikido-autofix-workflow.svg"
+    },
+    {
+      "id": "appsec-competitive-matrix",
+      "title": "Aikido Security competitive positioning matrix",
+      "kind": "matrix",
+      "request": "2x2 matrix of application security platforms, horizontal axis from Code-focused testing to Code-to-cloud platform, vertical axis from Heavy enterprise workflow to Autonomous developer workflow: Aikido Security top right; Claude Security with Mythos top left; Prisma Cloud bottom right; Checkmarx One bottom left.\n\nPrimary color #6551f3 for emphasis. Design system of Aikido Security: text #141031, background #111111, background #ffffff, cards #f5f5f6, secondary text #757575, lines #e5e5e9, success #00c07d. Fonts: Newgrotesk for display and body text, Geist Mono for numbers and code. Corner radius 15px, pill-shaped tags. Tone: Direct, Developer-first, Pragmatic; bold, airy, soft, restrained.",
+      "basedOn": "company.overview.whatTheyDo, company.positioning.differentiators, and company.positioning.competitors (Claude Security with Mythos, Prisma Cloud, Checkmarx One)",
+      "checkScore": 100,
+      "file": "visuals/appsec-competitive-matrix.svg"
+    },
+    {
+      "id": "aikido-geographic-presence",
+      "title": "Aikido Security headquarters and regional markets",
+      "kind": "map",
+      "request": "Map of the world marking Ghent, Belgium as Company headquarters; EMEA as Regional revenue market; APAC as Regional revenue market.\n\nPrimary color #6551f3 for emphasis. Design system of Aikido Security: text #141031, background #111111, background #ffffff, cards #f5f5f6, secondary text #757575, lines #e5e5e9, success #00c07d. Fonts: Newgrotesk for display and body text, Geist Mono for numbers and code. Corner radius 15px, pill-shaped tags. Tone: Direct, Developer-first, Pragmatic; bold, airy, soft, restrained.",
+      "basedOn": "company.overview.headquarters (Ghent, Flanders, Belgium) and company.people (Vinit Patel, VP Revenue - EMEA & APAC)",
+      "checkScore": 100,
+      "file": "visuals/aikido-geographic-presence.svg"
+    },
+    {
+      "id": "aikido-user-network",
+      "title": "Teams using Aikido Security Platform",
+      "kind": "infographic",
+      "request": "Network diagram of who uses Aikido Security Platform for what, with Aikido Security Platform in the center: Developers -> Merge AutoFix pull requests quickly; AppSec leads -> Eliminate false-positive alert noise; Platform security teams -> Monitor cloud, Kubernetes, and runtime; SaaS CTOs -> Consolidate security into one system; Federal agencies -> Run FedRAMP Moderate cloud security. Named customers: Raisin, Visma, Omnea, Deel, PropertyGuru, First National Bank of America.\n\nPrimary color #6551f3 for emphasis. Design system of Aikido Security: text #141031, background #111111, background #ffffff, cards #f5f5f6, secondary text #757575, lines #e5e5e9, success #00c07d. Fonts: Newgrotesk for display and body text, Geist Mono for numbers and code. Corner radius 15px, pill-shaped tags. Tone: Direct, Developer-first, Pragmatic; bold, airy, soft, restrained.",
+      "basedOn": "company.customers.idealCustomer, company.customers.named, company.products (Aikido Cloud, Aikido for Government), and company.messaging.pillars",
+      "checkScore": 100,
+      "file": "visuals/aikido-user-network.svg"
+    }
+  ]
+}

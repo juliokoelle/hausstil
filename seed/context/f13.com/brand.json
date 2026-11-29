@@ -1,0 +1,417 @@
+{
+  "identity": {
+    "slug": "f13",
+    "name": "F13",
+    "oneLine": "Berlin foundational AI lab training models to natively generate precise, editable vector graphics.",
+    "audience": "Product teams, engineers, designers, and AI developers needing accurate, production-grade SVG visuals and data graphics.",
+    "sourceUrl": "https://f13.com/",
+    "extends": null
+  },
+  "tokens": {
+    "colors": [
+      {
+        "hex": "#000000",
+        "name": "Ink Black",
+        "role": "primary",
+        "usage": "Dominant typography (73.8% of measured text), F13 brand mark, corner registration dots, and primary CTA button labels.",
+        "source": "site"
+      },
+      {
+        "hex": "#ffffff",
+        "name": "Canvas White",
+        "role": "background",
+        "usage": "Primary page canvas (--background), navigation cells, input fields, and interior frames of vector demos.",
+        "source": "site"
+      },
+      {
+        "hex": "#f0f0f0",
+        "name": "Drafting Gray",
+        "role": "surface",
+        "usage": "Secondary UI surfaces and active container panels (--surface-active, 49.9% of measured background area).",
+        "source": "site"
+      },
+      {
+        "hex": "#8c8c8c",
+        "name": "Hairline Gray",
+        "role": "border",
+        "usage": "1px technical borders (--hairline, 100% of measured borders), subtle plus-sign grid markers, and muted secondary copy (--muted, 21.7% of text).",
+        "source": "site"
+      },
+      {
+        "hex": "#ffcf22",
+        "name": "Signal Yellow",
+        "role": "accent",
+        "usage": "Primary CTA button fills (--accent), focal data highlights inside showcased SVGs, and sparse grid marker accents.",
+        "source": "site"
+      },
+      {
+        "hex": "#ff1f17",
+        "name": "Alert Red",
+        "role": "danger",
+        "usage": "Form validation errors and critical system alerts defined via CSS token --alert.",
+        "source": "site"
+      }
+    ],
+    "typography": {
+      "families": [
+        {
+          "name": "saans",
+          "role": "heading",
+          "fallback": "\"saans Fallback\", ui-sans-serif, system-ui, sans-serif"
+        },
+        {
+          "name": "saans",
+          "role": "body",
+          "fallback": "\"saans Fallback\", ui-sans-serif, system-ui, sans-serif"
+        },
+        {
+          "name": "ui-monospace",
+          "role": "mono",
+          "fallback": "SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace"
+        }
+      ],
+      "scale": [
+        {
+          "name": "display",
+          "sizePx": 28,
+          "weight": 400,
+          "lineHeight": 1.2,
+          "letterSpacing": "0.24px"
+        },
+        {
+          "name": "h1",
+          "sizePx": 24,
+          "weight": 400,
+          "lineHeight": 1.2,
+          "letterSpacing": "0.24px"
+        },
+        {
+          "name": "h2",
+          "sizePx": 24,
+          "weight": 400,
+          "lineHeight": 1.2,
+          "letterSpacing": "0.24px"
+        },
+        {
+          "name": "h3",
+          "sizePx": 16,
+          "weight": 400,
+          "lineHeight": 1.28,
+          "letterSpacing": "0px"
+        },
+        {
+          "name": "body",
+          "sizePx": 12,
+          "weight": 400,
+          "lineHeight": 1.28,
+          "letterSpacing": "0px"
+        },
+        {
+          "name": "small",
+          "sizePx": 10,
+          "weight": 400,
+          "lineHeight": 1.3,
+          "letterSpacing": "0px"
+        }
+      ]
+    },
+    "spacing": {
+      "basePx": 4,
+      "scale": [
+        4,
+        8,
+        12,
+        16,
+        24,
+        32,
+        48,
+        64
+      ]
+    },
+    "radii": {
+      "smallPx": 0,
+      "mediumPx": 0,
+      "largePx": 0,
+      "pill": true
+    },
+    "gradients": [],
+    "material": {
+      "glass": false,
+      "grain": false
+    },
+    "motion": {
+      "easing": [
+        {
+          "name": "ui-out",
+          "value": "ease-out"
+        },
+        {
+          "name": "expo-out",
+          "value": "cubic-bezier(0.16, 1, 0.3, 1)"
+        },
+        {
+          "name": "standard",
+          "value": "cubic-bezier(0.4, 0, 0.2, 1)"
+        }
+      ],
+      "durationsMs": [
+        {
+          "name": "fast",
+          "ms": 150
+        },
+        {
+          "name": "base",
+          "ms": 200
+        },
+        {
+          "name": "medium",
+          "ms": 300
+        },
+        {
+          "name": "slow",
+          "ms": 600
+        },
+        {
+          "name": "showcase",
+          "ms": 900
+        }
+      ],
+      "principle": "Interactive controls snap cleanly in 150-200ms with ease-out curves, while showcased vector transitions settle smoothly over 600-900ms using an exponential ease-out curve."
+    }
+  },
+  "assets": {
+    "logos": [],
+    "mascot": {
+      "name": "Otto",
+      "personality": "Unflappable, exact, and economical—never adds a stroke that does not carry structural weight.",
+      "images": [
+        {
+          "expression": "main",
+          "path": "brand/mascot/candidates/r1-1.png"
+        }
+      ]
+    },
+    "imagery": [
+      "Showcase live, editable vector artifacts—charts, maps, geometric proofs, technical diagrams, and product sheets—rendered with crisp lines and legible typography on clean white backgrounds.",
+      "Frame featured graphic specimens inside a 1px solid #8c8c8c rectangular viewport accented by four solid #000000 circular registration dots positioned outside each corner.",
+      "Anchor empty canvas space with a sparse architectural coordinate grid of faint #8c8c8c '+' crosshairs and an occasional single #ffcf22 micro-square.",
+      "Avoid decorative 3D renders, painterly AI illustrations, drop shadows, or generic stock photography; every visual must read as structured, inspectable information."
+    ]
+  },
+  "voice": {
+    "traits": [
+      "precise",
+      "matter-of-fact",
+      "technical",
+      "understated",
+      "confident"
+    ],
+    "do": [
+      "Lead with verifiable capabilities: structural precision, data grounding, speed in seconds, and clean editable SVG output.",
+      "End major headings with a terminal period for a calm, authoritative drafting-sheet tone (e.g., \"Visualize anything.\", \"Get in touch.\").",
+      "Contrast true-to-spec vector generation against approximate raster imagery using clear, concrete examples.",
+      "Keep sentences short, direct, and grounded in real design and engineering workflows."
+    ],
+    "dont": [
+      "Never use exclamation marks, hype superlatives (\"revolutionary\", \"magical\"), or casual startup slang.",
+      "Do not describe outputs as expressive art or approximations; frame them as accurate, modifiable visual structures.",
+      "Avoid verbose marketing fluff when two crisp declarative sentences state the full fact.",
+      "Avoid vague prompts in demos; always use concrete, data-specific scenarios (cities, dates, mathematical curves, anatomical labels)."
+    ],
+    "examples": [
+      "Frontier image models excel at expressive imagery, but professional work demands more: true-to-spec visuals grounded in reality.",
+      "Responses arrive in seconds, not minutes.",
+      "Every result is a clean SVG you can use and rework anywhere.",
+      "AI-generated visuals have a reputation for being approximate."
+    ]
+  },
+  "rules": [
+    {
+      "id": "r1",
+      "area": "color",
+      "text": "Use #ffffff for the primary canvas, #000000 for primary typography and icons, #8c8c8c for 1px hairline borders and muted copy, and reserve #ffcf22 strictly for primary CTAs and focal graphic highlights.",
+      "source": "extracted",
+      "confidence": 0.98,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r2",
+      "area": "color",
+      "text": "Apply #ffdc5e (--accent-hover) on primary yellow button hover states while keeping button text #000000, and reserve #ff1f17 (--alert) exclusively for validation or error states.",
+      "source": "extracted",
+      "confidence": 0.92,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r3",
+      "area": "typography",
+      "text": "Set all UI text in saans (fallback: ui-sans-serif, system-ui, sans-serif) at regular weight 400, using 24px (1.2 line-height, 0.24px letter-spacing) for h1/h2 headings and 12px (1.28 line-height) for body and button copy.",
+      "source": "extracted",
+      "confidence": 0.97,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r4",
+      "area": "typography",
+      "text": "Maintain the compact 10px/12px/16px/24px/28px UI type scale without bold 700 weights, all-caps buttons, or decorative italics.",
+      "source": "extracted",
+      "confidence": 0.9,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r5",
+      "area": "layout",
+      "text": "Enforce 0px border-radius and flat elevation (box-shadow: none) on all rectangular UI surfaces—including navigation bars, inputs, buttons, and cards—separated by 1px solid #8c8c8c hairlines.",
+      "source": "extracted",
+      "confidence": 0.97,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r6",
+      "area": "layout",
+      "text": "Align spacing to the 4px base grid (--spacing: 0.25rem), using 0px 16px horizontal padding on CTA buttons and joined hairline-bordered cells for navigation bars and waitlist forms.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r7",
+      "area": "layout",
+      "text": "Use circular rounding (50% or pill) only for small registration dots, status indicators, and map markers—never for primary cards, inputs, or action buttons.",
+      "source": "extracted",
+      "confidence": 0.94,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r8",
+      "area": "imagery",
+      "text": "Present product outputs as clean, editable SVGs with crisp monochrome linework and selective #ffcf22 highlights inside a hairline frame marked by four outer #000000 corner dots.",
+      "source": "extracted",
+      "confidence": 0.94,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r9",
+      "area": "motion",
+      "text": "Keep interactive hover and control transitions within 150ms-200ms using ease-out or cubic-bezier(0.4, 0, 0.2, 1), and use 600ms-900ms with cubic-bezier(0.16, 1, 0.3, 1) only for showcased graphic transitions.",
+      "source": "extracted",
+      "confidence": 0.91,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r10",
+      "area": "logo",
+      "text": "Render the solid #000000 F13 geometric monogram centered inside a white #ffffff hairline-bordered square cell with generous clear space.",
+      "source": "extracted",
+      "confidence": 0.93,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r11",
+      "area": "voice",
+      "text": "Write terse, factual, engineering-grade copy with terminal periods on major headlines and zero exclamation marks, emphasizing editable SVG fidelity and real-world data accuracy.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r12",
+      "area": "voice",
+      "text": "Keep copy understated and literal: use 0 exclamation marks, avoid superlatives, and describe capabilities with plain verbs like 'builds' and 'generate'.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r13",
+      "area": "layout",
+      "text": "Render 0 bullet points, limit the subheadline to 1 sentence under 12 words, and apply at least 32px of internal card padding.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r14",
+      "area": "layout",
+      "text": "Set the card border-radius to 0px, set the CTA button border-radius to 0px, and frame the card with a 1px solid sharp-cornered border.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r15",
+      "area": "color",
+      "text": "Use neutral card colors (#FFFFFF or #F7F7F8 background and #111111 text) and apply the brand color exclusively to the CTA button fill.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    }
+  ],
+  "examples": [],
+  "audit": [
+    {
+      "kind": "drift",
+      "area": "color",
+      "finding": "Near-duplicate light gray surfaces (#f0f0f0 and #f5f5f5) split neutral container fills with barely perceptible contrast.",
+      "evidence": "Color cluster shows #f0f0f0 (background weight 0.499), #f5f5f5 (weight 0.272), and #ffffff (weight 0.120), backed by two CSS tokens only 5 RGB steps apart (--surface-active: #f0f0f0 and --surface-inset: #f5f5f5).",
+      "suggestion": "Consolidate tinted light panels onto #f0f0f0 against the #ffffff canvas and retire #f5f5f5 so surface hierarchy remains crisp and unmistakable."
+    },
+    {
+      "kind": "drift",
+      "area": "color",
+      "finding": "Untokenized dark charcoal #222222 appears in both backgrounds and text outside the defined monochrome CSS variables.",
+      "evidence": "#222222 accounts for 10.3% of measured background area and 4.5% of text length, while CSS variables only define --foreground: #000 (73.8% text) and --muted: #8c8c8c (21.7% text).",
+      "suggestion": "Map #222222 text to #000000 (--foreground) and either codify an explicit dark-surface variable or revert dark sections to the white and #f0f0f0 drafting palette."
+    },
+    {
+      "kind": "drift",
+      "area": "typography",
+      "finding": "Embedded SVG specimen text leaks stray fonts and sub-10px or fractional font sizes into page-level DOM measurements.",
+      "evidence": "Measured styles include Helvetica (0.3% weight) alongside saans (99.7%), plus micro and fractional sizes 4px (1.3%), 5px (0.9%), 6px (5.6%), 8px (0.5%), and 22.17px (0.4%).",
+      "suggestion": "Scope specimen SVG typography inside isolated viewBox frames so embedded graphic examples do not pollute global typography metrics or CSS inheritance."
+    },
+    {
+      "kind": "intentional",
+      "area": "layout",
+      "finding": "Sharp 0px corners, zero drop shadows, and 1px #8c8c8c hairlines establish a cohesive precision-drafting workspace aesthetic.",
+      "evidence": "Both measured CTA buttons use 0px radius, shadows array is empty ([]), 100% of measured borders are #8c8c8c, and circular radii (50% and 3.35544e+07px) are reserved for small markers and dots.",
+      "suggestion": "Preserve 0px rectangular geometry and flat hairline framing across all future documentation, API console, and web app components."
+    },
+    {
+      "kind": "intentional",
+      "area": "typography",
+      "finding": "Uniform regular weight (400) saans across headings, body, and buttons creates a disciplined Swiss-technical visual voice.",
+      "evidence": "Measured h1 (24px), h2 (24px), body (12px), and primary buttons (400 12px saans) all render at weight 400, distinguishing hierarchy through size and 0.24px heading tracking.",
+      "suggestion": "Keep weight 400 as the universal UI default and restrict --font-weight-medium (500) to dense tabular data only when necessary for scanability."
+    }
+  ],
+  "taste": [
+    {
+      "axis": "tone",
+      "choice": "a",
+      "label": "Calm",
+      "rule": "Keep copy understated and literal: use 0 exclamation marks, avoid superlatives, and describe capabilities with plain verbs like 'builds' and 'generate'."
+    },
+    {
+      "axis": "density",
+      "choice": "a",
+      "label": "Airy",
+      "rule": "Render 0 bullet points, limit the subheadline to 1 sentence under 12 words, and apply at least 32px of internal card padding."
+    },
+    {
+      "axis": "shape",
+      "choice": "b",
+      "label": "Crisp",
+      "rule": "Set the card border-radius to 0px, set the CTA button border-radius to 0px, and frame the card with a 1px solid sharp-cornered border."
+    },
+    {
+      "axis": "color",
+      "choice": "a",
+      "label": "Restrained",
+      "rule": "Use neutral card colors (#FFFFFF or #F7F7F8 background and #111111 text) and apply the brand color exclusively to the CTA button fill."
+    }
+  ],
+  "version": "1.0",
+  "parentVersion": null,
+  "createdAt": "2026-11-29T07:33:02.982Z"
+}

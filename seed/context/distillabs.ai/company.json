@@ -1,0 +1,353 @@
+{
+  "overview": {
+    "whatTheyDo": {
+      "text": "distil labs is a platform that fine-tunes task-specific small language models (SLMs) automatically from production traces, a short task description, or a handful of examples, allowing teams to replace general-purpose frontier LLMs on bounded tasks with smaller, cheaper, faster specialist models of equal or better accuracy.",
+      "source": "https://distillabs.ai/blog/does-base-model-accuracy-predict-fine-tuned-performance",
+      "confidence": 1
+    },
+    "category": {
+      "text": "Automated small language model (SLM) fine-tuning and knowledge distillation platform ('model factory').",
+      "source": "https://distillabs.ai/blog",
+      "confidence": 0.95
+    },
+    "mission": null,
+    "founded": null,
+    "headquarters": {
+      "text": "Berlin ('Built in Berlin').",
+      "source": "https://distillabs.ai/blog",
+      "confidence": 0.85
+    },
+    "stage": null
+  },
+  "products": [
+    {
+      "name": "distil labs Platform",
+      "description": "An automated post-training platform that takes production traces or a short task description and a handful of examples, generates synthetic training data, fine-tunes a task-specific small language model, and deploys it to an OpenAI-compatible endpoint.",
+      "features": [
+        "Automatic synthetic training data generation from production traces",
+        "Automated task-specific small language model fine-tuning",
+        "Deployment to an OpenAI-compatible endpoint",
+        "Setup in under 30 minutes with models typically ready within one to three days"
+      ],
+      "source": "https://distillabs.ai/blog/does-base-model-accuracy-predict-fine-tuned-performance"
+    },
+    {
+      "name": "Knowledge Distillation & Self-Hosted Packaging Pipeline",
+      "description": "Turns a few-shot learning prompt into a production-ready compact model by using a teacher LLM to generate in-domain synthetic examples, filtering and balancing the dataset, fine-tuning a student SLM, evaluating on a held-out dataset, and packaging it for customer runtimes.",
+      "features": [
+        "Few-shot learning prompt to production-ready small model workflow",
+        "Teacher LLM synthetic example generation with rigorous filtering and balancing",
+        "Evaluation on a held-out dataset",
+        "Packaging for vLLM, Ollama, on-prem racks, and edge devices"
+      ],
+      "source": "https://distillabs.ai/blog/distil-labs-benchmarking-the-platform"
+    },
+    {
+      "name": "Agent Distillation (with dltHub)",
+      "description": "An end-to-end trace-to-model package built with dltHub that ingests and standardizes raw agent traces and converts them into a smaller specialist model trained and hosted by distil labs to replace expensive general-purpose agents.",
+      "features": [
+        "Ingests and standardizes raw agent traces via dltHub verified sources",
+        "Pairs with dltHub's Agent Cost & Usage package to measure cost per model, per person, and per customer",
+        "Produces a hosted drop-in specialist endpoint with no scripts to write, pipelines to maintain, or inference to operate"
+      ],
+      "source": "https://distillabs.ai/blog/distil-labs-launches-agent-distillation-with-dlthub"
+    },
+    {
+      "name": "Autoresearch Agent Skill & CLI",
+      "description": "An installable agent skill that hands the training and evaluation loop to coding agents so they can autonomously iterate on small language models from production traces or labeled examples without a human in the loop.",
+      "features": [
+        "Installed via `distil skill install`",
+        "Allows coding agents to run iterative training loops within a set budget of training runs",
+        "Works from production traces or a handful of labeled examples"
+      ],
+      "source": "https://distillabs.ai/blog/autoresearch-with-distil-labs"
+    },
+    {
+      "name": "Synthetic Dataset Mutators (`synthgen`)",
+      "description": "Configuration controls in `config.yaml` that specify which scenarios synthetic training data covers and in what proportions.",
+      "features": [
+        "Configurable topic values and target distributions",
+        "Fixed and adaptive (`method: adaptive`) mutator modes with configurable update frequency",
+        "Built-in controls including `match_seed`, `complexity`, `length`, and `specificity`"
+      ],
+      "source": "https://distillabs.ai/blog/mutators-set-the-mix-of-your-synthetic-dataset"
+    }
+  ],
+  "pricing": {
+    "model": {
+      "text": "Inference pricing is calculated based on instance uptime rather than per token, contrasting with major cloud LLM providers.",
+      "source": "https://distillabs.ai/blog/how-knowunity-used-distil-labs-cut-llm-bill-68-percent",
+      "confidence": 0.85
+    },
+    "plans": [
+      {
+        "name": "Free Starter Training",
+        "price": "Free",
+        "includes": "Sign up on app.distillabs.ai/sign-up to train a small model for your own agent for free.",
+        "source": "https://distillabs.ai/blog/how-we-use-gradiums-phonon-to-chat-with-you-about-your-post-trained-small-model-use-case"
+      },
+      {
+        "name": "Third-party listed usage pricing (SourceForge)",
+        "price": "$0.04 per 1M tokens",
+        "includes": "Listed on SourceForge with Free Version Supported and Free Trial Not Supported.",
+        "source": "https://sourceforge.net/software/compare/Entry-Point-AI-vs-distil-labs"
+      }
+    ]
+  },
+  "customers": {
+    "idealCustomer": {
+      "text": "Engineering and product teams running narrow, high-volume tasks or agentic systems in production (such as classification, routing, tool calling, conversational support, or document processing) who want to replace expensive general-purpose frontier LLMs with faster, cheaper, private specialist models without needing in-house post-training expertise.",
+      "source": "https://distillabs.ai/blog/does-base-model-accuracy-predict-fine-tuned-performance",
+      "confidence": 0.95
+    },
+    "named": [
+      {
+        "name": "Knowunity",
+        "detail": "Berlin-based edtech startup serving tens of millions of students and hundreds of millions of monthly AI requests; used distil labs to replace LLM API calls for dynamic study-subject classification (serving >130 requests/sec in production), cutting inference costs by 68% while lifting accuracy from 81% to 93%, and later moved its revision-quiz generator to a post-trained NVIDIA Nemotron 3.5 Lightning model at roughly one-third the cost per quiz.",
+        "source": "https://distillabs.ai/blog/how-knowunity-used-distil-labs-cut-llm-bill-68-percent"
+      },
+      {
+        "name": "Rocketgraph",
+        "detail": "Graph analytics company founded in 2014; partnered with distil labs to fine-tune an IBM Granite 3.3 8B model specialized in translating user questions into Rocketgraph-compliant OpenCypher queries on IBM Power hardware, achieving ~85% of Llama 405B and Claude performance in a self-contained, private deployment.",
+        "source": "https://distillabs.ai/blog/distil-labs-enables-rocketgraphs-private-ai-on-ibm-power-with-small-language-models"
+      },
+      {
+        "name": "Octodet",
+        "detail": "Used the distil labs platform to accelerate the release of its cybersecurity-specialized language model, KINDI, enabling faster iterations with greater confidence.",
+        "source": "https://distillabs.ai/"
+      },
+      {
+        "name": "IBM Power",
+        "detail": "Featured homepage case study highlighting delivery of private, accurate AI ready for enterprise scale on IBM Power hardware.",
+        "source": "https://distillabs.ai/"
+      }
+    ],
+    "proofPoints": [
+      {
+        "text": "Displays the AICPA SOC 2 badge for service organizations on its website.",
+        "source": "https://distillabs.ai/blog/how-we-use-gradiums-phonon-to-chat-with-you-about-your-post-trained-small-model-use-case",
+        "confidence": 0.9
+      },
+      {
+        "text": "Knowunity's custom classification model scored 93% accuracy versus 81% for the API it replaced, while cutting inference costs by 68%.",
+        "source": "https://distillabs.ai/",
+        "confidence": 1
+      },
+      {
+        "text": "Production traffic served by distil labs for Knowunity reaches above 130 requests per second.",
+        "source": "https://distillabs.ai/blog/how-knowunity-used-distil-labs-cut-llm-bill-68-percent",
+        "confidence": 1
+      },
+      {
+        "text": "Knowunity's revision-quiz generator on post-trained NVIDIA Nemotron 3.5 Lightning (3B active parameters) passed all four review criteria on 65% of 114 production requests versus 39% for the incumbent frontier API, at about one-third the cost per quiz.",
+        "source": "https://distillabs.ai/blog",
+        "confidence": 1
+      },
+      {
+        "text": "Rocketgraph's fine-tuned IBM Granite 3.3 8B model achieved ~85% of the performance of Llama 405B and Claude on OpenCypher query generation while running privately on IBM Power hardware.",
+        "source": "https://distillabs.ai/blog/distil-labs-enables-rocketgraphs-private-ai-on-ibm-power-with-small-language-models",
+        "confidence": 1
+      },
+      {
+        "text": "Conversational customer support use case achieves under 700 ms latency and is 5x cheaper than GPT-4.1.",
+        "source": "https://distillabs.ai/",
+        "confidence": 0.95
+      },
+      {
+        "text": "Document processing use case achieves 0.98 accuracy on invoice decisions at 12x lower cost than GPT-5.6 Luna.",
+        "source": "https://distillabs.ai/",
+        "confidence": 0.95
+      },
+      {
+        "text": "Fine-tuned Liquid AI LFM2.5-350M reached 96-98% tool call equivalence across three benchmarks, matching or exceeding a 120B teacher model at 350M parameters.",
+        "source": "https://distillabs.ai/blog/fine-tuning-liquids-lfm25-accurate-tool-calling-at-350m-parameters",
+        "confidence": 1
+      },
+      {
+        "text": "A 1.7B specialist model trained from agent traces via Agent Distillation beat a 744B frontier model on its target task at 437x smaller size.",
+        "source": "https://distillabs.ai/blog/distil-labs-launches-agent-distillation-with-dlthub",
+        "confidence": 1
+      },
+      {
+        "text": "Featured endorsement from the NVIDIA GTC Berlin 2026 keynote: 'Having your own data is what makes you special. [...] We are very proud that we are working with distil labs.'",
+        "source": "https://distillabs.ai/",
+        "confidence": 0.95
+      }
+    ]
+  },
+  "positioning": {
+    "differentiators": [
+      {
+        "text": "Proprietary model ownership and defensibility: turns a company's harness and data into a custom specialist model no competitor can rent, with self-service retraining and no vendor dependency.",
+        "source": "https://distillabs.ai/",
+        "confidence": 1
+      },
+      {
+        "text": "Fully automated post-training requiring no prior post-training experience, with an auto-research agent that builds an initial model in 1 day and retrains in about 80 minutes.",
+        "source": "https://distillabs.ai/",
+        "confidence": 1
+      },
+      {
+        "text": "Roughly 80% lower cost and latency compared to general-purpose frontier LLMs while maintaining or exceeding accuracy on bounded tasks.",
+        "source": "https://distillabs.ai/blog/does-base-model-accuracy-predict-fine-tuned-performance",
+        "confidence": 0.95
+      },
+      {
+        "text": "Privacy and deployment flexibility: models can be served via OpenAI-compatible hosted endpoints or packaged for self-hosting on vLLM, Ollama, on-prem racks, IBM Power, edge devices, or laptops so sensitive data never leaves the organization.",
+        "source": "https://distillabs.ai/blog/distil-labs-benchmarking-the-platform",
+        "confidence": 0.95
+      },
+      {
+        "text": "Stability and control over weights: customers own the resulting open-weight model with no rate limits, deprecation notices, unexpected provider price changes, or silent model version drift.",
+        "source": "https://distillabs.ai/blog/knowunitys-quiz-generator-now-runs-on-a-post-trained-nvidia-nemotron",
+        "confidence": 0.95
+      },
+      {
+        "text": "Zero-plumbing trace-to-model pipeline via Agent Distillation with dltHub, converting raw production traces directly into hosted specialist endpoints.",
+        "source": "https://distillabs.ai/blog/distil-labs-launches-agent-distillation-with-dlthub",
+        "confidence": 0.95
+      }
+    ],
+    "competitors": [
+      {
+        "name": "General-purpose frontier LLM APIs (e.g., GPT-4.1, GPT-5.6 Luna, ChatGPT, Claude, GLM 5.3)",
+        "detail": "distil labs positions its fine-tuned specialist SLMs as drop-in replacements that match or beat frontier APIs on narrow, high-volume tasks at 5x to 12x lower cost (~80% savings), lower latency, full model ownership, and private on-prem deployment.",
+        "source": "https://distillabs.ai/"
+      },
+      {
+        "name": "Jev (TypeSafe)",
+        "detail": "Directly benchmarked against distil labs' fine-tuned 2B and 4B models on invoice-processing and WorkflowEvals benchmarks; distil labs' fine-tuned 4B scored 0.98 versus Jev's 0.79 at step 2a at lower cost while allowing customers to own and self-host the model so invoices never leave the building.",
+        "source": "https://distillabs.ai/blog/jev-or-a-fine-tuned-small-model-we-built-a-pipeline-with-both-to-see-the-real-difference"
+      },
+      {
+        "name": "Entry Point AI",
+        "detail": "Listed alongside distil labs in a head-to-head software comparison on SourceForge.",
+        "source": "https://sourceforge.net/software/compare/Entry-Point-AI-vs-distil-labs"
+      }
+    ],
+    "outsideView": [
+      {
+        "text": "SourceForge describes distil labs as optimizing AI workloads by replacing expensive frontier-model calls with custom small language models tuned to a specific task while maintaining the required quality bar.",
+        "source": "https://sourceforge.net/software/compare/Entry-Point-AI-vs-distil-labs",
+        "confidence": 0.9
+      },
+      {
+        "text": "SourceForge notes that the platform observes real production traffic, captures LLM traces, automatically builds evaluation sets, generates and validates synthetic training data, performs supervised fine-tuning and reinforcement learning, quantizes the model, and deploys an optimized OpenAI-compatible endpoint.",
+        "source": "https://sourceforge.net/software/compare/Entry-Point-AI-vs-distil-labs",
+        "confidence": 0.9
+      },
+      {
+        "text": "SourceForge highlights that distil labs automatically evaluates candidate models against the current model on accuracy, latency, and efficiency before teams scale traffic.",
+        "source": "https://sourceforge.net/software/compare/Entry-Point-AI-vs-distil-labs",
+        "confidence": 0.9
+      }
+    ]
+  },
+  "people": [
+    {
+      "name": "Jacek Golebiowski",
+      "role": "Co-founder and CTO",
+      "source": "https://distillabs.ai/blog/distil-labs-launches-agent-distillation-with-dlthub"
+    },
+    {
+      "name": "Vineeth",
+      "role": "Founders Associate",
+      "source": "https://distillabs.ai/blog/how-we-use-gradiums-phonon-to-chat-with-you-about-your-post-trained-small-model-use-case"
+    }
+  ],
+  "messaging": {
+    "pillars": [
+      {
+        "title": "Differentiation Through Model Ownership",
+        "message": "Your harness and data become a custom specialist model no competitor can rent, with self-service retraining and no vendor dependency.",
+        "source": "https://distillabs.ai/"
+      },
+      {
+        "title": "Frontier Quality at Small-Model Economics",
+        "message": "Swap general-purpose frontier LLMs in agentic and high-volume workflows for task-specific small models that deliver equal-or-better accuracy at ~80% lower cost and lower latency.",
+        "source": "https://distillabs.ai/blog/does-base-model-accuracy-predict-fine-tuned-performance"
+      },
+      {
+        "title": "Automated, Fast Post-Training",
+        "message": "Automate the hard parts of synthetic data generation, curation, training, and evaluation—no post-training experience needed, with an auto-research agent building a first model in 1 day and retraining in ~80 minutes.",
+        "source": "https://distillabs.ai/"
+      },
+      {
+        "title": "Private AI Ready for Any Runtime",
+        "message": "Ship compact specialist models anywhere—hosted OpenAI-compatible endpoints, vLLM, Ollama, on-prem racks, IBM Power, edge devices, or laptops—without sending sensitive data to third-party APIs.",
+        "source": "https://distillabs.ai/blog/distil-labs-benchmarking-the-platform"
+      }
+    ],
+    "wordsTheyUse": [
+      "model factory",
+      "specialist model",
+      "task-specific small language models",
+      "SLM",
+      "knowledge distillation",
+      "teacher model",
+      "student",
+      "synthetic data",
+      "production traces",
+      "bounded tasks",
+      "post-training",
+      "auto-research agent",
+      "OpenAI-compatible endpoint",
+      "mutators",
+      "self-service retraining"
+    ],
+    "wordsTheyAvoid": [
+      "AGI",
+      "revolutionary",
+      "magical",
+      "game-changing",
+      "disruptive",
+      "synergy",
+      "next-gen",
+      "all-in-one AI"
+    ],
+    "claims": [
+      {
+        "text": "The fastest model factory in the West.",
+        "source": "https://distillabs.ai/blog",
+        "confidence": 1
+      },
+      {
+        "text": "An auto-research agent builds your first model in 1 day, and a retrain takes about 80 minutes.",
+        "source": "https://distillabs.ai/",
+        "confidence": 1
+      },
+      {
+        "text": "distil labs trains task-specific small language models that are cheaper and faster per request than general-purpose LLMs, with equal-or-better accuracy on bounded tasks.",
+        "source": "https://distillabs.ai/blog/distil-labs-launches-agent-distillation-with-dlthub",
+        "confidence": 1
+      },
+      {
+        "text": "Teams swap general-purpose LLMs in agentic systems for purpose-built small models with the same quality on narrow tasks at around 80% lower cost and latency.",
+        "source": "https://distillabs.ai/blog/does-base-model-accuracy-predict-fine-tuned-performance",
+        "confidence": 1
+      },
+      {
+        "text": "Setup takes under 30 minutes and the model is usually ready within one to three days.",
+        "source": "https://distillabs.ai/blog/does-base-model-accuracy-predict-fine-tuned-performance",
+        "confidence": 1
+      },
+      {
+        "text": "Fine-tuning matters more than base-model leaderboard results.",
+        "source": "https://distillabs.ai/blog/does-base-model-accuracy-predict-fine-tuned-performance",
+        "confidence": 0.95
+      }
+    ]
+  },
+  "openQuestions": [
+    "When was distil labs founded, and what is its legal entity name and structure?",
+    "Who is the CEO, and who are the other co-founders and leadership team members beyond Co-founder & CTO Jacek Golebiowski?",
+    "What is distil labs' funding stage, total capital raised, investor list, and current employee headcount?",
+    "Does distil labs have an explicit company mission or vision statement?",
+    "What are the current official pricing tiers, enterprise licensing terms, and how does the instance-uptime pricing noted in the Knowunity case study relate to the $0.04 per 1M tokens rate listed on SourceForge?",
+    "What specific AICPA SOC 2 scope and type (Type I vs. Type II), GDPR compliance commitments, data retention guarantees, and enterprise SLAs does distil labs provide?",
+    "Which base model families, parameter sizes, context limits, and enterprise deployment options (e.g., private VPC peering vs. hosted vs. on-prem) are officially supported out of the box?",
+    "How does distil labs position against direct fine-tuning and distillation competitors (such as Entry Point AI or other SLM fine-tuning platforms) beyond frontier LLM APIs and Jev?",
+    "What is distil labs' sales and customer support motion (pure self-serve PLG vs. sales-assisted enterprise onboarding)?",
+    "What independent customer reviews, press coverage, or analyst assessments exist outside the single SourceForge comparison page?"
+  ]
+}

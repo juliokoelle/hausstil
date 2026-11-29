@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 378" width="640" height="378" role="img" aria-labelledby="dv4f8a88-t dv4f8a88-d" font-family="Saans, 'Helvetica Neue', Helvetica, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dv4f8a88-t">Raycast product features</title>
+<desc id="dv4f8a88-d">Network diagram: Raycast product features. 5 nodes, 4 links. Raycast includes Raycast AI; Raycast includes Extensions API; Raycast includes Raycast Notes; Raycast includes Private Store.</desc>
+<rect width="640" height="378" fill="#ffffff" data-role="background"/>
+<!--Title--><g data-part="title" data-role="title"><title>Title</title>
+<text x="320" y="31.4" font-size="15" font-weight="500" fill="#000000" text-anchor="middle" data-role="title">Raycast product features</text>
+</g>
+<!--Legend--><g data-part="legend" data-role="legend"><title>Legend</title>
+<!--Legend: includes--><g data-part="legend-1" data-role="legend"><title>Legend: includes</title>
+<line x1="290.05" y1="54" x2="304.05" y2="54" stroke="#000000" stroke-width="1.5"/>
+<text x="309.05" y="57.96" font-size="11" fill="#000000" data-role="legend">includes</text>
+</g>
+</g>
+<g transform="translate(131.24 73.03)"><g><!--Raycast includes Raycast AI--><g data-part="raycast.raycast-ai"><title>Raycast includes Raycast AI</title>
+<path d="M141.51 142.37L106.2 142.4" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Raycast includes Extensions API--><g data-part="raycast.extensions-api"><title>Raycast includes Extensions API</title>
+<path d="M171.83 126.34L175.09 63.19" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Raycast includes Raycast Notes--><g data-part="raycast.raycast-notes"><title>Raycast includes Raycast Notes</title>
+<path d="M200.51 142.33L236.31 142.32" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Raycast includes Private Store--><g data-part="raycast.private-store"><title>Raycast includes Private Store</title>
+<path d="M171.85 158.34L175.19 221.74" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g></g><!--Raycast--><g data-part="raycast"><title>Raycast</title><rect x="141.51" y="126.34" width="59" height="32" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="171.01" y="146.3" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Raycast</text></g><!--Raycast AI (Completes tasks with local files)--><g data-part="raycast-ai"><title>Raycast AI (Completes tasks with local files)</title><rect x="0" y="112.95" width="102" height="59" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="51" y="133.42" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Raycast AI</text><text x="51" y="146.42" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">Completes tasks</text><text x="51" y="159.42" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">with local files</text></g><!--Extensions API (Native tools in React and TypeScript)--><g data-part="extensions-api"><title>Extensions API (Native tools in React and TypeScript)</title><rect x="116.82" y="0" width="120" height="59" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="176.82" y="20.47" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Extensions API</text><text x="176.82" y="33.47" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">Native tools in React</text><text x="176.82" y="46.47" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">and TypeScript</text></g><!--Raycast Notes (Captures quick thoughts and checklists)--><g data-part="raycast-notes"><title>Raycast Notes (Captures quick thoughts and checklists)</title><rect x="240.51" y="112.81" width="137" height="59" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="309.01" y="133.27" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Raycast Notes</text><text x="309.01" y="146.27" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">Captures quick</text><text x="309.01" y="159.27" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">thoughts and checklists</text></g><!--Private Store (Shares internal extensions across teams)--><g data-part="private-store"><title>Private Store (Shares internal extensions across teams)</title><rect x="106.97" y="225.93" width="140" height="59" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="176.97" y="246.4" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Private Store</text><text x="176.97" y="259.4" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">Shares internal</text><text x="176.97" y="272.4" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">extensions across teams</text></g><!--Raycast includes Raycast AI--><g data-part="raycast.raycast-ai"><title>Raycast includes Raycast AI</title>
+<path d="M102 142.41L109 139.65L109 145.15Z" fill="#000000"/>
+</g><!--Raycast includes Extensions API--><g data-part="raycast.extensions-api"><title>Raycast includes Extensions API</title>
+<path d="M175.3 59L177.69 66.13L172.2 65.85Z" fill="#000000"/>
+</g><!--Raycast includes Raycast Notes--><g data-part="raycast.raycast-notes"><title>Raycast includes Raycast Notes</title>
+<path d="M240.51 142.32L233.51 145.07L233.51 139.57Z" fill="#000000"/>
+</g><!--Raycast includes Private Store--><g data-part="raycast.private-store"><title>Raycast includes Private Store</title>
+<path d="M175.41 225.93L172.3 219.08L177.79 218.8Z" fill="#000000"/>
+</g></g>
+</svg>

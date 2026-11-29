@@ -1,0 +1,399 @@
+{
+  "identity": {
+    "slug": "paypal",
+    "name": "PayPal",
+    "oneLine": "Global digital wallet and payments platform for everyday shopping, transfers, rewards, and merchant checkout.",
+    "audience": "Everyday consumers sending money, shopping online or in stores, earning rewards, and managing savings or crypto, alongside merchants, platforms, enterprises, and developers integrating payment APIs and checkout flows.",
+    "sourceUrl": "https://www.paypal.com/",
+    "extends": null
+  },
+  "tokens": {
+    "colors": [
+      {
+        "hex": "#000000",
+        "name": "Ink Black",
+        "role": "primary",
+        "usage": "Monochrome PayPal wordmark, primary headings, and high-emphasis diagnostic labels on light backgrounds.",
+        "source": "site"
+      },
+      {
+        "hex": "#0066ff",
+        "name": "Action Blue",
+        "role": "accent",
+        "usage": "Underlined inline links and interactive help actions such as 'Submit feedback'.",
+        "source": "site"
+      },
+      {
+        "hex": "#ffffff",
+        "name": "Canvas White",
+        "role": "background",
+        "usage": "Full-bleed page canvas and primary background surface.",
+        "source": "site"
+      },
+      {
+        "hex": "#f5f5f5",
+        "name": "Soft Tint",
+        "role": "surface",
+        "usage": "Flat neutral fill for contained utility, status, and security-challenge cards.",
+        "source": "site"
+      },
+      {
+        "hex": "#666666",
+        "name": "Muted Slate",
+        "role": "muted",
+        "usage": "Secondary status messages, helper prompts, and supporting microcopy.",
+        "source": "site"
+      },
+      {
+        "hex": "#cccccc",
+        "name": "Hairline Gray",
+        "role": "border",
+        "usage": "Subtle 1px borders framing neutral status panels and containers.",
+        "source": "site"
+      }
+    ],
+    "typography": {
+      "families": [
+        {
+          "name": "system-ui",
+          "role": "heading",
+          "fallback": "-apple-system, BlinkMacSystemFont, \"Helvetica Neue\", Arial, sans-serif"
+        },
+        {
+          "name": "system-ui",
+          "role": "body",
+          "fallback": "-apple-system, BlinkMacSystemFont, \"Helvetica Neue\", Arial, sans-serif"
+        }
+      ],
+      "scale": [
+        {
+          "name": "display",
+          "sizePx": 40,
+          "weight": 700,
+          "lineHeight": 1.15,
+          "letterSpacing": "-0.025em"
+        },
+        {
+          "name": "h1",
+          "sizePx": 26,
+          "weight": 700,
+          "lineHeight": 1.2,
+          "letterSpacing": "-0.02em"
+        },
+        {
+          "name": "h2",
+          "sizePx": 20,
+          "weight": 600,
+          "lineHeight": 1.3,
+          "letterSpacing": "-0.01em"
+        },
+        {
+          "name": "h3",
+          "sizePx": 16,
+          "weight": 600,
+          "lineHeight": 1.35,
+          "letterSpacing": "0em"
+        },
+        {
+          "name": "body",
+          "sizePx": 15,
+          "weight": 400,
+          "lineHeight": 1.45,
+          "letterSpacing": "0em"
+        },
+        {
+          "name": "small",
+          "sizePx": 13,
+          "weight": 400,
+          "lineHeight": 1.4,
+          "letterSpacing": "0em"
+        },
+        {
+          "name": "caption",
+          "sizePx": 12,
+          "weight": 600,
+          "lineHeight": 1.35,
+          "letterSpacing": "0em"
+        }
+      ]
+    },
+    "spacing": {
+      "basePx": 8,
+      "scale": [
+        4,
+        8,
+        12,
+        16,
+        24,
+        32,
+        48,
+        64
+      ]
+    },
+    "radii": {
+      "smallPx": 4,
+      "mediumPx": 8,
+      "largePx": 12,
+      "pill": false
+    },
+    "gradients": [],
+    "material": {
+      "glass": false,
+      "grain": false
+    },
+    "motion": {
+      "easing": [
+        {
+          "name": "standard",
+          "value": "cubic-bezier(0.2, 0, 0, 1)"
+        }
+      ],
+      "durationsMs": [
+        {
+          "name": "fast",
+          "ms": 150
+        },
+        {
+          "name": "base",
+          "ms": 250
+        }
+      ],
+      "principle": "Motion should remain minimal, crisp, and utilitarian; no CSS motion tokens were measurable from the blocked page capture."
+    }
+  },
+  "assets": {
+    "logos": [],
+    "mascot": {
+      "name": "Palo",
+      "personality": "Ready when you are—direct, steady, and built to move your money forward without getting in the way.",
+      "images": [
+        {
+          "expression": "main",
+          "path": "brand/mascot/candidates/r1-1.png"
+        }
+      ]
+    },
+    "imagery": [
+      "Keep authentication, error, and security-challenge screens strictly illustration-free, relying on `#ffffff` whitespace, the solid `#000000` PayPal wordmark, and a single flat `#f5f5f5` container.",
+      "Avoid frosted glass, surface grain, gradients, or heavy drop shadows on system surfaces to maintain high contrast and immediate legibility.",
+      "Do not fabricate marketing photography, card art, or partner merchant tiles (such as Adidas, Sony, or Instacart referenced in site copy) from this capture alone; source marketing visuals from an unblocked site capture or official PayPal asset library."
+    ]
+  },
+  "voice": {
+    "traits": [
+      "Direct",
+      "Reassuring",
+      "Action-oriented",
+      "Accessible",
+      "Pragmatic"
+    ],
+    "do": [
+      "Lead consumer copy with short, punchy verbs and immediate utility ('Send in seconds.', 'Tap to pay in stores', 'Request money easily.').",
+      "State concrete numbers, reward rates, and zero-fee guarantees up front ('3% cash back', '5% on purchases', '$0 down', 'No late fees').",
+      "Pair payment, savings, and crypto features with plain-language security and privacy assurances ('encrypted', 'FDIC insured', 'we don’t share your full financial info').",
+      "Attach clean numeric disclosure references to promotional rates, credit terms, and eligibility claims.",
+      "Shift to concise, capability-driven technical phrasing on developer surfaces ('APIs & SDKs', 'Quick start guides', 'Webhook events')."
+    ],
+    "dont": [
+      "Don't obscure fees, installment cadence, or credit-score impact behind vague marketing language.",
+      "Don't use heavy banking jargon where everyday consumer phrasing is clearer ('Paid every two weeks', 'do-it-all digital wallet').",
+      "Don't introduce higher-trust products like crypto or financing without immediately reinforcing privacy and user control.",
+      "Don't leave error or security states opaque; keep system text factual and pair it with a clear recovery or support path."
+    ],
+    "examples": [
+      "Send in seconds.",
+      "Your payments are encrypted and we don’t share your full financial info",
+      "It’s your do-it-all digital wallet. Load up on offers before you shop. Track your packages. And manage it all on the go.",
+      "Build powerful payment experiences with PayPal APIs, SDKs, and integration guides."
+    ]
+  },
+  "rules": [
+    {
+      "id": "r1",
+      "area": "logo",
+      "text": "Display the solid `#000000` geometric 'PayPal' wordmark centered on a `#ffffff` light background with at least 32px clear space above and 40px below before the primary heading.",
+      "source": "extracted",
+      "confidence": 0.85,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r2",
+      "area": "color",
+      "text": "Use `#ffffff` for the primary page canvas and `#000000` for headings and primary foreground ink, pairing neutral utility cards with a `#f5f5f5` fill and 1px `#cccccc` border.",
+      "source": "extracted",
+      "confidence": 0.75,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r3",
+      "area": "color",
+      "text": "Style inline links and interactive help actions in `#0066ff` with a visible underline, and use `#666666` for secondary status messages and helper captions.",
+      "source": "extracted",
+      "confidence": 0.7,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r4",
+      "area": "typography",
+      "text": "Set UI copy in a clean neo-grotesque sans-serif stack (`system-ui, -apple-system, BlinkMacSystemFont, \"Helvetica Neue\", Arial, sans-serif`) with 26px/700 headings (line-height 1.2) and 15px/400 body text (line-height 1.45) until unblocked webfont CSS is measured.",
+      "source": "extracted",
+      "confidence": 0.4,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r5",
+      "area": "layout",
+      "text": "Center focused utility and security flows in a narrow single column (~340px container width) using an 8px spacing scale, 8px border-radius on cards, and flat elevation with zero shadows.",
+      "source": "extracted",
+      "confidence": 0.55,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r6",
+      "area": "motion",
+      "text": "Use restrained transitions (`150ms` fast, `250ms` base, `cubic-bezier(0.2, 0, 0, 1)`) and re-verify against live CSS once an unblocked capture is available.",
+      "source": "extracted",
+      "confidence": 0.3,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r7",
+      "area": "voice",
+      "text": "Open consumer feature blocks with imperative or fragment headlines under 10 words focused on speed or simplicity (e.g., 'Send in seconds.', 'With $0 down.').",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r8",
+      "area": "voice",
+      "text": "Quantify consumer benefits with explicit figures and fee terms ('3% cash back', '1.5%', 'No sign-up fees or late fees') accompanied by numbered footnote markers for legal disclosures.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r9",
+      "area": "voice",
+      "text": "Include explicit encryption, privacy, or institutional safeguards whenever promoting digital wallet, savings, or cryptocurrency features.",
+      "source": "extracted",
+      "confidence": 0.9,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r10",
+      "area": "voice",
+      "text": "Structure developer documentation around action-led navigation labels and concise capability summaries without consumer promotional phrasing.",
+      "source": "extracted",
+      "confidence": 0.9,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r11",
+      "area": "general",
+      "text": "Treat visual tokens in this file as verified only for PayPal's minimal system/interstitial chrome; obtain an unblocked `paypal.com` CSS capture or official internal guidelines before generating full marketing layouts.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r12",
+      "area": "voice",
+      "text": "Lead headlines and CTAs with strong action verbs and active voice; use confident, high-energy phrasing with zero hedging words.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r13",
+      "area": "layout",
+      "text": "Render exactly 1 headline, 1 subcopy under 12 words, 1 CTA button, 0 bullet points, and at least 32px internal card padding.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r14",
+      "area": "layout",
+      "text": "Set card container border-radius to 0px and CTA button border-radius to 2px, maintaining strict geometric edges throughout.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r15",
+      "area": "color",
+      "text": "Use #FFFFFF or #F7F9FA for the card background with #111827 text, and apply PayPal brand blue (#003087 or #0070BA) exclusively to the CTA button fill.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    }
+  ],
+  "examples": [],
+  "audit": [
+    {
+      "kind": "conflict",
+      "area": "general",
+      "finding": "The live homepage capture was intercepted by a bot-protection block screen, preventing automated measurement of production marketing styles.",
+      "evidence": "Measured styles returned empty collections across all properties (`colors: {background:[], text:[], border:[]}`, `fonts: {family:[], headings:[], body:null}`, `fontSizes: []`, `radii: []`, `buttons: []`, `cssVariables: {}`), and the 1440x900 screenshot renders 'You have been blocked. We couldn’t load the security challenge.'",
+      "suggestion": "Re-run style extraction from an allowlisted browser session on `paypal.com` and `developer.paypal.com`, or supply internal brand files to capture the full marketing color palette, buttons, and typography."
+    },
+    {
+      "kind": "intentional",
+      "area": "logo",
+      "finding": "PayPal preserves its crisp monochrome black wordmark and uncluttered light-mode hierarchy even on fallback security interstitials.",
+      "evidence": "The screenshot displays the bold `#000000` 'PayPal' wordmark centered on a `#ffffff` background above a single `#f5f5f5` card framed by a `#cccccc` border.",
+      "suggestion": "Maintain this clean, high-contrast monochrome structure across all authentication and security screens to reinforce immediate brand recognition."
+    },
+    {
+      "kind": "drift",
+      "area": "typography",
+      "finding": "No branded webfont was loaded or measured on the security-challenge screen, leaving headings and metadata in fallback system sans-serif typography.",
+      "evidence": "`measured.fonts` returned `family: []`, `headings: []`, and `body: null`, and the captured screen renders 'You have been blocked.' and the diagnostic ID in generic system sans-serif.",
+      "suggestion": "Decide whether fallback system fonts are an intentional resilience measure for blocked/offline pages or whether a subsetted brand display font should be inlined for headings."
+    },
+    {
+      "kind": "intentional",
+      "area": "voice",
+      "finding": "PayPal maintains a disciplined dual-register copy system across consumer wallet pages and developer documentation.",
+      "evidence": "`paypal.com` uses concise benefit-first imperatives ('Send in seconds.', 'Request money easily.', 'No late fees.') while `developer.paypal.com` uses structured technical phrasing ('Build powerful payment experiences with PayPal APIs, SDKs, and integration guides.').",
+      "suggestion": "Document both consumer and developer registers side by side in the brand system so agents apply the right level of warmth and technical precision per surface."
+    },
+    {
+      "kind": "conflict",
+      "area": "voice",
+      "finding": "Reassuring consumer trust messaging contrasts with the abrupt, low-guidance UX of the security-block screen and external support sentiment.",
+      "evidence": "Site copy emphasizes 'peace of mind' and effortless usability, whereas the captured error screen states only 'You have been blocked.' and 'We couldn’t load the security challenge.' above a small 'Submit feedback' link and raw reference ID (`ID: 0d2d4002-7895-9898-317b-d1582f2de9d8`), echoing external Trustpilot reviews citing unhelpful support.",
+      "suggestion": "Rewrite security-block microcopy to match PayPal's pragmatic, reassuring voice with clear recovery steps (retry action, browser troubleshooting tips, and a direct Help Center link)."
+    }
+  ],
+  "taste": [
+    {
+      "axis": "tone",
+      "choice": "b",
+      "label": "Bold",
+      "rule": "Lead headlines and CTAs with strong action verbs and active voice; use confident, high-energy phrasing with zero hedging words."
+    },
+    {
+      "axis": "density",
+      "choice": "a",
+      "label": "Airy",
+      "rule": "Render exactly 1 headline, 1 subcopy under 12 words, 1 CTA button, 0 bullet points, and at least 32px internal card padding."
+    },
+    {
+      "axis": "shape",
+      "choice": "b",
+      "label": "Crisp",
+      "rule": "Set card container border-radius to 0px and CTA button border-radius to 2px, maintaining strict geometric edges throughout."
+    },
+    {
+      "axis": "color",
+      "choice": "a",
+      "label": "Restrained",
+      "rule": "Use #FFFFFF or #F7F9FA for the card background with #111827 text, and apply PayPal brand blue (#003087 or #0070BA) exclusively to the CTA button fill."
+    }
+  ],
+  "version": "1.0",
+  "parentVersion": null,
+  "createdAt": "2026-11-29T07:33:03.536Z"
+}

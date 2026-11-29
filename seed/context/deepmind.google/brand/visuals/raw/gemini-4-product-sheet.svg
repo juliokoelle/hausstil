@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 373" width="640" height="373" role="img" aria-labelledby="dv4483d1-t dv4483d1-d" font-family="Saans, 'Helvetica Neue', Helvetica, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dv4483d1-t">Gemini 4 product features</title>
+<desc id="dv4483d1-d">Network diagram: Gemini 4 product features. 5 nodes, 4 links. Gemini 4 includes Gemini 4 Argon; Gemini 4 extends to Argon for Robotics; Gemini 4 includes Gemini 4 Carbon; Gemini 4 includes Model safety.</desc>
+<rect width="640" height="373" fill="#ffffff" data-role="background"/>
+<!--Title--><g data-part="title" data-role="title"><title>Title</title>
+<text x="320" y="31.4" font-size="15" font-weight="500" fill="#000000" text-anchor="middle" data-role="title">Gemini 4 product features</text>
+</g>
+<!--Subtitle--><g data-part="subtitle" data-role="caption"><title>Subtitle</title>
+<text x="320" y="47.36" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">Features connect to Gemini 4</text>
+</g>
+<g transform="translate(89.14 64.4)"><g><!--Gemini 4 includes Gemini 4 Argon--><g data-part="gemini-4.gemini-4-argon"><title>Gemini 4 includes Gemini 4 Argon</title>
+<path d="M233.15 150.81L232.45 182.01M232.1 198.01L231.5 225.01" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Gemini 4 extends to Argon for Robotics--><g data-part="gemini-4.argon-for-robotics"><title>Gemini 4 extends to Argon for Robotics</title>
+<path d="M201 135.02L122.2 135.53" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Gemini 4 includes Gemini 4 Carbon--><g data-part="gemini-4.gemini-4-carbon"><title>Gemini 4 includes Gemini 4 Carbon</title>
+<path d="M233.07 118.81L232.31 90.41M231.88 74.41L231.23 50.2" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Gemini 4 includes Model safety--><g data-part="gemini-4.model-safety"><title>Gemini 4 includes Model safety</title>
+<path d="M266 134.97L272.62 135M319.62 135.23L333.52 135.29" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g></g><!--Gemini 4--><g data-part="gemini-4"><title>Gemini 4</title><rect x="201" y="118.81" width="65" height="32" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="233.5" y="138.78" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Gemini 4</text></g><!--Gemini 4 Argon (Frontier intelligence for hard problems)--><g data-part="gemini-4-argon"><title>Gemini 4 Argon (Frontier intelligence for hard problems)</title><rect x="171.76" y="229.21" width="118" height="59" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="230.76" y="249.67" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Gemini 4 Argon</text><text x="230.76" y="262.67" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">Frontier intelligence</text><text x="230.76" y="275.67" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">for hard problems</text></g><!--Argon for Robotics (Extends intelligence into robotics)--><g data-part="argon-for-robotics"><title>Argon for Robotics (Extends intelligence into robotics)</title><rect x="0" y="106.43" width="118" height="59" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="59" y="126.9" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Argon for Robotics</text><text x="59" y="139.9" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">Extends intelligence</text><text x="59" y="152.9" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">into robotics</text></g><!--Gemini 4 Carbon (Next-era frontier model)--><g data-part="gemini-4-carbon"><title>Gemini 4 Carbon (Next-era frontier model)</title><rect x="163" y="0" width="135" height="46" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="230.5" y="20.47" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Gemini 4 Carbon</text><text x="230.5" y="33.47" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">Next-era frontier model</text></g><!--Model safety (Dedicated safety and security practices)--><g data-part="model-safety"><title>Model safety (Dedicated safety and security practices)</title><rect x="337.72" y="106.11" width="124" height="59" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="399.72" y="126.58" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Model safety</text><text x="399.72" y="139.58" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">Dedicated safety and</text><text x="399.72" y="152.58" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">security practices</text></g><!--Gemini 4 includes Gemini 4 Argon--><g data-part="gemini-4.gemini-4-argon"><title>Gemini 4 includes Gemini 4 Argon</title>
+<path d="M231.41 229.21L228.82 222.15L234.31 222.27Z" fill="#000000"/>
+</g><!--Gemini 4 extends to Argon for Robotics--><g data-part="gemini-4.argon-for-robotics"><title>Gemini 4 extends to Argon for Robotics</title>
+<path d="M118 135.55L124.98 132.76L125.02 138.26Z" fill="#000000"/>
+</g><!--Gemini 4 includes Gemini 4 Carbon--><g data-part="gemini-4.gemini-4-carbon"><title>Gemini 4 includes Gemini 4 Carbon</title>
+<path d="M231.12 46L234.05 52.92L228.55 53.07Z" fill="#000000"/>
+</g><!--Gemini 4 includes Model safety--><g data-part="gemini-4.model-safety"><title>Gemini 4 includes Model safety</title>
+<path d="M337.72 135.31L330.71 138.03L330.73 132.53Z" fill="#000000"/>
+</g><!--Gemini 4 includes Gemini 4 Argon--><g data-part="gemini-4.gemini-4-argon" data-role="label"><title>Gemini 4 includes Gemini 4 Argon</title>
+<text x="232.28" y="193.98" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">includes</text>
+</g><!--Gemini 4 extends to Argon for Robotics--><g data-part="gemini-4.argon-for-robotics" data-role="label"><title>Gemini 4 extends to Argon for Robotics</title>
+<text x="159.43" y="129.08" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">extends to</text>
+</g><!--Gemini 4 includes Gemini 4 Carbon--><g data-part="gemini-4.gemini-4-carbon" data-role="label"><title>Gemini 4 includes Gemini 4 Carbon</title>
+<text x="232.09" y="86.37" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">includes</text>
+</g><!--Gemini 4 includes Model safety--><g data-part="gemini-4.model-safety" data-role="label"><title>Gemini 4 includes Model safety</title>
+<text x="296.12" y="139.08" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">includes</text>
+</g></g>
+</svg>

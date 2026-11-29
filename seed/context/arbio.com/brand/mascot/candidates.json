@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Aro",
+    "concept": "A soft-cornered little standing house character born directly from the pitched-roof silhouette of the capital A in Arbio's wordmark.",
+    "why": "The Arbio wordmark already hides a distinctive flat-peaked gable house inside its first letter, making Aro an unmistakable visual extension of the brand rather than an added decoration. Its calm, airy proportions echo the 20px-rounded UI cards and sunlit European apartments Arbio manages for owners and travelers across Europe.",
+    "personality": "Aro keeps every apartment guest-ready and every revenue forecast clear, welcoming people in without ever getting in the way.",
+    "form": "A standing house silhouette with straight vertical sides rising into an angled pitched roof with a flat ridge, generous rounded corners throughout, and two short rounded legs parted by a small arch underneath. Its width roughly matches its height for a steady, compact outline. One small rounded pill-shaped chimney sits slightly off-center on the right roof slope.",
+    "rendering": "Crisp flat 2D vector illustration with solid, opaque matte fills, zero gradients, zero outlines, no surface grain, and uniform shadowless light matching Arbio's stark typographic interface.",
+    "face": "Two calm, wide-set vertical pill eyes centered quietly on the front facade, with no mouth.",
+    "colors": "Pure White (#ffffff) for the main house body, Deep Ink (#121212) for the vertical pill eyes, Graphite Control (#2f2f2f) for the short rounded lower legs, and Lime Highlight (#ddf299) used sparsely on the small chimney cap.",
+    "id": "r1-1",
+    "round": 1,
+    "createdAt": "2026-11-28T23:25:11.123Z",
+    "file": "brand/mascot/candidates/r1-1.png",
+    "raw": "brand/mascot/candidates/r1-1.raw.jpg"
+  },
+  {
+    "name": "Kleo",
+    "concept": "A softly rounded European apartment key character representing seamless check-ins and full-service property care.",
+    "why": "Managing vacation rentals and handing over reliable, home-like stays across Europe centers on a single universal object: the apartment key. Kleo turns that everyday hospitality symbol into a calm, tactile companion for Arbio's free AI chat portal, owner dashboards, and guest touchpoints.",
+    "personality": "Direct, dependable, and always prepared, Kleo handles the operational details behind every stay so owners earn more and guests feel right at home.",
+    "form": "An upright key built from a large, thick rounded-square head making up two-thirds of its height and a short, sturdy shaft centered below with two neat rounded notches along its right side. A small circular hole sits near the upper center of the head. A slender rounded key loop passes neatly through the top opening.",
+    "rendering": "Soft 3D sculptural render resembling smooth, unglazed European plaster and matte porcelain, completely free of glass, gloss, or grain, lit by gentle diffuse daylight that softly defines the rounded bevels with no cast shadows.",
+    "face": "Two quiet, upward-curved arc eyes inlaid cleanly across the middle of the key head, with no mouth.",
+    "colors": "Pure White (#ffffff) for the rounded-square plaster head with soft Muted Ash (#939393) daylight shading along the lower bevel, Deep Ink (#121212) for the curved arc eyes, Graphite Control (#2f2f2f) for the notched lower shaft, and Lime Highlight (#ddf299) exclusively on the slender top key loop.",
+    "id": "r1-2",
+    "round": 1,
+    "createdAt": "2026-11-28T23:25:11.124Z",
+    "file": "brand/mascot/candidates/r1-2.png",
+    "raw": "brand/mascot/candidates/r1-2.raw.jpg"
+  },
+  {
+    "name": "Mina",
+    "concept": "A calm, perched European house martin inspired by the migratory birds that return reliably to sunlit eaves and plaster homes across Europe.",
+    "why": "European house martins naturally wear Arbio's stark monochrome contrast while symbolizing effortless travel, trustworthy homing instincts, and an elevated view over every property in a portfolio. Mina balances Arbio's data-driven AI revenue management with the warm, airy hospitality guests expect from a thoughtfully run European apartment.",
+    "personality": "Observant and effortlessly composed, Mina spots booking patterns early and guides every guest smoothly to a comfortable stay.",
+    "form": "A plump perched bird formed as a single continuous upright oval, with a round head flowing smoothly into a full rounded chest, a short gently forked tail tucked downward, and no protruding legs. Its height is slightly greater than its width to keep the silhouette tight and legible at small sizes. One smooth folded wing curves cleanly along the side of its body.",
+    "rendering": "Flat-blocked 2.5D editorial graphic illustration built from crisp, unoutlined matte color planes that suggest subtle volume through restrained tonal layering alone, with no gradients, no grain, no glass, and no drop shadows.",
+    "face": "Two small, attentive circular dot eyes set cleanly on the face alongside a tiny closed rounded beak.",
+    "colors": "Pure White (#ffffff) across the smooth cheek and rounded chest, Charcoal Surface (#212121) for the back and tail, Graphite Control (#2f2f2f) for the sleek head cap and main folded wing, Muted Ash (#939393) as a subtle tonal plane along the wing edge, Deep Ink (#121212) for the dot eyes, and Lime Highlight (#ddf299) reserved solely for the tiny rounded beak.",
+    "id": "r1-3",
+    "round": 1,
+    "createdAt": "2026-11-28T23:25:11.124Z",
+    "file": "brand/mascot/candidates/r1-3.png",
+    "raw": "brand/mascot/candidates/r1-3.raw.jpg"
+  }
+]

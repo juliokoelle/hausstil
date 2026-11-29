@@ -1,0 +1,369 @@
+{
+  "identity": {
+    "slug": "vonage",
+    "name": "Vonage",
+    "oneLine": "Global enterprise cloud communications platform unifying APIs, unified communications, and contact centers.",
+    "audience": "Developers, IT leaders, and businesses worldwide—from small companies to global enterprises—building programmable omnichannel customer engagement and cloud communications.",
+    "sourceUrl": "https://vonage.com/",
+    "extends": null
+  },
+  "tokens": {
+    "colors": [
+      {
+        "hex": "#000000",
+        "name": "Vonage Black",
+        "role": "primary",
+        "usage": "Primary Vonage V monogram logo mark on light backgrounds (visible in header favicon and referenced site-wide as Vonage_V_Logo_Black.svg).",
+        "source": "site"
+      },
+      {
+        "hex": "#ffffff",
+        "name": "Pure White",
+        "role": "background",
+        "usage": "Primary page canvas background visible across the captured viewport.",
+        "source": "site"
+      },
+      {
+        "hex": "#313131",
+        "name": "Charcoal Ink",
+        "role": "text",
+        "usage": "Primary heading and body text color measured at 93.3% text weight on the captured page.",
+        "source": "site"
+      },
+      {
+        "hex": "#d9d9d9",
+        "name": "Hairline Gray",
+        "role": "border",
+        "usage": "Horizontal rules and container borders measured at 100% border weight on the captured page.",
+        "source": "site"
+      }
+    ],
+    "typography": {
+      "families": [
+        {
+          "name": "system-ui",
+          "role": "heading",
+          "fallback": "-apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif"
+        },
+        {
+          "name": "system-ui",
+          "role": "body",
+          "fallback": "-apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif"
+        },
+        {
+          "name": "monospace",
+          "role": "mono",
+          "fallback": "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+        }
+      ],
+      "scale": [
+        {
+          "name": "h1",
+          "sizePx": 40,
+          "weight": 600,
+          "lineHeight": 1.25,
+          "letterSpacing": "normal"
+        },
+        {
+          "name": "h2",
+          "sizePx": 24,
+          "weight": 600,
+          "lineHeight": 1.25,
+          "letterSpacing": "normal"
+        },
+        {
+          "name": "body",
+          "sizePx": 16,
+          "weight": 400,
+          "lineHeight": 1.5,
+          "letterSpacing": "normal"
+        },
+        {
+          "name": "small",
+          "sizePx": 12,
+          "weight": 400,
+          "lineHeight": 1.5,
+          "letterSpacing": "normal"
+        }
+      ]
+    },
+    "spacing": {
+      "basePx": 8,
+      "scale": [
+        4,
+        8,
+        12,
+        16,
+        24,
+        32,
+        48,
+        64
+      ]
+    },
+    "radii": {
+      "smallPx": 0,
+      "mediumPx": 0,
+      "largePx": 0,
+      "pill": false
+    },
+    "gradients": [],
+    "material": {
+      "glass": false,
+      "grain": false
+    },
+    "motion": {
+      "easing": [],
+      "durationsMs": [],
+      "principle": "No motion tokens were measured because the capture hit a static Cloudflare security interstitial; keep UI transitions minimal and functional until live marketing CSS is captured."
+    }
+  },
+  "assets": {
+    "logos": [
+      {
+        "kind": "img",
+        "src": "https://www.vonage.com/favicon.ico",
+        "onBackground": "light"
+      }
+    ],
+    "mascot": {
+      "name": "Vea",
+      "personality": "Direct, composed, and quietly energetic—built to bridge two sides of a connection with total clarity.",
+      "images": [
+        {
+          "expression": "main",
+          "path": "brand/mascot/candidates/r1-1.png"
+        }
+      ]
+    },
+    "imagery": [
+      "Pair conceptual product explanations and pricing headers with custom stylized SVG vector illustrations showing devices, speech bubbles, envelopes, and celebratory people (e.g., Pricing.svg, Conversation.svg, UC_CC Celebration.svg).",
+      "Use standardized SVG pictograms with built-in margins from the Pictograms_2019_* system to represent capabilities and industry verticals such as Healthcare, Education, Retail, Banking, Logistics, and Travel.",
+      "Include authentic API Developer Center code screenshots (API-dashboard-promo.png) and mobile UI frames in developer-facing conversion blocks to show copyable code and omnichannel experiences.",
+      "Use candid, human-centered workplace photography (developers coding, contact center agents, collaborative teams) and consistently framed 500px-wide leadership and author headshots."
+    ]
+  },
+  "voice": {
+    "traits": [
+      "Confident",
+      "Approachable",
+      "Clear",
+      "Developer-friendly",
+      "Solution-oriented"
+    ],
+    "do": [
+      "Open sections with concise, rhythmic headlines using short parallel clauses such as 'Big value. No surprises.' or 'Guided by vision. Driven by purpose.'",
+      "Address buyers and builders directly in second person ('you', 'your customers') and anchor technical APIs to tangible customer engagement outcomes.",
+      "Explain usage-based pricing, volume tiers, and supported channels (RCS, SMS, WhatsApp, Voice, Video, Email) in plain, transparent language.",
+      "Reinforce enterprise authority with verifiable proof points including Gartner CPaaS rankings, customer scale, and Ericsson network intelligence."
+    ],
+    "dont": [
+      "Do not obscure pricing structures or hide whether messaging, voice, or carrier fees apply separately.",
+      "Do not write stiff, bureaucratic telecom prose when addressing developers or explaining programmable APIs.",
+      "Do not list technical capabilities without connecting them to omnichannel journeys, conversion, or fraud protection.",
+      "Do not publish conflicting company scale metrics across pages without verifying against a single source of truth."
+    ],
+    "examples": [
+      "With programmable APIs, you can personally reach and engage customers on their favorite channels, throughout their journey.",
+      "Big value. No surprises. Pricing for everywhere—and every way—you connect.",
+      "Get to work fast with free credit on us. Then prepare for the oohs and aahs.",
+      "Today, Vonage is a global enterprise technology platform — offering APIs, unified communications, and contact center solutions to more than 100,000 businesses worldwide."
+    ]
+  },
+  "rules": [
+    {
+      "id": "r1",
+      "area": "logo",
+      "text": "Place the solid black Vonage V monogram (#000000, Vonage_V_Logo_Black.svg) on #ffffff light surfaces and include registered trademark notation (VONAGE® and the V logo®) in legal footers.",
+      "source": "extracted",
+      "confidence": 0.9,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r2",
+      "area": "color",
+      "text": "Use #ffffff for page backgrounds, #313131 for primary text, and #d9d9d9 for hairline borders until live storefront CSS is captured; never use unstyled browser-default #0000ee for brand links.",
+      "source": "extracted",
+      "confidence": 0.3,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r3",
+      "area": "typography",
+      "text": "Until Vonage's production webfont is measured past the WAF interstitial, use system-ui at 40px/600 (1.25 line-height) for H1, 24px/600 (1.25 line-height) for H2, 16px/400 (1.5 line-height) for body, 12px/400 for small text, and monospace for code or IDs.",
+      "source": "extracted",
+      "confidence": 0.25,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r4",
+      "area": "layout",
+      "text": "Structure API pricing pages in a consistent sequence: H1 title and value summary, contact form or usage pricing table with explicit currency units, feature comparison matrix, a developer 'Try it free' code-preview block, and a four-section footer (Quick Links, Corporate, Social, Legal/Policy).",
+      "source": "extracted",
+      "confidence": 0.85,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r5",
+      "area": "imagery",
+      "text": "Illustrate multi-channel workflows and pricing concepts with flat, stylized SVG illustrations (such as mobile phones with channel speech bubbles) rather than heavy 3D renders.",
+      "source": "extracted",
+      "confidence": 0.85,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r6",
+      "area": "imagery",
+      "text": "Use single-weight SVG pictograms from the Pictograms_2019_* set with uniform margins for feature grids and industry vertical callouts.",
+      "source": "extracted",
+      "confidence": 0.85,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r7",
+      "area": "imagery",
+      "text": "Embed real API Developer Center code-view screenshots (API-dashboard-promo.png) alongside developer CTAs so engineers can immediately see copyable implementation examples.",
+      "source": "extracted",
+      "confidence": 0.85,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r8",
+      "area": "imagery",
+      "text": "Crop leadership and blog author portraits consistently with cover framing at 500px width, and ensure every author card resolves to a valid image asset.",
+      "source": "extracted",
+      "confidence": 0.8,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r9",
+      "area": "voice",
+      "text": "Pair short, punchy two-part headlines (e.g., 'Maximum value. Total transparency.') with a single clarifying sentence that explicitly names supported channels like RCS, WhatsApp, SMS, Voice, Video, or Email.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r10",
+      "area": "voice",
+      "text": "Write in direct second person ('you', 'your business') emphasizing usage-based fairness ('pay only for what you use') and backing claims with concrete proof points such as Gartner CPaaS reports or Ericsson network intelligence.",
+      "source": "extracted",
+      "confidence": 0.9,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r11",
+      "area": "motion",
+      "text": "Do not introduce custom easing curves or choreographed animations until Vonage's live marketing CSS is captured; keep interactive transitions subtle and utilitarian.",
+      "source": "extracted",
+      "confidence": 0.2,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r12",
+      "area": "general",
+      "text": "Position Vonage consistently as a global enterprise communications platform and part of Ericsson spanning Communications APIs, Unified Communications, and Contact Centers, and validate all headline statistics against a single approved dataset.",
+      "source": "extracted",
+      "confidence": 0.9,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r13",
+      "area": "voice",
+      "text": "Write headlines and body copy in plain declarative sentences; avoid exclamation marks, superlatives, and action-heavy verbs.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r14",
+      "area": "layout",
+      "text": "Limit the card to 1 headline, 1 subheadline under 16 words, 1 CTA, and 0 bullets with at least 24px vertical spacing.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r15",
+      "area": "layout",
+      "text": "Set the card container border-radius to 0px (max 2px) and the CTA button border-radius to 0px.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r16",
+      "area": "color",
+      "text": "Use a #FFFFFF or #F8F9FA card background with #111111 text, applying the brand color exclusively to the CTA button fill.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    }
+  ],
+  "examples": [],
+  "audit": [
+    {
+      "kind": "conflict",
+      "area": "general",
+      "finding": "The homepage capture was intercepted by a Cloudflare bot-verification interstitial rather than Vonage's rendered marketing site.",
+      "evidence": "Measured page title is \"Just a moment...\", visible copy reads \"Performing security verification\" with Ray ID a61d01698b979227, and measured cssVariables, radii, shadows, buttons, links, and motion arrays are all empty.",
+      "suggestion": "Re-run visual style extraction from an allowlisted browser session or staging environment to measure Vonage's actual brand colors, custom webfonts, corner radii, elevation, and motion tokens."
+    },
+    {
+      "kind": "drift",
+      "area": "color",
+      "finding": "Browser-default unstyled link blue (#0000ee) appears on the captured landing interstitial instead of a branded interactive color.",
+      "evidence": "Measured text colors include #0000ee at 0.067 weight on the interstitial footer links ('Cloudflare', 'Privacy'), contrasting with #313131 text (0.933 weight) and #d9d9d9 border (1.0 weight).",
+      "suggestion": "Keep #0000ee out of the brand palette and customize the Cloudflare challenge template with Vonage's brand link colors and typography so security screens feel on-brand."
+    },
+    {
+      "kind": "drift",
+      "area": "typography",
+      "finding": "Semantic heading hierarchy is broken on multiple crawled pages, using H1 elements for table column headers and confirmation copy.",
+      "evidence": "Crawled pages /communications-apis/identity-insights/pricing and /communications-apis/verify/pricing render multiple H1s ('# **Insight**', '# **Price (Pay per Request)**', '# **Features Included**', '# **Verify API**', '# **SMS API**'), and /blog uses multiple H1s for newsletter confirmation text.",
+      "suggestion": "Restrict H1 strictly to one primary page title per document, use semantic <th> tags for pricing/comparison table headers, and audit live webfont families once past the interstitial."
+    },
+    {
+      "kind": "conflict",
+      "area": "voice",
+      "finding": "Published corporate scale figures conflict across pages, and unhydrated template syntax plus copy typos leak onto live pricing pages.",
+      "evidence": "/about-us reports '1.8 million+', whereas /blog/what-does-vonage-do states both '1.6 million registered developers' and '700,000 registered developers'; /communications-apis/sms/pricing exposes '{{ selectedCountry.name }}' and '{{option.title}}'; /communications-apis/verify/pricing misspells 'Ideal' as 'IdeaI'.",
+      "suggestion": "Source shared company metrics from centralized CMS tokens, provide server-rendered defaults for dynamic pricing templates, and run automated editorial QA across pricing pages."
+    },
+    {
+      "kind": "intentional",
+      "area": "imagery",
+      "finding": "Vonage maintains a disciplined four-tier visual asset taxonomy across its DAM, though empty avatar slots degrade blog cards.",
+      "evidence": "Crawled image paths consistently separate /brand/logos/Vonage_V_Logo_Black.svg, /pictograms/Pictograms_2019_*.svg, custom SVGs (Pricing.svg, Conversation.svg, UC_CC Celebration.svg), and API-dashboard-promo.png; however /blog outputs six empty '![Author Avatar]()' image tags.",
+      "suggestion": "Retain the clear separation between pictograms, editorial illustrations, code views, and photography, and configure a fallback author monogram or hide empty avatar elements on /blog."
+    }
+  ],
+  "taste": [
+    {
+      "axis": "tone",
+      "choice": "a",
+      "label": "Calm",
+      "rule": "Write headlines and body copy in plain declarative sentences; avoid exclamation marks, superlatives, and action-heavy verbs."
+    },
+    {
+      "axis": "density",
+      "choice": "a",
+      "label": "Airy",
+      "rule": "Limit the card to 1 headline, 1 subheadline under 16 words, 1 CTA, and 0 bullets with at least 24px vertical spacing."
+    },
+    {
+      "axis": "shape",
+      "choice": "b",
+      "label": "Crisp",
+      "rule": "Set the card container border-radius to 0px (max 2px) and the CTA button border-radius to 0px."
+    },
+    {
+      "axis": "color",
+      "choice": "a",
+      "label": "Restrained",
+      "rule": "Use a #FFFFFF or #F8F9FA card background with #111111 text, applying the brand color exclusively to the CTA button fill."
+    }
+  ],
+  "version": "1.0",
+  "parentVersion": null,
+  "createdAt": "2026-11-29T07:33:06.246Z"
+}

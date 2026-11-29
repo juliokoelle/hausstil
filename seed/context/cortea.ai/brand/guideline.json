@@ -1,0 +1,496 @@
+{
+  "key": "d01d4a440328daf8",
+  "version": "1.2",
+  "generatedAt": "2026-11-28T23:21:05.514Z",
+  "guideline": {
+    "core": {
+      "claim": "Transform the way you audit",
+      "claimIsTheirs": true,
+      "idea": "Cortea is the traceable, methodology-first AI quality layer that strengthens audit consistency and defensibility while keeping judgment firmly with the auditor.",
+      "values": [
+        {
+          "name": "Traceability",
+          "meaning": "Every AI-flagged finding must link cleanly from source document to standard citation with an inspectable logic path.",
+          "showsAs": "White Box UI previews displaying exact figure checks, IAS/IFRS citations, and line-by-line review trails instead of opaque scores."
+        },
+        {
+          "name": "Control",
+          "meaning": "Certified auditors own methodology, professional judgment, and final sign-off; agents assist review rather than automate decisions.",
+          "showsAs": "Calm editorial portraits of experienced auditors staged with equal visual weight beside structured software checks."
+        },
+        {
+          "name": "Secrecy",
+          "meaning": "Engagement confidentiality and GDPR compliance are architectural guarantees, with strict isolation and zero model training on client data.",
+          "showsAs": "Restrained institutional surfaces in Paper Ivory, Audit Forest, and Ledger Navy paired with plain-spoken legal precision."
+        },
+        {
+          "name": "Precision",
+          "meaning": "Audit quality depends on small numerical and disclosure discrepancies caught consistently before sign-off.",
+          "showsAs": "Regular-weight Tiempos Text headlines, 1px 10% Charcoal Ink hairlines, sharp 0px media frames, and tabular ABCDiatype Mono figures."
+        }
+      ],
+      "metaphors": [
+        "The bisected lowercase C emblem acts as a verification rule cutting cleanly through a circle, signaling balance and alignment.",
+        "The fine horizontal-lined circular watermark recalls ruled audit working papers examined line by line.",
+        "The White Box architecture functions as an open glass ledger where every output traces directly back to source evidence.",
+        "Side-by-side 0px frames of human portraits and annotated financial statements mirror a partner's desk where judgment meets proof."
+      ],
+      "register": {
+        "between": [
+          "Financial broadsheet print",
+          "Regulated working paper"
+        ],
+        "explanation": "It pairs the quiet editorial authority and warm paper stock of serious financial journalism with the strict hierarchy, citation discipline, and zero-ornament clarity of a statutory audit file."
+      },
+      "verdict": "The core visual system is unusually disciplined for an AI company: regular-weight Tiempos Text, three warm paper surfaces, sharp 0px editorial framing, and verifiable financial UI previews earn immediate credibility with audit partners. However, implementation has drifted through duplicate near-black tokens (#21211f, #1f1d1e), cool gray overlays and default third-party blue (#007aff), a broken sans-serif fallback on Tiempos Text, and fractional card radii (6.08px, 10.08px). Tightening token hygiene will bring the codebase up to the standard of the art direction."
+    },
+    "color": {
+      "roles": [
+        {
+          "hex": "#151514",
+          "name": "Charcoal Ink",
+          "job": "Anchors primary headlines, core body copy, the wordmark, primary CTA fills, and 10% opacity structural hairlines.",
+          "onLight": "#151514",
+          "onDark": null,
+          "never": [
+            "Never substitute near-blacks such as #21211f, #1f1d1e, or #000000.",
+            "Never place Charcoal Ink text on Audit Forest or Ledger Navy surfaces."
+          ]
+        },
+        {
+          "hex": "#193c24",
+          "name": "Audit Forest",
+          "job": "Carries the top institutional announcement bar and deep editorial brand accent panels.",
+          "onLight": "#193c24",
+          "onDark": null,
+          "never": [
+            "Never use Audit Forest as a default CTA button fill.",
+            "Never pair Audit Forest with Graphite Muted text."
+          ]
+        },
+        {
+          "hex": "#163449",
+          "name": "Ledger Navy",
+          "job": "Provides deep slate-blue institutional feature panels and secondary editorial accent surfaces.",
+          "onLight": "#163449",
+          "onDark": null,
+          "never": [
+            "Never replace Ledger Navy with bright tech blues or default library blue (#007aff).",
+            "Never use Ledger Navy for body copy or navigation links."
+          ]
+        },
+        {
+          "hex": "#fdfcf8",
+          "name": "Paper Ivory",
+          "job": "Serves as the default page canvas, header background, and high-contrast inverted text on dark surfaces.",
+          "onLight": null,
+          "onDark": "#fdfcf8",
+          "never": [
+            "Never replace Paper Ivory with pure white (#ffffff) for page canvases.",
+            "Never tint Paper Ivory with cool gray overlays."
+          ]
+        },
+        {
+          "hex": "#f1f0ed",
+          "name": "Warm Stone",
+          "job": "Differentiates secondary full-width content bands and hover fills for secondary outline buttons.",
+          "onLight": "#f1f0ed",
+          "onDark": null,
+          "never": [
+            "Never use Warm Stone for text.",
+            "Never mix Warm Stone with cool grays like #ebebeb."
+          ]
+        },
+        {
+          "hex": "#f6f1e0",
+          "name": "Parchment Beige",
+          "job": "Highlights tertiary warm editorial callout sections without resorting to boxed shadows.",
+          "onLight": "#f6f1e0",
+          "onDark": null,
+          "never": [
+            "Never use Parchment Beige for primary navigation or interactive button fills.",
+            "Never stack Parchment Beige directly adjacent to cool white cards."
+          ]
+        },
+        {
+          "hex": "#5b5a58",
+          "name": "Graphite Muted",
+          "job": "Sets secondary body paragraphs, hero lead subcopy, metadata, and primary CTA hover states.",
+          "onLight": "#5b5a58",
+          "onDark": null,
+          "never": [
+            "Never use Graphite Muted on dark #151514, #193c24, or #163449 backgrounds.",
+            "Never use Graphite Muted for primary H1 or H2 headlines."
+          ]
+        }
+      ],
+      "ratio": [
+        {
+          "label": "Paper Ivory (#fdfcf8)",
+          "percent": 55
+        },
+        {
+          "label": "Warm Stone (#f1f0ed) & Parchment Beige (#f6f1e0)",
+          "percent": 22
+        },
+        {
+          "label": "Charcoal Ink (#151514)",
+          "percent": 12
+        },
+        {
+          "label": "Graphite Muted (#5b5a58)",
+          "percent": 6
+        },
+        {
+          "label": "Audit Forest (#193c24) & Ledger Navy (#163449)",
+          "percent": 5
+        }
+      ],
+      "gradients": [],
+      "forbidden": [
+        "Pure white (#ffffff) page canvases or cool gray surfaces (#ebebeb, #f8f8f8) that break the warm paper temperature.",
+        "Duplicate near-black tokens (#21211f, #1f1d1e, #2f2b2d) competing with Charcoal Ink.",
+        "Unstyled third-party accent blues such as #007aff.",
+        "Gradients, glassmorphism, glow effects, or translucent blurred backdrops.",
+        "Neon purples, electric cyans, or dark-mode sci-fi AI color schemes."
+      ]
+    },
+    "type": {
+      "families": [
+        {
+          "name": "Tiempos Text",
+          "role": "Editorial display headings (H1 and H2)",
+          "why": "Regular-weight serif proportions bring broadsheet authority and calm permanence to major audit claims, with fallback '\"Palatino Linotype\", Georgia, serif'."
+        },
+        {
+          "name": "ABC Diatype",
+          "role": "UI subheadings (H3), body copy, navigation, and controls",
+          "why": "Neutral grotesque geometry keeps dense regulatory copy, navigation, and workflow UI crisp and legible at 13px–20px, with fallback 'Arial, sans-serif'."
+        },
+        {
+          "name": "ABCDiatype Mono",
+          "role": "Tabular audit figures, standard citations, and sparse technical tags",
+          "why": "Fixed-width numerals align financial discrepancies and standard references like ISA 315 or IAS 10 cleanly, with fallback 'ui-monospace, SFMono-Regular, monospace'."
+        }
+      ],
+      "levels": [
+        {
+          "name": "Display (H1)",
+          "sizePx": 60,
+          "lineHeight": 1.1,
+          "weight": 400,
+          "use": "Primary hero headlines in Tiempos Text at -0.02em letter-spacing, Charcoal Ink."
+        },
+        {
+          "name": "Heading (H2)",
+          "sizePx": 36,
+          "lineHeight": 1.15,
+          "weight": 400,
+          "use": "Section headings and editorial statements in Tiempos Text at -0.02em letter-spacing."
+        },
+        {
+          "name": "Subheading (H3)",
+          "sizePx": 20,
+          "lineHeight": 1.15,
+          "weight": 500,
+          "use": "Feature titles, card headers, and workflow stage labels in ABC Diatype at 0em tracking."
+        },
+        {
+          "name": "Body",
+          "sizePx": 16,
+          "lineHeight": 1.5,
+          "weight": 400,
+          "use": "Default paragraph copy, hero lead subcopy, top navigation links, and CTA labels in ABC Diatype."
+        },
+        {
+          "name": "Small",
+          "sizePx": 13,
+          "lineHeight": 1.45,
+          "weight": 400,
+          "use": "Captions, announcement bar links, legal notes, and secondary UI labels in ABC Diatype."
+        },
+        {
+          "name": "Mono Reference",
+          "sizePx": 13,
+          "lineHeight": 1.45,
+          "weight": 400,
+          "use": "Sparse tabular audit amounts, finding counts, and standard references in ABCDiatype Mono."
+        }
+      ],
+      "treatments": [
+        "Tight display tracking (-0.02em) applied exclusively to Tiempos Text H1 and H2 headlines.",
+        "Two-tone editorial lockups pairing a Charcoal Ink (#151514) Tiempos Text headline with a Graphite Muted (#5b5a58) single-sentence ABC Diatype lead.",
+        "Tabular lining figures in ABCDiatype Mono whenever financial amounts or check counts appear inside product UI previews.",
+        "Sentence-case capitalization across all headings, navigation items, and buttons to preserve conversational calm."
+      ],
+      "limits": [
+        "Never apply bold (600–700) weights or faux-bold styling to Tiempos Text.",
+        "Never list a sans-serif fallback in the Tiempos Text font stack; end strictly in Georgia, serif.",
+        "Never set body paragraphs, navigation, or editorial headlines in ABCDiatype Mono.",
+        "Never rely on browser default body typography; declare ABC Diatype at 16px directly on the body element.",
+        "Never use all-caps display headlines or exclamation marks in any typographic level."
+      ]
+    },
+    "form": {
+      "grid": "Built on a 4px base unit (scale: 8, 12, 16, 24, 36, 48, 64, 80, 112, 160px) inside a 1440px max-width container with 36px desktop outer margins, a 64px header, and 80px–160px vertical section padding.",
+      "radii": [
+        {
+          "part": "Hero media panels & editorial photographs",
+          "px": 0
+        },
+        {
+          "part": "Small inline tags & UI badges",
+          "px": 6
+        },
+        {
+          "part": "Embedded product UI preview cards",
+          "px": 10
+        },
+        {
+          "part": "Large interactive surface containers",
+          "px": 16
+        },
+        {
+          "part": "Primary & secondary CTA buttons",
+          "px": 9999
+        }
+      ],
+      "shadow": "Use a single downward elevation shadow (0px 12px 16px -8px rgba(21, 21, 20, 0.15)) exclusively under floating product UI previews staged on matte backdrops; never apply drop shadows to layout cards, photos, or buttons.",
+      "focus": "2px solid #151514 outline with 2px offset on Paper Ivory, Warm Stone, and Parchment Beige surfaces; 2px solid #fdfcf8 outline with 2px offset on Charcoal Ink, Audit Forest, and Ledger Navy surfaces.",
+      "layout": [
+        "Separate full-width page bands using Paper Ivory (#fdfcf8), Warm Stone (#f1f0ed), and Parchment Beige (#f6f1e0) plus 1px 10% Charcoal Ink hairlines rather than heavy borders.",
+        "Keep primary and secondary CTA buttons at 48px height and full-pill radius, contrasting deliberately against sharp 0px editorial photo and hero media frames.",
+        "Maintain at least 36px internal padding on content cards, zero bullet lists in summary cards, and single-sentence subcopy under 16 words.",
+        "Eliminate fractional pixel radii (such as 6.08px or 10.08px) by locking every rounded UI element strictly to 6px, 10px, 16px, or 9999px."
+      ]
+    },
+    "motion": {
+      "curves": [
+        {
+          "name": "standard",
+          "value": "ease",
+          "use": "All button fills, link states, component disclosures, and navigation menus."
+        }
+      ],
+      "durations": [
+        {
+          "name": "fast",
+          "ms": 100,
+          "use": "Micro-interactions such as link color shifts, chevron rotations, and border highlights."
+        },
+        {
+          "name": "base",
+          "ms": 200,
+          "use": "Primary and secondary CTA hover transitions between #151514, #5b5a58, and #f1f0ed."
+        },
+        {
+          "name": "moderate",
+          "ms": 300,
+          "use": "Tab switches, accordion panels, and embedded UI preview state transitions."
+        },
+        {
+          "name": "menu",
+          "ms": 400,
+          "use": "Header dropdowns and responsive navigation drawer open/close transitions."
+        }
+      ],
+      "behaviors": [
+        "Animate only opacity, color, border-color, and short directional height/transform changes needed to communicate state.",
+        "Never use spring physics, overshoot bounce curves, or elastic micro-animations.",
+        "Never apply continuous ambient motion, parallax scrolling, or floating hover effects to UI previews or portraits.",
+        "Disable all non-essential transitions immediately when prefers-reduced-motion is enabled."
+      ]
+    },
+    "voice": {
+      "character": "A senior technical audit partner reviewing a file before sign-off: calm, exact, transparent, and accountable to the standard.",
+      "address": [
+        {
+          "channel": "Website",
+          "form": "Direct second person ('you', 'your firm') paired with institutional first person plural ('we', 'Cortea')."
+        },
+        {
+          "channel": "Product UI",
+          "form": "Impersonal, objective findings stating the figure, discrepancy, and governing standard without chatty pronouns."
+        },
+        {
+          "channel": "Sales & Pilot Briefs",
+          "form": "Peer-to-peer professional register addressing partners and directors by workflow, methodology, and risk."
+        },
+        {
+          "channel": "Security & Legal",
+          "form": "Plain, unambiguous declarative commitments citing GDPR, engagement boundaries, and professional secrecy."
+        }
+      ],
+      "rules": [
+        "Lead with audit quality, consistency, reviewability, and professional secrecy before mentioning speed or hours saved.",
+        "Ground every claim in concrete standards and workflows such as ISA (UK) 315, IFRS, IAS 10, trial balances, and disclosure checks.",
+        "State clearly that auditors retain control, professional judgment, and sign-off responsibility.",
+        "Keep hero and card subcopy to one plain, matter-of-fact declarative sentence under 16 words.",
+        "Use zero exclamation marks, hype adjectives, superlatives, or promotional startup slang.",
+        "Explain AI strictly as White Box review support with a verifiable logic path from source data to finding."
+      ],
+      "banned": [
+        "replace auditors",
+        "autonomous sign-off",
+        "black-box AI",
+        "off-the-shelf",
+        "general-purpose model",
+        "AI magic",
+        "zero-touch audit",
+        "game-changing",
+        "effortless",
+        "revolutionary"
+      ],
+      "examples": [
+        {
+          "situation": "Hero subcopy",
+          "line": "Use purpose-built AI agents grounded in auditing standards to increase audit quality, consistency, reviewability."
+        },
+        {
+          "situation": "White Box positioning",
+          "line": "We believe in \"White Box\" AI. In a regulated world, results without a trail are useless."
+        },
+        {
+          "situation": "Product finding alert",
+          "line": "Dividend recognition incorrect: proposed dividend is not a liability under IAS 10 (non-adjusting event). Actual: £4.7m. Expected: £nil."
+        },
+        {
+          "situation": "Data confidentiality guarantee",
+          "line": "Client data never crosses engagement boundaries and is never used to train AI models."
+        },
+        {
+          "situation": "Pilot call to action",
+          "line": "Start with a controlled pilot using your firm's real working papers and review methodology."
+        },
+        {
+          "situation": "Empty or missing file error",
+          "line": "Trial balance missing for period ending 31 December. Upload the source file to run cross-checks."
+        }
+      ]
+    },
+    "not": [
+      "Not a dark-mode, neon-lit, sci-fi AI startup promising autonomous magic or zero-touch audits.",
+      "Not a generic off-the-shelf chatbot wrapped in cool SaaS grays, stock gradients, and cheerful exclamation marks.",
+      "Not a replacement for certified auditors or a black box that outputs conclusions without citing source figures and standards.",
+      "Not cluttered marketing decks packed with bullet lists, promotional superlatives, or glossy 3D illustrations.",
+      "Not a loose token kit where near-blacks, cool whites, default library blues, and fractional radii creep into production."
+    ]
+  },
+  "concept": {
+    "derivation": "Teo is constructed directly from the Cortea emblem, closing its open geometric ring around two minimal capsule eyes while retaining the bisecting horizontal datum bar and its signature left-side square knockout. Named from the closing cadence of Cortea and shaped like a calibrated balance gauge, the character embodies the firm's White Box quality layer—visually separating raw source records from verified audit conclusions without pretending to be human.",
+    "anatomy": {
+      "silhouette": "A heavy uniform-stroke circular ring bisected horizontally by a straight bar that extends equally past both outer edges, balanced above a detached concentric lower cradle arc with crisp vertically cropped ends.",
+      "face": "Strictly two parallel vertical capsule eyes centered in the upper hemisphere above the horizontal bar; Teo never gets a mouth, eyebrows, pupils, eyelids, nose, cheeks, limbs, or speech bubbles.",
+      "proportions": "Stroke thickness equals roughly 1/11 of the main circle's outer diameter, with the horizontal bar matching that stroke width and spanning 1.6x the circle diameter. The square negative-space knockout at the left bar-ring intersection matches one stroke width on each side; the two capsule eyes sit in the upper half at a 1:2.6 width-to-height ratio spaced 1.5 eye-widths apart, and the detached lower arc sits one stroke width below the ring across a 105-degree sweep.",
+      "colors": "Charcoal Ink (#151514) renders the circular ring, both capsule eyes, and the lower cradle arc; Audit Forest (#193c24) fills the bisecting horizontal datum bar; Paper Ivory (#fdfcf8) forms the upper interior ground and the left intersection knockout square; Warm Stone (#f1f0ed) softly tints the lower interior hemisphere beneath the bar."
+    },
+    "forms": [
+      {
+        "name": "Indicator",
+        "job": "Signals active Cortea agent attribution inline beside a working paper check or audit-trail entry, omitting the lower cradle arc and hemisphere tint to stay razor-sharp at small scale.",
+        "size": "16 to 24 px"
+      },
+      {
+        "name": "Avatar",
+        "job": "Identifies the Cortea quality agent in review drawer headers, source-citation cards, and audit-log attribution rows.",
+        "size": "28 to 48 px"
+      },
+      {
+        "name": "Specimen",
+        "job": "Anchors idle workspace states, verification summaries, and engagement onboarding cards with full geometric detail and Warm Stone lower-hemisphere shading.",
+        "size": "64 to 120 px"
+      },
+      {
+        "name": "Plate",
+        "job": "Serves as a quiet architectural diagram emblem on White Box explainability pages and security or methodology sheets, paired only with tabular metadata.",
+        "size": "140 to 240 px"
+      }
+    ],
+    "states": [
+      {
+        "name": "Calm",
+        "when": "The engagement workspace is open and idle with no active review or unresolved agent action.",
+        "expression": "Both capsule eyes sit centered in the upper hemisphere, the Audit Forest datum bar lies dead level at 0 degrees, and the lower cradle arc rests symmetrically beneath the ring."
+      },
+      {
+        "name": "Reading",
+        "when": "An Audit Quality Agent is actively cross-checking financial statements, trial balances, or disclosure notes.",
+        "expression": "Both capsule eyes shorten by 10% in height and glide 6% horizontally along the upper hemisphere from left to right while the datum bar and lower arc remain locked level."
+      },
+      {
+        "name": "Noting",
+        "when": "An agent surfaces a figure mismatch, missing disclosure, or logic-path exception for auditor review.",
+        "expression": "The Audit Forest datum bar pivots 3 degrees downward on the right around the ring's center while the lower cradle stays level, and both eyes shift slightly right and down toward the bar without narrowing."
+      },
+      {
+        "name": "Aligned",
+        "when": "A review pass completes with every checked figure and disclosure reconciled to verifiable source documents.",
+        "expression": "The horizontal datum bar locks strictly at 0 degrees with the Paper Ivory knockout crisply registered, both eyes lift 4% higher in the upper half, and the lower cradle arc settles 2 px closer to the ring."
+      },
+      {
+        "name": "Waiting",
+        "when": "Execution pauses pending auditor sign-off, firm methodology selection, or engagement access clearance.",
+        "expression": "Both capsule eyes compress vertically to half-height capsules resting closer to the horizontal bar while the ring, datum bar, and lower cradle hold completely still."
+      },
+      {
+        "name": "Blocked",
+        "when": "A source file is unreadable, incomplete, or falls outside permitted engagement confidentiality boundaries.",
+        "expression": "The Audit Forest datum bar opens a crisp one-stroke Paper Ivory gap at its exact center directly below the eyes, while the eyes remain centered and level to signal a broken trail without alarm."
+      }
+    ],
+    "rules": [
+      "Place at most one instance of Teo per viewport or screen; never repeat Teo across multiple rows, cards, or list items simultaneously.",
+      "Never render Teo below 16 px; between 16 px and 24 px use only the simplified Indicator form without the lower arc or Warm Stone interior fill.",
+      "Never place Teo behind or over typography, numerical tables, or financial document previews; always maintain clear margin equal to at least half the circle's diameter.",
+      "Teo exclusively owns Audit Forest (#193c24) for its bisecting datum bar, and must never be recolored into red, amber, bright green, or third-party status hues even when flagging audit discrepancies.",
+      "Keep Teo completely off legal sign-off confirmations, final audit opinions, regulatory compliance notices, and billing or pricing screens so human auditor authority remains unmistakable.",
+      "Never accessorize, costume, crop, or combine Teo with the Cortea wordmark—the logo emblem and Teo must never appear side by side in the same lockup."
+    ],
+    "motion": [
+      "Teo remains completely at rest at least 90% of the time, moving only on deliberate system state transitions or subtle ambient verification checks.",
+      "Blinking occurs rarely—once every 7 to 10 seconds during idle states—by compressing both vertical capsule eyes smoothly toward their horizontal midline over 120 ms and reopening over 160 ms using CSS ease.",
+      "All pose transitions follow Cortea's motion tokens strictly: 100 to 200 ms CSS ease for eye shifts and 300 ms CSS ease for datum-bar tilts or state changes, capped at 400 ms for view entrances.",
+      "Teo never bounces, squashes, stretches, hops, spins continuously, or wags; every movement reads like a damped precision balance settling onto a calibration mark."
+    ],
+    "scenes": [
+      {
+        "place": "Audit Review Discrepancy Drawer",
+        "what": "At Avatar size in the top-left header of an open review panel, Teo holds the Noting state beside the traceable logic path and source-page citation, handing the final judgment to the auditor without modal interruption."
+      },
+      {
+        "place": "New Engagement Ready State",
+        "what": "At Specimen size centered on a Paper Ivory (#fdfcf8) canvas above a single plain-spoken prompt, Teo sits in the Calm state waiting for the engagement team to upload trial balances and draft financial statements."
+      },
+      {
+        "place": "White Box Explainability Section on cortea.ai",
+        "what": "At Plate size framed within a crisp 0 px architectural panel alongside ABCDiatype Mono audit-trail metadata, Teo transitions smoothly from Reading to Aligned as visitors step through how Cortea links source figures to review outputs."
+      }
+    ]
+  },
+  "states": [
+    {
+      "name": "Calm",
+      "file": "brand/mascot/states/1-calm.png"
+    },
+    {
+      "name": "Reading",
+      "file": "brand/mascot/states/2-reading.png"
+    },
+    {
+      "name": "Noting",
+      "file": "brand/mascot/states/3-noting.png"
+    },
+    {
+      "name": "Aligned",
+      "file": "brand/mascot/states/4-aligned.png"
+    },
+    {
+      "name": "Waiting",
+      "file": "brand/mascot/states/5-waiting.png"
+    },
+    {
+      "name": "Blocked",
+      "file": "brand/mascot/states/6-blocked.png"
+    }
+  ]
+}

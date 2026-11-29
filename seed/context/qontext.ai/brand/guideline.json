@@ -1,0 +1,463 @@
+{
+  "key": "8cf231379466131f",
+  "version": "1.11",
+  "generatedAt": "2026-11-29T03:22:26.412Z",
+  "guideline": {
+    "core": {
+      "claim": "The self-maintaining context repository – a brain for the AI-native company",
+      "claimIsTheirs": true,
+      "idea": "Company context is governed, version-controlled infrastructure—kept independent of models and silos so parallel AI agents read and update one verified source of truth without silent drift.",
+      "values": [
+        {
+          "name": "Governance",
+          "meaning": "Operational knowledge moves at agent speed while protected policies require explicit human approval before merge.",
+          "showsAs": "Lock icons on protected Markdown files in product previews, explicit concurrency rules, and plain-spoken ISO 27001 and GDPR guarantees."
+        },
+        {
+          "name": "Independence",
+          "meaning": "Company knowledge belongs to the organization, decoupled from specific AI models and vertical SaaS silos.",
+          "showsAs": "Human- and agent-readable Markdown file trees and vendor-neutral architectural language."
+        },
+        {
+          "name": "Restraint",
+          "meaning": "Infrastructure earns trust by staying quiet, legible, and free of theatrics.",
+          "showsAs": "A monochrome light-mode palette, 24px maximum headlines in single-family Inter, and 140ms ease-out interactions."
+        },
+        {
+          "name": "Precision",
+          "meaning": "Every claim ties to an operational artifact, failure mode, or measured outcome.",
+          "showsAs": "Concrete file paths like pricing-and-packaging.md, sub-second retrieval figures, and declarative sentences without hype."
+        }
+      ],
+      "metaphors": [
+        "The rotated rounded-square mark with a single open channel reads as a closed loop with one governed junction, routing every query through a verified entry point.",
+        "A clean Markdown repository tree where operational folders update freely and security policies sit behind locks.",
+        "A crisp white workspace window floating over a still, desaturated alpine landscape—durable, calm ground beneath active operational work.",
+        "Version control for company knowledge: structured diffs, concurrency boundaries, and review gates before facts reach production agents."
+      ],
+      "register": {
+        "between": [
+          "quiet editorial print",
+          "systems engineering documentation"
+        ],
+        "explanation": "It takes generous light whitespace, compact typographic scale, and painterly calm from quiet editorial print, paired with exact file paths, failure-mode clarity, and zero-ornament utility from systems engineering documentation."
+      },
+      "verdict": "The identity's greatest strength is its anti-hype discipline: 24px single-family Inter headlines, monochrome light surfaces, and crisp product windows over muted classical landscapes cut cleanly against dark-mode AI clichés. However, implementation shows token drift—near-duplicate #f5f5f5 backgrounds, unstyled #0000ee links, scattered 5px and 50px radii, and compressed 1.14 line-height on 14px copy—that weakens its engineered precision. Because h1 and h2 share a 24px size, enforcing weight, contrast, and vertical spacing strictly is mandatory to keep page hierarchy intact."
+    },
+    "color": {
+      "roles": [
+        {
+          "hex": "#fafafa",
+          "name": "Alabaster Canvas",
+          "job": "Serves as the dominant light neutral page background across marketing sections.",
+          "onLight": "#fafafa",
+          "onDark": null,
+          "never": [
+            "Never introduce near-duplicate grays like #f5f5f5 next to it.",
+            "Never set #a4a7ae body text directly on it."
+          ]
+        },
+        {
+          "hex": "#ffffff",
+          "name": "Pure Paper",
+          "job": "Provides elevated surfaces for hero backdrops, product UI windows, and cards, plus inverted label ink on primary CTAs.",
+          "onLight": "#ffffff",
+          "onDark": "#ffffff",
+          "never": [
+            "Never apply glass blur or translucent overlays over it.",
+            "Never blur its boundary with #fafafa by adding mid-gray gradients."
+          ]
+        },
+        {
+          "hex": "#1f232b",
+          "name": "Obsidian Slate",
+          "job": "Anchors primary CTA button fills, dark section headings, and high-emphasis UI ink.",
+          "onLight": "#1f232b",
+          "onDark": null,
+          "never": [
+            "Never use as a full-page dark-mode canvas.",
+            "Never pair with dark or muted text; always invert CTA labels to #ffffff."
+          ]
+        },
+        {
+          "hex": "#000000",
+          "name": "Ink Black",
+          "job": "Renders the geometric brand mark, wordmark, and primary hero headline at peak contrast.",
+          "onLight": "#000000",
+          "onDark": null,
+          "never": [
+            "Never place on dark backgrounds without switching to an approved light ground.",
+            "Never use for long body paragraphs where #717680 or #1f232b belongs."
+          ]
+        },
+        {
+          "hex": "#717680",
+          "name": "Steel Gray",
+          "job": "Carries body paragraphs, top-level navigation links, and secondary UI labels.",
+          "onLight": "#717680",
+          "onDark": null,
+          "never": [
+            "Never use as a CTA button fill.",
+            "Never use for the primary line of a hero headline."
+          ]
+        },
+        {
+          "hex": "#a4a7ae",
+          "name": "Mist Silver",
+          "job": "Softens paired hero sub-headlines, secondary metadata, and subtle UI placeholders.",
+          "onLight": "#a4a7ae",
+          "onDark": null,
+          "never": [
+            "Never use for body paragraphs or actionable navigation links.",
+            "Never place on dark fills."
+          ]
+        },
+        {
+          "hex": "#412bcf",
+          "name": "Cobalt Signal",
+          "job": "Marks isolated highlighted text links, active focus rings, and rare chromatic labels under 2% of text area.",
+          "onLight": "#412bcf",
+          "onDark": null,
+          "never": [
+            "Never use as a primary CTA button fill or large section background.",
+            "Never exceed 2% of visible screen text."
+          ]
+        }
+      ],
+      "ratio": [
+        {
+          "label": "Alabaster Canvas (#fafafa)",
+          "percent": 58
+        },
+        {
+          "label": "Pure Paper (#ffffff)",
+          "percent": 28
+        },
+        {
+          "label": "Obsidian Slate (#1f232b) and Ink Black (#000000)",
+          "percent": 7
+        },
+        {
+          "label": "Steel Gray (#717680) and Mist Silver (#a4a7ae)",
+          "percent": 6
+        },
+        {
+          "label": "Cobalt Signal (#412bcf)",
+          "percent": 1
+        }
+      ],
+      "gradients": [],
+      "forbidden": [
+        "Unstyled browser-default link blue (#0000ee) on any anchor or visited state.",
+        "Near-duplicate light neutrals such as #f5f5f5 that drift from #fafafa and muddy card separation.",
+        "Dark-mode page backgrounds or inverted marketing sections.",
+        "Neon, purple-cyan, or multi-stop AI gradients anywhere in UI or imagery.",
+        "Chromatic fills or badges using #412bcf as a large surface color."
+      ]
+    },
+    "type": {
+      "families": [
+        {
+          "name": "Inter",
+          "role": "heading",
+          "why": "Provides crisp, engineered neutrality at a restrained 24px scale with tight -0.02em tracking and zero display theatrics."
+        },
+        {
+          "name": "Inter",
+          "role": "body",
+          "why": "Maintains a single unified typographic system across marketing copy, navigation, and dense Markdown UI previews."
+        }
+      ],
+      "levels": [
+        {
+          "name": "H1 / Hero",
+          "sizePx": 24,
+          "lineHeight": 1.33,
+          "weight": 500,
+          "use": "Primary hero and page titles in #000000 or #1f232b with -0.48px letter-spacing."
+        },
+        {
+          "name": "H2 / Section",
+          "sizePx": 24,
+          "lineHeight": 1.33,
+          "weight": 400,
+          "use": "Section headings in #1f232b and paired hero continuation lines in #a4a7ae with -0.48px letter-spacing."
+        },
+        {
+          "name": "H3 / Subhead",
+          "sizePx": 16,
+          "lineHeight": 1.5,
+          "weight": 400,
+          "use": "Feature subheadings, card titles, and document sub-sections with -0.32px letter-spacing."
+        },
+        {
+          "name": "Body",
+          "sizePx": 16,
+          "lineHeight": 1.5,
+          "weight": 400,
+          "use": "Canonical marketing paragraphs and readable Markdown body copy in #717680 or #1f232b at 0px tracking."
+        },
+        {
+          "name": "Small / UI",
+          "sizePx": 14,
+          "lineHeight": 1.43,
+          "weight": 400,
+          "use": "Navigation links, CTA labels, sidebar trees, and table rows (raised from 1.14 to 20px line-height for legibility)."
+        },
+        {
+          "name": "Caption / Meta",
+          "sizePx": 12,
+          "lineHeight": 1.33,
+          "weight": 400,
+          "use": "File path breadcrumbs, timestamps, status pills, and table metadata in #717680 or #a4a7ae."
+        }
+      ],
+      "treatments": [
+        "Two-tone hero statement: pair a 24px weight-500 #000000 lead line directly above a 24px weight-400 #a4a7ae en-dash continuation line with zero intervening gap.",
+        "Apply -0.02em negative tracking strictly to headings (-0.48px at 24px, -0.32px at 16px h3) and reset to 0px for body, UI, and caption copy.",
+        "Render operational paths and filenames (e.g., /sales-process, soc-2-controls.md) cleanly in Inter without loud background pills or decorative syntax colors."
+      ],
+      "limits": [
+        "Never introduce a secondary typeface—no editorial serifs, display sans-serifs, or decorative monospace headlines.",
+        "Never exceed 24px on marketing headlines; establish hierarchy through weight (500 vs 400), color contrast (#000000 vs #a4a7ae), and 48px–96px whitespace.",
+        "Never ship 14px paragraphs at the legacy 1.14 (16px) line-height; keep 14px UI copy at 20px (1.43) and 16px body at 24px (1.5).",
+        "Never use font weights above 500 on marketing headings or all-caps eyebrow labels."
+      ]
+    },
+    "form": {
+      "grid": "Built on a 4px base unit (4, 8, 12, 16, 24, 32, 48, 64, 96) with left-aligned editorial blocks above centered wide product frames separated by 48px to 96px vertical rhythm.",
+      "radii": [
+        {
+          "part": "Buttons, inputs, cards, UI windows, and landscape frames",
+          "px": 8
+        },
+        {
+          "part": "Oversized showcase containers (rare)",
+          "px": 32
+        },
+        {
+          "part": "Compact tags and status pills",
+          "px": 100
+        }
+      ],
+      "shadow": "Use only two shadows: the measured tactile inset bevel on #1f232b primary CTAs (rgba(255, 255, 255, 0.15) 0px 1.8px 1px 0px inset, rgba(0, 0, 0, 0.25) 0px -2px 1px 0.5px inset, rgba(65, 70, 81, 0.1) 0px 1px 2px 0px) and the deep soft elevat",
+      "focus": "Apply a 2px solid #412bcf outline with 2px offset on all focus-visible links, buttons, and controls, overriding default browser focus rings and #0000ee link colors.",
+      "layout": [
+        "Pin the #000000 Qontext icon and wordmark top-left on a #ffffff or #fafafa header with generous clear space and no surrounding container, center navigation links in #717680, and place Sign in plus the #1f232b CTA top-right.",
+        "Left-align hero copy and the primary CTA directly above a centered, full-width product showcase separated by 48px to 96px of open whitespace.",
+        "Normalize all 5px corner outliers to 8px and merge 50px and 100px pills into a single 100px pill radius.",
+        "Display crisp light-mode product UI mockups filled with real operational Markdown files over desaturated classical landscape backdrops—never abstract wireframes or placeholder text."
+      ]
+    },
+    "motion": {
+      "curves": [
+        {
+          "name": "default",
+          "value": "ease-out",
+          "use": "All hover, focus, dropdown disclosure, and UI state transitions."
+        }
+      ],
+      "durations": [
+        {
+          "name": "fast",
+          "ms": 140,
+          "use": "Immediate, distraction-free transitions across buttons, navigation links, dropdowns, and focus indicators."
+        }
+      ],
+      "behaviors": [
+        "Keep every transition crisp at 140ms ease-out so interactions settle immediately with an engineered feel.",
+        "Animate only direct user-triggered states (hover, focus, dropdown open/close, active selection).",
+        "Never use spring physics, bounce overshoot, parallax scroll effects, or slow entrance animations on headlines or product windows."
+      ]
+    },
+    "voice": {
+      "character": "A pragmatic Berlin staff infrastructure engineer explaining system architecture to a technical peer—direct, understated, and anchored in real failure modes.",
+      "address": [
+        {
+          "channel": "Website",
+          "form": "Direct second person ('your context', 'your agents') paired with calm third-person industry diagnostics."
+        },
+        {
+          "channel": "Product UI and documentation",
+          "form": "Concise imperative and operational phrasing tied directly to folder paths, policies, and review actions."
+        },
+        {
+          "channel": "Enterprise and security briefs",
+          "form": "Peer-level architectural English emphasizing governance controls, measured latency, and European compliance."
+        }
+      ],
+      "rules": [
+        "Position company context as core infrastructure rather than a chatbot feature, prompt wrapper, or vertical AI silo.",
+        "Pair concrete failure modes (lost updates, unchecked policy edits, context fragmentation, the FDE tax) directly with Qontext's engineering mechanism.",
+        "Ground claims in verifiable artifacts and metrics—folder paths (/customers, /sales-process), Markdown files, <1s retrieval, 75% faster agent builds, ISO 27001, and GDPR.",
+        "Write short, declarative sentences with zero exclamation points and zero AI hype.",
+        "State vendor independence, permission-aware governance, and EU data residency plainly as core architecture rather than legal afterthoughts."
+      ],
+      "banned": [
+        "revolutionary",
+        "magic",
+        "supercharge",
+        "disruptive",
+        "AGI",
+        "superintelligence",
+        "silver bullet",
+        "fully autonomous workforce",
+        "zero-touch"
+      ],
+      "examples": [
+        {
+          "situation": "Category positioning",
+          "line": "As work becomes AI-native, context stops being a documentation problem and turns into core infrastructure."
+        },
+        {
+          "situation": "Failure-mode explanation",
+          "line": "Code has tests that catch a bad change after the merge. Company context has no such tests, so a wrong fact spreads quietly to every agent that reads it."
+        },
+        {
+          "situation": "Governance workflow",
+          "line": "The result: /customers changes at agent speed. /sales-process changes only after a person agrees."
+        },
+        {
+          "situation": "Blocked edit error message",
+          "line": "Merge blocked on /ops/information-security-policy.md. Protected policy files require human approval before changes apply."
+        },
+        {
+          "situation": "Empty repository state",
+          "line": "No sources connected yet. Link a workspace or import Markdown files to establish one governed source of truth."
+        },
+        {
+          "situation": "Enterprise compliance summary",
+          "line": "ISO 27001 certified, GDPR-compliant, and engineered in Germany—with source traceability, granular access controls, and optional on-premise hosting."
+        }
+      ]
+    },
+    "not": [
+      "Not a dark-mode sci-fi AI aesthetic—never uses neon gradients, glowing neural networks, or floating 3D illustrations.",
+      "Not loud, oversized SaaS marketing—never shouts with 64px display headlines, extra-bold weights, or exclamation-heavy copy.",
+      "Not another verticalized AI silo or model-locked wrapper—explicitly an independent, shared context layer.",
+      "Not glassmorphic or ornamental—zero glass blur, zero grain textures, and zero slow scroll-triggered animations.",
+      "Not vague abstraction—never uses placeholder wireframes or AI buzzwords when a real Markdown file, folder path, or latency metric explains the product."
+    ]
+  },
+  "concept": {
+    "derivation": "Named from the core of Qontext, Tex takes the form of a soft-molded four-way X-junction that routes every parallel agent query through one verified center. The crisp rectangular notch cut into its upper-right lobe is inherited directly from the open channel in the Qontext geometric Q-mark, anchoring the character in the brand's own architectural geometry.",
+    "anatomy": {
+      "silhouette": "A symmetrical, plush four-lobed X-junction with rounded extremities, a single sharp rectangular cutout notch slicing cleanly into the upper-right lobe, a recessed pill-shaped screen centered at the crossing, and two short stubby arms with subtle thumb indentations emerging from the left and right wa",
+      "face": "A dark recessed pill visor displaying three luminous white line-stroke glyphs—two compact curved eyes and a centered mouth—that read like quiet terminal status marks; it never gets pupils, sclera, eyebrows, a nose, teeth, blushing cheeks, or realistic facial shading.",
+      "proportions": "Near-square 1:1 footprint where the recessed visor spans roughly one-third of the body's width and height at exact center, the four equal lobes form the outer corners with the bottom two acting as legs, and each side arm extends about one-fifth of the body width just below the horizontal midline.",
+      "colors": "Cobalt Signal (#412bcf) owns the satin-matte body and arms as the brand's sole chromatic object; Obsidian Slate (#1f232b) deepening to Ink Black (#000000) defines the recessed visor cavity; Pure Paper (#ffffff) lights the minimal facial glyphs; and Alabaster Canvas (#fafafa) or Pure Paper (#ffffff) provides the quiet ground behind it."
+    },
+    "forms": [
+      {
+        "name": "Glyph",
+        "job": "Identify Qontext system activity, CLI/MCP sync status, and automated bot attribution in tight UI chrome.",
+        "size": "16 to 24 px"
+      },
+      {
+        "name": "Avatar",
+        "job": "Sign automated governance checks, bot commits, and pre-merge review notes inside repository threads.",
+        "size": "28 to 48 px"
+      },
+      {
+        "name": "Spot",
+        "job": "Anchor empty states, onboarding cards, and concurrency conflict panels with a single quiet status cue.",
+        "size": "64 to 128 px"
+      },
+      {
+        "name": "Heroic",
+        "job": "Mark standalone engineering release notes, documentation landing cards, and physical conference stickers.",
+        "size": "160 to 320 px"
+      }
+    ],
+    "states": [
+      {
+        "name": "Calm",
+        "when": "Default resting state when the context repository is synced and agents are reading cleanly.",
+        "expression": "Two balanced upward-curved arc eyes and a small centered shallow U-smile glow evenly on the visor while both arms hang relaxed at a 45-degree downward angle."
+      },
+      {
+        "name": "Routing",
+        "when": "Active sub-second context retrieval or parallel agent read/write coordination is underway.",
+        "expression": "Eyes flatten into two short horizontal dashes shifted slightly right, the mouth tightens into a crisp centered dot, the left arm tucks slightly inward, and the right arm extends outward to direct flow."
+      },
+      {
+        "name": "Checking",
+        "when": "Pre-merge governance pauses an agent edit to a protected policy file awaiting human review.",
+        "expression": "The left eye holds a steady small solid circle while the right eye narrows into a low arc, the mouth flattens into a short horizontal bar, and the right arm lifts slightly toward the visor edge."
+      },
+      {
+        "name": "Verified",
+        "when": "A governed context change merges cleanly or a repository audit completes with zero errors.",
+        "expression": "Both eye arcs heighten slightly with crisper luminosity, the mouth opens into a clean semicircular smile, and both arms rise symmetrically to horizontal level."
+      },
+      {
+        "name": "Blocked",
+        "when": "Concurrency control rejects a stale write, a merge conflict triggers, or a permission check denies access.",
+        "expression": "Eyes become two short inward-slanted flat strokes without brows, the mouth inverts into a compact downward chevron, and both arms pull tightly down against the lower lobes."
+      },
+      {
+        "name": "Idle",
+        "when": "A new workspace has no connected Markdown folders yet or agent traffic is dormant.",
+        "expression": "Eyes drop into two gentle downward-curved closed-lid arcs, the mouth reduces to a tiny centered hyphen, and both arms hang straight down as the lower lobes sit flat at rest."
+      }
+    ],
+    "rules": [
+      "Show at most one Tex per viewport; never duplicate, tile, or compose a crowd of mascots on any screen or page.",
+      "Maintain a hard minimum size of 16 px for the flat Glyph form and 64 px for the 3D rendered Spot form so the top-right notch and visor strokes never collapse.",
+      "Never place Tex on top of typography, Markdown files, folder trees, or the muted painterly landscape backdrops behind product frames; isolate it on flat #ffffff or #fafafa surfaces with clear space equal to at least half its width.",
+      "Keep Tex strictly in Cobalt Signal (#412bcf) so it stays aligned with the brand's sub-2% accent discipline; never recolor its body for alerts, seasons, or partner co-branding, and communicate status strictly through the white visor glyphs.",
+      "Exclude Tex from the top navigation header, legal and compliance blocks covering ISO 27001 or GDPR, enterprise security tables, and anywhere directly adjacent to the #000000 Qontext wordmark.",
+      "Never outfit Tex with props, clothing, hard hats, headsets, or floating holographic UI—the notched X-junction form carries the entire metaphor on its own."
+    ],
+    "motion": [
+      "Tex stays completely still at least 90% of the time on screen, moving only in direct response to a real state change or repository event.",
+      "Every visor glyph switch and subtle arm pivot follows Qontext's canonical 140ms ease-out curve so transitions register immediately and settle cleanly.",
+      "During active product states, Tex performs a single understated blink every 6 to 9 seconds by compressing the white eye arcs to flat horizontal lines for 140ms and returning to rest.",
+      "Tex never floats continuously, bounces on entry, waves to solicit clicks, spins in 3D space, or uses elastic spring physics."
+    ],
+    "scenes": [
+      {
+        "place": "Pre-merge policy review card",
+        "what": "A 32 px Avatar Tex in the Checking state sits beside the diff header on protected files like /sales-process or pricing-and-packaging.md to flag an agent-authored change awaiting human approval."
+      },
+      {
+        "place": "Empty workspace onboarding",
+        "what": "A 96 px Spot Tex in the Idle state anchors a clean #ffffff card above a single #1f232b primary CTA prompting the engineer to connect the first Markdown context repository."
+      },
+      {
+        "place": "Concurrency conflict drawer",
+        "what": "A 64 px Spot Tex in the Blocked state appears beside the exact file path and conflicting agent write diff when pre-merge validation prevents a lost update."
+      },
+      {
+        "place": "Engineering changelog card",
+        "what": "A 180 px Heroic Tex in the Verified state rests with a soft ambient shadow on a #fafafa release header beside 24px Inter copy announcing new permission controls or sub-second retrieval milestones."
+      }
+    ]
+  },
+  "states": [
+    {
+      "name": "Calm",
+      "file": "brand/mascot/states/1-calm.png"
+    },
+    {
+      "name": "Routing",
+      "file": "brand/mascot/states/2-routing.png"
+    },
+    {
+      "name": "Checking",
+      "file": "brand/mascot/states/3-checking.png"
+    },
+    {
+      "name": "Verified",
+      "file": "brand/mascot/states/4-verified.png"
+    },
+    {
+      "name": "Blocked",
+      "file": "brand/mascot/states/5-blocked.png"
+    },
+    {
+      "name": "Idle",
+      "file": "brand/mascot/states/6-idle.png"
+    }
+  ]
+}

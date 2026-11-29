@@ -1,0 +1,91 @@
+{
+  "mascot": {
+    "name": "Loft",
+    "concept": "A weightless, plush character shaped from SKYLRK's signature cropped heavyweight hoodie.",
+    "personality": "Unbothered, heavy-fabric calm, always dressed for the release and saying nothing extra.",
+    "why": "Heavyweight boxy hoodies are the centerpiece floating across SKYLRK's e-commerce canvas, establishing the minimalist, utilitarian streetwear identity distinct from Justin Bieber's earlier Drew House project. Turning the garment silhouette itself into an enigmatic little figure anchors the mascot directly in what collectors line up to buy.",
+    "chosen": "b",
+    "options": [
+      {
+        "id": "a",
+        "name": "Lark",
+        "concept": "A compact, buoyant skylark songbird sculpted with the smooth, rounded flow of the SKYLRK wordmark.",
+        "why": "The name SKYLRK directly evokes the skylark, a bird known for hovering high in open air just like the label's studio-cutout hoodies and beanies drifting across its sky canvas. Its seamless, rounded contours mirror the melted pill terminals of the SKYLRK logo and the translucent liquid-glass navigation capsules on the storefront.",
+        "personality": "Appears without warning, hovers in quiet composure, and vanishes before the next drop.",
+        "file": "brand/mascot/candidates/r1-1.png"
+      },
+      {
+        "id": "b",
+        "name": "Loft",
+        "concept": "A weightless, plush character shaped from SKYLRK's signature cropped heavyweight hoodie.",
+        "why": "Heavyweight boxy hoodies are the centerpiece floating across SKYLRK's e-commerce canvas, establishing the minimalist, utilitarian streetwear identity distinct from Justin Bieber's earlier Drew House project. Turning the garment silhouette itself into an enigmatic little figure anchors the mascot directly in what collectors line up to buy.",
+        "personality": "Unbothered, heavy-fabric calm, always dressed for the release and saying nothing extra.",
+        "file": "brand/mascot/candidates/r1-2.png"
+      },
+      {
+        "id": "c",
+        "name": "Ciro",
+        "concept": "A serene floating cloud creature accompanied by a single hovering droplet that embodies SKYLRK's airy, drop-driven atmosphere.",
+        "why": "SKYLRK replaces traditional retail grids with an atmospheric, film-grained sky backdrop where limited apparel drops appear suspended in mist. Ciro translates that calm altitude and drop-based cadence into an original companion that expands effortlessly alongside future apparel, footwear, and audio releases.",
+        "personality": "Quiet, unhurried, and drifting slightly above the noise until the list opens.",
+        "file": "brand/mascot/candidates/r1-3.png"
+      }
+    ]
+  },
+  "visuals": [
+    {
+      "id": "skylrk-footwear-sheet",
+      "title": "SKYLRK footwear product sheet",
+      "kind": "sheet",
+      "request": "Product sheet diagram of SKYLRK Footwear: the product name in the center with 4 feature callouts around it: Wide toe box: featured on sold-out sneakers; Embossed soles: Skylrk mark on sole bottoms; Magnetic box enclosure: solid custom packaging box; Puffer carry piece: included custom packaging item.\n\nPrimary color #677f90 for emphasis. Design system of SKYLRK: text #fbfbfb, background #f7fcff, cards #f1f5f7, secondary text #b3bfc7. Fonts: Suisse Intl for headings, Suisse Intl Mono for numbers and code. Corner radius 8px, pill-shaped tags. Tone: minimal, utilitarian, enigmatic; calm, airy, soft, vivid.",
+      "basedOn": "Context products (Slides and Basketball-Style Sneakers, SKYLRK Sneakers, Hoodies and Footwear) and positioning differentiators describing custom packaging.",
+      "checkScore": 100,
+      "file": "visuals/skylrk-footwear-sheet.svg"
+    },
+    {
+      "id": "skylrk-drop-flow",
+      "title": "How a SKYLRK product drop works",
+      "kind": "flow",
+      "request": "Flowchart of how SKYLRK works: Public sightings and promo videos -> Numbered drop alert on Instagram -> Visit SKYLRK.com storefront -> branch into two options: Buy ready-to-ship items -> Receive magnetic box and puffer piece; or See SOLD OUT storefront -> Monitor r/SKYLRK for restocks.\n\nPrimary color #677f90 for emphasis. Design system of SKYLRK: text #fbfbfb, background #f7fcff, cards #f1f5f7, secondary text #b3bfc7. Fonts: Suisse Intl for headings, Suisse Intl Mono for numbers and code. Corner radius 8px, pill-shaped tags. Tone: minimal, utilitarian, enigmatic; calm, airy, soft, vivid.",
+      "basedOn": "Context messaging pillars (Organic Celebrity Teasing, Numbered Ready-to-Ship Drops, Scarcity and Sold-Out Exclusivity), proof points, outside view of r/SKYLRK, and packaging differentiators.",
+      "checkScore": 100,
+      "file": "visuals/skylrk-drop-flow.svg"
+    },
+    {
+      "id": "skylrk-competitive-matrix",
+      "title": "SKYLRK positioning against named alternatives",
+      "kind": "matrix",
+      "request": "2x2 matrix of streetwear and footwear alternatives, horizontal axis from Continuous retail catalog to Numbered drop releases, vertical axis from Wide toe box footwear to Multi-category apparel and lifestyle: SKYLRK in top-right quadrant; Lululemon in top-left quadrant; Patagonia in top-left quadrant; Groundies in bottom-left quadrant; Aylla in bottom-left quadrant.\n\nPrimary color #677f90 for emphasis. Design system of SKYLRK: text #fbfbfb, background #f7fcff, cards #f1f5f7, secondary text #b3bfc7. Fonts: Suisse Intl for headings, Suisse Intl Mono for numbers and code. Corner radius 8px, pill-shaped tags. Tone: minimal, utilitarian, enigmatic; calm, airy, soft, vivid.",
+      "basedOn": "Context overview, messaging on numbered drops, and named competitors from Thingtesting (Lululemon, Patagonia) and wide toe box sneaker alternatives (Groundies, Aylla).",
+      "checkScore": 100,
+      "file": "visuals/skylrk-competitive-matrix.svg"
+    },
+    {
+      "id": "skylrk-headquarters-map",
+      "title": "SKYLRK headquarters location in California",
+      "kind": "map",
+      "request": "Map of California marking West Hollywood as SKYLRK Holdings headquarters.\n\nPrimary color #677f90 for emphasis. Design system of SKYLRK: text #fbfbfb, background #f7fcff, cards #f1f5f7, secondary text #b3bfc7. Fonts: Suisse Intl for headings, Suisse Intl Mono for numbers and code. Corner radius 8px, pill-shaped tags. Tone: minimal, utilitarian, enigmatic; calm, airy, soft, vivid.",
+      "basedOn": "Context company overview stating SKYLRK Holdings is headquartered in West Hollywood, CA.",
+      "checkScore": 100,
+      "file": "visuals/skylrk-headquarters-map.svg"
+    },
+    {
+      "id": "skylrk-milestones-timeline",
+      "title": "SKYLRK brand milestones from 2023 to 2026",
+      "kind": "timeline",
+      "request": "Timeline of SKYLRK milestones: December 2023 Slides and sneakers first teased; 2024 SKYLRK Holdings founded; July 10, 2025 Official launch with inaugural drop; August 2026 Audio expansion with wired earbuds; September 18, 2026 Reached Drop 12 on Instagram.\n\nPrimary color #677f90 for emphasis. Design system of SKYLRK: text #fbfbfb, background #f7fcff, cards #f1f5f7, secondary text #b3bfc7. Fonts: Suisse Intl for headings, Suisse Intl Mono for numbers and code. Corner radius 8px, pill-shaped tags. Tone: minimal, utilitarian, enigmatic; calm, airy, soft, vivid.",
+      "basedOn": "Context company overview founding date, footwear teaser date, proof points for launch and Drop 12, and outside view on the August 2026 audio expansion.",
+      "checkScore": 100,
+      "file": "visuals/skylrk-milestones-timeline.svg"
+    },
+    {
+      "id": "skylrk-audience-network",
+      "title": "Who uses SKYLRK apparel and footwear",
+      "kind": "infographic",
+      "request": "Network diagram of who uses SKYLRK for what, with SKYLRK in the center: Justin Bieber fans -> Follow independent clothing and footwear drops; Streetwear consumers -> Shop hoodies, slides, sneakers, and accessories; Instagram followers -> Track numbered drops on @skylrk; Reddit community r/SKYLRK -> Monitor SKYLRK.com for sold-out restocks; YouTube reviewers -> Unbox and review footwear and hoodies. Named customers: Elliot Page.\n\nPrimary color #677f90 for emphasis. Design system of SKYLRK: text #fbfbfb, background #f7fcff, cards #f1f5f7, secondary text #b3bfc7. Fonts: Suisse Intl for headings, Suisse Intl Mono for numbers and code. Corner radius 8px, pill-shaped tags. Tone: minimal, utilitarian, enigmatic; calm, airy, soft, vivid.",
+      "basedOn": "Context ideal customer description, named customer Elliot Page, Instagram follower proof point, product range, and r/SKYLRK outside view.",
+      "checkScore": 100,
+      "file": "visuals/skylrk-audience-network.svg"
+    }
+  ]
+}

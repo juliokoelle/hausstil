@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 292" width="640" height="292" role="img" aria-labelledby="dvcff816-t dvcff816-d" font-family="Saans, 'Helvetica Neue', Helvetica, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dvcff816-t">Application security platform positioning</title>
+<desc id="dvcff816-d">Matrix diagram: Application security platform positioning. 2 rows by 2 columns; columns (→): Code-focused testing, Code-to-cloud platform; rows (↓): Heavy enterprise workflow, Autonomous developer workflow. Heavy enterprise workflow · Code-focused testing: Claude Security with Mythos. Heavy enterprise workflow · Code-to-cloud platform: Aikido Security. Autonomous developer workflow · Code-focused testing: Checkmarx One. Autonomous developer workflow · Code-to-cloud platform: Prisma Cloud.</desc>
+<rect width="640" height="292" fill="#ffffff" data-role="background"/>
+<!--Title--><g data-part="title" data-role="title"><title>Title</title>
+<text x="320" y="31.4" font-size="15" font-weight="500" fill="#000000" text-anchor="middle" data-role="title">Application security platform positioning</text>
+</g>
+<!--Heavy enterprise workflow · Code-focused testing--><g data-part="heavy-enterprise-workflow-code-focused-testing"><title>Heavy enterprise workflow · Code-focused testing</title>
+<rect x="182" y="88" width="219" height="91.98" fill="#ffffff"/>
+<circle cx="196" cy="105" r="1.6" fill="#000000" data-role="leader"/>
+<text x="202" y="108.97" font-size="11" fill="#000000" data-role="label">Claude Security with Mythos</text>
+</g>
+<!--Heavy enterprise workflow · Code-to-cloud platform--><g data-part="heavy-enterprise-workflow-code-to-cloud-platform"><title>Heavy enterprise workflow · Code-to-cloud platform</title>
+<rect x="401" y="88" width="219" height="91.98" fill="#ddd9fc"/>
+<circle cx="415" cy="105" r="1.6" fill="#000000" data-role="leader"/>
+<text x="421" y="108.97" font-size="11" font-weight="500" fill="#000000" data-role="label">Aikido Security</text>
+</g>
+<!--Autonomous developer workflow · Code-focused testing--><g data-part="autonomous-developer-workflow-code-focused-testing"><title>Autonomous developer workflow · Code-focused testing</title>
+<rect x="182" y="179.98" width="219" height="91.98" fill="#ffffff"/>
+<circle cx="196" cy="196.98" r="1.6" fill="#000000" data-role="leader"/>
+<text x="202" y="200.95" font-size="11" fill="#000000" data-role="label">Checkmarx One</text>
+</g>
+<!--Autonomous developer workflow · Code-to-cloud platform--><g data-part="autonomous-developer-workflow-code-to-cloud-platform"><title>Autonomous developer workflow · Code-to-cloud platform</title>
+<rect x="401" y="179.98" width="219" height="91.98" fill="#ffffff"/>
+<circle cx="415" cy="196.98" r="1.6" fill="#000000" data-role="leader"/>
+<text x="421" y="200.95" font-size="11" fill="#000000" data-role="label">Prisma Cloud</text>
+</g>
+<!--Gridlines--><g data-part="gridlines" data-role="grid"><title>Gridlines</title>
+<line x1="401" y1="88" x2="401" y2="271.96" stroke="#9a9a9a" stroke-width="0.75" stroke-dasharray="0.1 3.5" stroke-linecap="round"/>
+<line x1="182" y1="179.98" x2="620" y2="179.98" stroke="#9a9a9a" stroke-width="0.75" stroke-dasharray="0.1 3.5" stroke-linecap="round"/>
+</g>
+<!--Heavy enterprise workflow · Code-to-cloud platform--><g data-part="heavy-enterprise-workflow-code-to-cloud-platform"><title>Heavy enterprise workflow · Code-to-cloud platform</title>
+<rect x="401" y="88" width="219" height="91.98" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g>
+<!--Gridlines--><g data-part="gridlines" data-role="grid"><title>Gridlines</title>
+<rect x="182" y="88" width="438" height="183.96" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g>
+<!--Columns--><g data-part="x-axis" data-role="axis"><title>Columns</title>
+<line x1="182" y1="55.5" x2="615.8" y2="55.5" stroke="#000000" stroke-width="1.5"/>
+<path d="M620 55.5L613 58.25L613 52.75Z" fill="#000000"/>
+<text x="291.5" y="76.97" font-size="11" font-weight="500" fill="#000000" text-anchor="middle" data-role="tick">Code-focused testing</text>
+<text x="510.5" y="76.97" font-size="11" font-weight="500" fill="#000000" text-anchor="middle" data-role="tick">Code-to-cloud platform</text>
+</g>
+<!--Rows--><g data-part="y-axis" data-role="axis"><title>Rows</title>
+<text x="174" y="137.96" font-size="11" font-weight="500" fill="#000000" text-anchor="end" data-role="tick">Heavy enterprise workflow</text>
+<text x="174" y="222.94" font-size="11" font-weight="500" fill="#000000" text-anchor="end" data-role="tick">Autonomous</text>
+<text x="174" y="236.94" font-size="11" font-weight="500" fill="#000000" text-anchor="end" data-role="tick">developer workflow</text>
+<line x1="23.75" y1="88" x2="23.75" y2="267.76" stroke="#000000" stroke-width="1.5"/>
+<path d="M23.75 271.96L21 264.96L26.5 264.96Z" fill="#000000"/>
+</g>
+</svg>

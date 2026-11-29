@@ -1,0 +1,27 @@
+{
+  "hero": {
+    "eyebrow": "Private Berlin University",
+    "headline": "Build real projects with Berlin's tech pioneers.",
+    "sub": "Join Bachelor's and Master's programs in software engineering, digital design, and entrepreneurship, guided by mentors and 50+ Berlin industry partners.",
+    "cta": "Start your application"
+  },
+  "social": {
+    "headline": "Turn your curiosity into real digital projects.",
+    "body": "Earn your B.Sc., B.A., M.Sc., M.A., or MBA at CODE. Work with mentors and 50+ industry partners in software, design, and entrepreneurship.",
+    "tag": "Degree Programs"
+  },
+  "email": {
+    "subject": "Build real projects. Earn your Berlin degree.",
+    "preheader": "Explore Bachelor's and Master's programs with mentors and 50+ industry partners.",
+    "headline": "Learn by building real digital projects.",
+    "body": "Follow your curiosity at CODE. Work with professors as mentors, an international student community, and 50+ industry partners across software engineering, digital design, and entrepreneurship programs.",
+    "cta": "Book a tour"
+  },
+  "key": "1351b5032136db46",
+  "version": "1.1",
+  "check": {
+    "verdict": "on-brand",
+    "fit": 80,
+    "summary": "Verdict: on-brand. Exact checks 100/100. Tone and fit 80/100 (confidence 0.85): Ends with the passive noun phrase 'Degree Programs' instead of a concise, action-driven CTA. Fix: Replace 'Degree Programs' with an action-driven label such as 'Explore degree programs' or 'Start your application'. Uses generic 'Bachelor's and Master's programs' and 'your Berlin degree' without stating specific academic credentials (B.Sc., B.A., M.Sc., M.A., MBA) or accreditation status. Fix: Specify the exact degree credentials (B.Sc., B.A., M.Sc., M.A., MBA) and note state-recognized accreditation where relevant alongside the practical outcomes. Uses second-person verbs but never addresses prospective students directly as digital pioneers, builders, or peers (the hero refers only to 'Berlin's tech pioneers' as external collaborators). Fix: Position the reader directly as a builder or digital pioneer (e.g., 'Build your future as a digital pioneer alongside Berlin's tech community'). Uses 'Book a tour' instead of the brand's literal CTA convention 'Get a campus tour', and repeats 'real projects' and '50+ industry partners' across the subject, preheader, headline, and body. Fix: Update the button to 'Get a campus tour' and vary the email layers so the subject, preheader, and headline highlight distinct proof points (such as self-directed project learning, Berlin's tech ecosystem, and degree outcomes)."
+  }
+}

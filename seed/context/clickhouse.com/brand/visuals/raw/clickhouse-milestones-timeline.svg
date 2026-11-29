@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" width="640" height="160" role="img" aria-labelledby="dve77d33-t dve77d33-d" font-family="Saans, 'Helvetica Neue', Helvetica, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dve77d33-t">ClickHouse milestones</title>
+<desc id="dve77d33-d">Timeline: ClickHouse milestones. 4 events from 2009 to May 2026: 2009: Internal development begins at Yandex; 2021: ClickHouse, Inc. established; Jan 2026: $400M round at $15B valuation; May 2026: Over $250M annual run-rate revenue.</desc>
+<rect width="640" height="160" fill="#ffffff" data-role="background"/>
+<!--Title--><g data-part="title" data-role="title"><title>Title</title>
+<text x="320" y="31.4" font-size="15" font-weight="500" fill="#000000" text-anchor="middle" data-role="title">ClickHouse milestones</text>
+</g>
+<!--Subtitle--><g data-part="subtitle" data-role="caption"><title>Subtitle</title>
+<text x="320" y="47.36" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">2009–2026</text>
+</g>
+<g transform="translate(20 92.5)"><!--Time axis--><g data-part="x-axis" data-role="axis"><title>Time axis</title>
+<path d="M0 0L594 0" fill="none" stroke="#000000" stroke-width="1.5"/>
+<path d="M600 0L593 2.75L593 -2.75Z" fill="#000000"/>
+</g><!--2009: Internal development begins at Yandex--><circle cx="75" cy="0" r="4.5" fill="#ffffff" stroke="#000000" stroke-width="1" data-part="internal-development-begins-at-yandex" data-role="point"><title>2009: Internal development begins at Yandex</title></circle><!--2021: ClickHouse, Inc. established--><circle cx="225" cy="0" r="4.5" fill="#ffffff" stroke="#000000" stroke-width="1" data-part="clickhouse-inc-established" data-role="point"><title>2021: ClickHouse, Inc. established</title></circle><!--Jan 2026: $400M round at $15B valuation--><circle cx="375" cy="0" r="4.5" fill="#faff69" stroke="#000000" stroke-width="1" data-part="400m-round-at-15b-valuation" data-role="point"><title>Jan 2026: $400M round at $15B valuation</title></circle><!--May 2026: Over $250M annual run-rate revenue--><circle cx="525" cy="0" r="4.5" fill="#faff69" stroke="#000000" stroke-width="1" data-part="over-250m-annual-run-rate-revenue" data-role="point"><title>May 2026: Over $250M annual run-rate revenue</title></circle><!--2009: Internal development begins at Yandex--><g data-part="internal-development-begins-at-yandex" data-role="value"><title>2009: Internal development begins at Yandex</title>
+<text x="75" y="-9.03" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="value">2009</text>
+</g><!--2009: Internal development begins at Yandex--><g data-part="internal-development-begins-at-yandex" data-role="label"><title>2009: Internal development begins at Yandex</title>
+<text x="75" y="21.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Internal development</text>
+<text x="75" y="35.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">begins at Yandex</text>
+</g><!--2021: ClickHouse, Inc. established--><g data-part="clickhouse-inc-established" data-role="value"><title>2021: ClickHouse, Inc. established</title>
+<text x="225" y="-9.03" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="value">2021</text>
+</g><!--2021: ClickHouse, Inc. established--><g data-part="clickhouse-inc-established" data-role="label"><title>2021: ClickHouse, Inc. established</title>
+<text x="225" y="21.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">ClickHouse,</text>
+<text x="225" y="35.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Inc. established</text>
+</g><!--Jan 2026: $400M round at $15B valuation--><g data-part="400m-round-at-15b-valuation" data-role="value"><title>Jan 2026: $400M round at $15B valuation</title>
+<text x="375" y="-9.03" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="value">Jan 2026</text>
+</g><!--Jan 2026: $400M round at $15B valuation--><g data-part="400m-round-at-15b-valuation" data-role="label"><title>Jan 2026: $400M round at $15B valuation</title>
+<text x="375" y="21.97" font-size="11" font-weight="500" fill="#000000" text-anchor="middle" data-role="label">$400M round at</text>
+<text x="375" y="35.97" font-size="11" font-weight="500" fill="#000000" text-anchor="middle" data-role="label">$15B valuation</text>
+</g><!--May 2026: Over $250M annual run-rate revenue--><g data-part="over-250m-annual-run-rate-revenue" data-role="value"><title>May 2026: Over $250M annual run-rate revenue</title>
+<text x="525" y="-9.03" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="value">May 2026</text>
+</g><!--May 2026: Over $250M annual run-rate revenue--><g data-part="over-250m-annual-run-rate-revenue" data-role="label"><title>May 2026: Over $250M annual run-rate revenue</title>
+<text x="525" y="21.97" font-size="11" font-weight="500" fill="#000000" text-anchor="middle" data-role="label">Over $250M annual</text>
+<text x="525" y="35.97" font-size="11" font-weight="500" fill="#000000" text-anchor="middle" data-role="label">run-rate revenue</text>
+</g></g>
+</svg>

@@ -1,0 +1,454 @@
+{
+  "identity": {
+    "slug": "tavily",
+    "name": "Tavily",
+    "oneLine": "Real-time web search and extraction API layer built for AI agents.",
+    "audience": "AI engineers, developers, and enterprise teams building production AI agents and RAG systems that require fresh, verifiable web data.",
+    "sourceUrl": "https://tavily.com/",
+    "extends": null
+  },
+  "tokens": {
+    "colors": [
+      {
+        "hex": "#fffcf6",
+        "name": "Warm Ivory",
+        "role": "background",
+        "usage": "Primary page canvas, header background, and inverse button text (--color-white, 85.7% measured background area).",
+        "source": "site"
+      },
+      {
+        "hex": "#f7f7f5",
+        "name": "Soft Stone",
+        "role": "surface",
+        "usage": "Secondary neutral surfaces, subtle cards, and low-contrast section containers (--color-light-gray, 7.3% measured background area).",
+        "source": "site"
+      },
+      {
+        "hex": "#3c3a39",
+        "name": "Warm Charcoal",
+        "role": "text",
+        "usage": "Primary body copy, headings, navigation links, and secondary button text (--color-black, 28.1% measured text weight).",
+        "source": "site"
+      },
+      {
+        "hex": "#1f1e1e",
+        "name": "Obsidian Ink",
+        "role": "primary",
+        "usage": "High-contrast dark surfaces, active pill selectors, and primary dark interface elements (3.2% measured background area).",
+        "source": "site"
+      },
+      {
+        "hex": "#5f8072",
+        "name": "Pine Teal",
+        "role": "accent",
+        "usage": "Brand accent CTA fill (--button-teal-bg top stop on the Contact button) and hero headline highlight tone.",
+        "source": "site"
+      },
+      {
+        "hex": "#81b09a",
+        "name": "Sage Mist",
+        "role": "secondary",
+        "usage": "Top benchmark announcement banner background, text selection tint (--color-green, --color-selection), and gentle brand accent.",
+        "source": "site"
+      },
+      {
+        "hex": "#eaeae2",
+        "name": "Parchment Tint",
+        "role": "border",
+        "usage": "Hairline borders, inverse button hover state (--color-white-tint), and muted structural dividers.",
+        "source": "site"
+      }
+    ],
+    "typography": {
+      "families": [
+        {
+          "name": "Suisse Intl",
+          "role": "heading",
+          "fallback": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Suisse Intl",
+          "role": "body",
+          "fallback": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Suisse Intl Mono",
+          "role": "mono",
+          "fallback": "monospace"
+        }
+      ],
+      "scale": [
+        {
+          "name": "display",
+          "sizePx": 80,
+          "weight": 500,
+          "lineHeight": 1,
+          "letterSpacing": "-1.5px"
+        },
+        {
+          "name": "h1",
+          "sizePx": 56,
+          "weight": 500,
+          "lineHeight": 1.05,
+          "letterSpacing": "normal"
+        },
+        {
+          "name": "h2",
+          "sizePx": 42,
+          "weight": 500,
+          "lineHeight": 1.1,
+          "letterSpacing": "normal"
+        },
+        {
+          "name": "h3",
+          "sizePx": 24,
+          "weight": 500,
+          "lineHeight": 1.2,
+          "letterSpacing": "normal"
+        },
+        {
+          "name": "body",
+          "sizePx": 16,
+          "weight": 400,
+          "lineHeight": 1.5,
+          "letterSpacing": "normal"
+        },
+        {
+          "name": "small",
+          "sizePx": 14,
+          "weight": 400,
+          "lineHeight": 1.3,
+          "letterSpacing": "normal"
+        },
+        {
+          "name": "caption",
+          "sizePx": 13,
+          "weight": 400,
+          "lineHeight": 1.4,
+          "letterSpacing": "normal"
+        }
+      ]
+    },
+    "spacing": {
+      "basePx": 4,
+      "scale": [
+        4,
+        8,
+        12,
+        16,
+        24,
+        32,
+        48,
+        64
+      ]
+    },
+    "radii": {
+      "smallPx": 4,
+      "mediumPx": 10,
+      "largePx": 20,
+      "pill": true
+    },
+    "gradients": [
+      {
+        "name": "Primary Charcoal Button",
+        "css": "linear-gradient(180deg, #4a4846 0%, #33312f 100%)",
+        "usage": "Primary CTA pill buttons such as Start for free and Log in (--button-primary-bg)."
+      },
+      {
+        "name": "Teal Action Button",
+        "css": "linear-gradient(180deg, #5f8072 0%, #4d6c5e 100%)",
+        "usage": "Accent CTA pill buttons such as Contact in the header (--button-teal-bg)."
+      },
+      {
+        "name": "Secondary Ivory Button",
+        "css": "linear-gradient(180deg, #fffefb 0%, #f8f5ed 100%)",
+        "usage": "Secondary tactile pill buttons such as Copy setup prompt (--button-secondary-bg)."
+      }
+    ],
+    "material": {
+      "glass": true,
+      "grain": false
+    },
+    "motion": {
+      "easing": [
+        {
+          "name": "default",
+          "value": "ease"
+        },
+        {
+          "name": "standard",
+          "value": "cubic-bezier(0.4, 0, 0.2, 1)"
+        },
+        {
+          "name": "decelerate",
+          "value": "cubic-bezier(0.22, 1, 0.36, 1)"
+        }
+      ],
+      "durationsMs": [
+        {
+          "name": "fast",
+          "ms": 150
+        },
+        {
+          "name": "base",
+          "ms": 200
+        },
+        {
+          "name": "medium",
+          "ms": 400
+        },
+        {
+          "name": "slow",
+          "ms": 600
+        }
+      ],
+      "principle": "Interactions snap cleanly at 150–200ms with subtle ease transitions for controls, reserving 400–600ms deceleration curves for larger content and panel reveals."
+    }
+  },
+  "assets": {
+    "logos": [
+      {
+        "kind": "img",
+        "src": "https://www.tavily.com/logos/tavily-full.svg",
+        "onBackground": "light"
+      }
+    ],
+    "mascot": {
+      "name": "Tavi",
+      "personality": "Quietly oriented toward verified answers, never guessing when live data is one request away.",
+      "images": [
+        {
+          "expression": "main",
+          "path": "brand/mascot/candidates/r1-1.png"
+        }
+      ]
+    },
+    "imagery": [
+      "Use soft-focus, sunlit natural landscapes (misty green fields, trees, and winding paths) that dissolve smoothly upward into the #fffcf6 warm ivory canvas.",
+      "Place functional, frosted-glass product UI widgets (interactive search and API endpoint tabs) directly over atmospheric photography rather than using abstract 3D renders, dark neon grids, or sci-fi AI tropes.",
+      "Pair photography with crisp monochrome line icons and compact integration badges inside pill controls."
+    ]
+  },
+  "voice": {
+    "traits": [
+      "Direct",
+      "Technical",
+      "Grounded",
+      "Evidence-driven",
+      "Calm"
+    ],
+    "do": [
+      "Lead with concrete developer outcomes such as fresh web context, structured chunks, predictable latency, and grounded facts.",
+      "Introduce major sections with brief lowercase slash-prefixed eyebrows like /benchmarks, /customers, and /the web access layer for agents.",
+      "Back capability claims with verifiable benchmark rankings, customer metrics, and explicit credit pricing.",
+      "Use precise production-engineering terms including retrieval stack, PII leakage, prompt injection, and API endpoints (search, extract, crawl, research)."
+    ],
+    "dont": [
+      "Do not use breathless AI hype, sci-fi metaphors, or vague superlatives like revolutionary or magical.",
+      "Do not obscure technical details such as rate limits, credit costs, or security validation layers behind generic marketing copy.",
+      "Do not anthropomorphize AI agents; describe them as software systems requiring accurate, structured web data."
+    ],
+    "examples": [
+      "Retrieve live web data, extract relevant content, and return it structured and chunked for models, so agents reason over facts without hallucinating.",
+      "A production-grade retrieval stack with real-time search, intelligent caching, and indexing keeps latency predictable as traffic grows.",
+      "Requests pass through security, privacy, and content validation layers that block PII leakage, prompt injection, and malicious sources.",
+      "Today we’re introducing Tavily’s Company Search Benchmark. It reflects real agent tasks and tests how much of a company’s story search engines can uncover for your agent."
+    ]
+  },
+  "rules": [
+    {
+      "id": "r1",
+      "area": "color",
+      "text": "Use #fffcf6 as the primary page background and #3c3a39 as the default text ink; avoid pure #ffffff canvases and pure #000000 body copy.",
+      "source": "extracted",
+      "confidence": 0.96,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r2",
+      "area": "color",
+      "text": "Limit chromatic brand accents on marketing pages to the sage-and-teal family: #81b09a for announcement banners and text selection, and linear-gradient(180deg, #5f8072 0%, #4d6c5e 100%) for accent CTAs.",
+      "source": "extracted",
+      "confidence": 0.92,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r3",
+      "area": "color",
+      "text": "Give primary and secondary pill buttons subtle vertical gradients with a 1px top inset highlight (inset 0 1px 0 rgba(255, 255, 255, 0.18) on dark buttons; inset 0 1px 0 #ffffff on ivory buttons) and soft warm shadows built from rgba(11, 9, 7, ...).",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r4",
+      "area": "typography",
+      "text": "Use Suisse Intl at weight 500 for all headings and weight 400 for body text, paired with Suisse Intl Mono for code blocks, endpoints, and compact 10px–13px technical labels; never allow Arial on buttons or UI chrome.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r5",
+      "area": "typography",
+      "text": "Set hero display headlines at 80px (weight 500, line-height 1, letter-spacing -1.5px), section H2 headings at 42px (line-height 1.1), H3 headings at 24px (line-height 1.2), and body paragraphs at 16px (line-height 1.5).",
+      "source": "extracted",
+      "confidence": 0.93,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r6",
+      "area": "layout",
+      "text": "Anchor desktop pages to a 1440px max content width with 64px horizontal page gutters (32px half-gutter), an 89px navigation header, and clamp(28px, 2vw + 19px, 48px) vertical section spacing.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r7",
+      "area": "layout",
+      "text": "Apply 999px pill corners to all CTA buttons and segmented endpoint tabs, and 20px corners to large cards including translucent frosted-glass hero widgets (#fffcf666 fill with a crisp 1px light border).",
+      "source": "extracted",
+      "confidence": 0.9,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r8",
+      "area": "motion",
+      "text": "Animate button hover states and tab switches in 180ms–200ms using ease or cubic-bezier(0.4, 0, 0.2, 1), and reserve 400ms–600ms cubic-bezier(0.22, 1, 0.36, 1) transitions for panel and section reveals.",
+      "source": "extracted",
+      "confidence": 0.85,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r9",
+      "area": "imagery",
+      "text": "Blend warm, soft-focus outdoor landscape photography seamlessly into the #fffcf6 background behind interactive product demos rather than using dark-mode tech graphics.",
+      "source": "extracted",
+      "confidence": 0.88,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r10",
+      "area": "logo",
+      "text": "Place the dark Tavily wordmark and rounded-square three-arrow icon on light #fffcf6 backgrounds inside the 89px header with unobstructed horizontal breathing room.",
+      "source": "extracted",
+      "confidence": 0.9,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r11",
+      "area": "voice",
+      "text": "Prefix section headers with lowercase slash-delimited labels (e.g., /benchmarks, /customers) and write concise, metric-backed developer prose without promotional superlatives.",
+      "source": "extracted",
+      "confidence": 0.9,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r12",
+      "area": "voice",
+      "text": "Write neutral, declarative copy with 0 exclamation marks, 0 superlatives, and sentences under 16 words.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r13",
+      "area": "layout",
+      "text": "Include 0 bullet points, keep subtext to 1 sentence of at most 12 words, and maintain at least 24px internal card padding.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r14",
+      "area": "layout",
+      "text": "Set card border-radius to 20px–24px, button border-radius to 9999px, and avoid sharp 90-degree corners.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r15",
+      "area": "color",
+      "text": "Use a #FFFFFF or #F8FAFC card surface, #0F172A text, a 1px #E2E8F0 border, and apply the brand color only to the CTA button.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    }
+  ],
+  "examples": [],
+  "audit": [
+    {
+      "kind": "drift",
+      "area": "color",
+      "finding": "Near-duplicate warm ivory background tokens exist between --color-white and --color-background.",
+      "evidence": "Color cluster pairs #fffcf6 (85.7% measured background area, 89.1% cluster weight, --color-white) with #fefcf5 (0% weight, --color-background).",
+      "suggestion": "Point --color-background directly to #fffcf6 so all warm ivory canvases share a single canonical hex value."
+    },
+    {
+      "kind": "drift",
+      "area": "color",
+      "finding": "Dark surface backgrounds split across two perceptually indistinguishable charcoal hex values.",
+      "evidence": "Measured dark background cluster contains both #1f1e1e (3.2% area) and #211f1e (1.1% area).",
+      "suggestion": "Consolidate all dark surface fills onto #1f1e1e and remove #211f1e from stylesheets."
+    },
+    {
+      "kind": "drift",
+      "area": "typography",
+      "finding": "System Arial leaks onto a primary hero action button instead of inheriting Suisse Intl.",
+      "evidence": "The measured \"Copy setup prompt\" button renders with font \"400 16px Arial\" (0.2% total Arial text weight), while all other measured controls use Suisse Intl.",
+      "suggestion": "Explicitly apply font-family: var(--font-suisse) to the \"Copy setup prompt\" button reset."
+    },
+    {
+      "kind": "drift",
+      "area": "layout",
+      "finding": "Border radii drift slightly across pill controls, cards, and small UI elements.",
+      "evidence": "Measured radii mix 999px (26.1%, --button-radius) with 100px (6.3%, search/extract/crawl/research tabs), 20px (44.1%) with 18px (1.8%), and 5px (5.4%) with 4px (4.5%).",
+      "suggestion": "Standardize pill tabs to 999px, card radii to 20px, and small elements to 4px to match the 4px spacing grid."
+    },
+    {
+      "kind": "conflict",
+      "area": "color",
+      "finding": "Global CSS custom properties define high-saturation primary hues that contradict the restrained warm-ivory and sage-teal visual identity.",
+      "evidence": ":root declares --color-primary-blue (#2677ff), --color-primary-red (#ff272d), --color-primary-yellow (#fdc211), --color-orange (#ff7300), and --color-pink (#f49eff), none of which appear in measured visible backgrounds or text.",
+      "suggestion": "Namespace those saturated colors under chart or syntax-highlighting prefixes so designers and agents do not apply them to general UI surfaces."
+    },
+    {
+      "kind": "intentional",
+      "area": "general",
+      "finding": "Distinctive warm editorial-technical identity combining tactile beveled pill buttons, frosted glass, and natural photography.",
+      "evidence": "85.7% #fffcf6 canvas, soft-focus landscape hero fading into ivory, #fffcf666 frosted prompt widget (20px radius), layered inset-highlight button gradients, and balanced Suisse Intl (54.2%) / Suisse Intl Mono (45.6%) typography.",
+      "suggestion": "Retain this calm, tactile daylight aesthetic as Tavily's core visual differentiator against dark-mode AI infrastructure brands."
+    }
+  ],
+  "taste": [
+    {
+      "axis": "tone",
+      "choice": "a",
+      "label": "Calm",
+      "rule": "Write neutral, declarative copy with 0 exclamation marks, 0 superlatives, and sentences under 16 words."
+    },
+    {
+      "axis": "density",
+      "choice": "a",
+      "label": "Airy",
+      "rule": "Include 0 bullet points, keep subtext to 1 sentence of at most 12 words, and maintain at least 24px internal card padding."
+    },
+    {
+      "axis": "shape",
+      "choice": "a",
+      "label": "Soft",
+      "rule": "Set card border-radius to 20px–24px, button border-radius to 9999px, and avoid sharp 90-degree corners."
+    },
+    {
+      "axis": "color",
+      "choice": "a",
+      "label": "Restrained",
+      "rule": "Use a #FFFFFF or #F8FAFC card surface, #0F172A text, a 1px #E2E8F0 border, and apply the brand color only to the CTA button."
+    }
+  ],
+  "version": "1.0",
+  "parentVersion": null,
+  "createdAt": "2026-11-29T07:33:05.163Z"
+}

@@ -1,0 +1,27 @@
+{
+  "hero": {
+    "eyebrow": "Continuous, autonomous security",
+    "headline": "Security that opens PRs, not tickets.",
+    "sub": "Find real vulnerabilities across code, cloud, and runtime with 99% fewer false positives and automated fixes in <3min.",
+    "cta": "Results in 30sec"
+  },
+  "social": {
+    "headline": "Stop triaging noise. Ship automated fixes.",
+    "body": "Fragmented tools flood developers with false positives while missing real risks. Aikido understands your application to deliver automated fixes straight to production.",
+    "tag": "Autonomous AppSec"
+  },
+  "email": {
+    "subject": "From finding to fix in <3min",
+    "preheader": "Cut false positives by 99% across code, cloud, and runtime.",
+    "headline": "Get your developers back to building",
+    "body": "Aikido builds a complete understanding of your application across code, cloud, and runtime to cut false positives by 99% and deliver automated fixes through to production.",
+    "cta": "Ship automated fixes"
+  },
+  "key": "bb71e2900f5360fa",
+  "version": "1.1",
+  "check": {
+    "verdict": "on-brand",
+    "fit": 84,
+    "summary": "Verdict: on-brand. Exact checks 100/100. Tone and fit 84/100 (confidence 0.90): The opening line ('Cut false positives by 99% across code, cloud, and runtime.') and the body copy ('...across code, cloud, and runtime to cut false positives by 99%...') repeat the exact same claim and phrasing back-to-back, which dilutes the terse, no-nonsense tone. Fix: Remove the redundant phrasing in the body copy and replace it with concrete technical detail—such as reachability analysis, SAST/SCA coverage, or opening automated PRs—while keeping the metric in one place. Omits concrete benchmarks or timeframes required by the voice guidelines and uses 'straight to production,' which can read as bypassing engineer review rather than matching the brand's developer-first PR workflow. Fix: Include a measurable proof point (e.g., '99% fewer false positives' or '<3min from finding to fix') and clarify the technical mechanism (e.g., 'opens PRs to ship fixes through to production'). The CTA button label 'Results in 30sec' drops the action verb compared to the brand's recommended phrasing ('See results in 30sec'), making the button feel slightly incomplete. Fix: Change the CTA button copy to 'See results in 30sec'."
+  }
+}

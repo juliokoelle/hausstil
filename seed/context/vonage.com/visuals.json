@@ -1,0 +1,82 @@
+{
+  "mascot": {
+    "name": "Vea",
+    "concept": "A poised geometric twin-blade companion born from the asymmetric split-V angle of the Vonage monogram.",
+    "personality": "Direct, composed, and quietly energetic—built to bridge two sides of a connection with total clarity.",
+    "why": "Vonage's identity centers on its split black V mark (Vonage_V_Logo_Black.svg), where two angled strokes lean together across an open gap. Turning that exact split geometry into a balanced character captures how Vonage unifies separate Communications APIs, unified communications, and contact centers into one cohesive platform.",
+    "chosen": "a",
+    "options": [
+      {
+        "id": "a",
+        "name": "Vea",
+        "concept": "A poised geometric twin-blade companion born from the asymmetric split-V angle of the Vonage monogram.",
+        "why": "Vonage's identity centers on its split black V mark (Vonage_V_Logo_Black.svg), where two angled strokes lean together across an open gap. Turning that exact split geometry into a balanced character captures how Vonage unifies separate Communications APIs, unified communications, and contact centers into one cohesive platform.",
+        "personality": "Direct, composed, and quietly energetic—built to bridge two sides of a connection with total clarity.",
+        "file": "brand/mascot/candidates/r1-1.png"
+      },
+      {
+        "id": "b",
+        "name": "Pip",
+        "concept": "A tactile, pocket-sized dialogue tile inspired by the speech bubble at the core of every Vonage voice, chat, and messaging exchange.",
+        "why": "Vonage powers programmable omnichannel conversations across voice, messaging, chat, and video, and uses stylized speech-bubble and device vectors like Conversation.svg to explain its products. Sculpting that core dialogue bubble into a calm, physical companion makes enterprise communications APIs feel immediately approachable for developers and IT teams.",
+        "personality": "Clear, attentive, and dependable—always ready to deliver the signal cleanly on the first try.",
+        "file": "brand/mascot/candidates/r1-2.png"
+      },
+      {
+        "id": "c",
+        "name": "Mori",
+        "concept": "A calm, watchful minimalist owl embodying Vonage's clarity, reliability, and quiet vigilance across global communications and security.",
+        "why": "Alongside voice, video, and messaging APIs, Vonage protects global businesses through fraud prevention, identity verification, and mobile network intelligence. A composed monochrome owl rendered in precise linework bridges Vonage's developer-friendly Pictograms_2019_* visual system with the steady trust expected by enterprise IT leaders.",
+        "personality": "Calm, perceptive, and solution-oriented—keeping complex global systems effortless, secure, and clear.",
+        "file": "brand/mascot/candidates/r1-3.png"
+      }
+    ]
+  },
+  "visuals": [
+    {
+      "id": "vonage-platform-overview",
+      "title": "Vonage Platform Core Capabilities",
+      "kind": "sheet",
+      "request": "Product sheet diagram of Vonage Platform: the product name in the center with 4 feature callouts around it: Communications APIs: programmable voice, messaging, and live video; Unified Communications: cloud phone, messaging, and team meetings; Contact Center Software: omnichannel Salesforce-integrated customer engagement; Vonage Protection Suite: global validation and SIM swap detection.\n\nDesign system of Vonage: primary #000000, background #ffffff, text #313131, lines #d9d9d9. Fonts: system-ui for headings and body text, monospace for numbers and code. Corner radius 0px. Tone: Confident, Approachable, Clear; calm, airy, crisp, restrained.",
+      "basedOn": "company.overview.whatTheyDo, company.products (Messages API, Voice API, Video API, Verify API, Identity Insights API, Vonage Business Communications, Contact Center Software), company.positioning.differentiators",
+      "checkScore": 100,
+      "file": "visuals/vonage-platform-overview.svg"
+    },
+    {
+      "id": "verify-api-workflow",
+      "title": "How Vonage Verify API Validates Customers",
+      "kind": "flow",
+      "request": "Flowchart of how Vonage Verify API works: Start customer validation -> Check Fraud Defender Advanced -> Generate one-time passcode -> Send via branch options: SMS and RCS, Voice and WhatsApp, Email, Silent Authentication -> Apply automatic channel failover -> Complete customer verification.\n\nDesign system of Vonage: primary #000000, background #ffffff, text #313131, lines #d9d9d9. Fonts: system-ui for headings and body text, monospace for numbers and code. Corner radius 0px. Tone: Confident, Approachable, Clear; calm, airy, crisp, restrained.",
+      "basedOn": "company.products (Verify API features: one-time passcode generation, automated workflows, channel failover, SMS/RCS/Voice/WhatsApp/Email/Silent Authentication integrations, Fraud Defender Advanced)",
+      "checkScore": 100,
+      "file": "visuals/verify-api-workflow.svg"
+    },
+    {
+      "id": "vonage-new-jersey-roots",
+      "title": "Vonage Headquarters and Founding Location",
+      "kind": "map",
+      "request": "Map of New Jersey, United States marking Holmdel as company headquarters; Edison as 2001 founding location.\n\nDesign system of Vonage: primary #000000, background #ffffff, text #313131, lines #d9d9d9. Fonts: system-ui for headings and body text, monospace for numbers and code. Corner radius 0px. Tone: Confident, Approachable, Clear; calm, airy, crisp, restrained.",
+      "basedOn": "company.overview.headquarters (Holmdel, New Jersey, United States), company.overview.founded (Edison, New Jersey on August 24, 2001)",
+      "checkScore": 100,
+      "file": "visuals/vonage-new-jersey-roots.svg"
+    },
+    {
+      "id": "vonage-company-milestones",
+      "title": "Vonage Company Milestones 1998 to 2026",
+      "kind": "timeline",
+      "request": "Timeline of Vonage milestones: 1998 Founded as Min-X; 2001 Founded as Vonage in Edison; 2022 Became Ericsson wholly owned subsidiary; 2025 Named Metrigy Metristar Top Provider; 2026 Leader in Gartner CPaaS Reports.\n\nDesign system of Vonage: primary #000000, background #ffffff, text #313131, lines #d9d9d9. Fonts: system-ui for headings and body text, monospace for numbers and code. Corner radius 0px. Tone: Confident, Approachable, Clear; calm, airy, crisp, restrained.",
+      "basedOn": "company.overview.founded (1998, 2001), company.overview.stage (Ericsson subsidiary since 2022), company.customers.proofPoints (2025 Metrigy Metristar Top Provider, 2026 Gartner CPaaS Reports Leader)",
+      "checkScore": 100,
+      "file": "visuals/vonage-company-milestones.svg"
+    },
+    {
+      "id": "vonage-customer-ecosystem",
+      "title": "Who Uses Vonage Across Industries",
+      "kind": "infographic",
+      "request": "Network diagram of who uses Vonage for what, with Vonage in the center: Software developers -> build communications-enabled applications; Global enterprises -> unify APIs, UC, and contact centers; Small businesses -> run cloud calling and messaging; Healthcare organizations -> deliver omnichannel customer conversations; Financial services -> validate customers and prevent fraud; Retail, education, logistics, and travel -> engage customers on preferred channels. Named customers: My Senior Health Plan, Southern Cross Credit Union, Dunelm, Domino's Pizza, Kickstarter, The Princeton Review.\n\nDesign system of Vonage: primary #000000, background #ffffff, text #313131, lines #d9d9d9. Fonts: system-ui for headings and body text, monospace for numbers and code. Corner radius 0px. Tone: Confident, Approachable, Clear; calm, airy, crisp, restrained.",
+      "basedOn": "company.customers.idealCustomer, company.customers.named, company.overview.whatTheyDo, company.products",
+      "checkScore": 100,
+      "file": "visuals/vonage-customer-ecosystem.svg"
+    }
+  ]
+}

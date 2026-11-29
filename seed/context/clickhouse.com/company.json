@@ -1,0 +1,412 @@
+{
+  "overview": {
+    "whatTheyDo": {
+      "text": "ClickHouse develops an open-source, column-oriented real-time data warehouse and database management system, offered alongside its managed ClickHouse Cloud service, to power real-time analytics, data warehousing, observability, security, AI engineering, and transactional apps at scale.",
+      "source": "https://clickhouse.com/",
+      "confidence": 1
+    },
+    "category": {
+      "text": "Real-time data warehouse and open-source column-oriented OLAP database management system (B2B SaaS / Software Development).",
+      "source": "https://clickhouse.com/",
+      "confidence": 0.95
+    },
+    "mission": null,
+    "founded": {
+      "text": "ClickHouse development began in 2009 (as an internal project at Yandex), and ClickHouse, Inc. was established in 2021.",
+      "source": "https://siliconvalleyinvestclub.com/companies/clickhouse",
+      "confidence": 0.95
+    },
+    "headquarters": {
+      "text": "Palo Alto, California, United States",
+      "source": "https://tavily.com/knowledge/company/7pVTQpoGyn0T",
+      "confidence": 0.9
+    },
+    "stage": {
+      "text": "Privately held Series D company valued at $15 billion as of January 2026, having raised $1.1B+ across 8 rounds and reporting over $250 million in annual run-rate revenue in May 2026.",
+      "source": "https://siliconvalleyinvestclub.com/companies/clickhouse",
+      "confidence": 0.9
+    }
+  },
+  "products": [
+    {
+      "name": "ClickHouse Cloud",
+      "description": "The managed cloud service described by the company as the best and most affordable way to use ClickHouse.",
+      "features": [
+        "Available on AWS, GCP, Azure, and their respective cloud marketplaces",
+        "Supports real-time analytics, data warehousing, and observability for SREs and agents",
+        "Supports transactional apps with PostgreSQL managed for you",
+        "Supports AI-powered security detection and response (powered by RunReveal)",
+        "Supports AI engineering to build, trace, and evaluate AI apps (powered by Langfuse)",
+        "Ecosystem of integrations for data ingestion, visualization, BI tools, and language clients"
+      ],
+      "source": "https://clickhouse.com/"
+    },
+    {
+      "name": "ClickHouse",
+      "description": "Open-source, self-managed real-time data warehouse and column-oriented OLAP database server.",
+      "features": [
+        "Always free open-source database server",
+        "Column-oriented storage optimized for OLAP workloads",
+        "Vectorized query execution and highly optimized compression techniques",
+        "Simple SQL interface for complex data analysis",
+        "Can act as a speed layer on top of existing CDWH or OLTP databases",
+        "Installable via shell script, Windows, Docker, and other environments, plus an online playground"
+      ],
+      "source": "https://clickhouse.com/"
+    },
+    {
+      "name": "ClickHouse Local",
+      "description": "Serverless local tool for running fast queries directly on local files.",
+      "features": [
+        "Queries local files including CSV, TSV, Parquet, and many other formats",
+        "Runs without requiring a database server"
+      ],
+      "source": "https://clickhouse.com/"
+    }
+  ],
+  "pricing": {
+    "model": {
+      "text": "Open-core B2B SaaS model: self-managed open-source ClickHouse is always free (with user-borne compute, storage, and headcount costs), while managed ClickHouse Cloud starts at $50/month and offers a free trial with credits.",
+      "source": "https://clickhouse.com/",
+      "confidence": 0.95
+    },
+    "plans": [
+      {
+        "name": "ClickHouse (Open-source)",
+        "price": "Always free",
+        "includes": "Self-managed open-source database server; total cost depends on user compute, data storage, and operational headcount.",
+        "source": "https://clickhouse.com/"
+      },
+      {
+        "name": "ClickHouse Cloud Free Trial",
+        "price": "Free (30 day trial and $300 credits)",
+        "includes": "30-day trial of ClickHouse Cloud with $300 in credits to spend at your own pace.",
+        "source": "https://clickhouse.com/"
+      },
+      {
+        "name": "ClickHouse Cloud",
+        "price": "starts at $50/month",
+        "includes": "Managed ClickHouse deployment on AWS, GCP, Azure, and their respective marketplaces.",
+        "source": "https://clickhouse.com/"
+      }
+    ]
+  },
+  "customers": {
+    "idealCustomer": {
+      "text": "Developers, SREs, and enterprises building real-time data products, agentic and AI applications, observability, security, or data warehouses that require fast, affordable SQL queries on large datasets.",
+      "source": "https://clickhouse.com/",
+      "confidence": 0.95
+    },
+    "named": [
+      {
+        "name": "Sony",
+        "detail": "Highlighted as a customer that chooses ClickHouse Cloud for scale, efficiency, and ease of use.",
+        "source": "https://clickhouse.com/"
+      },
+      {
+        "name": "Lyft",
+        "detail": "Uses ClickHouse to slice and dice real-time data such as rides and driver hours across cities and regions, reporting performance benefits and huge cost savings.",
+        "source": "https://clickhouse.com/"
+      },
+      {
+        "name": "Cisco",
+        "detail": "Highlighted as a customer that chooses ClickHouse Cloud for scale, efficiency, and ease of use.",
+        "source": "https://clickhouse.com/"
+      },
+      {
+        "name": "GitLab",
+        "detail": "Highlighted as a customer that chooses ClickHouse Cloud for scale, efficiency, and ease of use.",
+        "source": "https://clickhouse.com/"
+      },
+      {
+        "name": "Tesla",
+        "detail": "Customer testimonial highlighting ClickHouse's availability, speed, and durability.",
+        "source": "https://clickhouse.com/"
+      },
+      {
+        "name": "Anthropic",
+        "detail": "Named in an interview with CEO Aaron Katz as an organization that chose ClickHouse.",
+        "source": "https://www.youtube.com/watch?v=b7fGSA9mVYI"
+      },
+      {
+        "name": "Meta",
+        "detail": "Named in an interview with CEO Aaron Katz as an organization that chose ClickHouse.",
+        "source": "https://www.youtube.com/watch?v=b7fGSA9mVYI"
+      },
+      {
+        "name": "Yandex",
+        "detail": "Originally built and used ClickHouse internally starting in 2009 for real-time analytical reporting in Yandex.Metrica.",
+        "source": "https://www.forkable.io/p/open-source-database-company-clickhouse"
+      }
+    ],
+    "proofPoints": [
+      {
+        "text": "Reported over $250 million in annual run-rate revenue in May 2026.",
+        "source": "https://siliconvalleyinvestclub.com/companies/clickhouse",
+        "confidence": 0.85
+      },
+      {
+        "text": "Raised a $400 million funding round led by Dragoneer at a $15 billion valuation in January 2026, more than doubling its valuation in less than a year.",
+        "source": "https://www.bloomberg.com/news/articles/2026-01-16/clickhouse-lands-15-billion-valuation-in-ai-database-race",
+        "confidence": 0.95
+      },
+      {
+        "text": "Raised $1.1B+ across 8 funding rounds from investors including Dragoneer, Khosla Ventures, Bessemer Venture Partners, GIC, Index Ventures, Lightspeed, Coatue, Benchmark, Altimeter, BOND, IVP, and Battery Ventures.",
+        "source": "https://siliconvalleyinvestclub.com/companies/clickhouse",
+        "confidence": 0.85
+      },
+      {
+        "text": "Open-source GitHub repository has 51.0k stars, 9.3k forks, and 687 watchers under the Apache-2.0 license.",
+        "source": "https://github.com/clickhouse/clickhouse",
+        "confidence": 1
+      },
+      {
+        "text": "Company LinkedIn page has 154,278 followers.",
+        "source": "https://tavily.com/knowledge/company/7pVTQpoGyn0T",
+        "confidence": 0.9
+      },
+      {
+        "text": "Lyft reported performance benefits and huge cost savings using ClickHouse for real-time ride and driver-hour analytics.",
+        "source": "https://clickhouse.com/",
+        "confidence": 0.95
+      },
+      {
+        "text": "Tesla stated ClickHouse checked every box across availability, speed, and durability.",
+        "source": "https://clickhouse.com/",
+        "confidence": 0.95
+      }
+    ]
+  },
+  "positioning": {
+    "differentiators": [
+      {
+        "text": "Column-oriented OLAP architecture with vectorized query execution and full system resource utilization, described as at least 100x faster than row-oriented databases for most OLAP queries.",
+        "source": "https://clickhouse.com/",
+        "confidence": 0.95
+      },
+      {
+        "text": "High resource efficiency and best-in-class compression ratios that lower storage requirements and accelerate query performance.",
+        "source": "https://clickhouse.com/",
+        "confidence": 0.95
+      },
+      {
+        "text": "Open-source and deployable in every environment (local files, self-hosted server, or multi-cloud on AWS, GCP, and Azure), contrasting with traditional closed-source databases.",
+        "source": "https://clickhouse.com/",
+        "confidence": 1
+      },
+      {
+        "text": "Developer-friendly interface enabling sophisticated data analysis with simple SQL and an ecosystem of ingestion, visualization, and BI integrations.",
+        "source": "https://clickhouse.com/",
+        "confidence": 0.95
+      },
+      {
+        "text": "Can be layered on top of existing cloud data warehouses (CDWH) or OLTP databases as a real-time speed layer.",
+        "source": "https://clickhouse.com/",
+        "confidence": 0.95
+      },
+      {
+        "text": "Positioned for the agentic era with expanded capabilities spanning real-time analytics, managed PostgreSQL, observability, AI-powered security (RunReveal), and AI engineering (Langfuse).",
+        "source": "https://clickhouse.com/",
+        "confidence": 0.95
+      }
+    ],
+    "competitors": [
+      {
+        "name": "Snowflake",
+        "detail": "Cloud data warehouse alternative for analytics workloads.",
+        "source": "https://www.tinybird.co/blog/clickhouse-alternatives"
+      },
+      {
+        "name": "Google BigQuery",
+        "detail": "Cloud data warehouse alternative for analytics workloads.",
+        "source": "https://www.tinybird.co/blog/clickhouse-alternatives"
+      },
+      {
+        "name": "Amazon Redshift",
+        "detail": "Cloud data warehouse alternative for analytics workloads.",
+        "source": "https://www.tinybird.co/blog/clickhouse-alternatives"
+      },
+      {
+        "name": "Firebolt",
+        "detail": "Commercial, proprietary fully managed alternative with ClickHouse-like analytical performance, separation of compute and storage, strict workload isolation, premium pricing, and no self-hosted option.",
+        "source": "https://www.dbpro.app/blog/clickhouse-competitors"
+      },
+      {
+        "name": "StarRocks",
+        "detail": "Open-source commercially backed competitor offering ClickHouse-competitive performance, easier real-time upserts, and MySQL protocol compatibility, though with a smaller community and less mature ecosystem.",
+        "source": "https://www.dbpro.app/blog/clickhouse-competitors"
+      },
+      {
+        "name": "Apache Doris",
+        "detail": "Open-source real-time columnar data warehouse that claims faster complex join performance (2-10x), direct data lake querying (lakehouse architecture), and avoidance of ClickHouse out-of-memory (OOM) queries.",
+        "source": "https://doris.apache.org/docs/3.x/gettingStarted/alternatives/alternative-to-clickhouse"
+      },
+      {
+        "name": "Apache Druid",
+        "detail": "Open-source real-time OLAP database competing in sub-second streaming and user-facing analytics.",
+        "source": "https://www.tinybird.co/blog/clickhouse-alternatives"
+      },
+      {
+        "name": "MotherDuck",
+        "detail": "Cloud data warehouse alternative focused on embedded analytics and AI agents, differentiating on hypertenancy with isolated compute per user and transparent flat pricing that scales to zero.",
+        "source": "https://motherduck.com/learn/top-clickhouse-alternatives"
+      },
+      {
+        "name": "Hydrolix",
+        "detail": "Competitor focused on massive log and observability streams, pairing sub-second queries with cloud object storage economics while natively supporting ClickHouse's query language.",
+        "source": "https://motherduck.com/learn/top-clickhouse-alternatives"
+      },
+      {
+        "name": "OpenObserve",
+        "detail": "Purpose-built observability alternative shipping logs, metrics, traces, dashboards, and alerts out of the box without requiring DIY schema engineering or separate UI tooling.",
+        "source": "https://openobserve.ai/clickhouse-alternative"
+      },
+      {
+        "name": "PostgreSQL columnar extensions (TimescaleDB, Citus, ParadeDB)",
+        "detail": "Offer familiar PostgreSQL SQL interfaces with enhanced analytical capabilities as alternatives to ClickHouse.",
+        "source": "https://www.tinybird.co/blog/clickhouse-alternatives"
+      },
+      {
+        "name": "Tinybird and Altinity",
+        "detail": "Third-party managed ClickHouse services that compete with ClickHouse Cloud by removing infrastructure complexity while preserving ClickHouse performance.",
+        "source": "https://www.tinybird.co/blog/clickhouse-alternatives"
+      }
+    ],
+    "outsideView": [
+      {
+        "text": "Bloomberg describes ClickHouse as a database technology startup surging in the AI database race after landing a $15 billion valuation.",
+        "source": "https://www.bloomberg.com/news/articles/2026-01-16/clickhouse-lands-15-billion-valuation-in-ai-database-race",
+        "confidence": 0.95
+      },
+      {
+        "text": "OpenMetal characterizes ClickHouse as a rapid, efficient open-source columnar DBMS with a growing community, widely adopted across eCommerce, Healthcare, IoT, Media, and Gaming.",
+        "source": "https://openmetal.io/resources/blog/what-is-clickhouse",
+        "confidence": 0.85
+      },
+      {
+        "text": "Metabase positions ClickHouse as the database teams use when working with very large tables that need to run fast.",
+        "source": "https://www.metabase.com/data-sources/clickhouse",
+        "confidence": 0.9
+      },
+      {
+        "text": "OpenObserve praises ClickHouse as a great OLAP database, but argues that using it for observability turns into a DIY stack requiring schema engineering and external UI glue like Grafana or HyperDX.",
+        "source": "https://openobserve.ai/clickhouse-alternative",
+        "confidence": 0.8
+      },
+      {
+        "text": "Apache Doris acknowledges ClickHouse as a leading global real-time data warehouse while citing user testimonials claiming ClickHouse underperforms on complex joins, hits OOM errors, and requires data import rather than direct data lake querying.",
+        "source": "https://doris.apache.org/docs/3.x/gettingStarted/alternatives/alternative-to-clickhouse",
+        "confidence": 0.8
+      }
+    ]
+  },
+  "people": [
+    {
+      "name": "Aaron Katz",
+      "role": "Co-founder and CEO",
+      "source": "https://www.youtube.com/watch?v=b7fGSA9mVYI"
+    },
+    {
+      "name": "Alexey Milovidov",
+      "role": "Co-founder, Creator of ClickHouse, and Chief Technology Officer",
+      "source": "https://www.youtube.com/watch?v=b7fGSA9mVYI"
+    },
+    {
+      "name": "Yury Izrailevsky",
+      "role": "Co-founder, Product and Engineering",
+      "source": "https://www.youtube.com/watch?v=b7fGSA9mVYI"
+    }
+  ],
+  "messaging": {
+    "pillars": [
+      {
+        "title": "Build for the agentic era",
+        "message": "Build. Observe. Secure. At any scale. More agents mean more data, more queries, and more demanding workloads—delivering the performance, scale, and cost efficiency needed for the agentic era.",
+        "source": "https://clickhouse.com/"
+      },
+      {
+        "title": "Blazing fast",
+        "message": "Ultimate query performance that mission-critical and time-sensitive applications can depend on, utilizing all available system resources and vectorized execution.",
+        "source": "https://clickhouse.com/"
+      },
+      {
+        "title": "Developer friendly",
+        "message": "Built so even the most sophisticated data analysis can be done intuitively using simple SQL, with seamless stack integrations.",
+        "source": "https://clickhouse.com/"
+      },
+      {
+        "title": "Cost effective",
+        "message": "Best-in-class compression ratios that reduce storage and accelerate performance at an affordable cost.",
+        "source": "https://clickhouse.com/"
+      },
+      {
+        "title": "Deploy your way",
+        "message": "Unlike traditional closed-source databases, ClickHouse runs in every environment—on a local machine, self-hosted, or in the cloud.",
+        "source": "https://clickhouse.com/"
+      }
+    ],
+    "wordsTheyUse": [
+      "real-time analytics",
+      "agentic era",
+      "at any scale",
+      "blazing fast",
+      "developer friendly",
+      "cost effective",
+      "simple SQL",
+      "column-oriented",
+      "OLAP",
+      "vectorized query execution",
+      "compression ratios",
+      "speed layer",
+      "open-source",
+      "deploy your way"
+    ],
+    "wordsTheyAvoid": [
+      "synergy",
+      "digital transformation",
+      "disruptive",
+      "paradigm shift",
+      "best-of-breed",
+      "turnkey",
+      "revolutionary",
+      "world-class"
+    ],
+    "claims": [
+      {
+        "text": "ClickHouse is the fastest and most resource efficient real-time data warehouse and open-source database.",
+        "source": "https://clickhouse.com/",
+        "confidence": 0.95
+      },
+      {
+        "text": "Column-oriented databases are at least 100x faster in processing most OLAP queries.",
+        "source": "https://clickhouse.com/",
+        "confidence": 0.9
+      },
+      {
+        "text": "Best-in-class compression ratios reduce storage and accelerate performance.",
+        "source": "https://clickhouse.com/",
+        "confidence": 0.9
+      },
+      {
+        "text": "ClickHouse is faster than most traditional data warehouses and databases for real-time queries on large datasets at an affordable cost.",
+        "source": "https://clickhouse.com/",
+        "confidence": 0.9
+      },
+      {
+        "text": "ClickHouse Cloud is the most affordable way to run ClickHouse, starting at $50/month.",
+        "source": "https://clickhouse.com/",
+        "confidence": 0.95
+      }
+    ]
+  },
+  "openQuestions": [
+    "What is ClickHouse's formal mission statement and long-term company vision?",
+    "What are the detailed pricing tiers, compute/storage unit rates, and enterprise licensing or SLA terms for ClickHouse Cloud beyond the $50/month starting price and 30-day/$300 free trial?",
+    "How are the managed PostgreSQL, Security (Powered by RunReveal), and AI engineering (Powered by Langfuse) offerings structured, priced, and delivered (e.g., native acquisitions vs. partner integrations)?",
+    "What security and compliance certifications (such as SOC 2, ISO 27001, HIPAA, GDPR, or FedRAMP) does ClickHouse Cloud hold?",
+    "What is ClickHouse's current employee headcount, global office footprint beyond the San Francisco Bay Area and Amsterdam (ClickHouse B.V.), and broader executive team beyond the three co-founders?",
+    "What are ClickHouse's profitability figures, total customer count, and net revenue retention metrics?",
+    "How does ClickHouse respond to competitor critiques regarding complex joins, out-of-memory (OOM) queries, real-time upserts, strict workload isolation, and DIY observability operations?",
+    "What is the complete list of officially supported connectors, data ingestion tools, BI integrations, and language clients?"
+  ]
+}

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" width="640" height="160" role="img" aria-labelledby="dvca67ed-t dvca67ed-d" font-family="'Google Sans Flex', Arial, Helvetica, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dvca67ed-t">Google DeepMind milestones</title>
+<desc id="dvca67ed-d">Timeline: Google DeepMind milestones. 5 events from 2010 to 2025: 2010: DeepMind founded in the UK; 2013: AI surpasses humans in Pong; 2014: Acquired by Google; 2023: Merged with Google Brain; 2025: Approximately 6,000 employees.</desc>
+<rect width="640" height="160" fill="#ffffff" data-role="background"/>
+<!--Title--><g data-part="title" data-role="title"><title>Title</title>
+<text x="320" y="31.4" font-size="15" font-weight="500" fill="#121317" text-anchor="middle" data-role="title">Google DeepMind milestones</text>
+</g>
+<!--Subtitle--><g data-part="subtitle" data-role="caption"><title>Subtitle</title>
+<text x="320" y="47.36" font-size="11" fill="#656668" text-anchor="middle" data-role="caption">2010–2025</text>
+</g>
+<g transform="translate(20 92.5)"><!--Time axis--><g data-part="x-axis" data-role="axis"><title>Time axis</title>
+<path d="M0 0L594 0" fill="none" stroke="#121317" stroke-width="1.5"/>
+<path d="M600 0L593 2.75L593 -2.75Z" fill="#121317"/>
+</g><!--2010: DeepMind founded in the UK--><circle cx="60" cy="0" r="4.5" fill="#ffffff" stroke="#121317" stroke-width="1" data-part="deepmind-founded-in-the-uk" data-role="point"><title>2010: DeepMind founded in the UK</title></circle><!--2013: AI surpasses humans in Pong--><circle cx="180" cy="0" r="4.5" fill="#ffffff" stroke="#121317" stroke-width="1" data-part="ai-surpasses-humans-in-pong" data-role="point"><title>2013: AI surpasses humans in Pong</title></circle><!--2014: Acquired by Google--><circle cx="300" cy="0" r="4.5" fill="#ffffff" stroke="#121317" stroke-width="1" data-part="acquired-by-google" data-role="point"><title>2014: Acquired by Google</title></circle><!--2023: Merged with Google Brain--><circle cx="420" cy="0" r="4.5" fill="#ffffff" stroke="#121317" stroke-width="1" data-part="merged-with-google-brain" data-role="point"><title>2023: Merged with Google Brain</title></circle><!--2025: Approximately 6,000 employees--><circle cx="540" cy="0" r="4.5" fill="#3186ff" stroke="#121317" stroke-width="1" data-part="approximately-6-000-employees" data-role="point"><title>2025: Approximately 6,000 employees</title></circle><!--2010: DeepMind founded in the UK--><g data-part="deepmind-founded-in-the-uk" data-role="value"><title>2010: DeepMind founded in the UK</title>
+<text x="60" y="-9.03" font-size="11" fill="#656668" text-anchor="middle" data-role="value">2010</text>
+</g><!--2010: DeepMind founded in the UK--><g data-part="deepmind-founded-in-the-uk" data-role="label"><title>2010: DeepMind founded in the UK</title>
+<text x="60" y="21.97" font-size="11" fill="#121317" text-anchor="middle" data-role="label">DeepMind</text>
+<text x="60" y="35.97" font-size="11" fill="#121317" text-anchor="middle" data-role="label">founded in the UK</text>
+</g><!--2013: AI surpasses humans in Pong--><g data-part="ai-surpasses-humans-in-pong" data-role="value"><title>2013: AI surpasses humans in Pong</title>
+<text x="180" y="-9.03" font-size="11" fill="#656668" text-anchor="middle" data-role="value">2013</text>
+</g><!--2013: AI surpasses humans in Pong--><g data-part="ai-surpasses-humans-in-pong" data-role="label"><title>2013: AI surpasses humans in Pong</title>
+<text x="180" y="21.97" font-size="11" fill="#121317" text-anchor="middle" data-role="label">AI surpasses</text>
+<text x="180" y="35.97" font-size="11" fill="#121317" text-anchor="middle" data-role="label">humans in Pong</text>
+</g><!--2014: Acquired by Google--><g data-part="acquired-by-google" data-role="value"><title>2014: Acquired by Google</title>
+<text x="300" y="-9.03" font-size="11" fill="#656668" text-anchor="middle" data-role="value">2014</text>
+</g><!--2014: Acquired by Google--><g data-part="acquired-by-google" data-role="label"><title>2014: Acquired by Google</title>
+<text x="300" y="21.97" font-size="11" fill="#121317" text-anchor="middle" data-role="label">Acquired by Google</text>
+</g><!--2023: Merged with Google Brain--><g data-part="merged-with-google-brain" data-role="value"><title>2023: Merged with Google Brain</title>
+<text x="420" y="-9.03" font-size="11" fill="#656668" text-anchor="middle" data-role="value">2023</text>
+</g><!--2023: Merged with Google Brain--><g data-part="merged-with-google-brain" data-role="label"><title>2023: Merged with Google Brain</title>
+<text x="420" y="21.97" font-size="11" fill="#121317" text-anchor="middle" data-role="label">Merged with</text>
+<text x="420" y="35.97" font-size="11" fill="#121317" text-anchor="middle" data-role="label">Google Brain</text>
+</g><!--2025: Approximately 6,000 employees--><g data-part="approximately-6-000-employees" data-role="value"><title>2025: Approximately 6,000 employees</title>
+<text x="540" y="-9.03" font-size="11" fill="#656668" text-anchor="middle" data-role="value">2025</text>
+</g><!--2025: Approximately 6,000 employees--><g data-part="approximately-6-000-employees" data-role="label"><title>2025: Approximately 6,000 employees</title>
+<text x="540" y="21.97" font-size="11" font-weight="500" fill="#121317" text-anchor="middle" data-role="label">Approximately</text>
+<text x="540" y="35.97" font-size="11" font-weight="500" fill="#121317" text-anchor="middle" data-role="label">6,000 employees</text>
+</g></g>
+</svg>

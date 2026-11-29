@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Tilo",
+    "concept": "A single, grounded distilled droplet that represents massive noisy models condensed into one pure specialist unit.",
+    "why": "The name distil labs centers on distillation—condensing sprawling general-purpose frontier LLMs and raw production traces into one focused small language model. Tilo turns that exact process into an unmistakable emblem whose orbiting ring directly echoes the circular data-to-deployment training loop featured on the homepage.",
+    "personality": "Strips away everything extraneous until only high-accuracy signal remains.",
+    "form": "A plump teardrop with a broad, gently flattened base that lets it sit upright and a softly tapered tip curving slightly at the crown, roughly as wide as it is tall. Its one distinctive detail is a thin circular ring orbiting horizontally just beneath its narrow peak.",
+    "rendering": "2D editorial illustration with heavy film grain laid over a soft atmospheric color transition, echoing the homepage hero visual. Matte, non-reflective pigment finish with a crisp 1px schematic line for the orbiting ring and soft, diffused side lighting with zero glossy water or glass highlights.",
+    "face": "Two calm, dark vertical pill eyes placed low and centered across the broad belly of the drop, with no mouth.",
+    "colors": "Body shifts softly from Deep Navy (#142038) at the lower base to Ice Blue (#99c7ff) across the face and upper torso, kissed by a restrained rim of Ember Coral (#eb6748) along one shoulder edge; orbiting ring in Pure Ink (#ffffff); vertical pill eyes in Obsidian Canvas (#10131b).",
+    "id": "r1-1",
+    "round": 1,
+    "createdAt": "2026-11-28T23:13:04.047Z",
+    "file": "brand/mascot/candidates/r1-1.png",
+    "raw": "brand/mascot/candidates/r1-1.raw.jpg"
+  },
+  {
+    "name": "Gram",
+    "concept": "A compact, softly rounded laboratory calibration weight representing a lean, high-precision specialist model weight.",
+    "why": "distil labs replaces oversized general-purpose LLM APIs with fast, private small language models, and in machine learning a trained model is literally its weights. Rooted in the brand's empirical benchmarks and evaluation-driven post-training, Gram embodies a tight, calibrated piece of lab hardware engineered for one bounded task.",
+    "personality": "Measured to the decimal, fast under load, and completely indifferent to hype.",
+    "form": "A squat, rounded calibration weight composed of a wide cylindrical body with softly rounded top and bottom edges, a short tapered neck, and a small spherical knob centered on top, standing slightly taller than it is wide. Its one distinctive detail is a narrow, recessed horizontal groove wrapping all the way around its lower waist.",
+    "rendering": "Soft tactile 3D industrial-design render resembling bead-blasted anodized metal and matte ceramic, completely free of glass or chrome. Fine surface grain under calm, diffused overhead studio light that defines gentle rounded volumes with quiet edges and no cast shadows.",
+    "face": "Two small, crisp circular dot eyes spaced evenly across the upper front face of the cylinder, with no mouth.",
+    "colors": "Main cylindrical body and tapered neck in Slate Surface (#1c1f26) deepening into Deep Navy (#142038) along the underside; spherical top knob and circular dot eyes in Ice Blue (#99c7ff); recessed lower waist groove filled with a restrained band of Ember Coral (#eb6748).",
+    "id": "r1-2",
+    "round": 1,
+    "createdAt": "2026-11-28T23:13:04.048Z",
+    "file": "brand/mascot/candidates/r1-2.png",
+    "raw": "brand/mascot/candidates/r1-2.raw.jpg"
+  },
+  {
+    "name": "Kit",
+    "concept": "A compact, sharp-beaked specialist finch embodying a small, fast model tightly adapted to outperform bloated generalists.",
+    "why": "Small language models beat frontier APIs on bounded tasks by adapting narrowly to one job rather than carrying general-purpose overhead, just as specialist finches outcompete much larger birds in their niche. Kit captures distil labs' confident, engineering-first promise of fast, private models that teams own outright.",
+    "personality": "Built for one job, faster than anything ten times its size, and entirely yours.",
+    "form": "A compact, round-bodied finch perched upright in a slight three-quarter turn, with an egg-shaped torso, neatly tucked wings flush against its sides, and a short, gently tapered tail extending behind. Its one distinctive detail is a stout, sharply pointed triangular beak proportionate to its small head.",
+    "rendering": "Bold flat geometric vector illustration finished with a fine, uniform film-grain overlay for quiet editorial tactility. Pure matte color shapes with airy proportions, a single 1px technical wing-fold line echoing the site's schematics, and completely even lighting with no gradients or shadows.",
+    "face": "Two calm, attentive flat-bottomed half-circle eyes flanking its small, closed triangular beak.",
+    "colors": "Head, back, tucked wings, and tail in Deep Navy (#142038); rounded front chest patch in Ice Blue (#99c7ff); eyes and single 1px wing-fold line in Pure Ink (#ffffff); closed beak as the sole focal accent in Ember Coral (#eb6748).",
+    "id": "r1-3",
+    "round": 1,
+    "createdAt": "2026-11-28T23:13:04.048Z",
+    "file": "brand/mascot/candidates/r1-3.png",
+    "raw": "brand/mascot/candidates/r1-3.raw.jpg"
+  }
+]

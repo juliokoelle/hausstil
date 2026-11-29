@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 379" width="640" height="379" role="img" aria-labelledby="dv5d8330-t dv5d8330-d" font-family="Saans, 'Helvetica Neue', Helvetica, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dv5d8330-t">SKYLRK Footwear product features</title>
+<desc id="dv5d8330-d">Network diagram: SKYLRK Footwear product features. 5 nodes, 4 links. SKYLRK Footwear features Wide toe box; SKYLRK Footwear features Embossed soles; SKYLRK Footwear features Magnetic box enclosure; SKYLRK Footwear features Puffer carry piece.</desc>
+<rect width="640" height="379" fill="#ffffff" data-role="background"/>
+<!--Title--><g data-part="title" data-role="title"><title>Title</title>
+<text x="320" y="31.4" font-size="15" font-weight="500" fill="#000000" text-anchor="middle" data-role="title">SKYLRK Footwear product features</text>
+</g>
+<!--Legend--><g data-part="legend" data-role="legend"><title>Legend</title>
+<!--Legend: features--><g data-part="legend-1" data-role="legend"><title>Legend: features</title>
+<line x1="290.22" y1="54" x2="304.22" y2="54" stroke="#000000" stroke-width="1.5"/>
+<text x="309.22" y="57.96" font-size="11" fill="#000000" data-role="legend">features</text>
+</g>
+</g>
+<g transform="translate(102.73 73.04)"><g><!--SKYLRK Footwear features Wide toe box--><g data-part="skylrk-footwear.wide-toe-box"><title>SKYLRK Footwear features Wide toe box</title>
+<path d="M148 142.83L112.2 142.82" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--SKYLRK Footwear features Embossed soles--><g data-part="skylrk-footwear.embossed-soles"><title>SKYLRK Footwear features Embossed soles</title>
+<path d="M203.18 126.84L205.88 63.2" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--SKYLRK Footwear features Magnetic box enclosure--><g data-part="skylrk-footwear.magnetic-box-enclosure"><title>SKYLRK Footwear features Magnetic box enclosure</title>
+<path d="M257 142.89L292.35 142.93" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--SKYLRK Footwear features Puffer carry piece--><g data-part="skylrk-footwear.puffer-carry-piece"><title>SKYLRK Footwear features Puffer carry piece</title>
+<path d="M203.15 158.84L205.77 222.72" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g></g><!--SKYLRK Footwear--><g data-part="skylrk-footwear"><title>SKYLRK Footwear</title><rect x="148" y="126.84" width="109" height="32" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="202.5" y="146.8" font-size="11" fill="#000000" text-anchor="middle" data-role="label">SKYLRK Footwear</text></g><!--Wide toe box (Featured on sold-out sneakers)--><g data-part="wide-toe-box"><title>Wide toe box (Featured on sold-out sneakers)</title><rect x="0" y="113.32" width="108" height="59" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="54" y="133.78" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Wide toe box</text><text x="54" y="146.78" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">Featured on</text><text x="54" y="159.78" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">sold-out sneakers</text></g><!--Embossed soles (Skylrk mark on sole bottoms)--><g data-part="embossed-soles"><title>Embossed soles (Skylrk mark on sole bottoms)</title><rect x="157.81" y="0" width="99" height="59" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="207.31" y="20.47" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Embossed soles</text><text x="207.31" y="33.47" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">Skylrk mark on</text><text x="207.31" y="46.47" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">sole bottoms</text></g><!--Magnetic box enclosure (Solid custom packaging box)--><g data-part="magnetic-box-enclosure"><title>Magnetic box enclosure (Solid custom packaging box)</title><rect x="296.55" y="113.5" width="138" height="59" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="365.55" y="133.96" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Magnetic box enclosure</text><text x="365.55" y="146.96" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">Solid custom</text><text x="365.55" y="159.96" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">packaging box</text></g><!--Puffer carry piece (Included custom packaging item)--><g data-part="puffer-carry-piece"><title>Puffer carry piece (Included custom packaging item)</title><rect x="153.15" y="226.91" width="108" height="59" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="207.15" y="247.38" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Puffer carry piece</text><text x="207.15" y="260.38" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">Included custom</text><text x="207.15" y="273.38" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">packaging item</text></g><!--SKYLRK Footwear features Wide toe box--><g data-part="skylrk-footwear.wide-toe-box"><title>SKYLRK Footwear features Wide toe box</title>
+<path d="M108 142.82L115 140.07L115 145.57Z" fill="#000000"/>
+</g><!--SKYLRK Footwear features Embossed soles--><g data-part="skylrk-footwear.embossed-soles"><title>SKYLRK Footwear features Embossed soles</title>
+<path d="M206.06 59L208.51 66.11L203.01 65.88Z" fill="#000000"/>
+</g><!--SKYLRK Footwear features Magnetic box enclosure--><g data-part="skylrk-footwear.magnetic-box-enclosure"><title>SKYLRK Footwear features Magnetic box enclosure</title>
+<path d="M296.55 142.93L289.54 145.67L289.55 140.17Z" fill="#000000"/>
+</g><!--SKYLRK Footwear features Puffer carry piece--><g data-part="skylrk-footwear.puffer-carry-piece"><title>SKYLRK Footwear features Puffer carry piece</title>
+<path d="M205.94 226.91L202.91 220.03L208.4 219.81Z" fill="#000000"/>
+</g></g>
+</svg>

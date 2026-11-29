@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Col",
+    "concept": "ClickHouse's five-bar logo mark standing up as a dense, upright character made of four vertical bars with the short fifth bar floating beside it like an active query cursor.",
+    "why": "Its silhouette translates the exact geometry of ClickHouse's four-bar-and-tick mark and the subtle columnar background bars on its site into a living figure that reads immediately at 32 pixels. The detached yellow fifth bar echoes both the active highlights in ClickHouse's dark-mode UI and the instant responsiveness of real-time analytical queries.",
+    "personality": "Fast, composed, and zero-fluff—he returns the answer before you finish the sentence.",
+    "form": "A stout, upright rectangular figure built from four tightly packed vertical rectangular bars of equal height standing side by side on two short, narrow block feet, slightly taller than it is wide, with one small detached vertical tick bar hovering just off its right shoulder.",
+    "rendering": "Flat 2D vector illustration with solid matte fills, razor-sharp 1.5px structural dividers between the bars, zero gradients, zero grain, and a tight, localized soft-blurred ambient glow behind the floating yellow bar.",
+    "face": "Two calm, horizontal pill-shaped eyes spanning the upper center of the two inner bars, with no mouth.",
+    "colors": "Warm Graphite #1f1f1c for the four main vertical bars, Obsidian Charcoal #151515 for the recessed vertical channels and feet, Hairline Slate #282828 for crisp 1px outer and inner structural edges, Pure White #ffffff for the two horizontal pill eyes, and ClickHouse Yellow #faff69 reserved strictly for the floating fifth bar and its tight ambient halo.",
+    "id": "r1-1",
+    "round": 1,
+    "createdAt": "2026-11-28T23:00:18.712Z",
+    "file": "brand/mascot/candidates/r1-1.png",
+    "raw": "brand/mascot/candidates/r1-1.raw.jpg"
+  },
+  {
+    "name": "Bram",
+    "concept": "A compact database cylinder rebuilt vertically out of tightly packed column slabs instead of traditional horizontal rows, with one active column popped above the rim.",
+    "why": "ClickHouse's core engineering advantage is column-oriented storage that reads only the exact columns a query needs rather than scanning entire rows, and Bram makes that architecture instantly recognizable to every data engineer and SRE. Its dense, machined proportions match ClickHouse's pragmatic infrastructure voice and bold, restrained dark-mode visual system.",
+    "personality": "Built for heavy loads without breaking a sweat, he pulls the exact slice you need at any scale.",
+    "form": "A compact, stout vertical cylinder divided lengthwise into eight tightly fitted vertical slabs with a flat base and flat top, roughly as wide as it is tall, where one vertical slab near the front rises a short step above the top rim.",
+    "rendering": "Precision-milled matte 3D industrial hardware render modeled like anodized aluminum and dense matte resin, with sharp chamfered edges, flat planar surfaces lit by a crisp directional top-left key light for clean hard-edged shading, and no glass, no gradients, and no surface grain.",
+    "face": "Two small circular pinpoint eyes recessed cleanly into a narrow dark horizontal recess band across the front upper slabs, with no mouth.",
+    "colors": "Obsidian Charcoal #151515 for the recessed eye band and alternating vertical slabs, Warm Graphite #1f1f1c for the primary cylinder slabs, Hairline Slate #282828 for the milled seam bevels, Silver Mist #c0c0c0 for subtle catch-lights along the top rim, ClickHouse Yellow #faff69 for the raised active column slab and pinpoint eyes, and a hairline Volt Yellow #eef400 highlight along the raised slab's top edge.",
+    "id": "r1-2",
+    "round": 1,
+    "createdAt": "2026-11-28T23:00:18.712Z",
+    "file": "brand/mascot/candidates/r1-2.png",
+    "raw": "brand/mascot/candidates/r1-2.raw.jpg"
+  },
+  {
+    "name": "Sable",
+    "concept": "A compact, broad-shouldered perched falcon built from dense, tightly folded angular planes that embodies real-time speed and sharp observability.",
+    "why": "ClickHouse powers real-time analytics, observability, and security workloads where SREs and AI engineers need immediate visibility across massive data streams, making a calm, sharp-eyed raptor a natural fit. Its restrained dark plumage and focused gaze match the direct, developer-first authority of ClickHouse's charcoal and yellow interface without feeling playful or childish.",
+    "personality": "Quietly vigilant and relentlessly fast, he spots the anomaly in a billion rows before the alert even fires.",
+    "form": "A compact, heavy-chested perched falcon with folded wings tucked tightly against its torso to form a solid upright wedge above a short squared tail, about one and a half times as tall as it is wide, with a single small notched feather angled back from the crown of its head.",
+    "rendering": "Bold hard-edged planar graphic illustration with flat matte tonal facets, selective 1.5px monoline technical contour highlights echoing ClickHouse's UI iconography, disciplined overhead light defining crisp facet breaks, and no gradients, no glass, and no grain.",
+    "face": "Two focused, flat-topped half-circle eyes set beneath a crisp straight brow line flanking a small, sharp triangular beak.",
+    "colors": "Obsidian Charcoal #151515 for the primary head, torso, and tail planes, Warm Graphite #1f1f1c for the layered folded wing facets, Hairline Slate #282828 for interior wing division lines, Pure White #ffffff for selective 1.5px structural edge strokes and a subtle chest chevron, Silver Mist #c0c0c0 for the beak, and Volt Yellow #eef400 exclusively for the two watchful eyes with a pinpoint ClickHouse Yellow #faff69 accent along the lower iris.",
+    "id": "r1-3",
+    "round": 1,
+    "createdAt": "2026-11-28T23:00:18.713Z",
+    "file": "brand/mascot/candidates/r1-3.png",
+    "raw": "brand/mascot/candidates/r1-3.raw.jpg"
+  }
+]

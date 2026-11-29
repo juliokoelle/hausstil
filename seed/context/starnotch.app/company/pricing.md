@@ -1,6 +1,6 @@
 # Pricing
 
-_Starnotch · generated from https://starnotch.app/ on 2026-11-28 · brand v1.7_
+_Starnotch · generated from https://starnotch.app/ on 2026-11-28 · brand v1.0_
 
 Model: Open-source free core app licensed under Apache 2, paired with an upcoming paid Starnotch Pro tier currently on a waitlist with founding-member pricing. ([starnotch.app](https://starnotch.app/))
 

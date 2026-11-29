@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 357" width="640" height="357" role="img" aria-labelledby="dv351491-t dv351491-d" font-family="Saans, 'Helvetica Neue', Helvetica, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dv351491-t">Arbio Full Service</title>
+<desc id="dv351491-d">Network diagram: Arbio Full Service. 5 nodes, 4 links. Arbio Full Service includes Operations management; Arbio Full Service includes Guest communication; Arbio Full Service includes Pricing management; Arbio Full Service includes Accounting and reporting.</desc>
+<rect width="640" height="357" fill="#ffffff" data-role="background"/>
+<!--Title--><g data-part="title" data-role="title"><title>Title</title>
+<text x="320" y="31.4" font-size="15" font-weight="500" fill="#000000" text-anchor="middle" data-role="title">Arbio Full Service</text>
+</g>
+<!--Subtitle--><g data-part="subtitle" data-role="caption"><title>Subtitle</title>
+<text x="320" y="47.36" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">Product features</text>
+</g>
+<!--Legend--><g data-part="legend" data-role="legend"><title>Legend</title>
+<!--Legend: includes--><g data-part="legend-1" data-role="legend"><title>Legend: includes</title>
+<line x1="290.05" y1="69" x2="304.05" y2="69" stroke="#000000" stroke-width="1.5"/>
+<text x="309.05" y="72.96" font-size="11" fill="#000000" data-role="legend">includes</text>
+</g>
+</g>
+<g transform="translate(85.69 88.02)"><g><!--Arbio Full Service includes Operations management--><g data-part="arbio-full-service.operations-management"><title>Arbio Full Service includes Operations management</title>
+<path d="M239.35 140.48L238.94 185.76" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Arbio Full Service includes Guest communication--><g data-part="arbio-full-service.guest-communication"><title>Arbio Full Service includes Guest communication</title>
+<path d="M239.35 108.48L238.94 63.2" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Arbio Full Service includes Pricing management--><g data-part="arbio-full-service.pricing-management"><title>Arbio Full Service includes Pricing management</title>
+<path d="M292 124.57L334.43 124.63" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Arbio Full Service includes Accounting and reporting--><g data-part="arbio-full-service.accounting-and-reporting"><title>Arbio Full Service includes Accounting and reporting</title>
+<path d="M187 124.57L151.2 124.63" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g></g><!--Arbio Full Service--><g data-part="arbio-full-service"><title>Arbio Full Service</title><rect x="187" y="108.48" width="105" height="32" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="239.5" y="128.45" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Arbio Full Service</text></g><!--Operations management (Local cleaning and maintenance teams)--><g data-part="operations-management"><title>Operations management (Local cleaning and maintenance teams)</title><rect x="166.64" y="189.96" width="144" height="59" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="238.64" y="210.43" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Operations management</text><text x="238.64" y="223.43" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">Local cleaning and</text><text x="238.64" y="236.43" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">maintenance teams</text></g><!--Guest communication (Instant replies in guest language)--><g data-part="guest-communication"><title>Guest communication (Instant replies in guest language)</title><rect x="174.13" y="0" width="129" height="59" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="238.63" y="20.47" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Guest communication</text><text x="238.63" y="33.47" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">Instant replies in</text><text x="238.63" y="46.47" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">guest language</text></g><!--Pricing management (AI-supported dynamic rate optimization)--><g data-part="pricing-management"><title>Pricing management (AI-supported dynamic rate optimization)</title><rect x="338.63" y="95.24" width="130" height="59" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="403.63" y="115.71" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Pricing management</text><text x="403.63" y="128.71" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">AI-supported dynamic</text><text x="403.63" y="141.71" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">rate optimization</text></g><!--Accounting and reporting (Live transparency via Profit Pilot Dashboard)--><g data-part="accounting-and-reporting"><title>Accounting and reporting (Live transparency via Profit Pilot Dashboard)</title><rect x="0" y="95.25" width="147" height="59" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="73.5" y="115.72" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Accounting and reporting</text><text x="73.5" y="128.72" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">Live transparency via</text><text x="73.5" y="141.72" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">Profit Pilot Dashboard</text></g><!--Arbio Full Service includes Operations management--><g data-part="arbio-full-service.operations-management"><title>Arbio Full Service includes Operations management</title>
+<path d="M238.9 189.96L236.22 182.93L241.72 182.99Z" fill="#000000"/>
+</g><!--Arbio Full Service includes Guest communication--><g data-part="arbio-full-service.guest-communication"><title>Arbio Full Service includes Guest communication</title>
+<path d="M238.9 59L241.71 65.97L236.21 66.02Z" fill="#000000"/>
+</g><!--Arbio Full Service includes Pricing management--><g data-part="arbio-full-service.pricing-management"><title>Arbio Full Service includes Pricing management</title>
+<path d="M338.63 124.64L331.62 127.38L331.63 121.88Z" fill="#000000"/>
+</g><!--Arbio Full Service includes Accounting and reporting--><g data-part="arbio-full-service.accounting-and-reporting"><title>Arbio Full Service includes Accounting and reporting</title>
+<path d="M147 124.63L154 121.87L154 127.37Z" fill="#000000"/>
+</g></g>
+</svg>

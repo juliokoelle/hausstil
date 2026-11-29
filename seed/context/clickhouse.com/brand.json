@@ -1,0 +1,439 @@
+{
+  "identity": {
+    "slug": "clickhouse",
+    "name": "ClickHouse",
+    "oneLine": "Open, composable real-time database platform built for data-intensive analytical and AI workloads.",
+    "audience": "Data engineers, software developers, SREs, AI engineers, and infrastructure teams building high-throughput, real-time analytics, observability, security, and data-intensive applications.",
+    "sourceUrl": "https://clickhouse.com/",
+    "extends": null
+  },
+  "tokens": {
+    "colors": [
+      {
+        "hex": "#faff69",
+        "name": "ClickHouse Yellow",
+        "role": "primary",
+        "usage": "Primary CTA button fills ('Start free cloud trial', 'Get started'), active highlights, and ambient section glows (--color-primary-300).",
+        "source": "site"
+      },
+      {
+        "hex": "#eef400",
+        "name": "Volt Yellow",
+        "role": "accent",
+        "usage": "High-saturation hero headline emphasis ('any scale.') and selective display accents on dark backgrounds (--color-primary-400).",
+        "source": "site"
+      },
+      {
+        "hex": "#151515",
+        "name": "Obsidian Charcoal",
+        "role": "background",
+        "usage": "Primary page canvas, header backdrop, and dark text on yellow CTA buttons (--color-neutral-900).",
+        "source": "site"
+      },
+      {
+        "hex": "#1f1f1c",
+        "name": "Warm Graphite",
+        "role": "surface",
+        "usage": "Elevated card surfaces, subtle vertical columnar background bars, and dark UI containers (--color-neutral-750).",
+        "source": "site"
+      },
+      {
+        "hex": "#ffffff",
+        "name": "Pure White",
+        "role": "text",
+        "usage": "Primary headlines, navigation links, card titles, monochrome logo lockup, and monoline icon strokes (--color-white).",
+        "source": "site"
+      },
+      {
+        "hex": "#c0c0c0",
+        "name": "Silver Mist",
+        "role": "muted",
+        "usage": "Lead body paragraphs, uppercase section eyebrows, feature card descriptions, and attribution captions (--color-neutral-300).",
+        "source": "site"
+      },
+      {
+        "hex": "#282828",
+        "name": "Hairline Slate",
+        "role": "border",
+        "usage": "Crisp 1px structural grid dividers between feature cards and the bottom border of the top navigation bar (--color-neutral-725).",
+        "source": "site"
+      }
+    ],
+    "typography": {
+      "families": [
+        {
+          "name": "basier",
+          "role": "heading",
+          "fallback": "\"basier Fallback\", Inter, sans-serif"
+        },
+        {
+          "name": "Inter",
+          "role": "body",
+          "fallback": "ui-sans-serif, system-ui, sans-serif"
+        },
+        {
+          "name": "Inconsolata",
+          "role": "mono",
+          "fallback": "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+        }
+      ],
+      "scale": [
+        {
+          "name": "h1",
+          "sizePx": 72,
+          "weight": 600,
+          "lineHeight": 1,
+          "letterSpacing": "normal"
+        },
+        {
+          "name": "h2",
+          "sizePx": 36,
+          "weight": 600,
+          "lineHeight": 1.25,
+          "letterSpacing": "normal"
+        },
+        {
+          "name": "h3",
+          "sizePx": 20,
+          "weight": 600,
+          "lineHeight": 1.25,
+          "letterSpacing": "normal"
+        },
+        {
+          "name": "body",
+          "sizePx": 18,
+          "weight": 400,
+          "lineHeight": 1.375,
+          "letterSpacing": "normal"
+        },
+        {
+          "name": "small",
+          "sizePx": 14,
+          "weight": 500,
+          "lineHeight": 1.5,
+          "letterSpacing": "normal"
+        },
+        {
+          "name": "caption",
+          "sizePx": 12,
+          "weight": 400,
+          "lineHeight": 1.33,
+          "letterSpacing": "normal"
+        }
+      ]
+    },
+    "spacing": {
+      "basePx": 4,
+      "scale": [
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        32,
+        40,
+        48,
+        64,
+        72,
+        96
+      ]
+    },
+    "radii": {
+      "smallPx": 4,
+      "mediumPx": 8,
+      "largePx": 16,
+      "pill": true
+    },
+    "gradients": [],
+    "material": {
+      "glass": false,
+      "grain": false
+    },
+    "motion": {
+      "easing": [
+        {
+          "name": "standard",
+          "value": "cubic-bezier(0.4, 0, 0.2, 1)"
+        },
+        {
+          "name": "fade",
+          "value": "ease"
+        },
+        {
+          "name": "pulse",
+          "value": "cubic-bezier(0.4, 0, 0.6, 1)"
+        }
+      ],
+      "durationsMs": [
+        {
+          "name": "fast",
+          "ms": 150
+        },
+        {
+          "name": "medium",
+          "ms": 300
+        },
+        {
+          "name": "slow",
+          "ms": 500
+        }
+      ],
+      "principle": "Snappy, engineering-grade transitions anchored on 150ms standard ease-in-out micro-interactions, paired with restrained 500ms fade-up reveals."
+    }
+  },
+  "assets": {
+    "logos": [
+      {
+        "kind": "svg",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 135 40\" width=\"135\" height=\"40\" fill=\"currentColor\" role=\"img\" aria-label=\"ClickHouse\" class=\"text-white\"><rect width=\"2.25\" height=\"20.25\" x=\"2.71\" y=\"9.88\" rx=\"0.24\"></rect><rect width=\"2.25\" height=\"20.25\" x=\"7.21\" y=\"9.88\" rx=\"0.24\"></rect><rect width=\"2.25\" height=\"20.25\" x=\"11.71\" y=\"9.88\" rx=\"0.24\"></rect><rect width=\"2.25\" height=\"20.25\" x=\"16.21\" y=\"9.88\" rx=\"0.24\"></rect><rect width=\"2.25\" height=\"4.5\" x=\"20.71\" y=\"17.75\" rx=\"0.24\"></rect><path d=\"M40.03 15.14q-.95 0-1.7.34-.76.33-1.3.98-.52.64-.81 1.56-.27.91-.27 2.07a7 7 0 0 0 .45 2.63q.45 1.1 1.35 1.7t2.27.59q.83 0 1.58-.15.78-.15 1.57-.41v1.67q-.75.3-1.55.42-.8.15-1.84.14-1.96 0-3.27-.81a5 5 0 0 1-1.95-2.3q-.65-1.5-.65-3.5 0-1.46.4-2.66.42-1.23 1.19-2.1a5 5 0 0 1 1.9-1.36 7 7 0 0 1 2.65-.48 8.5 8.5 0 0 1 3.6.79l-.72 1.62q-.62-.3-1.37-.5a5 5 0 0 0-1.53-.24m7.6 11.36h-1.91V12.82h1.9zm4.9-9.7v9.7h-1.9v-9.7zm-.94-3.7q.44.01.76.26t.32.85q0 .57-.32.84a1.2 1.2 0 0 1-.76.25q-.45 0-.79-.25-.3-.27-.3-.84 0-.6.3-.85.33-.25.8-.25m7.84 13.58q-1.34 0-2.34-.52a3.6 3.6 0 0 1-1.56-1.62 6 6 0 0 1-.56-2.83q0-1.8.6-2.91.6-1.13 1.63-1.64a5 5 0 0 1 2.38-.54q.81 0 1.5.18.73.15 1.2.38l-.58 1.54q-.51-.2-1.08-.34-.56-.15-1.06-.14-.9 0-1.5.4-.57.37-.86 1.15-.27.76-.27 1.9 0 1.1.29 1.86.3.75.84 1.15.58.38 1.43.38a5 5 0 0 0 2.57-.65v1.66q-.53.3-1.13.45t-1.5.14m6.81-7.02q0 .38-.04.86-.01.5-.05.9h.05l.78-.97q.2-.26.4-.47l2.96-3.18h2.22l-3.9 4.16 4.15 5.54h-2.25l-3.2-4.34-1.12.94v3.4h-1.89V12.82h1.9zm18.4 6.84H82.7v-5.87h-6.13v5.87h-1.95V13.65h1.95v5.33h6.13v-5.33h1.95zm11.78-4.86q0 1.2-.32 2.14a5 5 0 0 1-.92 1.59q-.6.65-1.44.99a5.3 5.3 0 0 1-3.71 0 4.1 4.1 0 0 1-2.38-2.58 6 6 0 0 1-.34-2.16q0-1.6.54-2.72.56-1.1 1.59-1.69 1.04-.6 2.44-.6 1.34 0 2.34.6 1.03.58 1.6 1.7.6 1.11.6 2.73m-7.15 0q0 1.08.27 1.87.28.78.85 1.19t1.48.41q.9 0 1.47-.41.58-.42.85-1.19.27-.8.27-1.87 0-1.11-.29-1.87-.27-.76-.85-1.15a2.4 2.4 0 0 0-1.47-.42q-1.36 0-1.96.9-.62.9-.62 2.54m17.92-4.84v9.7h-1.53l-.27-1.28h-.09q-.3.5-.8.83-.47.33-1.05.47-.58.16-1.2.16-1.13 0-1.92-.36a2.6 2.6 0 0 1-1.18-1.15 4.5 4.5 0 0 1-.4-2.02V16.8h1.92v6.06q0 1.14.47 1.7.5.55 1.5.55t1.58-.4q.59-.39.81-1.14.25-.78.25-1.86V16.8zm9.43 6.96q0 .96-.47 1.6a3 3 0 0 1-1.35 1q-.88.32-2.12.32-1.03 0-1.77-.16-.71-.15-1.33-.43v-1.7q.65.31 1.5.56a6 6 0 0 0 1.65.23q1.08 0 1.55-.34.5-.34.49-.92 0-.31-.18-.57a2 2 0 0 0-.69-.54q-.48-.3-1.44-.65a15 15 0 0 1-1.56-.74 3 3 0 0 1-1-.88q-.34-.53-.34-1.33 0-1.26 1.01-1.93a5 5 0 0 1 2.7-.68 7 7 0 0 1 3.19.68l-.63 1.46a7 7 0 0 0-1.75-.56 4 4 0 0 0-.9-.09q-.86 0-1.31.27a.8.8 0 0 0-.45.76q0 .34.2.6.21.24.73.5.53.25 1.43.6t1.53.71q.64.36.97.88.34.53.34 1.33m6.1-7.14q1.27 0 2.19.54.92.52 1.4 1.51.5.99.5 2.34v1.04h-6.51q.03 1.5.77 2.29.75.8 2.11.8a8 8 0 0 0 1.66-.17q.74-.19 1.5-.52v1.58a7 7 0 0 1-3.23.65q-1.41 0-2.49-.56a4 4 0 0 1-1.69-1.65q-.6-1.12-.6-2.74 0-1.65.55-2.77a4.1 4.1 0 0 1 3.83-2.34m0 1.47q-1.04 0-1.66.67-.62.66-.72 1.89h4.57q0-.76-.24-1.33-.23-.59-.72-.9a2.2 2.2 0 0 0-1.24-.33\"></path></svg>",
+        "onBackground": "dark"
+      },
+      {
+        "kind": "img",
+        "src": "https://clickhouse.com/_next/image?url=%2F_next%2Fstatic%2Fimmutable%2Fmedia%2Fcloud-promo-full-width.3-wi065war63q.png&w=750&q=75",
+        "onBackground": "dark"
+      }
+    ],
+    "mascot": {
+      "name": "Col",
+      "personality": "Fast, composed, and zero-fluff—he returns the answer before you finish the sentence.",
+      "images": [
+        {
+          "expression": "main",
+          "path": "brand/mascot/candidates/r1-1.png"
+        }
+      ]
+    },
+    "imagery": [
+      "Use subtle, low-contrast vertical bar motifs (#1f1f1c on #151515) in hero and section backdrops to echo columnar database architecture and the vertical-bar logo mark.",
+      "Pair feature blocks with crisp white (#ffffff) monoline technical icons (1.5px-2px stroke) placed directly on the dark grid without filled badges or drop shadows.",
+      "Apply localized, soft-blurred #faff69 ambient glows behind dark section transitions to create depth while preserving matte charcoal surfaces.",
+      "Avoid lifestyle stock photography; communicate technical value through schematic architecture diagrams (row vs. column storage), CLI code snippets, and monochrome customer wordmarks."
+    ]
+  },
+  "voice": {
+    "traits": [
+      "Direct",
+      "Technical",
+      "Confident",
+      "Pragmatic",
+      "Developer-first"
+    ],
+    "do": [
+      "Lead with concrete performance outcomes, benchmarks, and verifiable figures (e.g., 'at least 100x faster', '30 day trial and $300 credits').",
+      "Use crisp, imperative, parallel headlines that state capability immediately ('Build. Observe. Secure. At any scale.').",
+      "Speak peer-to-peer with engineers using accurate domain terminology such as OLAP, OLTP, vectorized query execution, SQL, and Parquet.",
+      "Present open-source and self-hosted installation paths alongside managed ClickHouse Cloud CTAs to reinforce developer trust."
+    ],
+    "dont": [
+      "Avoid vague enterprise buzzwords or unsupported superlatives without architectural proof.",
+      "Do not obscure pricing floors, trial terms, or open-source CLI commands behind sales-only friction.",
+      "Avoid overly casual slang or playful tone that undermines mission-critical infrastructure credibility.",
+      "Do not write long narrative paragraphs when scannable feature blocks, diagrams, or code commands communicate faster."
+    ],
+    "examples": [
+      "Build. Observe. Secure. At any scale.",
+      "More agents mean more data, more queries, and more demanding workloads.",
+      "ClickHouse is the fastest and most resource efficient real-time data warehouse and open-source database.",
+      "Unlike traditional closed-source databases, ClickHouse runs in every environment, whether it’s on your machine or in the cloud."
+    ]
+  },
+  "rules": [
+    {
+      "id": "r1",
+      "area": "color",
+      "text": "Set the primary page canvas to #151515 (--color-neutral-900) and use #1f1f1c (--color-neutral-750) for subtle elevated surfaces and background columnar bar graphics.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r2",
+      "area": "color",
+      "text": "Use #faff69 (--color-primary-300) exclusively for primary CTA button fills and localized ambient glow halos, always pairing button labels with dark #000000 or #151515 text.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r3",
+      "area": "color",
+      "text": "Reserve #eef400 (--color-primary-400) for high-saturation headline accent words on #151515 surfaces, never for multi-line body copy.",
+      "source": "extracted",
+      "confidence": 0.85,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r4",
+      "area": "color",
+      "text": "Maintain strict dark-mode text contrast using #ffffff for headlines, nav items, and card titles, and #c0c0c0 (--color-neutral-300) for body copy, eyebrows, and secondary captions.",
+      "source": "extracted",
+      "confidence": 0.92,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r5",
+      "area": "typography",
+      "text": "Set all display and section headings in basier at weight 600, using 72px with a 1.0 line-height for hero h1 headlines and a 1.25 line-height for 20px h3 subheadings.",
+      "source": "extracted",
+      "confidence": 0.96,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r6",
+      "area": "typography",
+      "text": "Set body copy and UI controls in Inter (18px at 1.375 line-height for hero lead copy; 14px weight 500 for navigation and standard buttons), and set CLI or SQL snippets in Inconsolata.",
+      "source": "extracted",
+      "confidence": 0.96,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r7",
+      "area": "layout",
+      "text": "Keep the top navigation bar at 72px height (--header-height) with a 1px #282828 bottom border, and separate multi-column feature cards with 1px #282828 hairline grid dividers rather than elevation shadows.",
+      "source": "extracted",
+      "confidence": 0.9,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r8",
+      "area": "layout",
+      "text": "Apply a 4px border radius (--radius-sm) to primary and secondary CTA buttons (padding 10px 16px or 12px 24px) and an 8px radius (--radius-lg) to containers and panel controls.",
+      "source": "extracted",
+      "confidence": 0.92,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r9",
+      "area": "motion",
+      "text": "Default interactive hover and focus transitions to 150ms (0.15s) using cubic-bezier(0.4, 0, 0.2, 1), reserving 300ms-500ms only for section fade-up reveals.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r10",
+      "area": "logo",
+      "text": "Render the monochrome white (#ffffff) vertical-bar mark and ClickHouse wordmark lockup on #151515 dark surfaces in the top-left header without colored backgrounds or glow effects.",
+      "source": "extracted",
+      "confidence": 0.92,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r11",
+      "area": "imagery",
+      "text": "Use crisp white (#ffffff) monoline icons above feature headings and dark tonal vertical bars (#1f1f1c) in the background instead of stock photography or glossy 3D illustrations.",
+      "source": "extracted",
+      "confidence": 0.9,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r12",
+      "area": "voice",
+      "text": "Pair punchy imperative headlines with specific technical evidence (OLAP benchmarks, SQL compatibility, exact trial credits, or a one-line curl install command).",
+      "source": "extracted",
+      "confidence": 0.94,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r13",
+      "area": "voice",
+      "text": "Open headlines with strong action verbs, emphasize scale and real-time capability, and keep phrasing assertive.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r14",
+      "area": "layout",
+      "text": "Include exactly 3 concise bullet points (max 7 words each) stating concrete, verifiable product facts.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r15",
+      "area": "layout",
+      "text": "Apply border-radius: 0px to the card container, inner elements, and CTA button.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r16",
+      "area": "color",
+      "text": "Use #FFFFFF background and #111111 text for the card, applying #FAFF69 brand fill only to the CTA button.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    }
+  ],
+  "examples": [],
+  "audit": [
+    {
+      "kind": "intentional",
+      "area": "color",
+      "finding": "Disciplined dark-first palette built on CSS Color 4 lab() custom properties with warm-tinted charcoal surfaces and luminous yellow focal accents.",
+      "evidence": "CSS variables define --color-neutral-900 (lab(6.77% 0 0), #151515), --color-neutral-750 (lab(11.67% -0.58 2.21), #1f1f1c), --color-primary-300 (lab(97.55% -15.34 68.85), #faff69), and --color-primary-400 (lab(93.40% -17.69 90.03), #eef400).",
+      "suggestion": "Keep the CSS custom property tokens as the canonical palette and ensure design-system tooling and automated contrast checks parse CSS Color 4 lab() definitions cleanly."
+    },
+    {
+      "kind": "drift",
+      "area": "typography",
+      "finding": "Heading hierarchy inversion where an uppercase eyebrow uses h2 at 14px (smaller than h3 at 20px), accompanied by an off-scale 17.5px font size.",
+      "evidence": "Measured h2 renders at 14px (lineHeight: 17.5px, letterSpacing: 0.35px) for 'SEE WHAT YOU CAN BUILD WITH CLICKHOUSE' while h3 renders at 20px (lineHeight: 25px); fontSizes also records a 17.5px outlier (0.003 weight) next to 18px (0.05).",
+      "suggestion": "Use a semantic <p> or <span> with an eyebrow class for 14px tracked section kickers, reserve h2 for 36px major section titles, and snap the 17.5px outlier to 18px."
+    },
+    {
+      "kind": "drift",
+      "area": "layout",
+      "finding": "Split button corner radii between 4px CTA buttons and 8px navigation/utility buttons, plus stray 2px and 6px radius values.",
+      "evidence": "Measured buttons use radius 4px for 'Start free cloud trial' and 'Get started' versus 8px for 'Products', 'Solutions', 'Resources', and 'Copy logo as SVG'; overall radii include 8px (0.662), 4px (0.186), 6px (0.014), and 2px (0.014).",
+      "suggestion": "Standardize all button primitives to 4px (--radius-sm), reserve 8px (--radius-lg) for menus and cards, and eliminate the 2px and 6px one-off radii."
+    },
+    {
+      "kind": "drift",
+      "area": "color",
+      "finding": "Unstyled third-party blue theme token, unused multi-hue Tailwind color scales, and an off-palette warm reddish ambient shadow appear in the live CSS.",
+      "evidence": "CSS variables expose --swiper-theme-color: #007aff alongside --color-purple-800, --color-red-500, and --color-blue-400, while measured shadows include oklch(0.7267 0.1689 22.18 / 0.07) 0px 0px 800px 480px (0.222 weight).",
+      "suggestion": "Override --swiper-theme-color with #faff69 (--color-primary-300), prune unused hue ramps from production CSS, and align ambient shadow glows to the primary yellow ramp."
+    },
+    {
+      "kind": "intentional",
+      "area": "motion",
+      "finding": "Highly unified motion system dominated by a single standard easing curve and fast 150ms interaction timing.",
+      "evidence": "Measured motion shows cubic-bezier(0.4, 0, 0.2, 1) at 96.5% weight and 0.15s duration at 84.2% weight (with 0.3s at 12.3% and 0.5s at 2.2%).",
+      "suggestion": "Codify 150ms + cubic-bezier(0.4, 0, 0.2, 1) as the default interactive token and consolidate the rare 0.4s (0.009 weight) duration into 0.3s or 0.5s."
+    }
+  ],
+  "taste": [
+    {
+      "axis": "tone",
+      "choice": "b",
+      "label": "Bold",
+      "rule": "Open headlines with strong action verbs, emphasize scale and real-time capability, and keep phrasing assertive."
+    },
+    {
+      "axis": "density",
+      "choice": "b",
+      "label": "Dense",
+      "rule": "Include exactly 3 concise bullet points (max 7 words each) stating concrete, verifiable product facts."
+    },
+    {
+      "axis": "shape",
+      "choice": "b",
+      "label": "Crisp",
+      "rule": "Apply border-radius: 0px to the card container, inner elements, and CTA button."
+    },
+    {
+      "axis": "color",
+      "choice": "a",
+      "label": "Restrained",
+      "rule": "Use #FFFFFF background and #111111 text for the card, applying #FAFF69 brand fill only to the CTA button."
+    }
+  ],
+  "version": "1.0",
+  "parentVersion": null,
+  "createdAt": "2026-11-29T07:33:01.592Z"
+}

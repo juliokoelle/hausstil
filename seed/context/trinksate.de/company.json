@@ -1,0 +1,236 @@
+{
+  "overview": {
+    "whatTheyDo": {
+      "text": "SATE develops and regionally bottles Secco Mate, a 50% Chardonnay secco and 50% real mate tea beverage with natural caffeine, supplied to consumers as well as gastronomy venues such as bars, Spätis, and restaurants.",
+      "source": "https://trinksate.de/",
+      "confidence": 0.98
+    },
+    "category": {
+      "text": "Wholesale Alcoholic Beverages (beverage manufacturing, alcoholic beverage production, and regional beverage distribution).",
+      "source": "https://tavily.com/knowledge/company/VCmB26jk6IPZ",
+      "confidence": 0.85
+    },
+    "mission": {
+      "text": "Secco Mate for everyone ('Secco Mate für Alle').",
+      "source": "https://trinksate.de/",
+      "confidence": 1
+    },
+    "founded": {
+      "text": "2024",
+      "source": "https://tavily.com/knowledge/company/VCmB26jk6IPZ",
+      "confidence": 0.85
+    },
+    "headquarters": {
+      "text": "Karlsruhe, Germany",
+      "source": "https://tavily.com/knowledge/company/VCmB26jk6IPZ",
+      "confidence": 0.95
+    },
+    "stage": {
+      "text": "Privately held company with a headcount of 6 (+1 employee / 20% yearly growth); no external funding stage is disclosed.",
+      "source": "https://tavily.com/knowledge/company/VCmB26jk6IPZ",
+      "confidence": 0.8
+    }
+  },
+  "products": [
+    {
+      "name": "SATE – Secco Mate",
+      "description": "A self-developed, regionally bottled Secco Mate beverage combining Chardonnay secco from a regional winery and real mate tea, ready to drink chilled for bars, Spätis, and home consumption.",
+      "features": [
+        "0.33 L bottle format",
+        "5.4% vol alcohol content",
+        "Chardonnay secco sourced from a regional winery",
+        "Real mate tea with natural caffeine (no caffeine powder or additives)",
+        "No artificial flavors",
+        "Bottled with regional partners",
+        "Restricted to ages 16 and older"
+      ],
+      "source": "https://trinksate.de/produkt"
+    }
+  ],
+  "pricing": {
+    "model": {
+      "text": "B2C and B2B non-SaaS beverage sales model (manufacturing and regional distribution); specific retail and wholesale prices are not disclosed in the provided sources.",
+      "source": "https://tavily.com/knowledge/company/VCmB26jk6IPZ",
+      "confidence": 0.85
+    },
+    "plans": [
+      {
+        "name": "Gastronomy Tasting Package (Probierpaket)",
+        "price": "kostenlos",
+        "includes": "Free tasting package for bars, clubs, cafés, Spätis, and restaurants interested in regional supply of SATE.",
+        "source": "https://trinksate.de/produkt"
+      }
+    ]
+  },
+  "customers": {
+    "idealCustomer": {
+      "text": "B2B hospitality and retail venues—specifically bars, clubs, cafés, Spätis, restaurants, and shops—as well as consumers aged 16+ connected to the local music and culture scene.",
+      "source": "https://trinksate.de/produkt",
+      "confidence": 0.95
+    },
+    "named": [
+      {
+        "name": "EDEKA am Kronenplatz",
+        "detail": "Supermarket in Karlsruhe stocking SATE.",
+        "source": "https://www.tiktok.com/@trinksate/video/7506985967048346902"
+      }
+    ],
+    "proofPoints": [
+      {
+        "text": "Active in four German cities: Karlsruhe, Heilbronn, Munich, and Berlin.",
+        "source": "https://trinksate.de/ueber-uns",
+        "confidence": 0.95
+      },
+      {
+        "text": "Stocked in a growing number of bars, Spätis, and shops.",
+        "source": "https://trinksate.de/produkt",
+        "confidence": 0.85
+      },
+      {
+        "text": "Secured grocery retail placement at EDEKA am Kronenplatz in Karlsruhe.",
+        "source": "https://www.tiktok.com/@trinksate/video/7506985967048346902",
+        "confidence": 0.9
+      },
+      {
+        "text": "Team headcount of 6 with 20% (+1) year-over-year growth.",
+        "source": "https://tavily.com/knowledge/company/VCmB26jk6IPZ",
+        "confidence": 0.8
+      },
+      {
+        "text": "200 followers on LinkedIn.",
+        "source": "https://tavily.com/knowledge/company/VCmB26jk6IPZ",
+        "confidence": 0.8
+      }
+    ]
+  },
+  "positioning": {
+    "differentiators": [
+      {
+        "text": "Made with real Chardonnay secco from a regional winery and real mate tea, avoiding artificial flavors, caffeine powder, and additives.",
+        "source": "https://trinksate.de/produkt",
+        "confidence": 0.95
+      },
+      {
+        "text": "Balanced 50% secco and 50% mate blend ('50 % Secco. 50 % Mate. 100 % SATE.').",
+        "source": "https://trinksate.de/",
+        "confidence": 0.95
+      },
+      {
+        "text": "Developed in Karlsruhe and bottled with regional partners for short supply paths and full control over ingredients.",
+        "source": "https://trinksate.de/",
+        "confidence": 0.95
+      },
+      {
+        "text": "Independently developed from recipe to brand by four students from Karlsruhe rather than an off-the-shelf product.",
+        "source": "https://trinksate.de/ueber-uns",
+        "confidence": 0.95
+      },
+      {
+        "text": "Authentically embedded in local music, bar, club, and techno culture, including curated weekly techno event and culture lists for its locations.",
+        "source": "https://trinksate.de/",
+        "confidence": 0.9
+      }
+    ],
+    "competitors": [],
+    "outsideView": [
+      {
+        "text": "Described in Tavily's company profile as a Karlsruhe-based company specializing in wine and alcoholic beverage production, known for its self-development, regional production, and natural ingredients.",
+        "source": "https://tavily.com/knowledge/company/VCmB26jk6IPZ",
+        "confidence": 0.8
+      }
+    ]
+  },
+  "people": [],
+  "messaging": {
+    "pillars": [
+      {
+        "title": "Real, Honest Ingredients",
+        "message": "Crafted with real Chardonnay secco and real mate tea providing a natural caffeine kick, with no artificial flavors, caffeine powder, or shortcuts.",
+        "source": "https://trinksate.de/produkt"
+      },
+      {
+        "title": "Rooted in Music and Nightlife Culture",
+        "message": "Born out of Karlsruhe's university, bar, and club scene, standing for long nights, loud music, and people coming together.",
+        "source": "https://trinksate.de/ueber-uns"
+      },
+      {
+        "title": "Self-Developed by Students",
+        "message": "Built from scratch—from recipe to brand—by four Karlsruhe students on a mission to make good Secco Mate accessible to everyone.",
+        "source": "https://trinksate.de/ueber-uns"
+      },
+      {
+        "title": "Regional Production and Short Paths",
+        "message": "Developed in Karlsruhe and bottled with regional partners for short distances and full control over what goes into every bottle.",
+        "source": "https://trinksate.de/"
+      }
+    ],
+    "wordsTheyUse": [
+      "Secco Mate für Alle (Secco Mate for everyone)",
+      "Trink SATE! (Drink SATE!)",
+      "Echte Zutaten (real ingredients)",
+      "Aus der Szene (from the scene)",
+      "Selbst entwickelt (self-developed)",
+      "Regional produziert / abgefüllt (regionally produced / bottled)",
+      "Natürlicher Koffeinkick (natural caffeine kick)",
+      "Keine künstlichen Aromen (no artificial flavors)",
+      "Keine Abkürzungen (no shortcuts)",
+      "Lange Nächte (long nights)",
+      "Gute Leute (good people)",
+      "Ehrlich (honest)"
+    ],
+    "wordsTheyAvoid": [
+      "Disruptive",
+      "Ultra-luxury",
+      "Exclusive / VIP",
+      "Biohacking / functional superfood",
+      "Guilt-free / zero-calorie",
+      "Synthetic energy-boost formula",
+      "Corporate synergy",
+      "Artisanal bespoke"
+    ],
+    "claims": [
+      {
+        "text": "Contains 50% secco and 50% mate ('50 % Secco. 50 % Mate. 100 % SATE.').",
+        "source": "https://trinksate.de/",
+        "confidence": 0.95
+      },
+      {
+        "text": "Contains 5.4% vol alcohol and natural caffeine solely from mate tea, with no caffeine powder, additives, or artificial flavors.",
+        "source": "https://trinksate.de/produkt",
+        "confidence": 0.95
+      },
+      {
+        "text": "Sold in 0.33 L bottles using Chardonnay secco from a regional winery and bottled with regional partners.",
+        "source": "https://trinksate.de/produkt",
+        "confidence": 0.95
+      },
+      {
+        "text": "Developed completely in-house from recipe to brand by four students from Karlsruhe.",
+        "source": "https://trinksate.de/ueber-uns",
+        "confidence": 0.95
+      },
+      {
+        "text": "Available in Karlsruhe, Heilbronn, Munich, and Berlin.",
+        "source": "https://trinksate.de/ueber-uns",
+        "confidence": 0.95
+      },
+      {
+        "text": "No sale to persons under 16 years of age; not recommended for children, pregnant or breastfeeding women, or caffeine-sensitive individuals.",
+        "source": "https://trinksate.de/produkt",
+        "confidence": 1
+      }
+    ]
+  },
+  "openQuestions": [
+    "Who are the four founders and other team members, and what are their specific names, roles, and responsibilities?",
+    "What are the B2C retail and online shop prices (e.g., per bottle or case on trinksate.de/shop/), deposit (Pfand) details, and shipping terms?",
+    "What are the B2B wholesale pricing tiers, minimum order quantities, delivery zones, and distribution channels (direct vs. beverage wholesalers) for gastronomy and retail partners?",
+    "What are the exact nutritional values, complete ingredient list, sugar content, caffeine concentration (mg per 100 ml), and allergen/vegan certifications (e.g., sulfites)?",
+    "Which specific regional winery (Kelterei) and bottling partners produce SATE, and what is the current production capacity?",
+    "Which specific bars, clubs, cafés, Spätis, and retail outlets stock SATE in Karlsruhe, Heilbronn, Munich, and Berlin beyond EDEKA am Kronenplatz?",
+    "Who are SATE's primary competitors in the ready-to-drink Secco Mate and caffeinated wine-mix market, and how does SATE compare on price and positioning?",
+    "What is SATE's legal entity name, funding history, and current sales volume or revenue?",
+    "What is included in the free gastronomy tasting package (Probierpaket) and what are the eligibility requirements?",
+    "What third-party press coverage, awards, or verified consumer and hospitality reviews exist for SATE?"
+  ]
+}

@@ -1,0 +1,472 @@
+{
+  "key": "9b5fe167ac3e7e0a",
+  "version": "1.2",
+  "generatedAt": "2026-11-28T22:14:44.611Z",
+  "guideline": {
+    "core": {
+      "claim": "SIGN UP TO BE NEXT ON THE LIST",
+      "claimIsTheirs": true,
+      "idea": "Weighty, stripped-back streetwear and lifestyle objects released in numbered drops inside a quiet, grain-textured liquid-glass atmosphere.",
+      "values": [
+        {
+          "name": "Restraint",
+          "meaning": "Strip away promotional noise so silhouettes, fabrics, and availability speak alone.",
+          "showsAs": "Floating unboxed garment cutouts with zero prices or badges until interaction, paired with sub-eight-word deadpan UI labels."
+        },
+        {
+          "name": "Tactility",
+          "meaning": "Ground digital precision in physical weight, analog grain, and optical glass.",
+          "showsAs": "Uniform fine film noise over sky canvases, 10-layer specular liquid-glass pills, heavyweight oversized fits, and magnetic-enclosure packaging."
+        },
+        {
+          "name": "Scarcity",
+          "meaning": "Treat every release as a finite, ready-to-ship moment rather than permanent catalog inventory.",
+          "showsAs": "Numbered release markers like ( ( DROP 12 ) ), blunt SOLD OUT tags, and waitlist capture without countdown timers."
+        },
+        {
+          "name": "Calm",
+          "meaning": "Deliver celebrity-founded streetwear with zero hype, shouting, or cartoon exuberance.",
+          "showsAs": "Cool slate-and-mist palette, 350–400ms exponential ease-out motion, and factual copy free of exclamation points."
+        }
+      ],
+      "metaphors": [
+        "Heavyweight hoodies suspended in open sky like low-altitude clouds seen through 35mm film grain.",
+        "Liquid-glass navigation pills catching cold specular light across a frosted viewport.",
+        "A magnetic-enclosure box and soft puffer sleeve that turn everyday apparel and wired earbuds into sealed artifacts.",
+        "Extended, cushioned letterforms in the SKYLRK wordmark echoing the wide drape of an oversized silhouette."
+      ],
+      "register": {
+        "between": [
+          "Yeezy",
+          "Apple"
+        ],
+        "explanation": "Takes drop-driven scarcity, oversized neutral silhouettes, and deadpan storefront austerity from Yeezy, and liquid-glass optics, Swiss typographic discipline, and tactile hardware-grade packaging from Apple."
+      },
+      "verdict": "The signature system—liquid-glass pills floating over a fine-grained atmospheric sky populated by depth-staggered garment cutouts—is immediately ownable and sharply separates SKYLRK from Drew House. Current execution drifts in code hygiene: hardcoded pure #ffffff leaks onto links, corner radii splinter across 0px, 3px, 4px, and duplicate 8px tokens, generic CSS ease dilutes custom curves, and a 10px monospace baseline strains multi-line reading."
+    },
+    "color": {
+      "roles": [
+        {
+          "hex": "#677f90",
+          "name": "Slate Blue",
+          "job": "Carries primary brand identity as dark ink on light surfaces and as the 100% fill for vivid brand cards.",
+          "onLight": "#677f90",
+          "onDark": null,
+          "never": [
+            "Never set Slate Blue text over dark atmospheric skies where contrast falls below 4.5:1.",
+            "Never tint or saturate into bright royal or cobalt blue."
+          ]
+        },
+        {
+          "hex": "#fbfbfb",
+          "name": "Cloud White",
+          "job": "Serves as the sole light foreground for text, icons, 1px hairline borders, solid pill badges, and translucent liquid-glass fills at 20% (#fbfbfb33) or 80% (#fbfbfbcc).",
+          "onLight": null,
+          "onDark": "#fbfbfb",
+          "never": [
+            "Never substitute hardcoded pure #ffffff for #fbfbfb.",
+            "Never place Cloud White text or borders directly on Sky Mist or Baby Blue surfaces."
+          ]
+        },
+        {
+          "hex": "#f7fcff",
+          "name": "Sky Mist",
+          "job": "Provides the cool, ice-tinted light canvas background for drawers, bright states, and checkout views.",
+          "onLight": "#f7fcff",
+          "onDark": null,
+          "never": [
+            "Never use as body text color over photography.",
+            "Never warm into cream, beige, or neutral off-white."
+          ]
+        },
+        {
+          "hex": "#f1f5f7",
+          "name": "Baby Blue",
+          "job": "Separates secondary panels, subtle wells, and light UI containers from the Sky Mist canvas.",
+          "onLight": "#f1f5f7",
+          "onDark": null,
+          "never": [
+            "Never use as a primary brand accent or CTA button fill.",
+            "Never stack Baby Blue directly on dark atmospheric backdrops without glass translucency."
+          ]
+        },
+        {
+          "hex": "#b3bfc7",
+          "name": "Steel Mist",
+          "job": "Marks inactive controls, disabled icons, and de-emphasized metadata without introducing harsh gray.",
+          "onLight": "#b3bfc7",
+          "onDark": "#b3bfc7",
+          "never": [
+            "Never apply to active primary body copy or interactive links.",
+            "Never use for primary error or confirmation states."
+          ]
+        }
+      ],
+      "ratio": [
+        {
+          "label": "Slate Blue (#677f90) — primary cards, dark ground anchor & light-surface ink",
+          "percent": 50
+        },
+        {
+          "label": "Sky Mist (#f7fcff) — light drawers & bright canvases",
+          "percent": 20
+        },
+        {
+          "label": "Cloud White (#fbfbfb) — foreground type, hairlines, solid pills & liquid glass",
+          "percent": 13
+        },
+        {
+          "label": "Baby Blue (#f1f5f7) — secondary light containers",
+          "percent": 12
+        },
+        {
+          "label": "Steel Mist (#b3bfc7) — inactive controls & muted metadata",
+          "percent": 5
+        }
+      ],
+      "gradients": [],
+      "forbidden": [
+        "Hardcoded pure white (#ffffff) on links, borders, or wordmarks.",
+        "High-saturation promotional reds, neons, or sale badges outside garment photography itself.",
+        "Smooth, un-grained CSS gradients standing in for the film-grained atmospheric sky backdrop.",
+        "Inverted CTA pairings or card text with less than a 4.5:1 WCAG contrast ratio.",
+        "Warm browns, yellows, or earthy neutrals anywhere in UI chrome."
+      ]
+    },
+    "type": {
+      "families": [
+        {
+          "name": "Suisse Intl",
+          "role": "Primary sans-serif for headings, interactive controls, and multi-line body copy.",
+          "why": "Provides cool, neo-grotesque neutrality that balances the wide, organic curves of the SKYLRK wordmark without competing with floating garments."
+        },
+        {
+          "name": "Suisse Intl Mono",
+          "role": "Technical monospace for storefront micro-prompts, inputs, currency toggles, release tags, and tabular numerals.",
+          "why": "Gives inventory states, pricing, and drop metadata the crisp, unemotional precision of a shipping manifest or hardware spec sheet."
+        }
+      ],
+      "levels": [
+        {
+          "name": "Display",
+          "sizePx": 24,
+          "lineHeight": 1.05,
+          "weight": 600,
+          "use": "Suisse Intl — campaign headlines, drawer hero titles, and drop release headers."
+        },
+        {
+          "name": "Heading",
+          "sizePx": 16,
+          "lineHeight": 1,
+          "weight": 600,
+          "use": "Suisse Intl — primary section titles, card headlines, and product names (measured h2)."
+        },
+        {
+          "name": "Subhead",
+          "sizePx": 14,
+          "lineHeight": 1.2,
+          "weight": 600,
+          "use": "Suisse Intl — secondary headings, primary CTA labels, and navigation controls (measured h3)."
+        },
+        {
+          "name": "Body",
+          "sizePx": 13,
+          "lineHeight": 1.45,
+          "weight": 400,
+          "use": "Suisse Intl — single-sentence card subheads, sizing notes, and multi-line checkout or policy text."
+        },
+        {
+          "name": "Mono Control",
+          "sizePx": 12,
+          "lineHeight": 1.3,
+          "weight": 400,
+          "use": "Suisse Intl Mono — input values, tabular cart prices, and currency selectors."
+        },
+        {
+          "name": "Micro Label",
+          "sizePx": 10,
+          "lineHeight": 1.4,
+          "weight": 400,
+          "use": "Suisse Intl Mono — uppercase storefront prompts, placeholders, status tags, and metadata (measured body)."
+        }
+      ],
+      "treatments": [
+        "Square-bracket framing with single inner spaces for technical selectors: [ €EUR ].",
+        "Spaced double-parenthesis framing for numbered release callouts: ( ( DROP 12 ) ).",
+        "All-caps 10px Suisse Intl Mono for storefront micro-prompts and inventory states: EMAIL, SOLD OUT, OFFICIAL WEB STORE.",
+        "Tabular Slate Blue (#677f90) numerals centered inside solid Cloud White (#fbfbfb) circular counter badges."
+      ],
+      "limits": [
+        "Never set multi-line paragraphs or product descriptions in 10px Suisse Intl Mono; use 13px Suisse Intl Body.",
+        "Never mix conversational sentence-case copy inside monospace utility labels or bracketed tokens.",
+        "Never exceed weight 600 or introduce italic, condensed, or script cuts.",
+        "Never place bulleted lists inside cards; cap card text at one headline, one single-sentence subhead, and one CTA."
+      ]
+    },
+    "form": {
+      "grid": "4px base unit (--spacing: 0.25rem) stepped along 4, 8, 12, 16, 24, 32, and 48px, using 16px horizontal button padding, 24px structural margins, and at least 32px internal padding on cards.",
+      "radii": [
+        {
+          "part": "Text inputs and utility buttons (including skip links)",
+          "px": 4
+        },
+        {
+          "part": "Secondary panels, light containers, and drawers",
+          "px": 8
+        },
+        {
+          "part": "Liquid-glass navigation pills and card containers",
+          "px": 22
+        },
+        {
+          "part": "Primary pill CTA buttons and circular counter badges",
+          "px": 9999
+        }
+      ],
+      "shadow": "Reserve the 10-layer sRGB inset and outer specular shadow (--shadow-glass) exclusively for translucent Cloud White (#fbfbfb33) liquid-glass pills and floating modals; never add drop shadows beneath floating garment cutouts or flat light pan",
+      "focus": "1px solid Cloud White (#fbfbfb) outline with 2px offset on dark or Slate Blue grounds, and 1px solid Slate Blue (#677f90) outline with 2px offset on Sky Mist or Baby Blue grounds, always matching the ",
+      "layout": [
+        "Anchor primary navigation in top-left floating liquid-glass pills (22px radius, #fbfbfb33 fill) balanced by stark 1px outlined utility controls at the top-right.",
+        "Float isolated, transparent-background garment cutouts asymmetrically across a full-bleed fine-grained sky backdrop, modulating opacity and contrast to create foreground-to-mist depth with zero boxed product cards.",
+        "Format brand cards with 100% Slate Blue (#677f90) fill, at least 20px (standardized to 22px) corner radius, at least 32px padding, high-contrast Cloud White text, an inverted 9999px pill CTA, and zero bullet points.",
+        "Eliminate rogue 0px and 3px corners and consolidate duplicate 8px medium/large tokens onto the four-step radius scale (4px, 8px, 22px, 9999px)."
+      ]
+    },
+    "motion": {
+      "curves": [
+        {
+          "name": "ease-out",
+          "value": "cubic-bezier(0.23, 1, 0.32, 1)",
+          "use": "Primary exponential deceleration for navigation pills, drawers, and spatial surfaces gliding into place."
+        },
+        {
+          "name": "ease-in-out",
+          "value": "cubic-bezier(0.77, 0, 0.175, 1)",
+          "use": "Full-viewport transitions, modal swaps, and symmetric panel toggles."
+        },
+        {
+          "name": "ease-in",
+          "value": "cubic-bezier(0.4, 0, 1, 1)",
+          "use": "Clean exits when dismissing drawers, tooltips, or overlays."
+        }
+      ],
+      "durations": [
+        {
+          "name": "fast",
+          "ms": 150,
+          "use": "Hover states, focus outlines, and icon color shifts."
+        },
+        {
+          "name": "normal",
+          "ms": 200,
+          "use": "Input border feedback, currency toggle switches, and button presses."
+        },
+        {
+          "name": "slow",
+          "ms": 350,
+          "use": "Overlay fades, secondary panel transitions, and surface reveals."
+        },
+        {
+          "name": "nav",
+          "ms": 400,
+          "use": "Primary navigation glass morphs and drawer entrances."
+        }
+      ],
+      "behaviors": [
+        "Replace all generic CSS ease declarations with named cubic-bezier motion tokens so every transition shares one deceleration signature.",
+        "Glide navigation panels and product drawers smoothly over 350–400ms with ease-out while keeping utility inputs and hovers crisp at 150–200ms.",
+        "Keep the atmospheric film grain static and grounded; never bounce, elastic-overshoot, or wiggle floating garments."
+      ]
+    },
+    "voice": {
+      "character": "An unbothered, heavy-fabric minimalist who arrives dressed for the release, gives exact release facts, and says nothing extra.",
+      "address": [
+        {
+          "channel": "Storefront UI",
+          "form": "Impersonal, stark uppercase commands and bracketed utility tokens under eight words."
+        },
+        {
+          "channel": "Drop announcements & social",
+          "form": "Direct, all-caps release markers with date, time, and destination URL."
+        },
+        {
+          "channel": "Product cards, drawers & checkout",
+          "form": "Calm, factual second-person sentence-case with one clear statement per surface."
+        },
+        {
+          "channel": "Transactional email",
+          "form": "Plain, concise confirmation of order, waitlist, or shipping status without small talk."
+        }
+      ],
+      "rules": [
+        "Keep all storefront UI labels, prompts, and status indicators uppercase, deadpan, and under eight words.",
+        "Write card subheads, product details, and transactional copy in calm, neutral sentence-case with zero superlatives.",
+        "Never use exclamation marks anywhere across web, email, or packaging.",
+        "Frame utility selectors in square brackets ([ €EUR ]) and numbered drops in spaced double parentheses (( ( DROP 12 ) )).",
+        "State scarcity and inventory plainly (SOLD OUT, READY TO SHIP) without artificial urgency or hype adjectives."
+      ],
+      "banned": [
+        "discount",
+        "clearance",
+        "affordable",
+        "budget-friendly",
+        "flash sale",
+        "revolutionary",
+        "game-changing",
+        "hurry",
+        "limited time only",
+        "!"
+      ],
+      "examples": [
+        {
+          "situation": "Storefront waitlist prompt",
+          "line": "SIGN UP TO BE NEXT ON THE LIST"
+        },
+        {
+          "situation": "Unavailable inventory tag",
+          "line": "SOLD OUT"
+        },
+        {
+          "situation": "Numbered release announcement",
+          "line": "READY TO SHIP ( ( DROP 12 ) ) SKYLRK.com"
+        },
+        {
+          "situation": "Currency selector",
+          "line": "[ €EUR ]"
+        },
+        {
+          "situation": "Product card subhead",
+          "line": "Heavyweight brushed cotton hoodie in an oversized silhouette with tonal knit branding."
+        },
+        {
+          "situation": "Email validation error",
+          "line": "Enter a valid email address."
+        }
+      ]
+    },
+    "not": [
+      "Not a conventional e-commerce grid of white-boxed product cards, star ratings, and visible price tags.",
+      "Not Drew House's loud, playful cartoon graphic energy or saturated primary-color exuberance.",
+      "Not hyped streetwear drop theater filled with countdown clocks, exclamation marks, and urgency clichés.",
+      "Not sterile, grainless pure-#ffffff tech minimalism lacking analog texture and tactile warmth.",
+      "Not a manifesto-heavy fashion brand explaining its philosophy in multi-paragraph homepage copy."
+    ]
+  },
+  "concept": {
+    "derivation": "Loft is distilled from SKYLRK's oversized heavyweight fleece hoodies and the soft, pill-rounded geometry of the wide SKYLRK wordmark, named after the thick, air-trapping density of brushed cotton. Because the label floats isolated garments across an atmospheric sky with zero hype or filler, an anonymous hooded silhouette defined only by two calm glowing eyes captures SKYLRK's drop-ready restraint.",
+    "anatomy": {
+      "silhouette": "A symmetrical, heavy-fabric figure built from a cavernous dome-like hood pulled fully up over a boxy oversized pullover with a clean trapezoidal kangaroo pocket, dropped shoulders with stubby rounded hands peeking from the cuffs, and straight heavyweight trouser legs. Zero drawstrings, zippers, ches",
+      "face": "A deeply shadowed matte Slate Blue oval recess holding only two vertical, softly glowing pill-shaped eyes with rounded ends echoing SKYLRK's pill radii. It never gets a mouth, nose, eyebrows, pupils, cheeks, or eyelashes.",
+      "proportions": "The voluminous hood and recessed head account for roughly half of the figure's upper height and sit wider than the dropped shoulders, while the boxy hoodie torso and kangaroo pocket occupy the middle third above twin straight legs separated by a narrow vertical gap.",
+      "colors": "The entire flocked fleece body and hoodie live in Slate Blue (#677f90), deepening naturally inside the hood cavity and beneath the sleeves; the vertical pill-eyes glow in Cloud White (#fbfbfb) with a faint Sky Mist (#f7fcff) halo; Steel Mist (#b3bfc7) is reserved for dimmed eye states and subtle rim highlights over Sky Mist (#f7fcff) or Baby Blue (#f1f5f7) studio backdrops."
+    },
+    "forms": [
+      {
+        "name": "Glyph",
+        "job": "Minimal flat hood outline with two pill-eyes used exclusively for favicons, order-status markers, and micro utility stamps.",
+        "size": "16 to 24 px"
+      },
+      {
+        "name": "Bust",
+        "job": "Head, oversized hood, and upper shoulders cropped above the kangaroo pocket for account avatars, waitlist confirmations, and social profile badges.",
+        "size": "32 to 96 px"
+      },
+      {
+        "name": "Standing",
+        "job": "Three-quarter heavy-fleece render showing the kangaroo pocket and upper legs to anchor empty-cart drawers, sold-out hold panels, and pre-drop queues.",
+        "size": "120 to 280 px"
+      },
+      {
+        "name": "Sculpt",
+        "job": "Full-height atmospheric 3D render with fine film grain and diffused rim lighting reserved for physical magnetic unboxing cards, puffer carry-bag tags, and hero drop frames.",
+        "size": "320 px and up"
+      }
+    ],
+    "states": [
+      {
+        "name": "Calm",
+        "when": "Default storefront rest, empty cart drawer, or completed waitlist signup.",
+        "expression": "Two upright vertical pill-eyes glow evenly in Cloud White (#fbfbfb) at center recess while shoulders sit level and rounded hands rest symmetrically at the cuffs."
+      },
+      {
+        "name": "Waiting",
+        "when": "Pre-drop countdown screen, release queue hold, or page load.",
+        "expression": "Both pill-eyes shift upward by 4 degrees inside the hood cavity as if watching the sky, with the hood dome tilted slightly back and arms tucked close to the torso."
+      },
+      {
+        "name": "Listening",
+        "when": "Lifestyle audio drops such as wired earbuds or promo video previews.",
+        "expression": "The hood tilts 6 degrees to the right, the left pill-eye narrows vertically by 15 percent in quiet focus, and a thin matte earbud cord drapes neatly from the hood rim into the kangaroo pocket."
+      },
+      {
+        "name": "Packed",
+        "when": "Order confirmation, READY TO SHIP status, or dispatch tracking view.",
+        "expression": "Both pill-eyes shorten subtly into slightly fuller rounded capsules with a gentle upward lower curve while the hands tuck neatly behind the top seam of the kangaroo pocket."
+      },
+      {
+        "name": "Closed",
+        "when": "Storefront locked between numbered drops or item marked SOLD OUT.",
+        "expression": "Both eyes dim from Cloud White (#fbfbfb) to Steel Mist (#b3bfc7) and flatten into thin horizontal slits while the hood dips slightly forward, deepening the shadow across the face recess."
+      },
+      {
+        "name": "Offline",
+        "when": "404 page, expired release link, or interrupted connection.",
+        "expression": "Only the left pill-eye remains faintly lit in Steel Mist (#b3bfc7) while the right eye goes dark, with the body turned 10 degrees off-center in quiet stillness."
+      }
+    ],
+    "rules": [
+      "Show Loft at most once per viewport and never repeat it across product grids, cart line items, or stacked notification cards.",
+      "Hold a minimum rendered size of 16 px for the flat Glyph and 48 px for any 3D fleece render so the flocked texture and recessed eyes remain legible.",
+      "Never place Loft behind or overlapping liquid-glass navigation pills, Cloud White (#fbfbfb) monospace utility copy, or floating garment cutouts; maintain at least 24 px of clear atmospheric margin.",
+      "Loft owns the monochrome Slate Blue (#677f90) heavy-fleece palette with Cloud White (#fbfbfb) pill-eyes; never recolor the hoodie for seasonal promos or print marks onto its chest.",
+      "Keep Loft completely absent from active product detail galleries, size selectors, checkout payment fields, and legal drawers so transactional clarity stays uninterrupted.",
+      "Never pair Loft with speech bubbles, exclamation marks, hype slogans, or conversational first-person captions."
+    ],
+    "motion": [
+      "Stay completely motionless at rest for 85 to 90 percent of screen time to preserve the weighted calm of heavyweight fleece.",
+      "Blink once every 6 to 9 seconds by collapsing both pill-eyes vertically to a 2 px horizontal slit over 150 ms and reopening over 200 ms with cubic-bezier(0.23, 1, 0.32, 1).",
+      "Enter and leave views only via subtle atmospheric drift—an 8 to 12 px vertical glide paired with opacity fade over 350 to 400 ms using SKYLRK's ease-out curve (cubic-bezier(0.23, 1, 0.32, 1)).",
+      "Never bounce, squash-and-stretch, wave hands, jump, spin, or animate speech; any pose shift remains slow, minimal, and physically grounded."
+    ],
+    "scenes": [
+      {
+        "place": "Password-locked storefront between numbered drops",
+        "what": "Loft stands centered in its Closed state over the grainy atmospheric blue sky above the liquid-glass email capsule, holding quiet space beside SIGN UP TO BE NEXT ON THE LIST."
+      },
+      {
+        "place": "Empty cart drawer and SOLD OUT release panel",
+        "what": "Loft appears in its Standing form inside an airy Sky Mist (#f7fcff) drawer with generous 32 px padding, anchoring deadpan Suisse Intl Mono status copy with zero sales urgency."
+      },
+      {
+        "place": "Physical magnetic unboxing box and puffer carry-bag insert",
+        "what": "Printed as a tactile matte Sculpt card tucked beneath the magnetic lid in the Packed state, accompanied solely by the uppercase release stamp such as ( ( DROP 12 ) )."
+      }
+    ]
+  },
+  "states": [
+    {
+      "name": "Calm",
+      "file": "brand/mascot/states/1-calm.png"
+    },
+    {
+      "name": "Waiting",
+      "file": "brand/mascot/states/2-waiting.png"
+    },
+    {
+      "name": "Listening",
+      "file": "brand/mascot/states/3-listening.png"
+    },
+    {
+      "name": "Packed",
+      "file": "brand/mascot/states/4-packed.png"
+    },
+    {
+      "name": "Closed",
+      "file": "brand/mascot/states/5-closed.png"
+    },
+    {
+      "name": "Offline",
+      "file": "brand/mascot/states/6-offline.png"
+    }
+  ]
+}

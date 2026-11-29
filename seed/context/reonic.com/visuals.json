@@ -1,0 +1,91 @@
+{
+  "mascot": {
+    "name": "Reno",
+    "concept": "A sturdy, forward-leaning chevron figure formed directly from the sweeping twin blades of Reonic's logo mark.",
+    "personality": "Gets every project moving from first roof scan to signed proposal without wasting a step.",
+    "why": "Its curved double-chevron body lifts the exact directional geometry out of Reonic's app icon so the mascot reads as a native part of the operating system rather than an added graphic. Leaning calmly forward, it mirrors how Reonic guides renewable energy installers smoothly from initial lead to signed quote and completed build.",
+    "chosen": "a",
+    "options": [
+      {
+        "id": "a",
+        "name": "Reno",
+        "concept": "A sturdy, forward-leaning chevron figure formed directly from the sweeping twin blades of Reonic's logo mark.",
+        "why": "Its curved double-chevron body lifts the exact directional geometry out of Reonic's app icon so the mascot reads as a native part of the operating system rather than an added graphic. Leaning calmly forward, it mirrors how Reonic guides renewable energy installers smoothly from initial lead to signed quote and completed build.",
+        "personality": "Gets every project moving from first roof scan to signed proposal without wasting a step.",
+        "file": "brand/mascot/candidates/r1-1.png"
+      },
+      {
+        "id": "b",
+        "name": "Kilo",
+        "concept": "A chunky, soft-cornered pitched roof block fitted with a neat dark solar array along one slope.",
+        "why": "Every workflow inside Reonic—from 3D PV planning and drone photogrammetry to kW sizing and customer proposals—centers on a real customer's roof. Turning the pitched roof and solar module into a compact companion grounds the AI platform in the physical trade installers practice every day.",
+        "personality": "Built for the field: checks the pitch, sizes the kW, and keeps every installation on schedule.",
+        "file": "brand/mascot/candidates/r1-2.png"
+      },
+      {
+        "id": "c",
+        "name": "Bram",
+        "concept": "A plump, calm rooftop owl that surveys solar sites from above with quiet focus.",
+        "why": "Like Reonic's aerial drone models and automated lead scoring, an owl surveys every rooftop from above and spots what matters before a crew ever climbs a ladder. Its steady, unhurried presence reflects the pragmatic confidence of small and mid-sized renewable energy teams running their operations cleanly.",
+        "personality": "Keeps a clear eye on every site, offer, and deadline so your crew can stay focused on installing.",
+        "file": "brand/mascot/candidates/r1-3.png"
+      }
+    ]
+  },
+  "visuals": [
+    {
+      "id": "reonic-product-sheet",
+      "title": "Reonic AI Operating System Overview",
+      "kind": "sheet",
+      "request": "Product sheet diagram of Reonic: the product name in the center with 4 feature callouts around it: 3D Solar Design: Plan roof layouts and energy simulation; Native AI Agents: Automate lead follow-ups and WhatsApp tasks; CRM and Proposals: Track deals and send digital offers; Operational Services: Handle drone surveys and grid registration.\n\nAccent color #ee8038 for emphasis. Design system of Reonic: primary #1b1d20, secondary #2d1800, background #fdfdfb, cards #ffffff, lines #e5e7eb. Fonts: GeistSans for headings and body text, Reonic Noto Serif for display. Corner radius 10px, pill-shaped tags. Tone: Pragmatic, Direct, Empowering; bold, airy, soft, restrained.",
+      "basedOn": "Core Software (3D roof planning, energy simulation, CRM, proposals), Native AI & Open API (autonomous AI agents, WhatsApp assistants), and Operational Services (drone 3D roof photogrammetry surveys, grid registration).",
+      "checkScore": 100,
+      "file": "visuals/reonic-product-sheet.svg"
+    },
+    {
+      "id": "reonic-project-workflow",
+      "title": "How Reonic Runs Installer Projects",
+      "kind": "flow",
+      "request": "Flowchart of how Reonic works: Capture leads via WhatsApp assistant -> Survey roof with drone photogrammetry -> Plan 3D solar and energy simulation -> Send proposal for digital signature -> Handle grid registration and financing -> Manage installation with mobile app.\n\nAccent color #ee8038 for emphasis. Design system of Reonic: primary #1b1d20, secondary #2d1800, background #fdfdfb, cards #ffffff, lines #e5e7eb. Fonts: GeistSans for headings and body text, Reonic Noto Serif for display. Corner radius 10px, pill-shaped tags. Tone: Pragmatic, Direct, Empowering; bold, airy, soft, restrained.",
+      "basedOn": "End-to-end installer lifecycle across WhatsApp Lead Assistant, Operational Services (drone photogrammetry, grid registration, financing support), Core Software (3D roof planning, energy simulation, proposals with digital signatures, installation management), and Reonic Mobile App.",
+      "checkScore": 100,
+      "file": "visuals/reonic-project-workflow.svg"
+    },
+    {
+      "id": "renewable-software-market-matrix",
+      "title": "Reonic Position in Renewable Energy Software",
+      "kind": "matrix",
+      "request": "2x2 matrix of renewable energy software, horizontal axis from Enterprise Platforms to SME Installer Tools, vertical axis from Focused Energy Management to All-in-One Operations: Reonic in top-right quadrant; SAP in top-left quadrant; Schneider Electric in top-left quadrant; Gridx in bottom-left quadrant.\n\nAccent color #ee8038 for emphasis. Design system of Reonic: primary #1b1d20, secondary #2d1800, background #fdfdfb, cards #ffffff, lines #e5e7eb. Fonts: GeistSans for headings and body text, Reonic Noto Serif for display. Corner radius 10px, pill-shaped tags. Tone: Pragmatic, Direct, Empowering; bold, airy, soft, restrained.",
+      "basedOn": "Positioning and competitors from SectorPunk's 2026 renewable energy software overview comparing Reonic (accessible all-in-one platform for SME installers) against SAP (enterprise and digital transformation), Schneider Electric (enterprise buyers), and Gridx (smart energy management and EV charging).",
+      "checkScore": 100,
+      "file": "visuals/renewable-software-market-matrix.svg"
+    },
+    {
+      "id": "reonic-geographic-footprint",
+      "title": "Reonic Headquarters and Target Markets",
+      "kind": "map",
+      "request": "Map of Europe and South America marking Augsburg, Germany as headquarters founded in 2021; France as planned European expansion market; Brazil as active solar customer market.\n\nAccent color #ee8038 for emphasis. Design system of Reonic: primary #1b1d20, secondary #2d1800, background #fdfdfb, cards #ffffff, lines #e5e7eb. Fonts: GeistSans for headings and body text, Reonic Noto Serif for display. Corner radius 10px, pill-shaped tags. Tone: Pragmatic, Direct, Empowering; bold, airy, soft, restrained.",
+      "basedOn": "Company founding and headquarters in Augsburg, Bavaria, Germany (2021), Startbase report on planned European expansion starting with France, and named customer logos featured on Reonic's Brazilian solar homepage.",
+      "checkScore": 100,
+      "file": "visuals/reonic-geographic-footprint.svg"
+    },
+    {
+      "id": "reonic-company-milestones",
+      "title": "Reonic Milestones From Founding to 2026",
+      "kind": "timeline",
+      "request": "Timeline of Reonic milestones: 2021 Founded in Augsburg, Germany; September 2024 Raised €13M Series A; 2026 Ranked #1 by SectorPunk.\n\nAccent color #ee8038 for emphasis. Design system of Reonic: primary #1b1d20, secondary #2d1800, background #fdfdfb, cards #ffffff, lines #e5e7eb. Fonts: GeistSans for headings and body text, Reonic Noto Serif for display. Corner radius 10px, pill-shaped tags. Tone: Pragmatic, Direct, Empowering; bold, airy, soft, restrained.",
+      "basedOn": "Dated company milestones: founded in 2021 in Augsburg, Bavaria, Germany; raised €13 million Series A led by Northzone in September 2024; ranked #1 in SectorPunk's 2026 renewable energy software overview.",
+      "checkScore": 100,
+      "file": "visuals/reonic-company-milestones.svg"
+    },
+    {
+      "id": "reonic-user-network",
+      "title": "Who Uses Reonic Across Renewable Projects",
+      "kind": "infographic",
+      "request": "Network diagram of who uses Reonic for what, with Reonic in the center: Solar installers -> Plan 3D roofs and solar offers; Heat pump installers -> Calculate heat loads and manage jobs; Sales reps -> Build offers during customer visits; Field teams -> Track site work on mobile app; Energy utilities -> Deploy white-label platform to networks. Named customers: ASETech, Cipriani, Comel, Iluminix, Padrao Solar, Prosol Tech.\n\nAccent color #ee8038 for emphasis. Design system of Reonic: primary #1b1d20, secondary #2d1800, background #fdfdfb, cards #ffffff, lines #e5e7eb. Fonts: GeistSans for headings and body text, Reonic Noto Serif for display. Corner radius 10px, pill-shaped tags. Tone: Pragmatic, Direct, Empowering; bold, airy, soft, restrained.",
+      "basedOn": "Company category (solar and heat pump installation management), product features (heat-load calculation, mobile app for field teams), positioning (non-technical sales reps during customer visits, white-label deployment for energy utilities), and named customers from Reonic's Brazilian solar homepage.",
+      "checkScore": 100,
+      "file": "visuals/reonic-user-network.svg"
+    }
+  ]
+}

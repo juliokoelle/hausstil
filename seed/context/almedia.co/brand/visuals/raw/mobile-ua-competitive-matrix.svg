@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 298" width="640" height="298" role="img" aria-labelledby="dv0e283c-t dv0e283c-d" font-family="Saans, 'Helvetica Neue', Helvetica, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dv0e283c-t">Mobile user acquisition approaches</title>
+<desc id="dv0e283c-d">Matrix diagram: Mobile user acquisition approaches. 2 rows by 2 columns; columns (→): Traditional ad networks, Owned rewarded ecosystems; rows: Full-lifecycle ROAS optimization, Install-focused buying. Full-lifecycle ROAS optimization · Traditional ad networks: Apple Ads, Google UAC. Full-lifecycle ROAS optimization · Owned rewarded ecosystems: Almedia. Install-focused buying · Traditional ad networks: Chartboost. Install-focused buying · Owned rewarded ecosystems: Versus Systems.</desc>
+<rect width="640" height="298" fill="#ffffff" data-role="background"/>
+<!--Title--><g data-part="title" data-role="title"><title>Title</title>
+<text x="320" y="31.4" font-size="15" font-weight="500" fill="#000000" text-anchor="middle" data-role="title">Mobile user acquisition approaches</text>
+</g>
+<!--Full-lifecycle ROAS optimization · Traditional ad networks--><g data-part="full-lifecycle-roas-optimization-traditional-ad-networks"><title>Full-lifecycle ROAS optimization · Traditional ad networks</title>
+<rect x="168" y="88" width="226" height="94.92" fill="#ffffff"/>
+<circle cx="182" cy="105" r="1.6" fill="#000000" data-role="leader"/>
+<text x="188" y="108.97" font-size="11" fill="#000000" data-role="label">Apple Ads</text>
+<circle cx="182" cy="122" r="1.6" fill="#000000" data-role="leader"/>
+<text x="188" y="125.97" font-size="11" fill="#000000" data-role="label">Google UAC</text>
+</g>
+<!--Full-lifecycle ROAS optimization · Owned rewarded ecosystems--><g data-part="full-lifecycle-roas-optimization-owned-rewarded-ecosystems"><title>Full-lifecycle ROAS optimization · Owned rewarded ecosystems</title>
+<rect x="394" y="88" width="226" height="94.92" fill="#c7cefc"/>
+<circle cx="408" cy="105" r="1.6" fill="#000000" data-role="leader"/>
+<text x="414" y="108.97" font-size="11" font-weight="500" fill="#000000" data-role="label">Almedia</text>
+</g>
+<!--Install-focused buying · Traditional ad networks--><g data-part="install-focused-buying-traditional-ad-networks"><title>Install-focused buying · Traditional ad networks</title>
+<rect x="168" y="182.92" width="226" height="94.92" fill="#ffffff"/>
+<circle cx="182" cy="199.92" r="1.6" fill="#000000" data-role="leader"/>
+<text x="188" y="203.89" font-size="11" fill="#000000" data-role="label">Chartboost</text>
+</g>
+<!--Install-focused buying · Owned rewarded ecosystems--><g data-part="install-focused-buying-owned-rewarded-ecosystems"><title>Install-focused buying · Owned rewarded ecosystems</title>
+<rect x="394" y="182.92" width="226" height="94.92" fill="#ffffff"/>
+<circle cx="408" cy="199.92" r="1.6" fill="#000000" data-role="leader"/>
+<text x="414" y="203.89" font-size="11" fill="#000000" data-role="label">Versus Systems</text>
+</g>
+<!--Gridlines--><g data-part="gridlines" data-role="grid"><title>Gridlines</title>
+<line x1="394" y1="88" x2="394" y2="277.84" stroke="#9a9a9a" stroke-width="0.75" stroke-dasharray="0.1 3.5" stroke-linecap="round"/>
+<line x1="168" y1="182.92" x2="620" y2="182.92" stroke="#9a9a9a" stroke-width="0.75" stroke-dasharray="0.1 3.5" stroke-linecap="round"/>
+</g>
+<!--Full-lifecycle ROAS optimization · Owned rewarded ecosystems--><g data-part="full-lifecycle-roas-optimization-owned-rewarded-ecosystems"><title>Full-lifecycle ROAS optimization · Owned rewarded ecosystems</title>
+<rect x="394" y="88" width="226" height="94.92" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g>
+<!--Gridlines--><g data-part="gridlines" data-role="grid"><title>Gridlines</title>
+<rect x="168" y="88" width="452" height="189.84" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g>
+<!--Columns--><g data-part="x-axis" data-role="axis"><title>Columns</title>
+<line x1="168" y1="55.5" x2="615.8" y2="55.5" stroke="#000000" stroke-width="1.5"/>
+<path d="M620 55.5L613 58.25L613 52.75Z" fill="#000000"/>
+<text x="281" y="76.97" font-size="11" font-weight="500" fill="#000000" text-anchor="middle" data-role="tick">Traditional ad networks</text>
+<text x="507" y="76.97" font-size="11" font-weight="500" fill="#000000" text-anchor="middle" data-role="tick">Owned rewarded ecosystems</text>
+</g>
+<!--Rows--><g data-part="y-axis"><title>Rows</title>
+<text x="160" y="132.43" font-size="11" font-weight="500" fill="#000000" text-anchor="end" data-role="tick">Full-lifecycle</text>
+<text x="160" y="146.43" font-size="11" font-weight="500" fill="#000000" text-anchor="end" data-role="tick">ROAS optimization</text>
+<text x="160" y="234.35" font-size="11" font-weight="500" fill="#000000" text-anchor="end" data-role="tick">Install-focused buying</text>
+</g>
+</svg>

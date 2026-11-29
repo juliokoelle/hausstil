@@ -1,0 +1,91 @@
+{
+  "mascot": {
+    "name": "Vela",
+    "concept": "A soft-sculpted four-pointed star character born directly from the Gemini spark mark in Google DeepMind's navigation.",
+    "personality": "Calm, perceptive, and quietly ambitious, approaching complex questions with clear focus and luminous curiosity.",
+    "why": "It brings to life the four-pointed Gemini spark featured alongside Google DeepMind's flagship models in the site's top bar. Its light-filled, translucent silhouette directly echoes the brand's liquid glass material and luminous blue-to-white atmospheric hero fields.",
+    "chosen": "a",
+    "options": [
+      {
+        "id": "a",
+        "name": "Vela",
+        "concept": "A soft-sculpted four-pointed star character born directly from the Gemini spark mark in Google DeepMind's navigation.",
+        "why": "It brings to life the four-pointed Gemini spark featured alongside Google DeepMind's flagship models in the site's top bar. Its light-filled, translucent silhouette directly echoes the brand's liquid glass material and luminous blue-to-white atmospheric hero fields.",
+        "personality": "Calm, perceptive, and quietly ambitious, approaching complex questions with clear focus and luminous curiosity.",
+        "file": "brand/mascot/candidates/r1-1.png"
+      },
+      {
+        "id": "b",
+        "name": "Tori",
+        "concept": "A sculptural folded-ribbon character inspired by the continuous scientific folds of AlphaFold and neural architecture.",
+        "why": "Its continuous folded arch directly evokes the three-dimensional protein structures of Google DeepMind's Nobel-recognized AlphaFold breakthroughs and the interconnected nature of frontier AI research. The open, airy geometry reflects the lab's measured, human-centered clarity while using the vivid blue-cyan gradient strictly as a focused accent inside the fold.",
+        "personality": "Methodical, warm, and deeply inquisitive, finding elegant structure inside the world's hardest scientific puzzles.",
+        "file": "brand/mascot/candidates/r1-2.png"
+      },
+      {
+        "id": "c",
+        "name": "Lark",
+        "concept": "A poised, simplified sky-bird character that embodies Google DeepMind's airy, horizon-scanning scientific optimism.",
+        "why": "A calm, buoyant bird naturally belongs in the bright blue atmospheric sky of Google DeepMind's homepage and captures the lab's ambitious drive to explore new frontiers for humanity. Its crisp dark crown and bright body mirror the exact visual contrast of Obsidian Ink headlines and solid pill buttons placed over luminous white and blue surfaces.",
+        "personality": "Clear-eyed, buoyant, and poised, looking steadily toward the horizon to guide frontier discoveries in service of humanity.",
+        "file": "brand/mascot/candidates/r1-3.png"
+      }
+    ]
+  },
+  "visuals": [
+    {
+      "id": "gemini-4-product-sheet",
+      "title": "Gemini 4 frontier model family overview",
+      "kind": "sheet",
+      "request": "Product sheet diagram of Gemini 4: the product name in the center with 4 feature callouts around it: Gemini 4 Argon: frontier intelligence for hard problems; Argon for Robotics: extends intelligence into robotics; Gemini 4 Carbon: next-era frontier model; Model safety: dedicated safety and security practices.\n\nAccent color #3186ff for emphasis. Design system of Google DeepMind: primary #121317, secondary #2daeb8, background #ffffff, cards #f8f9fc, secondary text #45474d, lines #e6eaf0. Fonts: Google Sans Flex for display and headings and body text. Corner radius 16px, pill-shaped tags. Tone: ambitious, scientific, measured; bold, airy, soft, vivid.",
+      "basedOn": "products: Gemini 4 (Argon, Carbon, and Hydrogen) description and feature list",
+      "checkScore": 100,
+      "file": "visuals/gemini-4-product-sheet.svg"
+    },
+    {
+      "id": "alphaearth-foundations-workflow",
+      "title": "How AlphaEarth Foundations maps the planet",
+      "kind": "flow",
+      "request": "Flowchart of how AlphaEarth Foundations works: Collect Earth observation data -> Build unified digital embeddings -> Publish in Google Earth Engine -> Analyze land and coastal waters -> Branch: Classify unmapped ecosystems, Track deforestation and agriculture, or Monitor urban and water changes.\n\nAccent color #3186ff for emphasis. Design system of Google DeepMind: primary #121317, secondary #2daeb8, background #ffffff, cards #f8f9fc, secondary text #45474d, lines #e6eaf0. Fonts: Google Sans Flex for display and headings and body text. Corner radius 16px, pill-shaped tags. Tone: ambitious, scientific, measured; bold, airy, soft, vivid.",
+      "basedOn": "products: AlphaEarth Foundations description and features",
+      "checkScore": 100,
+      "file": "visuals/alphaearth-foundations-workflow.svg"
+    },
+    {
+      "id": "ai-research-competitive-matrix",
+      "title": "Google DeepMind in the AI competitive landscape",
+      "kind": "matrix",
+      "request": "2x2 matrix of the artificial intelligence market, horizontal axis from language and enterprise models to science and world models, vertical axis from specialized AI providers to frontier AI labs: Google DeepMind in top right; OpenAI in top left; Anthropic in top left; Cohere in bottom left; World Labs in bottom right.\n\nAccent color #3186ff for emphasis. Design system of Google DeepMind: primary #121317, secondary #2daeb8, background #ffffff, cards #f8f9fc, secondary text #45474d, lines #e6eaf0. Fonts: Google Sans Flex for display and headings and body text. Corner radius 16px, pill-shaped tags. Tone: ambitious, scientific, measured; bold, airy, soft, vivid.",
+      "basedOn": "positioning: differentiators and named competitors (OpenAI, Anthropic, Cohere, World Labs)",
+      "checkScore": 100,
+      "file": "visuals/ai-research-competitive-matrix.svg"
+    },
+    {
+      "id": "global-research-presence-map",
+      "title": "Google DeepMind headquarters and global research centres",
+      "kind": "map",
+      "request": "Map of North America and Europe marking London, United Kingdom as global headquarters; United States as research centre; Canada as research centre; France as research centre; Germany as research centre; Switzerland as research centre.\n\nAccent color #3186ff for emphasis. Design system of Google DeepMind: primary #121317, secondary #2daeb8, background #ffffff, cards #f8f9fc, secondary text #45474d, lines #e6eaf0. Fonts: Google Sans Flex for display and headings and body text. Corner radius 16px, pill-shaped tags. Tone: ambitious, scientific, measured; bold, airy, soft, vivid.",
+      "basedOn": "company.overview.headquarters",
+      "checkScore": 100,
+      "file": "visuals/global-research-presence-map.svg"
+    },
+    {
+      "id": "google-deepmind-milestones-timeline",
+      "title": "Google DeepMind key milestones since 2010",
+      "kind": "timeline",
+      "request": "Timeline of Google DeepMind milestones: 2010 DeepMind founded in the UK; 2013 AI surpasses humans in Pong; 2014 Acquired by Google; 2023 Merged with Google Brain; 2025 Approximately 6,000 employees.\n\nAccent color #3186ff for emphasis. Design system of Google DeepMind: primary #121317, secondary #2daeb8, background #ffffff, cards #f8f9fc, secondary text #45474d, lines #e6eaf0. Fonts: Google Sans Flex for display and headings and body text. Corner radius 16px, pill-shaped tags. Tone: ambitious, scientific, measured; bold, airy, soft, vivid.",
+      "basedOn": "company.overview.founded, company.overview.stage, and positioning.outsideView (Wikipedia)",
+      "checkScore": 100,
+      "file": "visuals/google-deepmind-milestones-timeline.svg"
+    },
+    {
+      "id": "google-deepmind-users-network",
+      "title": "Who uses Google DeepMind models and how",
+      "kind": "infographic",
+      "request": "Network diagram of who uses Google DeepMind models for what, with Google DeepMind models in the center: Developers -> build apps via Google AI Studio; Enterprises -> deploy agents and cyber defense; Governments -> run scam detection and cyber defense; Scientists -> advance genomics, weather, and mapping; Everyday users -> create via the Gemini app. Named customers: MapBiomas, Singapore Government, Google.\n\nAccent color #3186ff for emphasis. Design system of Google DeepMind: primary #121317, secondary #2daeb8, background #ffffff, cards #f8f9fc, secondary text #45474d, lines #e6eaf0. Fonts: Google Sans Flex for display and headings and body text. Corner radius 16px, pill-shaped tags. Tone: ambitious, scientific, measured; bold, airy, soft, vivid.",
+      "basedOn": "customers.idealCustomer, customers.named (MapBiomas, Singapore Government, Google), and product use cases across Gemini, AlphaGenome, WeatherNext, and AlphaEarth",
+      "checkScore": 100,
+      "file": "visuals/google-deepmind-users-network.svg"
+    }
+  ]
+}

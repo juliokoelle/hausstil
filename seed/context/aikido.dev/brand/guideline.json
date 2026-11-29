@@ -1,0 +1,513 @@
+{
+  "key": "e37e44d78b0a5ac5",
+  "version": "1.2",
+  "generatedAt": "2026-11-28T22:48:38.787Z",
+  "guideline": {
+    "core": {
+      "claim": "Continuous, autonomous security that gets developers back to building.",
+      "claimIsTheirs": true,
+      "idea": "Security should understand your code, cloud, and runtime automatically, filter out the noise, and ship verified pull requests so engineers never lose momentum.",
+      "values": [
+        {
+          "name": "Autonomy",
+          "meaning": "The platform finds real exploitable flaws and opens repository-aware fixes without waiting for manual triage.",
+          "showsAs": "Slash-module architecture (aikido /code, /cloud, /attack, /protect) and live product UI frames showing AutoFix PRs and autonomous agent logs."
+        },
+        {
+          "name": "Precision",
+          "meaning": "Eliminate false positives by understanding full application context and reachability before alerting anyone.",
+          "showsAs": "Terse claims backed by hard numbers (99% fewer false positives, 7x more vulnerabilities found) and a tight two-font, monochrome-led interface."
+        },
+        {
+          "name": "Velocity",
+          "meaning": "Security works at engineering speed, from 30-second read-only scans to under-3-minute remediation.",
+          "showsAs": "Fast 200ms–300ms ease-out interactions, single-line hero proof, and clear pill CTAs that skip sales friction."
+        },
+        {
+          "name": "Candor",
+          "meaning": "Speak engineer-to-engineer with transparent flat-rate pricing, real benchmarks, and zero fear-based marketing.",
+          "showsAs": "Short declarative headlines in plain technical language paired with unvarnished product UI screenshots instead of stock imagery."
+        }
+      ],
+      "metaphors": [
+        "The arch emblem evokes a torii gate: a calm, structural threshold that lets legitimate traffic pass while holding the line against threats.",
+        "Like the martial art aikido, the platform redirects incoming risk with zero wasted motion rather than overpowering developers with heavy tooling.",
+        "The slash-prefixed module lockups (/code, /cloud, /attack, /protect) mirror a clean command-line directory tree where every capability has one exact address.",
+        "The dark-bezel product showcase framed on a crisp white canvas acts as a focused terminal window cutting through enterprise clutter."
+      ],
+      "register": {
+        "between": [
+          "terse CLI utility",
+          "calm editorial restraint"
+        ],
+        "explanation": "It pairs the immediate speed, monospace telemetry, and plain-spoken rigor of developer command-line tools with the generous white space, tight grotesk display type, and visual discipline of modern editorial design."
+      },
+      "verdict": "The core identity is sharp and credible: alternating Carbon Black and Pure White sections, a distinctive geometric arch mark, disciplined Aiki Violet accents, and unvarnished UI showcases clearly separate it from melodramatic cybersecurity tropes. However, production execution is drifting across competing light grays, legacy near-black ink and off-brand purple variables, split monospace font declarations, fractional fluid type sizes, and contradictory customer-count claims across pages. Tightening token enforcement and locking social-proof metrics to one source will make the system match the p"
+    },
+    "color": {
+      "roles": [
+        {
+          "hex": "#6551f3",
+          "name": "Aiki Violet",
+          "job": "Signals primary conversion actions, the global header emblem, and active interactive focus.",
+          "onLight": "#6551f3",
+          "onDark": "#6551f3",
+          "never": [
+            "Never use as a full-section background fill.",
+            "Never tint body paragraphs or secondary dividers with it.",
+            "Never substitute brighter or paler off-palette purples."
+          ]
+        },
+        {
+          "hex": "#141031",
+          "name": "Midnight Indigo",
+          "job": "Carries hero display headlines, slash-module lockups, and branded links on light canvases.",
+          "onLight": "#141031",
+          "onDark": null,
+          "never": [
+            "Never place on #111111 dark sections.",
+            "Never mix with legacy near-black ink variables."
+          ]
+        },
+        {
+          "hex": "#111111",
+          "name": "Carbon Black",
+          "job": "Anchors full-bleed dark sections, dark header CTA pills, and primary neutral body ink on light grounds.",
+          "onLight": "#111111",
+          "onDark": null,
+          "never": [
+            "Never stack #111111 text or borders directly on #111111 surfaces without contrast separation.",
+            "Never dilute with translucent gray washes on dark backgrounds."
+          ]
+        },
+        {
+          "hex": "#ffffff",
+          "name": "Pure White",
+          "job": "Provides the primary light-section canvas, sticky navigation bar, product UI interior, and primary text on dark sections.",
+          "onLight": null,
+          "onDark": "#ffffff",
+          "never": [
+            "Never replace with uncalibrated off-whites on primary light sections.",
+            "Never use low-opacity white below readable contrast for body copy on #111111."
+          ]
+        },
+        {
+          "hex": "#f5f5f6",
+          "name": "Carbon Mist",
+          "job": "Fills light-mode cards, announcement bars, inactive showcase containers, and subtle cool-tinted surfaces.",
+          "onLight": "#f5f5f6",
+          "onDark": null,
+          "never": [
+            "Never use ad-hoc neutral off-whites alongside it.",
+            "Never use as text color."
+          ]
+        },
+        {
+          "hex": "#757575",
+          "name": "Slate Gray",
+          "job": "Sets secondary descriptions, timestamps, and low-emphasis metadata on light surfaces.",
+          "onLight": "#757575",
+          "onDark": null,
+          "never": [
+            "Never use for primary headlines or CTA labels.",
+            "Never set small text in #757575 on #111111 dark backgrounds."
+          ]
+        },
+        {
+          "hex": "#e5e5e9",
+          "name": "Carbon Line",
+          "job": "Draws crisp 1px dividers, card outlines, and module tab borders on light surfaces.",
+          "onLight": "#e5e5e9",
+          "onDark": null,
+          "never": [
+            "Never replace with competing gray border hexes.",
+            "Never use thicker than 1px for structural framing."
+          ]
+        },
+        {
+          "hex": "#00c07d",
+          "name": "Signal Green",
+          "job": "Marks positive security metrics, healthy system indicators, and verified remediation states.",
+          "onLight": "#00c07d",
+          "onDark": "#00c07d",
+          "never": [
+            "Never use for decorative accents or conversion buttons.",
+            "Never set small body copy in #00c07d on #ffffff."
+          ]
+        }
+      ],
+      "ratio": [
+        {
+          "label": "Carbon Black (#111111)",
+          "percent": 55
+        },
+        {
+          "label": "Pure White (#ffffff)",
+          "percent": 27
+        },
+        {
+          "label": "Carbon Mist (#f5f5f6) & Carbon Line (#e5e5e9)",
+          "percent": 8
+        },
+        {
+          "label": "Midnight Indigo (#141031) & Slate Gray (#757575)",
+          "percent": 6
+        },
+        {
+          "label": "Aiki Violet (#6551f3)",
+          "percent": 3
+        },
+        {
+          "label": "Signal Green (#00c07d)",
+          "percent": 1
+        }
+      ],
+      "gradients": [],
+      "forbidden": [
+        "Full-bleed #6551f3 section backgrounds or heavy violet washes across text blocks.",
+        "Glassmorphism, backdrop blur filters, or film grain overlays.",
+        "Multi-stop promotional gradients or neon cyber-grid accents.",
+        "Unlisted competing grays, legacy off-brand purples, or near-black ink hexes outside the 8-color palette.",
+        "Alarmist red-and-black cyber-warfare color schemes for marketing pages.",
+        "Small #00c07d text directly on #ffffff backgrounds."
+      ]
+    },
+    "type": {
+      "families": [
+        {
+          "name": "Newgrotesk",
+          "role": "display and body",
+          "why": "A tight, neutral neo-grotesk that delivers architectural authority at 80px display sizes and clean legibility across navigation, CTAs, and engineering prose (fallback: Arial, sans-serif)."
+        },
+        {
+          "name": "Geist Mono",
+          "role": "mono",
+          "why": "Provides crisp technical differentiation for autonomous agent badges, CLI snippets, repository paths, and live scan telemetry (fallback: ui-monospace, monospace)."
+        }
+      ],
+      "levels": [
+        {
+          "name": "Display (H1)",
+          "sizePx": 80,
+          "lineHeight": 1.15,
+          "weight": 500,
+          "use": "Hero headlines set in #141031 on #ffffff (or #ffffff on #111111) with -1.5px letter-spacing."
+        },
+        {
+          "name": "Section Heading (H2)",
+          "sizePx": 38,
+          "lineHeight": 1.2,
+          "weight": 500,
+          "use": "Major section titles and narrative transitions across alternating dark and light bands."
+        },
+        {
+          "name": "Module Heading (H3)",
+          "sizePx": 36,
+          "lineHeight": 1.2,
+          "weight": 500,
+          "use": "Feature showcase headings, benchmark callouts, and pillar titles."
+        },
+        {
+          "name": "Body",
+          "sizePx": 15,
+          "lineHeight": 1.5,
+          "weight": 400,
+          "use": "Hero subheadings, body copy, and navigation links; step up to weight 500 for CTA button labels."
+        },
+        {
+          "name": "Small",
+          "sizePx": 13,
+          "lineHeight": 1.5,
+          "weight": 400,
+          "use": "Secondary card copy, inline social-proof lines, announcement bars, and UI metadata."
+        },
+        {
+          "name": "Caption & Telemetry",
+          "sizePx": 10,
+          "lineHeight": 1.4,
+          "weight": 400,
+          "use": "Micro-labels, scan timestamps, and Geist Mono agent status indicators."
+        }
+      ],
+      "treatments": [
+        "Tight-tracked display: apply -1.5px letter-spacing exclusively to 80px H1 hero headlines so two-line statements read as a compact architectural block.",
+        "Slash-module lockups: pair the monochrome #141031 arch emblem and bold lowercase 'aikido' with regular-weight slash suffixes ('/code', '/cloud', '/attack', '/protect') inside tab headers.",
+        "Inline pipe-separated proof: sit a single 13px line directly beneath hero CTAs joining customer count and speed proof with a vertical bar ('Trusted by 150k+ orgs | See results in 30sec.').",
+        "Monospace telemetry pills: set autonomous agent states, CLI flags, and scan counts in Geist Mono inside compact 15px-radius pills."
+      ],
+      "limits": [
+        "Never split monospace declarations into alternate family names; declare strictly 'Geist Mono'.",
+        "Never use Geist Mono for marketing headlines, navigation menus, or narrative body paragraphs.",
+        "Never let fluid root CSS leave desktop body or display text on fractional sub-pixel sizes; clamp cleanly at desktop breakpoints.",
+        "Never use all-caps headlines or bulleted feature lists inside cards."
+      ]
+    },
+    "form": {
+      "grid": "4px base spacing unit on a 12-column grid capped at 1280px (80rem) with 6vw outer gutters, 40px primary column gaps, and 80px to 112px vertical section padding.",
+      "radii": [
+        {
+          "part": "Module tabs and compact inputs",
+          "px": 8
+        },
+        {
+          "part": "Agent status pills and UI badges",
+          "px": 15
+        },
+        {
+          "part": "Feature and content cards",
+          "px": 24
+        },
+        {
+          "part": "Dark-bezel product UI showcase frames",
+          "px": 30
+        },
+        {
+          "part": "Primary and secondary CTA buttons",
+          "px": 9999
+        }
+      ],
+      "shadow": "Flat cards and containers carry zero drop shadows; shadows appear only as the crisp top inner highlight (inset 0 6px 12px 0 rgba(255, 255, 255, 0.25)) on #6551f3 primary CTA pills and restrained ambient #6551f3 edge illumination framing dar",
+      "focus": "2px solid #6551f3 outline with 2px offset on light surfaces, inverting to 2px solid #ffffff with 2px offset on #111111 dark surfaces and #6551f3 primary buttons.",
+      "layout": [
+        "Alternate full-bleed #111111 dark bands and #ffffff light bands to establish rhythm without decorative dividers.",
+        "Enforce clear geometric hierarchy: full pills (9999px radius, 11px 23px padding) strictly for action CTAs, and rounded rectangles (8px–24px) for tabs and cards.",
+        "Keep cards airy with at least 32px internal padding, 1px #e5e5e9 borders on #ffffff grounds, zero bullet points, and strictly one headline plus one subheading.",
+        "Anchor product showcases with a four-column row of equal-width slash-module tabs directly above a dark-bezel SaaS UI frame."
+      ]
+    },
+    "motion": {
+      "curves": [
+        {
+          "name": "default",
+          "value": "ease",
+          "use": "Color, border, and opacity transitions on links, pills, and subtle hover states."
+        },
+        {
+          "name": "snappy-out",
+          "value": "cubic-bezier(0.165, 0.84, 0.44, 1)",
+          "use": "Module tab switching, navigation dropdowns, and interactive control transitions that decelerate cleanly."
+        },
+        {
+          "name": "smooth-out",
+          "value": "cubic-bezier(0.215, 0.61, 0.355, 1)",
+          "use": "Product UI frame swaps and larger section entrance transitions."
+        }
+      ],
+      "durations": [
+        {
+          "name": "fast",
+          "ms": 200,
+          "use": "Compact controls, button hovers, tab highlights, and focus rings."
+        },
+        {
+          "name": "standard",
+          "ms": 300,
+          "use": "Default UI state changes, dropdown menus, and active module tab swaps."
+        },
+        {
+          "name": "medium",
+          "ms": 400,
+          "use": "Product showcase panel transitions and modal reveals."
+        },
+        {
+          "name": "slow",
+          "ms": 700,
+          "use": "Reserved sparingly for large layout reveals or ambient scan progress indicators."
+        }
+      ],
+      "behaviors": [
+        "Prioritize developer responsiveness: interactive elements settle swiftly within 200ms–300ms using clean ease-out deceleration.",
+        "Animate only meaningful product states (switching /code to /attack views, live agent logs, AutoFix PR diffs), never decorative floating graphics.",
+        "Never apply spring bounce, elastic overshoot, parallax scroll-jacking, or looping idle motion to headlines, logos, or CTAs.",
+        "Honor prefers-reduced-motion by disabling spatial displacement and collapsing transitions to instant state changes."
+      ]
+    },
+    "voice": {
+      "character": "A sharp principal security engineer who still ships production code, hates false-positive alert fatigue, and opens a clean pull request instead of filing a vague ticket.",
+      "address": [
+        {
+          "channel": "Website & landing pages",
+          "form": "Direct second person ('you', 'your devs', 'your application') speaking peer-to-peer to engineers and technical leaders."
+        },
+        {
+          "channel": "Product UI & AutoFix PRs",
+          "form": "Terse imperative engineering phrasing ('Download Report', 'See results in 30sec', 'Unreachable finding filtered')."
+        },
+        {
+          "channel": "Security research & benchmarks",
+          "form": "First-person plural ('we') paired with verifiable methodology, exact counts, and transparent trade-offs."
+        },
+        {
+          "channel": "Enterprise & government outreach",
+          "form": "Candid, factual peer tone focused on deployment models, sovereign execution, and flat-rate clarity—never executive fluff."
+        }
+      ],
+      "rules": [
+        "Lead every headline with assertive, concrete outcomes focused on developer velocity and autonomous remediation.",
+        "Back every product or research claim with a specific number, timeframe, or benchmark (e.g., 99% fewer false positives, <3min from finding to fix, 30sec scan results).",
+        "Use exact engineering vocabulary (PRs, SAST, SCA, CVEs, RBAC, reachability, whitebox pentesting) without watering it down or inflating it.",
+        "Bind organization counts ('Trusted by 150k+ orgs') to one canonical variable across all pages so social proof never contradicts itself.",
+        "Write candidly about the failures of fragmented legacy tools without slipping into fear-mongering or cyber-warfare rhetoric."
+      ],
+      "banned": [
+        "Single pane of glass",
+        "Digital transformation",
+        "Best-of-breed",
+        "Paradigm shift",
+        "Synergy",
+        "Military-grade security",
+        "Holistic enterprise ecosystem",
+        "Next-generation cyber defense"
+      ],
+      "examples": [
+        {
+          "situation": "Hero headline & subheading",
+          "line": "Secure everything devs build, ship & run. Continuous, autonomous security that gets developers back to building."
+        },
+        {
+          "situation": "Core product differentiator",
+          "line": "Security that opens a PR instead of a ticket."
+        },
+        {
+          "situation": "Category critique",
+          "line": "Software development has changed. Security hasn’t. Fragmented tools, flooding you with false positives while missing real risks; So we fixed it."
+        },
+        {
+          "situation": "Clean scan empty state",
+          "line": "Zero reachable vulnerabilities detected across 38 repositories. Back to shipping."
+        },
+        {
+          "situation": "Error message",
+          "line": "Read-only GitHub token expired for org/core-api. Reconnect to resume scanning in 30 seconds."
+        },
+        {
+          "situation": "Benchmark callout",
+          "line": "Across 1,000+ runs, whitebox AI pentesting uncovered 7x more real vulnerabilities than greybox testing."
+        }
+      ]
+    },
+    "not": [
+      "Not dark cyber-warfare theater: no glowing matrix grids, hooded hackers, floating shields, padlocks, or fear-driven red-alert graphics.",
+      "Not a legacy enterprise gatekeeper: never hides pricing behind opaque demos, pads copy with buzzwords, or treats engineering velocity as an obstacle.",
+      "Not glossy consumer SaaS: no glassmorphism blurs, film grain textures, bouncy springs, or staged corporate stock photography.",
+      "Not a noisy ticket factory: never clutters layouts with dense bullet walls or unverified alerts when one crisp product screenshot or AutoFix PR proves the point."
+    ]
+  },
+  "concept": {
+    "derivation": "Tori is sculpted directly from Aikido Security's geometric emblem, turning its floating lintel bar and grounded arch into a compact sentinel named after both the Japanese torii gate and the aikido defender who neutralizes incoming force. Because the character is built straight from the company's own mark with zero decorative clutter, it unmistakably embodies Aikido's promise of autonomous security that intercepts real vulnerabilities while letting developers ship uninterrupted.",
+    "anatomy": {
+      "silhouette": "A thick, matte-sculpted inverted-U arch planted squarely on two wide, flat-bottomed pillars with a clean semicircular cutout between them, crowned by a detached horizontal pill bar floating directly overhead. It has no arms, hands, feet, tails, antennae, or carried tools.",
+      "face": "Two raised vertical capsule eyes centered on the upper curve of the arch directly above the inner cutout. It never gets a mouth, eyebrows, pupils, eyelids, nose, blush, or comic symbols; every expression reads strictly through eye height, spacing, subtle tilt, and the floating bar's altitude and pitch.",
+      "proportions": "Fits inside a balanced 1:1 bounding square where the matte arch occupies the lower 75% of the total height and the inner arch cutout rises to roughly 45% of the body height. The floating crown bar spans about 40% of the body width with a crisp 10% air gap above the arch, and each vertical eye pill holds a 2:1 height-to-width ratio.",
+      "colors": "Matte Carbon Black (#111111) forms the sculpted arch body, Pure White (#ffffff) defines the two vertical capsule eyes, and Aiki Violet (#6551f3) owns the floating crown bar along with restrained ambient violet rim illumination along the outer curves on dark surfaces. Signal Green (#00c07d) is permitted solely on the floating crown bar in the Cleared state, and Slate Gray (#757575) only when Dormant."
+    },
+    "forms": [
+      {
+        "name": "Micro-Badge",
+        "job": "Signifies autonomous agent authorship next to Geist Mono status pills, CLI scan summaries, and AutoFix pull request headers using a flat 2D geometric cut.",
+        "size": "16 to 24 px"
+      },
+      {
+        "name": "Inline Companion",
+        "job": "Anchors quiet dashboard empty states, scan-in-progress headers, and zero-finding confirmations without competing with code diffs or findings tables.",
+        "size": "32 to 64 px"
+      },
+      {
+        "name": "3D Studio Mark",
+        "job": "Delivers the tactile matte-and-violet character in onboarding modals, product release spotlights, and dark-bezel hero showcase frames.",
+        "size": "96 to 240 px"
+      },
+      {
+        "name": "Physical Totem",
+        "job": "Translates the arch and detached-bar silhouette into matte vinyl desk figures, enamel pins, and woven patches for engineering teams and developer conferences.",
+        "size": "25 to 90 mm physical"
+      }
+    ],
+    "states": [
+      {
+        "name": "Grounded",
+        "when": "Continuous monitoring is healthy and running silently in the background with no active developer action required.",
+        "expression": "Both pillars sit square and level, vertical eye pills rest upright at full 2:1 height, and the Aiki Violet bar hovers perfectly horizontal at its standard air-gap height."
+      },
+      {
+        "name": "Scanning",
+        "when": "A 30-second deterministic scan, whitebox AI pentest, or autonomous reasoning audit is actively inspecting code or cloud infrastructure.",
+        "expression": "Eyes tighten to 80% height and shift smoothly in measured horizontal steps left to right while the Aiki Violet bar pitches 3 degrees toward the direction of gaze."
+      },
+      {
+        "name": "Focused",
+        "when": "Reachability analysis strips away false positives and locks onto a confirmed, exploitable vulnerability.",
+        "expression": "Eye pills compress vertically to 70% height and draw 10% closer together toward the centerline as the Aiki Violet bar drops halfway across the air gap, locking flat and still."
+      },
+      {
+        "name": "Deflecting",
+        "when": "AutoFix is generating a repository-aware pull request or runtime protection is actively neutralizing a live attack.",
+        "expression": "The arch body shifts weight 4 degrees onto one grounded pillar as if redirecting momentum, eye pills angle 5 degrees inward at their tops, and the Aiki Violet bar tilts 8 degrees off-horizontal."
+      },
+      {
+        "name": "Cleared",
+        "when": "An AutoFix PR merges, a critical issue is verified fixed, or a scan finishes with zero reachable threats.",
+        "expression": "Eye pills soften into compact 1.3:1 capsules lifted slightly higher on the arch while the floating bar rises 15% above resting height and shifts to Signal Green (#00c07d)."
+      },
+      {
+        "name": "Dormant",
+        "when": "A workspace is paused, repositories are disconnected, or an on-premises Aikido Machine awaits initial configuration.",
+        "expression": "Eyes flatten into thin horizontal 1:3 dashes at 50% opacity, the violet rim light turns off, and the floating bar settles closer to the crown in matte Slate Gray (#757575)."
+      }
+    ],
+    "rules": [
+      "Show at most one Tori per viewport or product view—never duplicate, tile, or stage multiple characters in a single scene.",
+      "Never render Tori smaller than 16 px; below 32 px, switch strictly to the flat 2D vector silhouette with zero 3D shading or rim glow so the eyes and bar gap stay crisp.",
+      "Never place Tori behind copy, overlapping code diffs, or inside active vulnerability lists where it could obstruct CVEs, severity scores, or remediation controls.",
+      "Keep the arch body strictly Carbon Black (#111111) and the eyes Pure White (#ffffff); Aiki Violet (#6551f3) belongs exclusively to the floating crown bar and edge rim, shifting to Signal Green (#00c07d) only in the Cleared state.",
+      "Keep Tori completely out of critical outage banners, raw error stack traces, flat-rate pricing tables, and federal compliance documentation where pure technical clarity takes priority.",
+      "Never add props, costumes, keyboards, padlocks, shields, speech bubbles, or martial-arts headbands—the arch, eyes, and floating bar are the entire expressive system."
+    ],
+    "motion": [
+      "Tori spends at least 85% of its time completely still on both pillars, with zero constant idle bobbing, floating loops, or breathing cycles.",
+      "Every state transition resolves in 300ms (200ms for Micro-Badge) using the brand's snappy-out deceleration (cubic-bezier(0.165, 0.84, 0.44, 1)), coming to a clean stop with zero bounce or overshoot.",
+      "Blinking is sparse and unhurried: a single 200ms vertical eye-pill collapse once every 6 to 9 seconds while Grounded, never winks or double-blinks.",
+      "Both pillars remain anchored to the baseline at all times; Tori never jumps, spins, squashes, stretches, or floats away from its stance."
+    ],
+    "scenes": [
+      {
+        "place": "AutoFix Pull Request Header",
+        "what": "A 20 px flat Micro-Badge Tori sits beside the Geist Mono aikido /autofix agent pill in GitHub or GitLab, shifting to its Cleared state once CI checks pass so engineers trust the automated fix at a glance."
+      },
+      {
+        "place": "Initial 30-Second Repo Scan Modal",
+        "what": "A 120 px 3D Studio Tori stands centered on a Carbon Black (#111111) canvas with subtle violet rim light, transitioning from Scanning to Focused as unreachable noise is filtered out in real time."
+      },
+      {
+        "place": "Zero Reachable Findings Dashboard",
+        "what": "A 48 px Inline Companion Tori holds its Cleared state with a Signal Green (#00c07d) crown bar above a single Newgrotesk line confirming zero reachable issues across /code and /cloud so teams get straight back to building."
+      }
+    ]
+  },
+  "states": [
+    {
+      "name": "Grounded",
+      "file": "brand/mascot/states/1-grounded.png"
+    },
+    {
+      "name": "Scanning",
+      "file": "brand/mascot/states/2-scanning.png"
+    },
+    {
+      "name": "Focused",
+      "file": "brand/mascot/states/3-focused.png"
+    },
+    {
+      "name": "Deflecting",
+      "file": "brand/mascot/states/4-deflecting.png"
+    },
+    {
+      "name": "Cleared",
+      "file": "brand/mascot/states/5-cleared.png"
+    },
+    {
+      "name": "Dormant",
+      "file": "brand/mascot/states/6-dormant.png"
+    }
+  ]
+}

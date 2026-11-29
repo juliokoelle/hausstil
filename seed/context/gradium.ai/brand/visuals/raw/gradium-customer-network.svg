@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 662" width="640" height="662" role="img" aria-labelledby="dv26688b-t dv26688b-d" font-family="Saans, 'Helvetica Neue', Helvetica, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dv26688b-t">Who uses Gradium and for what</title>
+<desc id="dv26688b-d">Network diagram: Who uses Gradium and for what. 12 nodes, 11 links, 2 groups. AI agent developers use Gradium to build Gradium; Customer care teams use Gradium to deploy Gradium; Gaming teams use Gradium to add Gradium; Language learning apps use Gradium to deliver Gradium; Healthcare organizations use Gradium to run Gradium; Yampa is a named customer of Gradium; Eden AI is a named customer of Gradium; Hugging Face is a named customer of Gradium; Arm is a named customer of Gradium; Qualcomm is a named customer of Gradium; Ollama is a named customer of Gradium.</desc>
+<rect width="640" height="662" fill="#ffffff" data-role="background"/>
+<!--Title--><g data-part="title" data-role="title"><title>Title</title>
+<text x="320" y="31.4" font-size="15" font-weight="500" fill="#000000" text-anchor="middle" data-role="title">Who uses Gradium and for what</text>
+</g>
+<!--Legend--><g data-part="legend" data-role="legend"><title>Legend</title>
+<!--Legend: Use case--><g data-part="group-use-case" data-role="legend"><title>Legend: Use case</title>
+<rect x="233.78" y="49.5" width="9" height="9" fill="#ebebeb" stroke="#000000" stroke-width="1"/>
+<text x="248.28" y="57.96" font-size="11" fill="#000000" data-role="legend">Use case</text>
+</g>
+<!--Legend: Named customer--><g data-part="group-named-customer" data-role="legend"><title>Legend: Named customer</title>
+<rect x="306.71" y="49.5" width="9" height="9" fill="#d9d9d9" stroke="#000000" stroke-width="1"/>
+<text x="321.21" y="57.96" font-size="11" fill="#000000" data-role="legend">Named customer</text>
+</g>
+</g>
+<g transform="translate(20 73.18)"><g><!--AI agent developers use Gradium to build Gradium--><g data-part="ai-agent-developers.gradium"><title>AI agent developers use Gradium to build Gradium</title>
+<path d="M217.08 160.78L237.65 209.01M250.02 238.01L268.94 282.37" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Customer care teams use Gradium to deploy Gradium--><g data-part="customer-care-teams.gradium"><title>Customer care teams use Gradium to deploy Gradium</title>
+<path d="M504.82 187.37L435.66 222.3M378.25 251.3L312.83 284.34" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Gaming teams use Gradium to add Gradium--><g data-part="gaming-teams.gradium"><title>Gaming teams use Gradium to add Gradium</title>
+<path d="M65.75 130.78L143.8 194.01M179.6 223.01L254.39 283.59" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Language learning apps use Gradium to deliver Gradium--><g data-part="language-learning-apps.gradium"><title>Language learning apps use Gradium to deliver Gradium</title>
+<path d="M100.39 427L156.97 387.12M198.12 358.12L251.27 320.65" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Healthcare organizations use Gradium to run Gradium--><g data-part="healthcare-organizations.gradium"><title>Healthcare organizations use Gradium to run Gradium</title>
+<path d="M421.8 506.95L392.83 465.89M381.55 449.89L291.11 321.67" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Yampa is a named customer of Gradium--><g data-part="yampa.gradium"><title>Yampa is a named customer of Gradium</title>
+<path d="M301.1 422.58L298.61 409.95M292.9 380.95L281.37 322.36" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Eden AI is a named customer of Gradium--><g data-part="eden-ai.gradium"><title>Eden AI is a named customer of Gradium</title>
+<path d="M431.38 332.4L403.39 326.91M337.39 313.99L313.53 309.31" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Hugging Face is a named customer of Gradium--><g data-part="hugging-face.gradium"><title>Hugging Face is a named customer of Gradium</title>
+<path d="M308.48 32L293.19 164.96M289.86 193.96L279.73 282.06" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Arm is a named customer of Gradium--><g data-part="arm.gradium"><title>Arm is a named customer of Gradium</title>
+<path d="M227.9 536.65L236.83 494.36M242.96 465.36L273.16 322.34" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Qualcomm is a named customer of Gradium--><g data-part="qualcomm.gradium"><title>Qualcomm is a named customer of Gradium</title>
+<path d="M121.24 324.22L150.32 320.12M216.32 310.83L241.25 307.32" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Ollama is a named customer of Gradium--><g data-part="ollama.gradium"><title>Ollama is a named customer of Gradium</title>
+<path d="M345.72 194.04L330.43 218.26M312.12 247.26L289.75 282.68" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g></g><!--Gradium--><g data-part="gradium"><title>Gradium</title><rect x="245.41" y="286.23" width="64" height="32" fill="#aed2ff" stroke="#000000" stroke-width="1.5"/><text x="277.41" y="306.2" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Gradium</text></g><!--AI agent developers, Use case--><g data-part="ai-agent-developers"><title>AI agent developers, Use case</title><rect x="151.26" y="128.78" width="118" height="32" fill="#ebebeb" stroke="#000000" stroke-width="1.5"/><text x="210.26" y="148.75" font-size="11" fill="#000000" text-anchor="middle" data-role="label">AI agent developers</text></g><!--Customer care teams, Use case--><g data-part="customer-care-teams"><title>Customer care teams, Use case</title><rect x="473" y="155.37" width="127" height="32" fill="#ebebeb" stroke="#000000" stroke-width="1.5"/><text x="536.5" y="175.34" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Customer care teams</text></g><!--Gaming teams, Use case--><g data-part="gaming-teams"><title>Gaming teams, Use case</title><rect x="0" y="98.78" width="92" height="32" fill="#ebebeb" stroke="#000000" stroke-width="1.5"/><text x="46" y="118.74" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Gaming teams</text></g><!--Language learning apps, Use case--><g data-part="language-learning-apps"><title>Language learning apps, Use case</title><rect x="8.69" y="427" width="138" height="32" fill="#ebebeb" stroke="#000000" stroke-width="1.5"/><text x="77.69" y="446.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Language learning apps</text></g><!--Healthcare organizations, Use case--><g data-part="healthcare-organizations"><title>Healthcare organizations, Use case</title><rect x="361.58" y="506.95" width="143" height="32" fill="#ebebeb" stroke="#000000" stroke-width="1.5"/><text x="433.08" y="526.92" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Healthcare organizations</text></g><!--Yampa, Named customer--><g data-part="yampa"><title>Yampa, Named customer</title><rect x="276.75" y="422.58" width="55" height="32" fill="#d9d9d9" stroke="#000000" stroke-width="1.5"/><text x="304.25" y="442.54" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Yampa</text></g><!--Eden AI, Named customer--><g data-part="eden-ai"><title>Eden AI, Named customer</title><rect x="431.38" y="322.08" width="58" height="32" fill="#d9d9d9" stroke="#000000" stroke-width="1.5"/><text x="460.38" y="342.04" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Eden AI</text></g><!--Hugging Face, Named customer--><g data-part="hugging-face"><title>Hugging Face, Named customer</title><rect x="265.82" y="0" width="89" height="32" fill="#d9d9d9" stroke="#000000" stroke-width="1.5"/><text x="310.32" y="19.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Hugging Face</text></g><!--Arm, Named customer--><g data-part="arm"><title>Arm, Named customer</title><rect x="200.53" y="536.65" width="48" height="32" fill="#d9d9d9" stroke="#000000" stroke-width="1.5"/><text x="224.53" y="556.61" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Arm</text></g><!--Qualcomm, Named customer--><g data-part="qualcomm"><title>Qualcomm, Named customer</title><rect x="46.24" y="313.49" width="75" height="32" fill="#d9d9d9" stroke="#000000" stroke-width="1.5"/><text x="83.74" y="333.46" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Qualcomm</text></g><!--Ollama, Named customer--><g data-part="ollama"><title>Ollama, Named customer</title><rect x="328.33" y="162.04" width="55" height="32" fill="#d9d9d9" stroke="#000000" stroke-width="1.5"/><text x="355.83" y="182.01" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Ollama</text></g><!--AI agent developers use Gradium to build Gradium--><g data-part="ai-agent-developers.gradium"><title>AI agent developers use Gradium to build Gradium</title>
+<path d="M270.58 286.23L265.31 280.87L270.37 278.72Z" fill="#000000"/>
+</g><!--Customer care teams use Gradium to deploy Gradium--><g data-part="customer-care-teams.gradium"><title>Customer care teams use Gradium to deploy Gradium</title>
+<path d="M309.09 286.23L314.09 280.62L316.57 285.53Z" fill="#000000"/>
+</g><!--Gaming teams use Gradium to add Gradium--><g data-part="gaming-teams.gradium"><title>Gaming teams use Gradium to add Gradium</title>
+<path d="M257.66 286.23L250.49 283.97L253.95 279.69Z" fill="#000000"/>
+</g><!--Language learning apps use Gradium to deliver Gradium--><g data-part="language-learning-apps.gradium"><title>Language learning apps use Gradium to deliver Gradium</title>
+<path d="M254.71 318.23L250.57 324.52L247.4 320.02Z" fill="#000000"/>
+</g><!--Healthcare organizations use Gradium to run Gradium--><g data-part="healthcare-organizations.gradium"><title>Healthcare organizations use Gradium to run Gradium</title>
+<path d="M288.69 318.23L294.97 322.37L290.48 325.54Z" fill="#000000"/>
+</g><!--Yampa is a named customer of Gradium--><g data-part="yampa.gradium"><title>Yampa is a named customer of Gradium</title>
+<path d="M280.56 318.23L284.61 324.57L279.21 325.63Z" fill="#000000"/>
+</g><!--Eden AI is a named customer of Gradium--><g data-part="eden-ai.gradium"><title>Eden AI is a named customer of Gradium</title>
+<path d="M309.41 308.5L316.81 307.15L315.75 312.55Z" fill="#000000"/>
+</g><!--Hugging Face is a named customer of Gradium--><g data-part="hugging-face.gradium"><title>Hugging Face is a named customer of Gradium</title>
+<path d="M279.25 286.23L277.31 278.97L282.78 279.59Z" fill="#000000"/>
+</g><!--Arm is a named customer of Gradium--><g data-part="arm.gradium"><title>Arm is a named customer of Gradium</title>
+<path d="M274.03 318.23L275.27 325.65L269.89 324.52Z" fill="#000000"/>
+</g><!--Qualcomm is a named customer of Gradium--><g data-part="qualcomm.gradium"><title>Qualcomm is a named customer of Gradium</title>
+<path d="M245.41 306.74L238.86 310.44L238.09 304.99Z" fill="#000000"/>
+</g><!--Ollama is a named customer of Gradium--><g data-part="ollama.gradium"><title>Ollama is a named customer of Gradium</title>
+<path d="M287.51 286.23L288.92 278.85L293.57 281.78Z" fill="#000000"/>
+</g><!--AI agent developers use Gradium to build Gradium--><g data-part="ai-agent-developers.gradium" data-role="label"><title>AI agent developers use Gradium to build Gradium</title>
+<text x="243.83" y="220.97" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use Gradium</text>
+<text x="243.83" y="233.97" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">to build</text>
+</g><!--Customer care teams use Gradium to deploy Gradium--><g data-part="customer-care-teams.gradium" data-role="label"><title>Customer care teams use Gradium to deploy Gradium</title>
+<text x="406.95" y="234.27" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use Gradium</text>
+<text x="406.95" y="247.27" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">to deploy</text>
+</g><!--Gaming teams use Gradium to add Gradium--><g data-part="gaming-teams.gradium" data-role="label"><title>Gaming teams use Gradium to add Gradium</title>
+<text x="161.7" y="205.97" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use Gradium</text>
+<text x="161.7" y="218.97" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">to add</text>
+</g><!--Language learning apps use Gradium to deliver Gradium--><g data-part="language-learning-apps.gradium" data-role="label"><title>Language learning apps use Gradium to deliver Gradium</title>
+<text x="177.55" y="370.08" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use Gradium</text>
+<text x="177.55" y="383.08" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">to deliver</text>
+</g><!--Healthcare organizations use Gradium to run Gradium--><g data-part="healthcare-organizations.gradium" data-role="label"><title>Healthcare organizations use Gradium to run Gradium</title>
+<text x="387.19" y="461.85" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use Gradium to run</text>
+</g><!--Yampa is a named customer of Gradium--><g data-part="yampa.gradium" data-role="label"><title>Yampa is a named customer of Gradium</title>
+<text x="295.76" y="392.92" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">is a named</text>
+<text x="295.76" y="405.92" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">customer of</text>
+</g><!--Eden AI is a named customer of Gradium--><g data-part="eden-ai.gradium" data-role="label"><title>Eden AI is a named customer of Gradium</title>
+<text x="370.39" y="317.92" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">is a named</text>
+<text x="370.39" y="330.92" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">customer of</text>
+</g><!--Hugging Face is a named customer of Gradium--><g data-part="hugging-face.gradium" data-role="label"><title>Hugging Face is a named customer of Gradium</title>
+<text x="291.53" y="176.92" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">is a named</text>
+<text x="291.53" y="189.92" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">customer of</text>
+</g><!--Arm is a named customer of Gradium--><g data-part="arm.gradium" data-role="label"><title>Arm is a named customer of Gradium</title>
+<text x="239.9" y="477.32" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">is a named</text>
+<text x="239.9" y="490.32" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">customer of</text>
+</g><!--Qualcomm is a named customer of Gradium--><g data-part="qualcomm.gradium" data-role="label"><title>Qualcomm is a named customer of Gradium</title>
+<text x="183.32" y="312.94" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">is a named</text>
+<text x="183.32" y="325.94" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">customer of</text>
+</g><!--Ollama is a named customer of Gradium--><g data-part="ollama.gradium" data-role="label"><title>Ollama is a named customer of Gradium</title>
+<text x="321.27" y="230.23" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">is a named</text>
+<text x="321.27" y="243.23" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">customer of</text>
+</g></g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" width="640" height="160" role="img" aria-labelledby="dv3b83bc-t dv3b83bc-d" font-family="Saans, 'Helvetica Neue', Helvetica, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dv3b83bc-t">Tavily milestones</title>
+<desc id="dv3b83bc-d">Timeline: Tavily milestones. 3 events from 2023 to Aug 2025: 2023: GPT Researcher project created; 2024: Tavily founded by Rotem Weiss; Aug 2025: $20M Series A announced.</desc>
+<rect width="640" height="160" fill="#ffffff" data-role="background"/>
+<!--Title--><g data-part="title" data-role="title"><title>Title</title>
+<text x="320" y="31.4" font-size="15" font-weight="500" fill="#000000" text-anchor="middle" data-role="title">Tavily milestones</text>
+</g>
+<!--Subtitle--><g data-part="subtitle" data-role="caption"><title>Subtitle</title>
+<text x="320" y="47.36" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">2023–2025</text>
+</g>
+<g transform="translate(20 99.5)"><!--Time axis--><g data-part="x-axis" data-role="axis"><title>Time axis</title>
+<path d="M0 0L594 0" fill="none" stroke="#000000" stroke-width="1.5"/>
+<path d="M600 0L593 2.75L593 -2.75Z" fill="#000000"/>
+</g><!--2023: GPT Researcher project created--><circle cx="100" cy="0" r="4.5" fill="#ffffff" stroke="#000000" stroke-width="1" data-part="gpt-researcher-project-created" data-role="point"><title>2023: GPT Researcher project created</title></circle><!--2024: Tavily founded by Rotem Weiss--><circle cx="300" cy="0" r="4.5" fill="#ffffff" stroke="#000000" stroke-width="1" data-part="tavily-founded-by-rotem-weiss" data-role="point"><title>2024: Tavily founded by Rotem Weiss</title></circle><!--Aug 2025: $20M Series A announced--><circle cx="500" cy="0" r="4.5" fill="#81b09a" stroke="#000000" stroke-width="1" data-part="20m-series-a-announced" data-role="point"><title>Aug 2025: $20M Series A announced</title></circle><!--2023: GPT Researcher project created--><g data-part="gpt-researcher-project-created" data-role="value"><title>2023: GPT Researcher project created</title>
+<text x="100" y="-9.03" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="value">2023</text>
+</g><!--2023: GPT Researcher project created--><g data-part="gpt-researcher-project-created" data-role="label"><title>2023: GPT Researcher project created</title>
+<text x="100" y="21.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">GPT Researcher project created</text>
+</g><!--2024: Tavily founded by Rotem Weiss--><g data-part="tavily-founded-by-rotem-weiss" data-role="value"><title>2024: Tavily founded by Rotem Weiss</title>
+<text x="300" y="-9.03" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="value">2024</text>
+</g><!--2024: Tavily founded by Rotem Weiss--><g data-part="tavily-founded-by-rotem-weiss" data-role="label"><title>2024: Tavily founded by Rotem Weiss</title>
+<text x="300" y="21.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Tavily founded by Rotem Weiss</text>
+</g><!--Aug 2025: $20M Series A announced--><g data-part="20m-series-a-announced" data-role="value"><title>Aug 2025: $20M Series A announced</title>
+<text x="500" y="-9.03" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="value">Aug 2025</text>
+</g><!--Aug 2025: $20M Series A announced--><g data-part="20m-series-a-announced" data-role="label"><title>Aug 2025: $20M Series A announced</title>
+<text x="500" y="21.97" font-size="11" font-weight="500" fill="#000000" text-anchor="middle" data-role="label">$20M Series A announced</text>
+</g></g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" width="640" height="160" role="img" aria-labelledby="dv70bed6-t dv70bed6-d" font-family="Saans, 'Helvetica Neue', Helvetica, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dv70bed6-t">Tech: Europe milestones</title>
+<desc id="dv70bed6-d">Timeline: Tech: Europe milestones. 3 events from Jun 2024 to 28 May 2026: Jun 2024: Tech: Europe launched; 2025: 21 hackathons across Europe; 28 May 2026: Applied AI Conf in Berlin.</desc>
+<rect width="640" height="160" fill="#ffffff" data-role="background"/>
+<!--Title--><g data-part="title" data-role="title"><title>Title</title>
+<text x="320" y="31.4" font-size="15" font-weight="500" fill="#000000" text-anchor="middle" data-role="title">Tech: Europe milestones</text>
+</g>
+<g transform="translate(20 92)"><!--Time axis--><g data-part="x-axis" data-role="axis"><title>Time axis</title>
+<path d="M0 0L594 0" fill="none" stroke="#000000" stroke-width="1.5"/>
+<path d="M600 0L593 2.75L593 -2.75Z" fill="#000000"/>
+</g><!--Jun 2024: Tech: Europe launched--><circle cx="100" cy="0" r="4.5" fill="#22c55e" stroke="#000000" stroke-width="1" data-part="tech-europe-launched" data-role="point"><title>Jun 2024: Tech: Europe launched</title></circle><!--2025: 21 hackathons across Europe--><circle cx="300" cy="0" r="4.5" fill="#ffffff" stroke="#000000" stroke-width="1" data-part="21-hackathons-across-europe" data-role="point"><title>2025: 21 hackathons across Europe</title></circle><!--28 May 2026: Applied AI Conf in Berlin--><circle cx="500" cy="0" r="4.5" fill="#22c55e" stroke="#000000" stroke-width="1" data-part="applied-ai-conf-in-berlin" data-role="point"><title>28 May 2026: Applied AI Conf in Berlin</title></circle><!--Jun 2024: Tech: Europe launched--><g data-part="tech-europe-launched" data-role="value"><title>Jun 2024: Tech: Europe launched</title>
+<text x="100" y="-9.03" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="value">Jun 2024</text>
+</g><!--Jun 2024: Tech: Europe launched--><g data-part="tech-europe-launched" data-role="label"><title>Jun 2024: Tech: Europe launched</title>
+<text x="100" y="21.97" font-size="11" font-weight="500" fill="#000000" text-anchor="middle" data-role="label">Tech: Europe launched</text>
+</g><!--2025: 21 hackathons across Europe--><g data-part="21-hackathons-across-europe" data-role="value"><title>2025: 21 hackathons across Europe</title>
+<text x="300" y="-9.03" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="value">2025</text>
+</g><!--2025: 21 hackathons across Europe--><g data-part="21-hackathons-across-europe" data-role="label"><title>2025: 21 hackathons across Europe</title>
+<text x="300" y="21.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">21 hackathons across Europe</text>
+</g><!--28 May 2026: Applied AI Conf in Berlin--><g data-part="applied-ai-conf-in-berlin" data-role="value"><title>28 May 2026: Applied AI Conf in Berlin</title>
+<text x="500" y="-9.03" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="value">28 May 2026</text>
+</g><!--28 May 2026: Applied AI Conf in Berlin--><g data-part="applied-ai-conf-in-berlin" data-role="label"><title>28 May 2026: Applied AI Conf in Berlin</title>
+<text x="500" y="21.97" font-size="11" font-weight="500" fill="#000000" text-anchor="middle" data-role="label">Applied AI Conf in Berlin</text>
+</g></g>
+</svg>

@@ -1,0 +1,522 @@
+{
+  "overview": {
+    "whatTheyDo": {
+      "text": "Provides a do-it-all digital wallet that lets users send, request, and pool money, shop and pay online and in stores with rewards and pay-over-time options, save money, and buy, sell, and transfer cryptocurrency.",
+      "source": "https://www.paypal.com/",
+      "confidence": 0.95
+    },
+    "category": {
+      "text": "Financial technology (payment systems and credit cards)",
+      "source": "https://en.wikipedia.org/wiki/PayPal",
+      "confidence": 0.95
+    },
+    "mission": {
+      "text": "Championing possibilities for all by making money fast, easy, and more enjoyable, aiming to unlock opportunities for people in their everyday lives and empower the millions of people and businesses around the world who trust, rely on, and use PayPal every day.",
+      "source": "https://tavily.com/knowledge/company/KB3pvHhiStI8",
+      "confidence": 0.85
+    },
+    "founded": {
+      "text": "Founded on March 1, 2000 (from predecessors Confinity and X.com).",
+      "source": "https://en.wikipedia.org/wiki/PayPal",
+      "confidence": 0.9
+    },
+    "headquarters": {
+      "text": "San Jose, California, United States",
+      "source": "https://en.wikipedia.org/wiki/PayPal",
+      "confidence": 0.95
+    },
+    "stage": {
+      "text": "Public company (Nasdaq: PYPL; Nasdaq-100 and S&P 500 component) with US$33.2 billion in revenue, US$6.07 billion in operating income, and US$5.23 billion in net income in 2025.",
+      "source": "https://en.wikipedia.org/wiki/PayPal",
+      "confidence": 0.95
+    }
+  },
+  "products": [
+    {
+      "name": "PayPal Digital Wallet & Peer-to-Peer Payments",
+      "description": "An all-in-one digital wallet for sending, requesting, and pooling money, loading shopping offers, and tracking packages on the go.",
+      "features": [
+        "Send money in seconds",
+        "Request money easily",
+        "Pool money up front for group gifts and more",
+        "Load up on offers before shopping",
+        "Track packages",
+        "Encrypted payments without sharing full financial information"
+      ],
+      "source": "https://www.paypal.com/"
+    },
+    {
+      "name": "PayPal Checkout & Rewards",
+      "description": "Online checkout experience that allows shoppers to pay securely while earning rewards and accessing hundreds of merchant offers.",
+      "features": [
+        "Earn rewards online with PayPal checkout",
+        "Access hundreds of offers across categories including apparel, restaurants, groceries, rideshare and public transit, and fuel",
+        "Encrypted payments without sharing full financial info"
+      ],
+      "source": "https://www.paypal.com/"
+    },
+    {
+      "name": "PayPal Debit Card",
+      "description": "Debit card enabling tap-to-pay in-store purchases and category cash back rewards.",
+      "features": [
+        "Tap to pay in stores",
+        "Earn 5% on purchases in a chosen monthly category"
+      ],
+      "source": "https://www.paypal.com/"
+    },
+    {
+      "name": "PayPal Pay Over Time & Special Financing",
+      "description": "Flexible installment and financing options for online and in-store purchases.",
+      "features": [
+        "Pay every two weeks with no late fees and no credit score impact to apply",
+        "$0 down option with no sign-up fees or late fees",
+        "In-store buy now, pay over time option",
+        "Special financing on purchases of $149+ everywhere PayPal or Mastercard is accepted"
+      ],
+      "source": "https://www.paypal.com/"
+    },
+    {
+      "name": "PayPal Mastercard Rewards",
+      "description": "Mastercard credit card offering tiered cash back on PayPal checkouts and everyday Mastercard purchases.",
+      "features": [
+        "Earn 3% cash back when checking out with PayPal",
+        "Earn 1.5% cash back on all other Mastercard purchases",
+        "Special financing on purchases of $149+ everywhere PayPal or Mastercard is accepted"
+      ],
+      "source": "https://www.paypal.com/"
+    },
+    {
+      "name": "PayPal Savings (via Synchrony Bank)",
+      "description": "Free-to-set-up, FDIC-insured savings account held at Synchrony Bank that integrates with PayPal rewards.",
+      "features": [
+        "Free to set up",
+        "FDIC insured with and held at Synchrony Bank",
+        "Roll in rewards earned with PayPal to earn even more"
+      ],
+      "source": "https://www.paypal.com/"
+    },
+    {
+      "name": "PayPal Direct Deposit",
+      "description": "Direct deposit service allowing users to receive paychecks early and move funds seamlessly across PayPal services.",
+      "features": [
+        "Potential to get paid up to two days before scheduled payday",
+        "Send money to family and friends",
+        "Move money into PayPal Savings",
+        "Shop with merchants that accept PayPal",
+        "Available for employers to offer to their workforce at no added cost"
+      ],
+      "source": "https://x.com/PayPal"
+    },
+    {
+      "name": "PayPal Crypto",
+      "description": "Cryptocurrency capability within PayPal for buying, selling, and transferring crypto.",
+      "features": [
+        "Buy, sell, and transfer cryptocurrency on PayPal",
+        "Does not share full financial information"
+      ],
+      "source": "https://www.paypal.com/"
+    },
+    {
+      "name": "PayPal Developer Platform & Business Commerce Solutions",
+      "description": "APIs, SDKs, integration guides, and commerce tools for businesses, platforms, marketplaces, and enterprises (including Braintree).",
+      "features": [
+        "JavaScript, React, Server, iOS, and Android SDKs",
+        "REST API and webhook events",
+        "Checkout, payment methods, and transaction handling",
+        "Invoicing, donations, and business growth tools",
+        "Commerce solutions and platform integrations for platforms and marketplaces",
+        "Enterprise payment solutions (Braintree)",
+        "Live demo portal, developer resources, and developer community"
+      ],
+      "source": "https://developer.paypal.com/"
+    }
+  ],
+  "pricing": {
+    "model": {
+      "text": "Publishes per-transaction pricing for businesses, including a 1.5% international transaction fee on top of a roughly 3% to 4% currency conversion spread.",
+      "source": "https://www.ofx.com/en-us/blog/paypal-alternatives-for-business",
+      "confidence": 0.85
+    },
+    "plans": []
+  },
+  "customers": {
+    "idealCustomer": {
+      "text": "Millions of individuals and businesses around the world looking for fast, easy digital payments, online and in-store checkout, money management, and commerce solutions.",
+      "source": "https://tavily.com/knowledge/company/KB3pvHhiStI8",
+      "confidence": 0.9
+    },
+    "named": [
+      {
+        "name": "Adidas",
+        "detail": "Featured merchant brand in PayPal's shopping offers and rewards experience.",
+        "source": "https://www.paypal.com/"
+      },
+      {
+        "name": "1-800 flowers.com",
+        "detail": "Featured merchant brand in PayPal's shopping offers and rewards experience.",
+        "source": "https://www.paypal.com/"
+      },
+      {
+        "name": "Sony",
+        "detail": "Featured merchant brand in PayPal's shopping offers and rewards experience.",
+        "source": "https://www.paypal.com/"
+      },
+      {
+        "name": "Origins",
+        "detail": "Featured merchant brand in PayPal's shopping offers and rewards experience.",
+        "source": "https://www.paypal.com/"
+      },
+      {
+        "name": "Instacart",
+        "detail": "Featured merchant brand in PayPal's shopping offers and rewards experience.",
+        "source": "https://www.paypal.com/"
+      },
+      {
+        "name": "Nobull",
+        "detail": "Featured merchant brand in PayPal's shopping offers and rewards experience.",
+        "source": "https://www.paypal.com/"
+      },
+      {
+        "name": "Ticketmaster",
+        "detail": "Featured merchant brand in PayPal's shopping offers and rewards experience.",
+        "source": "https://www.paypal.com/"
+      },
+      {
+        "name": "eBay",
+        "detail": "Historical catalyst platform where PayPal was adopted by buyers and sellers, powering about 40% of eBay transactions by 2000.",
+        "source": "https://www.britannica.com/money/PayPal"
+      }
+    ],
+    "proofPoints": [
+      {
+        "text": "Generated US$33.2 billion in revenue, US$6.07 billion in operating income, and US$5.23 billion in net income in 2025.",
+        "source": "https://en.wikipedia.org/wiki/PayPal",
+        "confidence": 0.95
+      },
+      {
+        "text": "Component of both the Nasdaq-100 and S&P 500 indices, serving almost worldwide.",
+        "source": "https://en.wikipedia.org/wiki/PayPal",
+        "confidence": 0.95
+      },
+      {
+        "text": "1,725,248 followers on LinkedIn.",
+        "source": "https://tavily.com/knowledge/company/KB3pvHhiStI8",
+        "confidence": 0.85
+      },
+      {
+        "text": "Savings account is FDIC insured with and held at Synchrony Bank.",
+        "source": "https://www.paypal.com/",
+        "confidence": 0.95
+      },
+      {
+        "text": "Described as the largest online payment platform in the world used by businesses and individuals.",
+        "source": "https://sites.psu.edu/paypallogin",
+        "confidence": 0.7
+      },
+      {
+        "text": "Raised $70.2 million in its 2002 IPO after surpassing one million users by 2000.",
+        "source": "https://www.britannica.com/money/PayPal",
+        "confidence": 0.9
+      }
+    ]
+  },
+  "positioning": {
+    "differentiators": [
+      {
+        "text": "Acts as a do-it-all digital wallet combining P2P transfers, group money pooling, in-store and online shopping, rewards, pay-over-time financing, savings, package tracking, and cryptocurrency.",
+        "source": "https://www.paypal.com/",
+        "confidence": 0.95
+      },
+      {
+        "text": "Encrypts payments and does not share users' full financial information during transactions.",
+        "source": "https://www.paypal.com/",
+        "confidence": 0.95
+      },
+      {
+        "text": "Offers a broader suite of products and services for both individuals and businesses compared to many narrower niche alternatives.",
+        "source": "https://wise.com/us/blog/paypal-alternative",
+        "confidence": 0.85
+      },
+      {
+        "text": "One of the most widely known and accepted payment options worldwide.",
+        "source": "https://www.finder.com/banking/alternatives-to-paypal",
+        "confidence": 0.85
+      },
+      {
+        "text": "Provides full-stack developer tools (REST APIs, multi-platform SDKs, webhooks, and Braintree enterprise integrations) spanning businesses, platforms, marketplaces, and enterprises.",
+        "source": "https://developer.paypal.com/",
+        "confidence": 0.95
+      }
+    ],
+    "competitors": [
+      {
+        "name": "Stripe",
+        "detail": "Alternative for businesses wanting a custom-built suite of business services; can be paired with Wise to receive international payments without hefty conversion fees.",
+        "source": "https://wise.com/us/blog/paypal-alternative"
+      },
+      {
+        "name": "Wise",
+        "detail": "Offers Wise Business accounts and international payments with lower currency conversion fees.",
+        "source": "https://wise.com/us/blog/paypal-alternative"
+      },
+      {
+        "name": "Skrill",
+        "detail": "Established since 2001, provides digital wallet transfers and mobile money management, more consumer-focused.",
+        "source": "https://wise.com/us/blog/paypal-alternative"
+      },
+      {
+        "name": "Cash App",
+        "detail": "Highlighted as the most similar consumer alternative to PayPal, including the Cash App Card.",
+        "source": "https://www.finder.com/banking/alternatives-to-paypal"
+      },
+      {
+        "name": "Revolut",
+        "detail": "Positioned as a consumer alternative focused on international payments.",
+        "source": "https://www.finder.com/banking/alternatives-to-paypal"
+      },
+      {
+        "name": "Chime",
+        "detail": "Positioned as an alternative for peer-to-peer payments to debit cards.",
+        "source": "https://www.finder.com/banking/alternatives-to-paypal"
+      },
+      {
+        "name": "Zelle",
+        "detail": "Positioned as an alternative for peer-to-peer payments directly through a bank.",
+        "source": "https://www.finder.com/banking/alternatives-to-paypal"
+      },
+      {
+        "name": "Meta Pay",
+        "detail": "Positioned as a payment alternative for Facebook users.",
+        "source": "https://www.finder.com/banking/alternatives-to-paypal"
+      },
+      {
+        "name": "Apple Pay",
+        "detail": "Positioned as a fast in-store and online payment alternative for Apple users.",
+        "source": "https://www.finder.com/banking/alternatives-to-paypal"
+      },
+      {
+        "name": "Google Pay",
+        "detail": "Enables NFC mobile payments in stores and online as well as peer-to-peer payments.",
+        "source": "https://www.businessnewsdaily.com/12005-paypal-alternatives.html"
+      },
+      {
+        "name": "Amazon Pay",
+        "detail": "Lets consumers make fast and easy purchases in stores and online.",
+        "source": "https://www.businessnewsdaily.com/12005-paypal-alternatives.html"
+      },
+      {
+        "name": "Square",
+        "detail": "Credit card processor suited for small and growing businesses selling online and in person, noted for ease of use, transparent pricing, and no long-term contracts.",
+        "source": "https://www.businessnewsdaily.com/12005-paypal-alternatives.html"
+      },
+      {
+        "name": "QuickBooks",
+        "detail": "Business finance alternative covering accounting and payroll tasks.",
+        "source": "https://www.businessnewsdaily.com/12005-paypal-alternatives.html"
+      },
+      {
+        "name": "Shopify Payments",
+        "detail": "Card acceptance built directly into a Shopify store.",
+        "source": "https://www.ofx.com/en-us/blog/paypal-alternatives-for-business"
+      },
+      {
+        "name": "Wave",
+        "detail": "Light invoicing and payments tailored to very small businesses.",
+        "source": "https://www.ofx.com/en-us/blog/paypal-alternatives-for-business"
+      },
+      {
+        "name": "Tipalti",
+        "detail": "Mass payout automation designed for high-volume payables.",
+        "source": "https://www.ofx.com/en-us/blog/paypal-alternatives-for-business"
+      }
+    ],
+    "outsideView": [
+      {
+        "text": "Viewed by Finder as a world-renowned payment system with many perks and one of the most widely known and accepted payment options globally.",
+        "source": "https://www.finder.com/banking/alternatives-to-paypal",
+        "confidence": 0.85
+      },
+      {
+        "text": "Seen by Wise as an enormous company offering a broad range of consumer and business products compared with more specialized competitors.",
+        "source": "https://wise.com/us/blog/paypal-alternative",
+        "confidence": 0.85
+      },
+      {
+        "text": "Criticized by OFX for high cross-border business costs—a 1.5% international transaction fee plus a 3% to 4% currency conversion spread—and a lack of local account details for cross-border payouts.",
+        "source": "https://www.ofx.com/en-us/blog/paypal-alternatives-for-business",
+        "confidence": 0.85
+      },
+      {
+        "text": "Faces sharp criticism in Trustpilot customer reviews citing poor customer service, account handling mix-ups impacting credit files, and dissatisfaction with customer protection.",
+        "source": "https://www.trustpilot.com/review/www.paypal.com",
+        "confidence": 0.8
+      },
+      {
+        "text": "Business reviewers suggest small businesses needing stronger in-person tools, lower processing costs, greater checkout control, or stronger global payment support may consider alternatives like Square.",
+        "source": "https://www.youtube.com/watch?v=bLQx490ACUg",
+        "confidence": 0.8
+      }
+    ]
+  },
+  "people": [
+    {
+      "name": "John Donahoe",
+      "role": "Chairman",
+      "source": "https://en.wikipedia.org/wiki/PayPal"
+    },
+    {
+      "name": "Enrique Lores",
+      "role": "President and CEO",
+      "source": "https://en.wikipedia.org/wiki/PayPal"
+    },
+    {
+      "name": "Peter Thiel",
+      "role": "Co-founder",
+      "source": "https://en.wikipedia.org/wiki/PayPal"
+    },
+    {
+      "name": "Elon Musk",
+      "role": "Co-founder",
+      "source": "https://en.wikipedia.org/wiki/PayPal"
+    },
+    {
+      "name": "Max Levchin",
+      "role": "Co-founder",
+      "source": "https://en.wikipedia.org/wiki/PayPal"
+    },
+    {
+      "name": "Yu Pan",
+      "role": "Co-founder",
+      "source": "https://en.wikipedia.org/wiki/PayPal"
+    },
+    {
+      "name": "Luke Nosek",
+      "role": "Co-founder",
+      "source": "https://en.wikipedia.org/wiki/PayPal"
+    },
+    {
+      "name": "Ken Howery",
+      "role": "Co-founder",
+      "source": "https://en.wikipedia.org/wiki/PayPal"
+    },
+    {
+      "name": "Harris Fricker",
+      "role": "Co-founder",
+      "source": "https://en.wikipedia.org/wiki/PayPal"
+    },
+    {
+      "name": "Christopher Payne",
+      "role": "Co-founder",
+      "source": "https://en.wikipedia.org/wiki/PayPal"
+    },
+    {
+      "name": "Ed Ho",
+      "role": "Co-founder",
+      "source": "https://en.wikipedia.org/wiki/PayPal"
+    }
+  ],
+  "messaging": {
+    "pillars": [
+      {
+        "title": "Fast, All-in-One Digital Wallet",
+        "message": "Send money in seconds, request and pool money easily, track packages, and manage everything on the go in one digital wallet.",
+        "source": "https://www.paypal.com/"
+      },
+      {
+        "title": "Flexible and Rewarding Shopping",
+        "message": "Shop online or tap to pay in stores while unlocking cash back, hundreds of merchant offers, and no-late-fee pay-over-time options.",
+        "source": "https://www.paypal.com/"
+      },
+      {
+        "title": "Security and Privacy Peace of Mind",
+        "message": "Payments are encrypted and PayPal does not share users' full financial information, giving users confidence across payments and crypto.",
+        "source": "https://www.paypal.com/"
+      },
+      {
+        "title": "Powerful Payment Infrastructure for Developers and Businesses",
+        "message": "Enable businesses, platforms, marketplaces, and enterprises to build powerful payment experiences using PayPal APIs, SDKs, and integration guides.",
+        "source": "https://developer.paypal.com/"
+      },
+      {
+        "title": "Everyday Financial Empowerment",
+        "message": "Help users get paid early via Direct Deposit, grow money in PayPal Savings, and access crypto confidently within one connected ecosystem.",
+        "source": "https://x.com/PayPal"
+      }
+    ],
+    "wordsTheyUse": [
+      "do-it-all digital wallet",
+      "Send in seconds",
+      "flexible and rewarding",
+      "Tap to pay",
+      "No late fees",
+      "encrypted",
+      "peace of mind",
+      "Crypto curious",
+      "on the go",
+      "Build powerful payment experiences",
+      "commerce solutions",
+      "championing possibilities"
+    ],
+    "wordsTheyAvoid": [
+      "disruptive",
+      "revolutionary",
+      "Web3",
+      "DeFi",
+      "bleeding-edge",
+      "moonshot",
+      "unbanked",
+      "guaranteed returns"
+    ],
+    "claims": [
+      {
+        "text": "Your payments are encrypted and we don't share your full financial info.",
+        "source": "https://www.paypal.com/",
+        "confidence": 0.95
+      },
+      {
+        "text": "Paid every two weeks. No late fees. Won't affect your credit score to apply.",
+        "source": "https://www.paypal.com/",
+        "confidence": 0.95
+      },
+      {
+        "text": "Earn 5% on purchases in your monthly category when you check out with your PayPal Debit Card.",
+        "source": "https://www.paypal.com/",
+        "confidence": 0.95
+      },
+      {
+        "text": "Earn 3% cash back when you check out with PayPal and 1.5% on all other Mastercard purchases.",
+        "source": "https://www.paypal.com/",
+        "confidence": 0.95
+      },
+      {
+        "text": "Enjoy special financing on all purchases of $149+ everywhere PayPal or Mastercard is accepted.",
+        "source": "https://www.paypal.com/",
+        "confidence": 0.95
+      },
+      {
+        "text": "Savings account is free to set up, FDIC insured with and held at Synchrony Bank, and lets users roll in PayPal rewards.",
+        "source": "https://www.paypal.com/",
+        "confidence": 0.95
+      },
+      {
+        "text": "Users who choose PayPal Direct Deposit may be able to get paid up to two days before their scheduled payday, and employers can offer it at no added cost.",
+        "source": "https://x.com/PayPal",
+        "confidence": 0.95
+      },
+      {
+        "text": "Works hard to prevent unauthorized cryptocurrency transfers.",
+        "source": "https://x.com/PayPal",
+        "confidence": 0.9
+      }
+    ]
+  },
+  "openQuestions": [
+    "What are PayPal's exact domestic merchant processing rates, consumer P2P fee schedules, and Braintree enterprise pricing tiers?",
+    "What are the complete terms, footnotes, APRs, spending caps, and eligibility requirements for PayPal's pay-over-time products, Mastercard rewards, Debit Card 5% category cash back, and PayPal Savings APY?",
+    "Which specific countries and currencies are supported globally, and which features (such as PayPal Savings, Direct Deposit, Debit Card, and Crypto) are U.S.-only?",
+    "What are PayPal's current active account count, merchant count, employee headcount, and annual total payment volume (TPV)?",
+    "How do other PayPal subsidiaries or brands (such as Braintree and any other consumer wallets) fit into PayPal's current brand hierarchy and go-to-market strategy?",
+    "What are PayPal's official buyer/seller protection terms, dispute resolution policies, and customer support SLAs given the negative customer service feedback in external reviews?",
+    "Who else sits on the current executive leadership team alongside Chairman John Donahoe and CEO Enrique Lores, and what are the company's current strategic priorities?"
+  ]
+}

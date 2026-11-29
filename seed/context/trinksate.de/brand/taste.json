@@ -1,0 +1,238 @@
+{
+  "pairs": [
+    {
+      "axis": "tone",
+      "ask": "Which voice feels more like you?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Calm",
+          "description": "Uses quiet, matter-of-fact language without hype or exaggeration.",
+          "rule": "Write plain, declarative sentences with zero exclamation marks and no hype adjectives.",
+          "preview": {
+            "headline": "Secco Mate by SATE",
+            "sub": "Regionally bottled with natural caffeine for home enjoyment, bars, Spätis, and restaurants.",
+            "cta": "Learn more",
+            "bullets": [
+              "50% Chardonnay secco",
+              "50% real mate tea"
+            ],
+            "bg": "#0a0a0b",
+            "text": "#ffffff",
+            "accent": "#ffffff",
+            "font": "'Space Grotesk', system-ui, sans-serif",
+            "radius": 24,
+            "weight": 500,
+            "size": 28,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        },
+        {
+          "id": "b",
+          "label": "Bold",
+          "description": "Leads with punchy statements and an energetic, confident voice.",
+          "rule": "Use short fragments, active verbs, and direct imperatives in headlines and CTAs.",
+          "preview": {
+            "headline": "50% Chardonnay. 50% Mate. Pure Energy.",
+            "sub": "SATE bottles real mate tea and Chardonnay secco with natural caffeine for bars and Spätis.",
+            "cta": "Get SATE now",
+            "bullets": [
+              "Natural caffeine boost",
+              "Regionally bottled freshness"
+            ],
+            "bg": "#0a0a0b",
+            "text": "#ffffff",
+            "accent": "#ffffff",
+            "font": "'Space Grotesk', system-ui, sans-serif",
+            "radius": 24,
+            "weight": 800,
+            "size": 36,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        }
+      ]
+    },
+    {
+      "axis": "density",
+      "ask": "How much should one screen say?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Airy",
+          "description": "Focuses on a single core message with ample breathing room and zero lists.",
+          "rule": "Include 0 bullet points, keep copy under 25 words total, and apply at least 32px card padding.",
+          "preview": {
+            "headline": "Chardonnay secco meets real mate tea.",
+            "sub": "Regionally bottled by SATE with natural caffeine for consumers, bars, Spätis, and restaurants.",
+            "cta": "Explore SATE",
+            "bullets": [],
+            "bg": "#0a0a0b",
+            "text": "#ffffff",
+            "accent": "#ffffff",
+            "font": "'Space Grotesk', system-ui, sans-serif",
+            "radius": 24,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        },
+        {
+          "id": "b",
+          "label": "Dense",
+          "description": "Packs multiple concrete product specs and distribution facts into scannable bullets.",
+          "rule": "Display exactly 3 bullet points under 8 words each with compact 16px card padding.",
+          "preview": {
+            "headline": "Regionally Bottled Secco Mate by SATE",
+            "sub": "Developed for direct consumers and local venues including bars, Spätis, and restaurants.",
+            "cta": "Order Secco Mate",
+            "bullets": [
+              "50% Chardonnay secco, 50% real mate",
+              "Naturally caffeinated from real tea",
+              "Supplied to consumers and gastronomy"
+            ],
+            "bg": "#0a0a0b",
+            "text": "#ffffff",
+            "accent": "#ffffff",
+            "font": "'Space Grotesk', system-ui, sans-serif",
+            "radius": 24,
+            "weight": 600,
+            "size": 24,
+            "density": "dense",
+            "fill": "restrained"
+          }
+        }
+      ]
+    },
+    {
+      "axis": "shape",
+      "ask": "Which shapes feel like you?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Soft",
+          "description": "Uses generous corner radii to create an approachable, soft feel.",
+          "rule": "Set border-radius: 24px on the card container and border-radius: 9999px on the CTA button.",
+          "preview": {
+            "headline": "Chardonnay Secco Meets Real Mate",
+            "sub": "SATE regionally bottles a naturally caffeinated blend for consumers, bars, Spätis, and restaurants.",
+            "cta": "Discover SATE",
+            "bullets": [
+              "50% Chardonnay secco",
+              "50% real mate tea"
+            ],
+            "bg": "#0a0a0b",
+            "text": "#ffffff",
+            "accent": "#ffffff",
+            "font": "'Space Grotesk', system-ui, sans-serif",
+            "radius": 22,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        },
+        {
+          "id": "b",
+          "label": "Crisp",
+          "description": "Uses sharp right angles for a crisp, structured, and unpretentious look.",
+          "rule": "Set border-radius: 0px on the card container, inner elements, and CTA button.",
+          "preview": {
+            "headline": "Chardonnay Secco Meets Real Mate",
+            "sub": "SATE regionally bottles a naturally caffeinated blend for consumers, bars, Spätis, and restaurants.",
+            "cta": "Discover SATE",
+            "bullets": [
+              "50% Chardonnay secco",
+              "50% real mate tea"
+            ],
+            "bg": "#0a0a0b",
+            "text": "#ffffff",
+            "accent": "#ffffff",
+            "font": "'Space Grotesk', system-ui, sans-serif",
+            "radius": 2,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        }
+      ]
+    },
+    {
+      "axis": "color",
+      "ask": "How much color do you show?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Restrained",
+          "description": "Keeps the card neutral while reserving the brand color strictly for the action button.",
+          "rule": "Use neutral #FFFFFF or #F5F5F3 card background, dark neutral text, and apply the brand color only to the CTA button.",
+          "preview": {
+            "headline": "Real Mate Meets Chardonnay Secco",
+            "sub": "Regionally bottled by SATE with natural caffeine for consumers, bars, Spätis, and restaurants.",
+            "cta": "Shop SATE",
+            "bullets": [
+              "50% Chardonnay secco",
+              "50% real mate tea",
+              "Natural caffeine"
+            ],
+            "bg": "#0a0a0b",
+            "text": "#ffffff",
+            "accent": "#ffffff",
+            "font": "'Space Grotesk', system-ui, sans-serif",
+            "radius": 24,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        },
+        {
+          "id": "b",
+          "label": "Vivid",
+          "description": "Fills the entire card surface with the vivid brand color for maximum visual presence.",
+          "rule": "Fill 100% of the card background with the primary brand color, paired with high-contrast text and an inverted CTA button.",
+          "preview": {
+            "headline": "Real Mate Meets Chardonnay Secco",
+            "sub": "Regionally bottled by SATE with natural caffeine for consumers, bars, Spätis, and restaurants.",
+            "cta": "Shop SATE",
+            "bullets": [
+              "50% Chardonnay secco",
+              "50% real mate tea",
+              "Natural caffeine"
+            ],
+            "bg": "#0a0a0b",
+            "text": "#ffffff",
+            "accent": "#ffffff",
+            "font": "'Space Grotesk', system-ui, sans-serif",
+            "radius": 24,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "vivid"
+          }
+        }
+      ]
+    }
+  ],
+  "picks": [
+    {
+      "axis": "tone",
+      "optionId": "a"
+    },
+    {
+      "axis": "density",
+      "optionId": "a"
+    },
+    {
+      "axis": "shape",
+      "optionId": "a"
+    },
+    {
+      "axis": "color",
+      "optionId": "b"
+    }
+  ]
+}

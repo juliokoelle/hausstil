@@ -1,6 +1,6 @@
 # Imagery
 
-_Starnotch · generated from https://starnotch.app/ on 2026-11-28 · brand v1.7_
+_Starnotch · generated from https://starnotch.app/ on 2026-11-28 · brand v1.0_
 
 - Render Tara in her Nova jelly-glass five-pointed star style—deep blue-to-violet translucency, soft pink rim glow, tiny four-point sparkles, and a dark oval face with calm vertical white eyes—never as flat vector clip-art or cartoonish outlines.
 - Use the six Astra colourways strictly as semantic effort indicators in product UI: Mint (#27e7b3) low, Nova (#3050ff) medium, Aurora (#ff59b3) high, Cosmo (#956ce7) xhigh, Sol (#ff9b30) max, and Rosé (#ffbfda) ultra.

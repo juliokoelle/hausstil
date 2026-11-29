@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 332" width="640" height="332" role="img" aria-labelledby="dvcabd56-t dvcabd56-d" font-family="Saans, 'Helvetica Neue', Helvetica, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dvcabd56-t">Starnotch product features</title>
+<desc id="dvcabd56-d">Network diagram: Starnotch product features. 5 nodes, 4 links. Starnotch includes AI Agent Control; Starnotch includes Tara Local Memory; Starnotch includes Calendar and Today; Starnotch includes Media and System Tools.</desc>
+<rect width="640" height="332" fill="#ffffff" data-role="background"/>
+<!--Title--><g data-part="title" data-role="title"><title>Title</title>
+<text x="320" y="31.4" font-size="15" font-weight="500" fill="#000000" text-anchor="middle" data-role="title">Starnotch product features</text>
+</g>
+<!--Legend--><g data-part="legend" data-role="legend"><title>Legend</title>
+<!--Legend: includes--><g data-part="legend-1" data-role="legend"><title>Legend: includes</title>
+<line x1="290.05" y1="54" x2="304.05" y2="54" stroke="#000000" stroke-width="1.5"/>
+<text x="309.05" y="57.96" font-size="11" fill="#000000" data-role="legend">includes</text>
+</g>
+</g>
+<g transform="translate(92.1 73.34)"><g><!--Starnotch includes AI Agent Control--><g data-part="starnotch.ai-agent-control"><title>Starnotch includes AI Agent Control</title>
+<path d="M182.83 119.12L128.2 119.21" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Starnotch includes Tara Local Memory--><g data-part="starnotch.tara-local-memory"><title>Starnotch includes Tara Local Memory</title>
+<path d="M217.64 135.07L218.42 175.12" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Starnotch includes Calendar and Today--><g data-part="starnotch.calendar-and-today"><title>Starnotch includes Calendar and Today</title>
+<path d="M251.83 119.12L308.59 119.21" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Starnotch includes Media and System Tools--><g data-part="starnotch.media-and-system-tools"><title>Starnotch includes Media and System Tools</title>
+<path d="M217.64 103.07L218.42 63.2" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g></g><!--Starnotch--><g data-part="starnotch"><title>Starnotch</title><rect x="182.83" y="103.07" width="69" height="32" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="217.33" y="123.03" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Starnotch</text></g><!--AI Agent Control (Monitor and approve six coding agents)--><g data-part="ai-agent-control"><title>AI Agent Control (Monitor and approve six coding agents)</title><rect x="0" y="89.83" width="124" height="59" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="62" y="110.29" font-size="11" fill="#000000" text-anchor="middle" data-role="label">AI Agent Control</text><text x="62" y="123.29" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">Monitor and approve</text><text x="62" y="136.29" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">six coding agents</text></g><!--Tara Local Memory (Search Obsidian, Apple Notes, and meetings)--><g data-part="tara-local-memory"><title>Tara Local Memory (Search Obsidian, Apple Notes, and meetings)</title><rect x="151.57" y="179.32" width="135" height="59" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="219.07" y="199.78" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Tara Local Memory</text><text x="219.07" y="212.78" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">Search Obsidian, Apple</text><text x="219.07" y="225.78" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">Notes, and meetings</text></g><!--Calendar and Today (One-click Join, schedule, and meeting agents)--><g data-part="calendar-and-today"><title>Calendar and Today (One-click Join, schedule, and meeting agents)</title><rect x="312.79" y="89.82" width="143" height="59" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="384.29" y="110.29" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Calendar and Today</text><text x="384.29" y="123.29" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">One-click Join, schedule,</text><text x="384.29" y="136.29" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">and meeting agents</text></g><!--Media and System Tools (Voice teleprompter, clipboard, and file shelf)--><g data-part="media-and-system-tools"><title>Media and System Tools (Voice teleprompter, clipboard, and file shelf)</title><rect x="149.08" y="0" width="140" height="59" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="219.08" y="20.47" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Media and System Tools</text><text x="219.08" y="33.47" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">Voice teleprompter,</text><text x="219.08" y="46.47" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">clipboard, and file shelf</text></g><!--Starnotch includes AI Agent Control--><g data-part="starnotch.ai-agent-control"><title>Starnotch includes AI Agent Control</title>
+<path d="M124 119.22L131 116.46L131 121.96Z" fill="#000000"/>
+</g><!--Starnotch includes Tara Local Memory--><g data-part="starnotch.tara-local-memory"><title>Starnotch includes Tara Local Memory</title>
+<path d="M218.5 179.32L215.61 172.37L221.11 172.27Z" fill="#000000"/>
+</g><!--Starnotch includes Calendar and Today--><g data-part="starnotch.calendar-and-today"><title>Starnotch includes Calendar and Today</title>
+<path d="M312.79 119.21L305.79 121.95L305.8 116.45Z" fill="#000000"/>
+</g><!--Starnotch includes Media and System Tools--><g data-part="starnotch.media-and-system-tools"><title>Starnotch includes Media and System Tools</title>
+<path d="M218.5 59L221.11 66.05L215.62 65.95Z" fill="#000000"/>
+</g></g>
+</svg>

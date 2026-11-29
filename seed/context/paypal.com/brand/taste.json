@@ -1,0 +1,218 @@
+{
+  "pairs": [
+    {
+      "axis": "tone",
+      "ask": "Which voice feels more like you?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Calm",
+          "description": "Uses calm, plain language that reassures users without hype.",
+          "rule": "Write headlines and subcopy in plain, conversational sentences without exclamation marks, superlatives, or hype words; keep copy under 22 words total.",
+          "preview": {
+            "headline": "One quiet place for everyday money.",
+            "sub": "Send, save, and pay online or in stores with a wallet built for daily life.",
+            "cta": "Open PayPal",
+            "bullets": [],
+            "bg": "#ffffff",
+            "text": "#000000",
+            "accent": "#000000",
+            "font": "'system-ui', system-ui, sans-serif",
+            "radius": 8,
+            "weight": 500,
+            "size": 28,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        },
+        {
+          "id": "b",
+          "label": "Bold",
+          "description": "Uses energetic, confident verbs that highlight speed and capability.",
+          "rule": "Lead headlines and CTAs with strong action verbs and active voice; use confident, high-energy phrasing with zero hedging words.",
+          "preview": {
+            "headline": "Move your money faster everywhere.",
+            "sub": "Pay online or in stores, earn rewards, split payments, and manage crypto in one wallet.",
+            "cta": "Start using PayPal",
+            "bullets": [],
+            "bg": "#ffffff",
+            "text": "#000000",
+            "accent": "#000000",
+            "font": "'system-ui', system-ui, sans-serif",
+            "radius": 8,
+            "weight": 800,
+            "size": 36,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        }
+      ]
+    },
+    {
+      "axis": "density",
+      "ask": "How much should one screen say?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Airy",
+          "description": "Focuses on a single clear message with generous breathing room and zero bullet points.",
+          "rule": "Render exactly 1 headline, 1 subcopy under 12 words, 1 CTA button, 0 bullet points, and at least 32px internal card padding.",
+          "preview": {
+            "headline": "Pay and send money with ease.",
+            "sub": "Use one digital wallet to handle payments, savings, and everyday transfers.",
+            "cta": "Get started",
+            "bullets": [],
+            "bg": "#ffffff",
+            "text": "#000000",
+            "accent": "#000000",
+            "font": "'system-ui', system-ui, sans-serif",
+            "radius": 8,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        },
+        {
+          "id": "b",
+          "label": "Dense",
+          "description": "Packs three concrete product capabilities directly into the card for quick scanning.",
+          "rule": "Include exactly 3 concise bullet points under 8 words each alongside the headline, subcopy, and CTA, using compact 16px to 20px card padding.",
+          "preview": {
+            "headline": "Do more with one digital wallet.",
+            "sub": "PayPal brings payments, savings, and crypto together in a single account.",
+            "cta": "Explore PayPal",
+            "bullets": [
+              "Send, request, and pool money with friends",
+              "Shop with rewards and pay-over-time options",
+              "Save money and transfer supported cryptocurrency"
+            ],
+            "bg": "#ffffff",
+            "text": "#000000",
+            "accent": "#000000",
+            "font": "'system-ui', system-ui, sans-serif",
+            "radius": 8,
+            "weight": 600,
+            "size": 24,
+            "density": "dense",
+            "fill": "restrained"
+          }
+        }
+      ]
+    },
+    {
+      "axis": "shape",
+      "ask": "Which shapes feel like you?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Soft",
+          "description": "Softens the card and button with large, friendly corner radii.",
+          "rule": "Set card container border-radius to 24px and CTA button border-radius to 9999px (pill shape), with zero sharp 0px corners.",
+          "preview": {
+            "headline": "Your everyday wallet, online and in store.",
+            "sub": "Send, request, save, and pay over time from one accessible account.",
+            "cta": "Try PayPal",
+            "bullets": [],
+            "bg": "#ffffff",
+            "text": "#000000",
+            "accent": "#000000",
+            "font": "'system-ui', system-ui, sans-serif",
+            "radius": 22,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        },
+        {
+          "id": "b",
+          "label": "Crisp",
+          "description": "Frames the card and button with crisp, sharp right-angled corners.",
+          "rule": "Set card container border-radius to 0px and CTA button border-radius to 2px, maintaining strict geometric edges throughout.",
+          "preview": {
+            "headline": "Your everyday wallet, online and in store.",
+            "sub": "Send, request, save, and pay over time from one accessible account.",
+            "cta": "Try PayPal",
+            "bullets": [],
+            "bg": "#ffffff",
+            "text": "#000000",
+            "accent": "#000000",
+            "font": "'system-ui', system-ui, sans-serif",
+            "radius": 2,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        }
+      ]
+    },
+    {
+      "axis": "color",
+      "ask": "How much color do you show?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Restrained",
+          "description": "Keeps the card background neutral and reserves PayPal brand blue strictly for the button.",
+          "rule": "Use #FFFFFF or #F7F9FA for the card background with #111827 text, and apply PayPal brand blue (#003087 or #0070BA) exclusively to the CTA button fill.",
+          "preview": {
+            "headline": "Send, save, and pay with confidence.",
+            "sub": "Manage everyday payments, rewards, and crypto in one straightforward wallet.",
+            "cta": "Get PayPal",
+            "bullets": [],
+            "bg": "#ffffff",
+            "text": "#000000",
+            "accent": "#000000",
+            "font": "'system-ui', system-ui, sans-serif",
+            "radius": 8,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        },
+        {
+          "id": "b",
+          "label": "Vivid",
+          "description": "Fills the entire card surface with vivid PayPal brand blue for high visual impact.",
+          "rule": "Fill 100% of the card background with PayPal brand blue (#003087 or #0070BA), use #FFFFFF for headline and subcopy, and style the CTA button as #FFFFFF fill with #003087 text.",
+          "preview": {
+            "headline": "Send, save, and pay with confidence.",
+            "sub": "Manage everyday payments, rewards, and crypto in one straightforward wallet.",
+            "cta": "Get PayPal",
+            "bullets": [],
+            "bg": "#ffffff",
+            "text": "#000000",
+            "accent": "#000000",
+            "font": "'system-ui', system-ui, sans-serif",
+            "radius": 8,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "vivid"
+          }
+        }
+      ]
+    }
+  ],
+  "picks": [
+    {
+      "axis": "tone",
+      "optionId": "b"
+    },
+    {
+      "axis": "density",
+      "optionId": "a"
+    },
+    {
+      "axis": "shape",
+      "optionId": "b"
+    },
+    {
+      "axis": "color",
+      "optionId": "a"
+    }
+  ]
+}

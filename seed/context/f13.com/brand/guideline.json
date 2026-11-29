@@ -1,0 +1,494 @@
+{
+  "key": "e322d93a4307551a",
+  "version": "1.2",
+  "generatedAt": "2026-11-28T22:40:21.580Z",
+  "guideline": {
+    "core": {
+      "claim": "Visualize anything.",
+      "claimIsTheirs": true,
+      "idea": "F13 treats AI graphics as structured engineering drawings rather than approximate images, generating editable, true-to-spec SVGs in seconds.",
+      "values": [
+        {
+          "name": "Precision",
+          "meaning": "Every coordinate, dimension, and label stays faithful to real-world data and brand specifications.",
+          "showsAs": "1px #8c8c8c hairlines, 0px corners, outer corner registration dots, and exact vector specimens."
+        },
+        {
+          "name": "Structure",
+          "meaning": "Graphics are inspectable systems of discrete elements that teams can modify and reason over, not flattened rasters.",
+          "showsAs": "Joined hairline navigation cells, sparse '+' coordinate grids, and live editable SVG outputs."
+        },
+        {
+          "name": "Restraint",
+          "meaning": "Nothing appears on the canvas unless it carries structural or informational weight.",
+          "showsAs": "Uniform 400-weight saans, zero drop shadows, monochrome hierarchy, and #ffcf22 reserved strictly for primary actions and data focus."
+        },
+        {
+          "name": "Speed",
+          "meaning": "Production-grade visuals arrive at the pace of live engineering and design workflows.",
+          "showsAs": "Terse declarative copy ('in seconds, not minutes') and crisp 150ms–200ms UI control transitions."
+        }
+      ],
+      "metaphors": [
+        "A drafting sheet pinned at four corners by black registration dots over a faint coordinate grid.",
+        "An architectural plate where every line holds a true measurement and can be edited without redrawing the sheet.",
+        "A dedicated extra function key (F13) built specifically to output structured, inspectable visual artifacts.",
+        "A cartographic print where black ink, white paper, and a single yellow highlight make dense information immediately legible."
+      ],
+      "register": {
+        "between": [
+          "technical drafting sheets",
+          "live developer tooling"
+        ],
+        "explanation": "It takes monochrome discipline, sharp grids, and unhurried typographic hierarchy from technical drafting sheets, and pairs them with the direct language, fast feedback, and inspectable output of live developer tooling."
+      },
+      "verdict": "F13 has an unusually distinctive, category-defining visual system: 0px drafting-sheet geometry, uniform 400-weight saans, and monochrome clarity punctuated by Signal Yellow immediately separate it from generic AI labs. The current implementation drifts in two measurable areas: near-duplicate light grays (#f5f5f5 competing with #f0f0f0) plus untokenized #222222 charcoal dilute the surface scale, and embedded SVG specimens leak Helvetica and fractional sub-10px text into page-level styles. Consolidating surfaces onto the six core tokens and isolating specimen SVGs will make the identity airtight"
+    },
+    "color": {
+      "roles": [
+        {
+          "hex": "#ffffff",
+          "name": "Canvas White",
+          "job": "Serves as the primary drafting-sheet background for pages, navigation cells, form inputs, and vector specimen frames.",
+          "onLight": null,
+          "onDark": "#ffffff",
+          "never": [
+            "Never overlay with gradients, grain, or drop shadows.",
+            "Never stack Canvas White panels on Drafting Gray without a 1px #8c8c8c border."
+          ]
+        },
+        {
+          "hex": "#f0f0f0",
+          "name": "Drafting Gray",
+          "job": "Distinguishes secondary UI containers, inactive panels, and active surface cells from the white canvas.",
+          "onLight": "#f0f0f0",
+          "onDark": null,
+          "never": [
+            "Never pair alongside near-duplicate neutrals like #f5f5f5.",
+            "Never use for borders, icons, or body copy."
+          ]
+        },
+        {
+          "hex": "#000000",
+          "name": "Ink Black",
+          "job": "Carries primary typography, the F13 monogram, primary button labels, vector linework, and outer corner registration dots.",
+          "onLight": "#000000",
+          "onDark": null,
+          "never": [
+            "Never substitute untokenized dark charcoal (#222222) for primary text.",
+            "Never flood full-bleed page sections with solid black backgrounds."
+          ]
+        },
+        {
+          "hex": "#8c8c8c",
+          "name": "Hairline Gray",
+          "job": "Renders every 1px structural border, the sparse '+' coordinate grid markers, and muted secondary copy.",
+          "onLight": "#8c8c8c",
+          "onDark": null,
+          "never": [
+            "Never thicken structural borders past 1px.",
+            "Never use for primary headlines or CTA button labels."
+          ]
+        },
+        {
+          "hex": "#ffcf22",
+          "name": "Signal Yellow",
+          "job": "Fills primary call-to-action buttons, marks focal data points inside showcased SVGs, and anchors sparse single-square grid accents.",
+          "onLight": "#ffcf22",
+          "onDark": "#ffcf22",
+          "never": [
+            "Never place #ffffff text on Signal Yellow—always set labels in #000000.",
+            "Never use as a card background, paragraph text color, or decorative banner."
+          ]
+        },
+        {
+          "hex": "#ff1f17",
+          "name": "Alert Red",
+          "job": "Communicates form validation errors and critical system failure states exclusively.",
+          "onLight": "#ff1f17",
+          "onDark": "#ff1f17",
+          "never": [
+            "Never use for marketing badges, highlights, or decorative accents.",
+            "Never place directly adjacent to Signal Yellow on the same button or cell."
+          ]
+        }
+      ],
+      "ratio": [
+        {
+          "label": "Canvas White (#ffffff)",
+          "percent": 65
+        },
+        {
+          "label": "Drafting Gray (#f0f0f0)",
+          "percent": 18
+        },
+        {
+          "label": "Ink Black (#000000)",
+          "percent": 10
+        },
+        {
+          "label": "Hairline Gray (#8c8c8c)",
+          "percent": 4
+        },
+        {
+          "label": "Signal Yellow (#ffcf22)",
+          "percent": 3
+        },
+        {
+          "label": "Alert Red (#ff1f17) — error states only",
+          "percent": 0
+        }
+      ],
+      "gradients": [],
+      "forbidden": [
+        "Near-duplicate light gray surfaces (#f5f5f5) that erode the contrast step between #ffffff and #f0f0f0.",
+        "Untokenized dark charcoal (#222222) in backgrounds or copy outside #000000 Ink Black.",
+        "White (#ffffff) text or icons placed over Signal Yellow (#ffcf22).",
+        "Color gradients, frosted glass blur, film grain, or colored glow shadows.",
+        "Multi-color UI chrome or decorative accents outside #ffcf22 and #ff1f17."
+      ]
+    },
+    "type": {
+      "families": [
+        {
+          "name": "saans",
+          "role": "heading",
+          "why": "Clean neo-grotesque geometry at weight 400 with +0.24px tracking delivers calm technical authority without heavy bold display styles."
+        },
+        {
+          "name": "saans",
+          "role": "body",
+          "why": "Holds sharp legibility across compact 10px–16px UI cells, buttons, and technical explanations."
+        },
+        {
+          "name": "ui-monospace",
+          "role": "mono",
+          "why": "Aligns SVG code, coordinate values, API parameters, and numerical telemetry in fixed-width columns."
+        }
+      ],
+      "levels": [
+        {
+          "name": "Display",
+          "sizePx": 28,
+          "lineHeight": 1.2,
+          "weight": 400,
+          "use": "Hero headlines and top-level product statements; set with 0.24px letter-spacing and a terminal period."
+        },
+        {
+          "name": "H1",
+          "sizePx": 24,
+          "lineHeight": 1.2,
+          "weight": 400,
+          "use": "Primary page and section headings; set with 0.24px letter-spacing and a terminal period."
+        },
+        {
+          "name": "H2",
+          "sizePx": 24,
+          "lineHeight": 1.2,
+          "weight": 400,
+          "use": "Major secondary divisions matching H1 geometry, separated by vertical rhythm and 1px hairlines."
+        },
+        {
+          "name": "H3",
+          "sizePx": 16,
+          "lineHeight": 1.28,
+          "weight": 400,
+          "use": "Active specimen prompts, card headings, and compact subsection titles at 0px letter-spacing."
+        },
+        {
+          "name": "Body",
+          "sizePx": 12,
+          "lineHeight": 1.28,
+          "weight": 400,
+          "use": "Paragraph copy, navigation cell labels, form inputs, and primary CTA button text at 0px letter-spacing."
+        },
+        {
+          "name": "Small",
+          "sizePx": 10,
+          "lineHeight": 1.3,
+          "weight": 400,
+          "use": "Scroll indicators, micro metadata, table footnotes, and auxiliary caption labels."
+        }
+      ],
+      "treatments": [
+        "Terminal-period headlines: close Display and H1 lines with a period (e.g., 'Visualize anything.', 'Get in touch.') to anchor a calm drafting-sheet cadence.",
+        "Stepped prompt hierarchy: render the active demo prompt in #000000 and fade queued prompts into #8c8c8c below it.",
+        "Selective headline tracking: apply +0.24px letter-spacing strictly at 24px–28px while keeping 10px–16px copy at 0px.",
+        "Scoped specimen type: isolate SVG diagram labels inside encapsulated viewBox frames so graphic scaling never leaks into page CSS."
+      ],
+      "limits": [
+        "Never use bold (700) weight in UI copy; establish hierarchy through size, spatial separation, and #000000 vs #8c8c8c contrast at weight 400.",
+        "Never set buttons, navigation links, or headings in all-caps.",
+        "Never apply decorative italics to marketing headlines or UI controls.",
+        "Never allow fallback system fonts like Helvetica or sub-10px fractional sizes to bleed out of embedded SVG specimens into page typography."
+      ]
+    },
+    "form": {
+      "grid": "Every margin, cell, and padding value snaps to a 4px base unit (4, 8, 12, 16, 24, 32, 48, 64px) over an open canvas anchored by sparse #8c8c8c '+' coordinate crosshairs.",
+      "radii": [
+        {
+          "part": "Buttons & CTAs",
+          "px": 0
+        },
+        {
+          "part": "Cards, panels & specimen frames",
+          "px": 0
+        },
+        {
+          "part": "Navigation cells & form inputs",
+          "px": 0
+        },
+        {
+          "part": "Registration dots, status indicators & map markers",
+          "px": 9999
+        }
+      ],
+      "shadow": "Never. Keep elevation completely flat (box-shadow: none) and define boundaries exclusively with 1px solid #8c8c8c hairlines or clean #ffffff to #f0f0f0 surface shifts.",
+      "focus": "Render a sharp 0px-radius 1px solid #000000 focus border (2px offset outline on standalone controls, or border swap from #8c8c8c to #000000 on joined hairline inputs) with zero glow or blur.",
+      "layout": [
+        "Assemble related horizontal elements—such as the top navigation bar and waitlist input + CTA—as joined cells sharing 1px solid #8c8c8c hairlines.",
+        "Frame featured SVG specimens inside a 1px solid #8c8c8c rectangle flanked outside each corner by four solid #000000 circular registration dots.",
+        "Keep layouts airy: apply at least 32px internal padding on content cards, 0px 16px horizontal padding on CTA buttons, and zero bullet lists in hero or card summaries.",
+        "Center the solid #000000 F13 monogram inside a square #ffffff cell framed by a 1px #8c8c8c hairline with generous surrounding clear space."
+      ]
+    },
+    "motion": {
+      "curves": [
+        {
+          "name": "ui-out",
+          "value": "ease-out",
+          "use": "Hover fills, border shifts, and direct button feedback."
+        },
+        {
+          "name": "standard",
+          "value": "cubic-bezier(0.4, 0, 0.2, 1)",
+          "use": "Input focus transitions, prompt queue steps, and compact UI state swaps."
+        },
+        {
+          "name": "expo-out",
+          "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+          "use": "Vector specimen reveals, coordinate sweeps, and showcase artifact settles."
+        }
+      ],
+      "durations": [
+        {
+          "name": "fast",
+          "ms": 150,
+          "use": "CTA hover transitions and immediate micro-control state changes."
+        },
+        {
+          "name": "base",
+          "ms": 200,
+          "use": "Navigation cell states, form focus swaps, and interactive control feedback."
+        },
+        {
+          "name": "slow",
+          "ms": 600,
+          "use": "Specimen cross-fades and structured SVG data updates."
+        },
+        {
+          "name": "showcase",
+          "ms": 900,
+          "use": "Full hero vector artifact transitions settling inside the hairline viewport."
+        }
+      ],
+      "behaviors": [
+        "Snap all interactive UI controls within 150ms–200ms so buttons and inputs feel immediate and exact.",
+        "Reserve 600ms–900ms exponential ease-out settles exclusively for vector graphics transitioning inside specimen frames.",
+        "Never use spring bounces, elastic overshoots, hover elevation lifts, or parallax scroll tricks.",
+        "Keep structural hairlines, outer corner registration dots, and the '+' coordinate grid completely static while content transitions inside."
+      ]
+    },
+    "voice": {
+      "character": "A Berlin drafting engineer who answers every question in two dry, exact sentences and never raises their voice.",
+      "address": [
+        {
+          "channel": "Website",
+          "form": "Direct second-person ('you', 'your design system') paired with matter-of-fact third-person statements about F13's models."
+        },
+        {
+          "channel": "Product & API",
+          "form": "Plain imperative instructions ('Describe what you need', 'Feed in your design system') with zero conversational filler."
+        },
+        {
+          "channel": "Blog & Updates",
+          "form": "Restrained first-person plural ('we') anchored in verifiable capabilities, benchmarks, and visual proofs."
+        }
+      ],
+      "rules": [
+        "End major headings with a terminal period ('Visualize anything.', 'Get in touch.') and use zero exclamation marks anywhere.",
+        "Lead with verifiable engineering outcomes—clean SVG output, real-world data grounding, speed in seconds—using plain verbs like 'builds', 'generate', and 'arrive'.",
+        "Limit card and hero subheadlines to a single crisp sentence (under 12 words on compact cards) and avoid bullet lists.",
+        "Contrast editable, true-to-spec vector graphics against approximate raster imagery without naming competitors.",
+        "Write every demo prompt with concrete, data-specific scenarios (named cities, dates, geometric proofs, anatomical labels) rather than vague placeholders."
+      ],
+      "banned": [
+        "revolutionary",
+        "game-changing",
+        "magical",
+        "disruptive",
+        "hyper-realistic",
+        "10x",
+        "world-class",
+        "artistic masterpieces",
+        "stunning",
+        "effortless"
+      ],
+      "examples": [
+        {
+          "situation": "Hero headline",
+          "line": "Visualize anything."
+        },
+        {
+          "situation": "Positioning statement",
+          "line": "Frontier image models excel at expressive imagery, but professional work demands more: true-to-spec visuals grounded in reality."
+        },
+        {
+          "situation": "Speed proof",
+          "line": "Responses arrive in seconds, not minutes."
+        },
+        {
+          "situation": "Output fidelity",
+          "line": "Every result is a clean SVG you can use and rework anywhere."
+        },
+        {
+          "situation": "Form validation error",
+          "line": "Enter a valid work email address to join the waitlist."
+        },
+        {
+          "situation": "Empty prompt input",
+          "line": "Describe the chart, map, or diagram you need, including data and labels."
+        }
+      ]
+    },
+    "not": [
+      "Not a generative art toy: never show painterly illustrations, decorative 3D renders, or approximate raster pictures.",
+      "Not dark-mode AI sci-fi: never use glowing black canvases, purple gradients, glassmorphism, or futuristic display fonts.",
+      "Not soft SaaS friendliness: no rounded pill buttons, floating drop-shadow cards, emoji microcopy, or exclamation marks.",
+      "Not startup hype copy: never claim outputs are magical, revolutionary, or effortless when plain engineering facts state the truth.",
+      "Not cluttered marketing layouts: never pack cards with bullet points, competing accent colors, or heavy 700-weight bold headings."
+    ]
+  },
+  "concept": {
+    "derivation": "Otto is assembled from five raw SVG primitives—a lintel bar, a quarter-circle arc, two registration-dot eyes, and a single yellow anchor square—forming an abstracted F-profile drawn directly from F13's native vector grammar. Named in nod to Berlin's tradition of exact technical systems, he embodies a foundational model that constructs visuals from inspectable geometry rather than approximate pixels.",
+    "anatomy": {
+      "silhouette": "Two flat solid forms stacked along a flush vertical left spine: a sharp 0px-radius horizontal top bar overhanging a 90-degree quarter-circle body below, separated by a crisp horizontal negative-space channel. Zero outline strokes, limbs, drop shadows, or ornamental corners.",
+      "face": "Two identical solid white circular cutouts aligned horizontally in the upper-left quadrant of the quarter-circle, echoing F13's corner registration dots. Otto never gets a mouth, nose, eyebrows, pupils, eyelids, blush, or illustrative shading.",
+      "proportions": "Constructed on F13's 4px coordinate grid within a 48 by 52 unit bounding box. The top bar runs 48 units wide by 11 units tall with a 6 by 6 unit square flush in its top-right corner; a 4-unit white gap separates it from a 37-unit-radius quarter-circle, leaving an 11-unit right overhang; the two 5-unit circular eyes sit horizontally spaced 12 units center-to-center.",
+      "colors": "Ink Black (#000000) fills the top bar and quarter-circle body; Canvas White (#ffffff) knocks out the two circular eyes and the horizontal channel; Signal Yellow (#ffcf22) occupies only the single top-right corner square, switching to Alert Red (#ff1f17) exclusively in fault states and Hairline Gray (#8c8c8c) in standby or blueprint wireframe views."
+    },
+    "forms": [
+      {
+        "name": "Avatar",
+        "job": "Identifies F13 model responses inside prompt threads, API console headers, and SVG inspector toolbars.",
+        "size": "24 to 32 px"
+      },
+      {
+        "name": "Companion",
+        "job": "Anchors empty workspaces, active generation bars, and validation cards with understated system feedback.",
+        "size": "48 to 64 px"
+      },
+      {
+        "name": "Specimen",
+        "job": "Serves as a framed editorial artifact inside a 1px #8c8c8c viewport with four outer #000000 corner registration dots for release notes, onboarding, and 404 pages.",
+        "size": "96 to 160 px"
+      },
+      {
+        "name": "Blueprint",
+        "job": "Reveals Otto's underlying 1px #8c8c8c vector paths, radius construction lines, and #ffcf22 anchor square in developer documentation and SVG inspection explainers.",
+        "size": "96 to 160 px"
+      }
+    ],
+    "states": [
+      {
+        "name": "Calm",
+        "when": "Default idle state in empty workspaces, documentation headers, and resolved screens.",
+        "expression": "Resting geometry: the top bar sits parallel across the 4-unit horizontal channel above the quarter-circle, the Signal Yellow square rests flush top-right, and both white circular eyes remain centered at equal diameter."
+      },
+      {
+        "name": "Working",
+        "when": "Active vector compilation while the model generates structured SVG coordinates.",
+        "expression": "Both white circular eyes shift 2 units right along their horizontal axis, the top bar rises 2 units vertically to widen the channel, and the Signal Yellow square translates back and forth along the top bar's upper edge."
+      },
+      {
+        "name": "Exact",
+        "when": "A generated graphic compiles cleanly to spec or passes design-system verification.",
+        "expression": "The top bar settles 1 unit downward to tighten the horizontal channel into a crisp lock, both eyes stay level and centered, and the Signal Yellow square pulses 1 unit inward before returning to nominal 6 by 6 units."
+      },
+      {
+        "name": "Inspecting",
+        "when": "Parsing an uploaded design system, inspecting SVG DOM nodes, or awaiting clarification on ambiguous data constraints.",
+        "expression": "The top bar hinges upward by 4 degrees from its top-left corner while the quarter-circle spine stays strictly plumb vertical, and both circular eyes shift 2 units upward toward the raised bar."
+      },
+      {
+        "name": "Fault",
+        "when": "Schema validation fails, prompt data conflicts, or an API request returns an error.",
+        "expression": "The corner square changes from Signal Yellow (#ffcf22) to Alert Red (#ff1f17), the top bar offsets 2 units horizontally to the left to break the vertical spine, and both circular eyes flatten into crisp 1px-high horizontal white slits."
+      },
+      {
+        "name": "Standby",
+        "when": "Extended workspace inactivity, disconnected sessions, or collapsed background panels.",
+        "expression": "The top bar lowers 2 units to narrow the horizontal channel, both white circular eyes contract to 60 percent diameter in place, and the corner square shifts from Signal Yellow (#ffcf22) to Hairline Gray (#8c8c8c)."
+      }
+    ],
+    "rules": [
+      "Allow at most one Otto per viewport; never repeat him as a list marker, background pattern, or decorative corner watermark.",
+      "Maintain a strict minimum rendered height of 20px so the horizontal channel, circular eyes, and corner square remain crisp on standard pixel grids.",
+      "Never place Otto over copy, inside data visualizations, or overlapping generated SVG specimens; isolate him on Canvas White (#ffffff) or Drafting Gray (#f0f0f0) with clear space equal to at least half his height.",
+      "Keep Signal Yellow (#ffcf22) on Otto's corner square as his sole brand accent, and maintain generous separation whenever a Signal Yellow primary CTA button shares the same panel.",
+      "Never apply outlines, drop shadows, gradients, rounded corners on the top bar, or added facial features; Otto always renders as flat, sharp-cornered vector fills.",
+      "Reserve Alert Red (#ff1f17) exclusively for the Fault state during genuine validation or system errors, and never recolor Otto's Ink Black body to match external themes.",
+      "Exclude Otto from dense API reference tables, legal pages, billing forms, and exported client SVG files; he belongs to F13 system states, never customer deliverables."
+    ],
+    "motion": [
+      "Remain completely still at least 90 percent of the time on screen, animating only to register a genuine system state change or user input.",
+      "Blink sparingly while idle—once every 8 to 12 seconds—by collapsing both circular eyes to 1px horizontal white lines and restoring them within 150ms using ease-out.",
+      "Execute micro-transitions such as eye shifts, bar lifts, and color switches in 150ms to 200ms with ease-out or cubic-bezier(0.4, 0, 0.2, 1), reserving 600ms to 900ms with cubic-bezier(0.16, 1, 0.3, 1) strictly for Specimen reveals and Bluep",
+      "Never squash, stretch, bounce, float, bob continuously, or tilt the quarter-circle body off its vertical axis; every motion obeys rigid orthogonal translation or calibrated geometric hinging."
+    ],
+    "scenes": [
+      {
+        "place": "Empty SVG generator workspace",
+        "what": "Sits centered at 48px in his Calm state on a sparse #8c8c8c crosshair grid above a single understated prompt field, disappearing the moment the first vector path renders."
+      },
+      {
+        "place": "Live generation status cell",
+        "what": "Switches to Working at 24px inside the hairline-bordered status header while coordinates compile in seconds, locking briefly into Exact when the editable SVG is ready."
+      },
+      {
+        "place": "Design-system ingestion panel",
+        "what": "Holds his Inspecting state at 48px beside a token checklist while F13 reads an organization's color, typography, and spacing rules into context."
+      },
+      {
+        "place": "404 and system fault screens",
+        "what": "Appears as a 128px Specimen inside a 1px #8c8c8c frame with four outer #000000 registration dots in his Fault state, paired with terse declarative copy such as 'Coordinate not found.'."
+      }
+    ]
+  },
+  "states": [
+    {
+      "name": "Calm",
+      "file": "brand/mascot/states/1-calm.png"
+    },
+    {
+      "name": "Working",
+      "file": "brand/mascot/states/2-working.png"
+    },
+    {
+      "name": "Exact",
+      "file": "brand/mascot/states/3-exact.png"
+    },
+    {
+      "name": "Inspecting",
+      "file": "brand/mascot/states/4-inspecting.png"
+    },
+    {
+      "name": "Fault",
+      "file": "brand/mascot/states/5-fault.png"
+    },
+    {
+      "name": "Standby",
+      "file": "brand/mascot/states/6-standby.png"
+    }
+  ]
+}

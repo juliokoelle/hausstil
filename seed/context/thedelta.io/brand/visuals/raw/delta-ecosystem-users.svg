@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 737" width="640" height="737" role="img" aria-labelledby="dv3ba4b1-t dv3ba4b1-d" font-family="Saans, 'Helvetica Neue', Helvetica, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dv3ba4b1-t">Who uses The Delta and for what</title>
+<desc id="dv3ba4b1-d">Network diagram: Who uses The Delta and for what. 15 nodes, 14 links, 5 groups. The Delta serves Idea-stage founders (both ways); Idea-stage founders use it to Validate ideas and build MVPs; The Delta serves Teams of 2–12 (both ways); Teams of 2–12 use it to Work in furnished private offices; The Delta serves Scaling teams of 12+ (both ways); Scaling teams of 12+ use it to Expand into custom campus offices; The Delta serves Mission-driven operators (both ways); Mission-driven operators match via The Delta Talent Network; The Delta serves Mentors and investors (both ways); Mentors and investors use it to Build trust-based founder relationships; The Delta has customers Named customers; Named customers — Handly; Named customers — Attuned; Named customers — HalloTheo.</desc>
+<rect width="640" height="737" fill="#ffffff" data-role="background"/>
+<!--Title--><g data-part="title" data-role="title"><title>Title</title>
+<text x="320" y="31.4" font-size="15" font-weight="500" fill="#000000" text-anchor="middle" data-role="title">Who uses The Delta and for what</text>
+</g>
+<!--Legend--><g data-part="legend" data-role="legend"><title>Legend</title>
+<!--Legend: Hub--><g data-part="group-hub" data-role="legend"><title>Legend: Hub</title>
+<rect x="194.74" y="49.5" width="9" height="9" fill="#ebebeb" stroke="#000000" stroke-width="1"/>
+<text x="209.24" y="57.96" font-size="11" fill="#000000" data-role="legend">Hub</text>
+</g>
+<!--Legend: Audience--><g data-part="group-audience" data-role="legend"><title>Legend: Audience</title>
+<rect x="244.39" y="49.5" width="9" height="9" fill="#d9d9d9" stroke="#000000" stroke-width="1"/>
+<text x="258.89" y="57.96" font-size="11" fill="#000000" data-role="legend">Audience</text>
+</g>
+<!--Legend: Purpose--><g data-part="group-purpose" data-role="legend"><title>Legend: Purpose</title>
+<rect x="320.32" y="49.5" width="9" height="9" fill="#a6a6a6" stroke="#000000" stroke-width="1"/>
+<text x="334.82" y="57.96" font-size="11" fill="#000000" data-role="legend">Purpose</text>
+</g>
+<!--Legend: Offering--><g data-part="group-offering" data-role="legend"><title>Legend: Offering</title>
+<rect x="390.39" y="49.5" width="9" height="9" fill="#595959" stroke="#000000" stroke-width="1"/>
+<text x="404.89" y="57.96" font-size="11" fill="#000000" data-role="legend">Offering</text>
+</g>
+</g>
+<g transform="translate(20 73.39)"><g><!--The Delta serves Idea-stage founders (both ways)--><g data-part="the-delta.idea-stage-founders"><title>The Delta serves Idea-stage founders (both ways)</title>
+<path d="M321.69 438.48L305.87 424.47M287.79 408.47L271.97 394.46" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Idea-stage founders use it to Validate ideas and build MVPs--><g data-part="idea-stage-founders.validate-ideas-and-build-mvps"><title>Idea-stage founders use it to Validate ideas and build MVPs</title>
+<path d="M249.68 359.67L249.07 350.61M248 334.61L247.24 323.24" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--The Delta serves Teams of 2–12 (both ways)--><g data-part="the-delta.teams-of-2-12"><title>The Delta serves Teams of 2–12 (both ways)</title>
+<path d="M350.56 437.34L361.5 408.85M367.65 392.85L378.59 364.36" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Teams of 2–12 use it to Work in furnished private offices--><g data-part="teams-of-2-12.work-in-furnished-private-offices"><title>Teams of 2–12 use it to Work in furnished private offices</title>
+<path d="M384.06 328.44L382.84 319.41M380.66 303.41L379.12 292.05" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--The Delta serves Scaling teams of 12+ (both ways)--><g data-part="the-delta.scaling-teams-of-12"><title>The Delta serves Scaling teams of 12+ (both ways)</title>
+<path d="M305.46 443.8L246.34 422.55M208.34 408.89L149.22 387.65" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Scaling teams of 12+ use it to Expand into custom campus offices--><g data-part="scaling-teams-of-12.expand-into-custom-campus-offices"><title>Scaling teams of 12+ use it to Expand into custom campus offices</title>
+<path d="M94.97 354.23L84.02 323.88M78.25 307.88L68.73 281.49" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--The Delta serves Mission-driven operators (both ways)--><g data-part="the-delta.mission-driven-operators"><title>The Delta serves Mission-driven operators (both ways)</title>
+<path d="M363.83 438.45L426.8 381.85M444.61 365.85L507.58 309.25" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Mission-driven operators match via The Delta Talent Network--><g data-part="mission-driven-operators.the-delta-talent-network"><title>Mission-driven operators match via The Delta Talent Network</title>
+<path d="M528.47 274.45L528.26 161.22M528.24 145.22L528.04 36.2" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--The Delta serves Mentors and investors (both ways)--><g data-part="the-delta.mentors-and-investors"><title>The Delta serves Mentors and investors (both ways)</title>
+<path d="M314.78 475.55L297.52 486.77M272.91 502.77L255.65 513.99" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Mentors and investors use it to Build trust-based founder relationships--><g data-part="mentors-and-investors.build-trust-based-founder-relationships"><title>Mentors and investors use it to Build trust-based founder relationships</title>
+<path d="M213.47 548.28L198.99 564.76M184.93 580.76L173.23 594.07" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--The Delta has customers Named customers--><g data-part="the-delta.named-customers"><title>The Delta has customers Named customers</title>
+<path d="M355.61 473.26L360.74 479.72M373.44 495.72L380.33 504.4" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Named customers — Handly--><g data-part="named-customers.handly"><title>Named customers — Handly</title>
+<path d="M451.14 528.4L509.33 533.33" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Named customers — Attuned--><g data-part="named-customers.attuned"><title>Named customers — Attuned</title>
+<path d="M385.42 539.69L359.56 580.18" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Named customers — HalloTheo--><g data-part="named-customers.hallotheo"><title>Named customers — HalloTheo</title>
+<path d="M408.53 539.69L433.44 570.6" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g></g><!--The Delta, Hub--><g data-part="the-delta"><title>The Delta, Hub</title><rect x="309.41" y="441.26" width="67" height="32" fill="#ebebeb" stroke="#000000" stroke-width="1.5"/><text x="342.91" y="461.22" font-size="11" fill="#000000" text-anchor="middle" data-role="label">The Delta</text></g><!--Idea-stage founders, Audience--><g data-part="idea-stage-founders"><title>Idea-stage founders, Audience</title><rect x="190.75" y="359.67" width="120" height="32" fill="#d9d9d9" stroke="#000000" stroke-width="1.5"/><text x="250.75" y="379.64" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Idea-stage founders</text></g><!--Validate ideas and build MVPs, Purpose--><g data-part="validate-ideas-and-build-mvps"><title>Validate ideas and build MVPs, Purpose</title><rect x="196.92" y="273.05" width="97" height="46" fill="#a6a6a6" stroke="#000000" stroke-width="1.5"/><text x="245.42" y="293.01" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Validate ideas</text><text x="245.42" y="307.01" font-size="11" fill="#000000" text-anchor="middle" data-role="label">and build MVPs</text></g><!--Teams of 2–12, Audience--><g data-part="teams-of-2-12"><title>Teams of 2–12, Audience</title><rect x="338.74" y="328.44" width="95" height="32" fill="#d9d9d9" stroke="#000000" stroke-width="1.5"/><text x="386.24" y="348.4" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Teams of 2–12</text></g><!--Work in furnished private offices, Purpose--><g data-part="work-in-furnished-private-offices"><title>Work in furnished private offices, Purpose</title><rect x="321.92" y="241.88" width="107" height="46" fill="#a6a6a6" stroke="#000000" stroke-width="1.5"/><text x="375.42" y="261.85" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Work in furnished</text><text x="375.42" y="275.85" font-size="11" fill="#000000" text-anchor="middle" data-role="label">private offices</text></g><!--Scaling teams of 12+, Audience--><g data-part="scaling-teams-of-12"><title>Scaling teams of 12+, Audience</title><rect x="38.75" y="354.23" width="124" height="32" fill="#d9d9d9" stroke="#000000" stroke-width="1.5"/><text x="100.75" y="374.19" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Scaling teams of 12+</text></g><!--Expand into custom campus offices, Purpose--><g data-part="expand-into-custom-campus-offices"><title>Expand into custom campus offices, Purpose</title><rect x="0" y="231.54" width="118" height="46" fill="#a6a6a6" stroke="#000000" stroke-width="1.5"/><text x="59" y="251.51" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Expand into custom</text><text x="59" y="265.51" font-size="11" fill="#000000" text-anchor="middle" data-role="label">campus offices</text></g><!--Mission-driven operators, Audience--><g data-part="mission-driven-operators"><title>Mission-driven operators, Audience</title><rect x="457" y="274.45" width="143" height="32" fill="#d9d9d9" stroke="#000000" stroke-width="1.5"/><text x="528.5" y="294.41" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Mission-driven operators</text></g><!--The Delta Talent Network, Offering--><g data-part="the-delta-talent-network"><title>The Delta Talent Network, Offering</title><rect x="456" y="0" width="144" height="32" fill="#595959" stroke="#000000" stroke-width="1.5"/><text x="528" y="19.97" font-size="11" fill="#ffffff" text-anchor="middle" data-role="label">The Delta Talent Network</text></g><!--Mentors and investors, Audience--><g data-part="mentors-and-investors"><title>Mentors and investors, Audience</title><rect x="162.53" y="516.28" width="130" height="32" fill="#d9d9d9" stroke="#000000" stroke-width="1.5"/><text x="227.53" y="536.25" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Mentors and investors</text></g><!--Build trust-based founder relationships, Purpose--><g data-part="build-trust-based-founder-relationships"><title>Build trust-based founder relationships, Purpose</title><rect x="88.24" y="597.23" width="124" height="46" fill="#a6a6a6" stroke="#000000" stroke-width="1.5"/><text x="150.24" y="617.19" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Build trust-based</text><text x="150.24" y="631.19" font-size="11" fill="#000000" text-anchor="middle" data-role="label">founder relationships</text></g><!--Named customers, Customers--><g data-part="named-customers"><title>Named customers, Customers</title><rect x="340.14" y="507.69" width="111" height="32" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="395.64" y="527.66" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Named customers</text></g><!--Handly, Customers--><g data-part="handly"><title>Handly, Customers</title><rect x="509.33" y="519.67" width="55" height="32" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="536.83" y="539.63" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Handly</text></g><!--Attuned, Customers--><g data-part="attuned"><title>Attuned, Customers</title><rect x="318.84" y="580.18" width="61" height="32" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="349.34" y="600.15" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Attuned</text></g><!--HalloTheo, Customers--><g data-part="hallotheo"><title>HalloTheo, Customers</title><rect x="411.33" y="570.6" width="70" height="32" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="446.33" y="590.56" font-size="11" fill="#000000" text-anchor="middle" data-role="label">HalloTheo</text></g><!--The Delta serves Idea-stage founders (both ways)--><g data-part="the-delta.idea-stage-founders"><title>The Delta serves Idea-stage founders (both ways)</title>
+<path d="M268.82 391.67L275.89 394.25L272.24 398.37Z" fill="#000000"/>
+<path d="M324.84 441.26L317.77 438.68L321.42 434.56Z" fill="#000000"/>
+</g><!--Idea-stage founders use it to Validate ideas and build MVPs--><g data-part="idea-stage-founders.validate-ideas-and-build-mvps"><title>Idea-stage founders use it to Validate ideas and build MVPs</title>
+<path d="M246.96 319.05L250.17 325.85L244.69 326.22Z" fill="#000000"/>
+</g><!--The Delta serves Teams of 2–12 (both ways)--><g data-part="the-delta.teams-of-2-12"><title>The Delta serves Teams of 2–12 (both ways)</title>
+<path d="M380.1 360.44L380.15 367.96L375.02 365.99Z" fill="#000000"/>
+<path d="M349.06 441.26L349 433.74L354.13 435.71Z" fill="#000000"/>
+</g><!--Teams of 2–12 use it to Work in furnished private offices--><g data-part="teams-of-2-12.work-in-furnished-private-offices"><title>Teams of 2–12 use it to Work in furnished private offices</title>
+<path d="M378.55 287.88L382.22 294.45L376.77 295.19Z" fill="#000000"/>
+</g><!--The Delta serves Scaling teams of 12+ (both ways)--><g data-part="the-delta.scaling-teams-of-12"><title>The Delta serves Scaling teams of 12+ (both ways)</title>
+<path d="M145.27 386.23L152.78 386L150.92 391.18Z" fill="#000000"/>
+<path d="M309.41 445.22L301.89 445.44L303.75 440.26Z" fill="#000000"/>
+</g><!--Scaling teams of 12+ use it to Expand into custom campus offices--><g data-part="scaling-teams-of-12.expand-into-custom-campus-offices"><title>Scaling teams of 12+ use it to Expand into custom campus offices</title>
+<path d="M67.3 277.54L72.26 283.19L67.09 285.06Z" fill="#000000"/>
+</g><!--The Delta serves Mission-driven operators (both ways)--><g data-part="the-delta.mission-driven-operators"><title>The Delta serves Mission-driven operators (both ways)</title>
+<path d="M510.7 306.45L507.33 313.17L503.65 309.08Z" fill="#000000"/>
+<path d="M360.71 441.26L364.08 434.53L367.76 438.63Z" fill="#000000"/>
+</g><!--Mission-driven operators match via The Delta Talent Network--><g data-part="mission-driven-operators.the-delta-talent-network"><title>Mission-driven operators match via The Delta Talent Network</title>
+<path d="M528.03 32L530.79 38.99L525.29 39Z" fill="#000000"/>
+</g><!--The Delta serves Mentors and investors (both ways)--><g data-part="the-delta.mentors-and-investors"><title>The Delta serves Mentors and investors (both ways)</title>
+<path d="M252.13 516.28L256.5 510.16L259.5 514.77Z" fill="#000000"/>
+<path d="M318.3 473.26L313.93 479.38L310.94 474.77Z" fill="#000000"/>
+</g><!--Mentors and investors use it to Build trust-based founder relationships--><g data-part="mentors-and-investors.build-trust-based-founder-relationships"><title>Mentors and investors use it to Build trust-based founder relationships</title>
+<path d="M170.46 597.23L173.01 590.15L177.14 593.78Z" fill="#000000"/>
+</g><!--The Delta has customers Named customers--><g data-part="the-delta.named-customers"><title>The Delta has customers Named customers</title>
+<path d="M382.94 507.69L376.43 503.92L380.74 500.5Z" fill="#000000"/>
+</g><!--The Delta serves Idea-stage founders (both ways)--><g data-part="the-delta.idea-stage-founders" data-role="label"><title>The Delta serves Idea-stage founders (both ways)</title>
+<text x="296.83" y="420.43" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">serves</text>
+</g><!--Idea-stage founders use it to Validate ideas and build MVPs--><g data-part="idea-stage-founders.validate-ideas-and-build-mvps" data-role="label"><title>Idea-stage founders use it to Validate ideas and build MVPs</title>
+<text x="248.54" y="346.58" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use it to</text>
+</g><!--The Delta serves Teams of 2–12 (both ways)--><g data-part="the-delta.teams-of-2-12" data-role="label"><title>The Delta serves Teams of 2–12 (both ways)</title>
+<text x="364.58" y="404.81" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">serves</text>
+</g><!--Teams of 2–12 use it to Work in furnished private offices--><g data-part="teams-of-2-12.work-in-furnished-private-offices" data-role="label"><title>Teams of 2–12 use it to Work in furnished private offices</title>
+<text x="381.75" y="315.37" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use it to</text>
+</g><!--The Delta serves Scaling teams of 12+ (both ways)--><g data-part="the-delta.scaling-teams-of-12" data-role="label"><title>The Delta serves Scaling teams of 12+ (both ways)</title>
+<text x="227.34" y="419.69" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">serves</text>
+</g><!--Scaling teams of 12+ use it to Expand into custom campus offices--><g data-part="scaling-teams-of-12.expand-into-custom-campus-offices" data-role="label"><title>Scaling teams of 12+ use it to Expand into custom campus offices</title>
+<text x="81.14" y="319.85" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use it to</text>
+</g><!--The Delta serves Mission-driven operators (both ways)--><g data-part="the-delta.mission-driven-operators" data-role="label"><title>The Delta serves Mission-driven operators (both ways)</title>
+<text x="435.71" y="377.82" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">serves</text>
+</g><!--Mission-driven operators match via The Delta Talent Network--><g data-part="mission-driven-operators.the-delta-talent-network" data-role="label"><title>Mission-driven operators match via The Delta Talent Network</title>
+<text x="528.25" y="157.19" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">match via</text>
+</g><!--The Delta serves Mentors and investors (both ways)--><g data-part="the-delta.mentors-and-investors" data-role="label"><title>The Delta serves Mentors and investors (both ways)</title>
+<text x="285.22" y="498.74" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">serves</text>
+</g><!--Mentors and investors use it to Build trust-based founder relationships--><g data-part="mentors-and-investors.build-trust-based-founder-relationships" data-role="label"><title>Mentors and investors use it to Build trust-based founder relationships</title>
+<text x="191.96" y="576.72" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use it to</text>
+</g><!--The Delta has customers Named customers--><g data-part="the-delta.named-customers" data-role="label"><title>The Delta has customers Named customers</title>
+<text x="367.09" y="491.69" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">has customers</text>
+</g></g>
+</svg>

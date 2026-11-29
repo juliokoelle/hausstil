@@ -1,0 +1,435 @@
+{
+  "identity": {
+    "slug": "code",
+    "name": "CODE University of Applied Sciences",
+    "oneLine": "Private Berlin university of applied sciences for tomorrow's software engineers, digital designers, and entrepreneurs.",
+    "audience": "Ambitious prospective Bachelor's and Master's students seeking curiosity-driven, project-based education in software engineering, digital design, and entrepreneurship, alongside Berlin tech and corporate partners.",
+    "sourceUrl": "https://code.berlin/",
+    "extends": null
+  },
+  "tokens": {
+    "colors": [
+      {
+        "hex": "#c9fe6e",
+        "name": "Volt Lime",
+        "role": "primary",
+        "usage": "Primary call-to-action button backgrounds (Start your application, Learn more), accent borders, and active interactive controls.",
+        "source": "site"
+      },
+      {
+        "hex": "#8170ef",
+        "name": "Orchid Violet",
+        "role": "accent",
+        "usage": "Secondary brand accent for highlighted feature backgrounds and visual emphasis blocks.",
+        "source": "site"
+      },
+      {
+        "hex": "#ffffff",
+        "name": "Pure White",
+        "role": "background",
+        "usage": "Default light page canvas, elevated card surfaces, and emphatic text on dark sections.",
+        "source": "site"
+      },
+      {
+        "hex": "#f4f4f4",
+        "name": "Chalk Grey",
+        "role": "surface",
+        "usage": "De-elevated light surfaces, secondary section backgrounds, subtle structural dividers, and normal body text on dark surfaces.",
+        "source": "site"
+      },
+      {
+        "hex": "#111111",
+        "name": "Carbon Black",
+        "role": "secondary",
+        "usage": "Default dark section backgrounds, translucent dark overlays at 80% opacity, and emphatic dark icons and text.",
+        "source": "site"
+      },
+      {
+        "hex": "#444444",
+        "name": "Graphite Ink",
+        "role": "text",
+        "usage": "Primary body copy on light backgrounds across editorial paragraphs and program descriptions.",
+        "source": "site"
+      },
+      {
+        "hex": "#787878",
+        "name": "Muted Slate",
+        "role": "muted",
+        "usage": "De-emphasized text, secondary labels, and muted UI icons on light surfaces.",
+        "source": "site"
+      },
+      {
+        "hex": "#c6c6c6",
+        "name": "Hairline Grey",
+        "role": "border",
+        "usage": "Standard 1px structural borders, list dividers, and de-emphasized icons on dark surfaces.",
+        "source": "site"
+      }
+    ],
+    "typography": {
+      "families": [
+        {
+          "name": "DM Sans Variable",
+          "role": "display",
+          "fallback": "ui-sans-serif, system-ui, -apple-system, Roboto, Arial, sans-serif"
+        },
+        {
+          "name": "DM Mono",
+          "role": "mono",
+          "fallback": "ui-monospace, monospace"
+        }
+      ],
+      "scale": [
+        {
+          "name": "h1",
+          "sizePx": 96,
+          "weight": 300,
+          "lineHeight": 1.1,
+          "letterSpacing": "-2.4px"
+        },
+        {
+          "name": "h2",
+          "sizePx": 54,
+          "weight": 400,
+          "lineHeight": 1.2,
+          "letterSpacing": "-1.08px"
+        },
+        {
+          "name": "h3",
+          "sizePx": 54,
+          "weight": 400,
+          "lineHeight": 1.2,
+          "letterSpacing": "-1.08px"
+        },
+        {
+          "name": "body",
+          "sizePx": 18,
+          "weight": 400,
+          "lineHeight": 1.5,
+          "letterSpacing": "0px"
+        },
+        {
+          "name": "small",
+          "sizePx": 16,
+          "weight": 400,
+          "lineHeight": 1.5,
+          "letterSpacing": "0px"
+        },
+        {
+          "name": "caption",
+          "sizePx": 12,
+          "weight": 500,
+          "lineHeight": 1,
+          "letterSpacing": "0px"
+        }
+      ]
+    },
+    "spacing": {
+      "basePx": 4,
+      "scale": [
+        4,
+        8,
+        12,
+        16,
+        20,
+        40,
+        64,
+        80,
+        100,
+        128
+      ]
+    },
+    "radii": {
+      "smallPx": 2,
+      "mediumPx": 4,
+      "largePx": 4,
+      "pill": true
+    },
+    "gradients": [],
+    "material": {
+      "glass": false,
+      "grain": false
+    },
+    "motion": {
+      "easing": [
+        {
+          "name": "default",
+          "value": "ease-in-out"
+        },
+        {
+          "name": "standard",
+          "value": "cubic-bezier(0.4, 0, 0.2, 1)"
+        },
+        {
+          "name": "spring",
+          "value": "cubic-bezier(0.34, 1.56, 0.64, 1)"
+        }
+      ],
+      "durationsMs": [
+        {
+          "name": "fast",
+          "ms": 200
+        },
+        {
+          "name": "normal",
+          "ms": 300
+        },
+        {
+          "name": "slow",
+          "ms": 600
+        }
+      ],
+      "principle": "Layout and section transitions move with a deliberate 600ms ease-in-out cadence, paired with brisk 200-300ms standard easing for responsive control states."
+    }
+  },
+  "assets": {
+    "logos": [],
+    "mascot": {
+      "name": "Karo",
+      "personality": "Curious, structured, and always ready to pair up and turn an open question into something that works.",
+      "images": [
+        {
+          "expression": "main",
+          "path": "brand/mascot/candidates/r1-1.png"
+        }
+      ]
+    },
+    "imagery": [
+      "Use authentic, candid documentary photography and video of real students and collaborative Berlin campus spaces rather than staged corporate stock photos.",
+      "Crop photos and video embeds with sharp 0px corners (--video-border-radius: 0px) and optionally back hero media with flat geometric accent color blocks.",
+      "Pair degree programs with CODE's custom geometric Neoform SVGs (/icons/neoforms/) and learning-concept pillars with crisp line-art editorial icons (/icons/detailed/) rather than generic icon packs."
+    ]
+  },
+  "voice": {
+    "traits": [
+      "ambitious",
+      "curious",
+      "pragmatic",
+      "collaborative",
+      "forward-looking"
+    ],
+    "do": [
+      "Address prospective students directly in the second person as digital pioneers, builders, and peers.",
+      "Ground aspirational statements in tangible proof: project-based learning, mentors, Berlin's tech ecosystem, and 50+ industry partners.",
+      "State academic credentials clearly alongside practical outcomes (B.Sc., B.A., M.Sc., M.A., MBA, including accreditation status where relevant).",
+      "Keep CTAs and navigation labels concise, literal, and action-driven (Start your application, Get a campus tour, Events calendar)."
+    ],
+    "dont": [
+      "Do not use stiff, bureaucratic, or traditional lecture-hall academic phrasing.",
+      "Do not rely on vague startup buzzwords without tying them to concrete learning methods or student projects.",
+      "Do not bury degree paths or actions in dense walls of copy; maintain tight editorial headlines and scannable blocks.",
+      "Do not carry social-media emoji styling (such as meta-description checkmarks) into core on-page headlines or editorial copy."
+    ],
+    "examples": [
+      "The university for the digital pioneers of tomorrow",
+      "We empower students with self-directed learning guided by professors as mentors.",
+      "At CODE, you’re not just a student; you’re a digital pioneer, crafting the future with each project.",
+      "Are you ready to rethink education, follow your curiosity and work together with an international student community on meaningful, innovative and real projects?"
+    ]
+  },
+  "rules": [
+    {
+      "id": "r1",
+      "area": "color",
+      "text": "Build light layouts on #ffffff backgrounds with #f4f4f4 de-elevated surfaces, and reserve #111111 for high-contrast dark sections.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r2",
+      "area": "color",
+      "text": "Use #c9fe6e strictly as a high-salience interactive accent for primary CTA fills, active toggles, and accent borders—never for body copy.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r3",
+      "area": "color",
+      "text": "Set body copy on light backgrounds in #444444, muted metadata in #787878, and standard structural hairline borders in #c6c6c6.",
+      "source": "extracted",
+      "confidence": 0.94,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r4",
+      "area": "color",
+      "text": "Use #8170ef only as a secondary surface or graphic accent block, keeping text legible with high-contrast #ffffff or #111111 ink.",
+      "source": "extracted",
+      "confidence": 0.85,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r5",
+      "area": "typography",
+      "text": "Set hero H1 display headlines in DM Sans Variable at 96px, weight 300, line-height 1.1, and -2.4px letter-spacing; set major section headings in DM Sans Variable at 54px, weight 400, and -1.08px letter-spacing.",
+      "source": "extracted",
+      "confidence": 0.95,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r6",
+      "area": "typography",
+      "text": "Use DM Mono for technical UI elements: 12px for buttons (weight 400 on #c9fe6e CTAs, weight 500 on transparent links) and uppercase 12px-16px for hero intro copy and degree-list rows.",
+      "source": "extracted",
+      "confidence": 0.93,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r7",
+      "area": "typography",
+      "text": "Set standard running paragraphs in DM Sans Variable at 18px (body) or 16px (small) with a 1.5 line-height, avoiding off-scale sizes like 15px or 44px.",
+      "source": "extracted",
+      "confidence": 0.88,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r8",
+      "area": "layout",
+      "text": "Keep geometry crisp and architectural: use 0px radius on transparent buttons and media frames, 2px on primary #c9fe6e CTA buttons, 4px on cards and inputs, and 9999px only on pills or toggles.",
+      "source": "extracted",
+      "confidence": 0.92,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r9",
+      "area": "layout",
+      "text": "Structure desktop grids within an 87.5rem (1400px) main container (1920px max page width) with a 128px header, 64px horizontal section padding, 100px vertical section padding, and 40px block gaps.",
+      "source": "extracted",
+      "confidence": 0.9,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r10",
+      "area": "layout",
+      "text": "Pad both filled #c9fe6e CTA buttons and transparent DM Mono action links uniformly at 10px 12px 10px 14px.",
+      "source": "extracted",
+      "confidence": 0.92,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r11",
+      "area": "motion",
+      "text": "Use 600ms ease-in-out as the primary transition for layout and reveal changes, and 200ms-300ms cubic-bezier(0.4, 0, 0.2, 1) for interactive hover and focus states.",
+      "source": "extracted",
+      "confidence": 0.9,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r12",
+      "area": "logo",
+      "text": "Place the dark C<>DE wordmark (/code-university-of-applied-sciences.svg) on #ffffff and #f4f4f4 surfaces, and switch to the light wordmark (/code-university-of-applied-sciences-dark.svg) on #111111 surfaces.",
+      "source": "extracted",
+      "confidence": 0.92,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r13",
+      "area": "imagery",
+      "text": "Pair candid, zero-radius campus photography with CODE's custom geometric Neoform SVGs for study programs and flat accent color blocks for visual contrast.",
+      "source": "extracted",
+      "confidence": 0.8,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r14",
+      "area": "voice",
+      "text": "Lead with active action verbs, direct second-person address, and confident outcomes.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r15",
+      "area": "layout",
+      "text": "Include exactly 3 concise factual bullet points (<= 8 words each) with <= 20px internal padding.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r16",
+      "area": "layout",
+      "text": "Apply border-radius: 0px to the card container and 2px to the CTA button.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r17",
+      "area": "color",
+      "text": "Set card background to #FFFFFF, text to #111111, 1px #E5E5E5 border, and apply brand color only to the CTA button.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    }
+  ],
+  "examples": [],
+  "audit": [
+    {
+      "kind": "intentional",
+      "area": "color",
+      "finding": "Near-white surfaces intentionally separate default and de-elevated layers without relying on heavy drop shadows.",
+      "evidence": "Color cluster #ffffff (0.640 combined weight; 54.4% background) and #f4f4f4 (0.530 combined weight; 22.0% background) corresponds directly to --static-background-color-light-default and --dynamic-background-deelevated.",
+      "suggestion": "Keep this two-tone light neutral pair for elevated cards versus recessed containers and degree-list headers."
+    },
+    {
+      "kind": "drift",
+      "area": "color",
+      "finding": "Near-black styling splits between pure black and carbon black, while legacy and third-party cool greys coexist with CODE's pure neutral scale.",
+      "evidence": "Color cluster #000000 (0.251 combined weight across links, button text, and --black) overlaps with #111111 (0.132 background, 0.044 translucent #111111cc, --static-background-color-dark-default); CSS variables also mix achromatic --color-tokens-neutral-* values with cool-tinted --tokens-grey-grey-100 (#f5f6f7) through grey-800 (#2c3034) and HubSpot #fff3f2.",
+      "suggestion": "Consolidate #000000 links, borders, and button text onto #111111 and deprecate the cool --tokens-grey-* tokens in favor of CODE's achromatic neutral palette."
+    },
+    {
+      "kind": "drift",
+      "area": "layout",
+      "finding": "Small corner radii drift across near-identical 3px, 4px, and 5px values.",
+      "evidence": "Measured radii include 4px (63.8% weight, --hs-border-radius-md) alongside 5px (23.2% weight) and --hs-border-radius-sm: 3px, in addition to intentional 2px CTA buttons (7.2%) and 9999px pills (5.8%).",
+      "suggestion": "Normalize all 3px and 5px elements to 4px so the radius scale stays strictly 0px, 2px, 4px, and 9999px."
+    },
+    {
+      "kind": "conflict",
+      "area": "typography",
+      "finding": "H2 and H3 share identical large display dimensions, while low-frequency off-scale font sizes dilute typographic consistency.",
+      "evidence": "Measured h2 and h3 both render at 54px, weight 400, -1.08px letter-spacing despite --typography-font-size-heading-l: 24px existing in CSS; measured fontSizes also contain minor outliers at 15px (0.6%) and 44px (0.7%).",
+      "suggestion": "Step h3 down to a distinct intermediate heading size (such as 24px or 28px) and snap 15px and 44px outliers to 16px and 40px."
+    },
+    {
+      "kind": "conflict",
+      "area": "general",
+      "finding": "The Usercentrics consent overlay blocks the above-the-fold hero with unbranded third-party styling.",
+      "evidence": "In the 1440x900 screenshot, the consent modal renders default royal-blue text links (Privacy Policy, Legal Notice, More Information), generic sans-serif typography, and pure #000000 action buttons, matching CODE's system only on the #c9fe6e toggle fill.",
+      "suggestion": "Apply CODE's DM Sans Variable and DM Mono fonts, #111111 links, #c9fe6e primary Accept button, and 2px/4px radii to the consent banner theme."
+    }
+  ],
+  "taste": [
+    {
+      "axis": "tone",
+      "choice": "b",
+      "label": "Bold",
+      "rule": "Lead with active action verbs, direct second-person address, and confident outcomes."
+    },
+    {
+      "axis": "density",
+      "choice": "b",
+      "label": "Dense",
+      "rule": "Include exactly 3 concise factual bullet points (<= 8 words each) with <= 20px internal padding."
+    },
+    {
+      "axis": "shape",
+      "choice": "b",
+      "label": "Crisp",
+      "rule": "Apply border-radius: 0px to the card container and 2px to the CTA button."
+    },
+    {
+      "axis": "color",
+      "choice": "a",
+      "label": "Restrained",
+      "rule": "Set card background to #FFFFFF, text to #111111, 1px #E5E5E5 border, and apply brand color only to the CTA button."
+    }
+  ],
+  "version": "1.0",
+  "parentVersion": null,
+  "createdAt": "2026-11-29T07:33:01.869Z"
+}

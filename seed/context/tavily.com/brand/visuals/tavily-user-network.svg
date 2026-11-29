@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 595" width="640" height="595" role="img" aria-labelledby="dvfdf952-t dvfdf952-d" font-family="'Suisse Intl', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dvfdf952-t">Who uses Tavily and for what</title>
+<desc id="dvfdf952-d">Network diagram: Who uses Tavily and for what. 10 nodes, 9 links, 3 groups. Developers use Tavily; Analysts use Tavily; Researchers use Tavily; Enterprise AI teams use Tavily; Rox is a named customer of Tavily; Cohere is a named customer of Tavily; Groq is a named customer of Tavily; MongoDB is a named customer of Tavily; Writer is a named customer of Tavily.</desc>
+<rect width="640" height="595" fill="#fffcf6" data-role="background"/>
+<!--Title--><g data-part="title" data-role="title"><title>Title</title>
+<text x="320" y="31.4" font-size="15" font-weight="500" fill="#3c3a39" text-anchor="middle" data-role="title">Who uses Tavily and for what</text>
+</g>
+<!--Legend--><g data-part="legend" data-role="legend"><title>Legend</title>
+<!--Legend: Platform--><g data-part="group-platform" data-role="legend"><title>Legend: Platform</title>
+<rect x="196.69" y="49.5" width="9" height="9" fill="#ece9e3" stroke="#3c3a39" stroke-width="1"/>
+<text x="211.19" y="57.96" font-size="11" fill="#3c3a39" data-role="legend">Platform</text>
+</g>
+<!--Legend: Audience--><g data-part="group-audience" data-role="legend"><title>Legend: Audience</title>
+<rect x="267.86" y="49.5" width="9" height="9" fill="#e2dfda" stroke="#3c3a39" stroke-width="1"/>
+<text x="282.36" y="57.96" font-size="11" fill="#3c3a39" data-role="legend">Audience</text>
+</g>
+<!--Legend: Named customer--><g data-part="group-named-customer" data-role="legend"><title>Legend: Named customer</title>
+<rect x="343.8" y="49.5" width="9" height="9" fill="#bbb8b4" stroke="#3c3a39" stroke-width="1"/>
+<text x="358.3" y="57.96" font-size="11" fill="#3c3a39" data-role="legend">Named customer</text>
+</g>
+</g>
+<g transform="translate(20 73.18)"><g><!--Developers use Tavily--><g data-part="developers.tavily"><title>Developers use Tavily</title>
+<path d="M417.36 141.79L389.73 171.39M374.79 187.39L350.02 213.91" fill="none" stroke="#3c3a39" stroke-width="1.5"/>
+</g><!--Analysts use Tavily--><g data-part="analysts.tavily"><title>Analysts use Tavily</title>
+<path d="M210.21 211.34L247.22 217.9M271.22 222.16L304.09 227.99" fill="none" stroke="#3c3a39" stroke-width="1.5"/>
+</g><!--Researchers use Tavily--><g data-part="researchers.tavily"><title>Researchers use Tavily</title>
+<path d="M135 302.71L209.61 276.33M233.61 267.85L304.26 242.87" fill="none" stroke="#3c3a39" stroke-width="1.5"/>
+</g><!--Enterprise AI teams use Tavily--><g data-part="enterprise-ai-teams.tavily"><title>Enterprise AI teams use Tavily</title>
+<path d="M238.1 442.65L277.98 353.82M285.16 337.82L323.32 252.82" fill="none" stroke="#3c3a39" stroke-width="1.5"/>
+</g><!--Rox is a named customer of Tavily--><g data-part="rox.tavily"><title>Rox is a named customer of Tavily</title>
+<path d="M333.14 350.68L333.05 338.74M332.82 309.74L332.38 253.18" fill="none" stroke="#3c3a39" stroke-width="1.5"/>
+</g><!--Cohere is a named customer of Tavily--><g data-part="cohere.tavily"><title>Cohere is a named customer of Tavily</title>
+<path d="M431.63 380.71L411.25 350.42M391.74 321.42L345.33 252.47" fill="none" stroke="#3c3a39" stroke-width="1.5"/>
+</g><!--Groq is a named customer of Tavily--><g data-part="groq.tavily"><title>Groq is a named customer of Tavily</title>
+<path d="M189.46 32L244.86 109.99M265.46 138.99L318.43 213.56" fill="none" stroke="#3c3a39" stroke-width="1.5"/>
+</g><!--MongoDB is a named customer of Tavily--><g data-part="mongodb.tavily"><title>MongoDB is a named customer of Tavily</title>
+<path d="M530 232.48L476.11 232.62M410.11 232.79L360.42 232.91" fill="none" stroke="#3c3a39" stroke-width="1.5"/>
+</g><!--Writer is a named customer of Tavily--><g data-part="writer.tavily"><title>Writer is a named customer of Tavily</title>
+<path d="M307.51 107.86L328.25 212.86" fill="none" stroke="#3c3a39" stroke-width="1.5"/>
+</g></g><!--Tavily, Platform--><g data-part="tavily"><title>Tavily, Platform</title><rect x="308.22" y="216.98" width="48" height="32" fill="#81b09a" stroke="#3c3a39" stroke-width="1.5"/><text x="332.22" y="236.95" font-size="11" fill="#3c3a39" text-anchor="middle" data-role="label">Tavily</text></g><!--Developers (Integrate live search via SDKs), Audience--><g data-part="developers"><title>Developers (Integrate live search via SDKs), Audience</title><rect x="395.89" y="82.79" width="98" height="59" fill="#e2dfda" stroke="#3c3a39" stroke-width="1.5"/><text x="444.89" y="103.25" font-size="11" fill="#3c3a39" text-anchor="middle" data-role="label">Developers</text><text x="444.89" y="116.25" font-size="11" fill="#3c3a39" text-anchor="middle" data-role="caption">Integrate live</text><text x="444.89" y="129.25" font-size="11" fill="#3c3a39" text-anchor="middle" data-role="caption">search via SDKs</text></g><!--Analysts (Run rapid account and company research), Audience--><g data-part="analysts"><title>Analysts (Run rapid account and company research), Audience</title><rect x="78.21" y="170.13" width="132" height="59" fill="#e2dfda" stroke="#3c3a39" stroke-width="1.5"/><text x="144.21" y="190.59" font-size="11" fill="#3c3a39" text-anchor="middle" data-role="label">Analysts</text><text x="144.21" y="203.59" font-size="11" fill="#3c3a39" text-anchor="middle" data-role="caption">Run rapid account and</text><text x="144.21" y="216.59" font-size="11" fill="#3c3a39" text-anchor="middle" data-role="caption">company research</text></g><!--Researchers (Gather cited web intelligence on demand), Audience--><g data-part="researchers"><title>Researchers (Gather cited web intelligence on demand), Audience</title><rect x="0" y="297.08" width="135" height="59" fill="#e2dfda" stroke="#3c3a39" stroke-width="1.5"/><text x="67.5" y="317.54" font-size="11" fill="#3c3a39" text-anchor="middle" data-role="label">Researchers</text><text x="67.5" y="330.54" font-size="11" fill="#3c3a39" text-anchor="middle" data-role="caption">Gather cited web</text><text x="67.5" y="343.54" font-size="11" fill="#3c3a39" text-anchor="middle" data-role="caption">intelligence on demand</text></g><!--Enterprise AI teams (Ground agents with verified web data), Audience--><g data-part="enterprise-ai-teams"><title>Enterprise AI teams (Ground agents with verified web data), Audience</title><rect x="166.36" y="442.65" width="117" height="59" fill="#e2dfda" stroke="#3c3a39" stroke-width="1.5"/><text x="224.86" y="463.11" font-size="11" fill="#3c3a39" text-anchor="middle" data-role="label">Enterprise AI teams</text><text x="224.86" y="476.11" font-size="11" fill="#3c3a39" text-anchor="middle" data-role="caption">Ground agents with</text><text x="224.86" y="489.11" font-size="11" fill="#3c3a39" text-anchor="middle" data-role="caption">verified web data</text></g><!--Rox, Named customer--><g data-part="rox"><title>Rox, Named customer</title><rect x="309.26" y="350.68" width="48" height="32" fill="#bbb8b4" stroke="#3c3a39" stroke-width="1.5"/><text x="333.26" y="370.64" font-size="11" fill="#3c3a39" text-anchor="middle" data-role="label">Rox</text></g><!--Cohere, Named customer--><g data-part="cohere"><title>Cohere, Named customer</title><rect x="413.9" y="380.71" width="57" height="32" fill="#bbb8b4" stroke="#3c3a39" stroke-width="1.5"/><text x="442.4" y="400.68" font-size="11" fill="#3c3a39" text-anchor="middle" data-role="label">Cohere</text></g><!--Groq, Named customer--><g data-part="groq"><title>Groq, Named customer</title><rect x="154.1" y="0" width="48" height="32" fill="#bbb8b4" stroke="#3c3a39" stroke-width="1.5"/><text x="178.1" y="19.97" font-size="11" fill="#3c3a39" text-anchor="middle" data-role="label">Groq</text></g><!--MongoDB, Named customer--><g data-part="mongodb"><title>MongoDB, Named customer</title><rect x="530" y="216.4" width="70" height="32" fill="#bbb8b4" stroke="#3c3a39" stroke-width="1.5"/><text x="565" y="236.36" font-size="11" fill="#3c3a39" text-anchor="middle" data-role="label">MongoDB</text></g><!--Writer, Named customer--><g data-part="writer"><title>Writer, Named customer</title><rect x="278.85" y="75.86" width="51" height="32" fill="#bbb8b4" stroke="#3c3a39" stroke-width="1.5"/><text x="304.35" y="95.82" font-size="11" fill="#3c3a39" text-anchor="middle" data-role="label">Writer</text></g><!--Developers use Tavily--><g data-part="developers.tavily"><title>Developers use Tavily</title>
+<path d="M347.16 216.98L349.93 209.99L353.95 213.74Z" fill="#3c3a39"/>
+</g><!--Analysts use Tavily--><g data-part="analysts.tavily"><title>Analysts use Tavily</title>
+<path d="M308.22 228.73L300.85 230.21L301.81 224.8Z" fill="#3c3a39"/>
+</g><!--Researchers use Tavily--><g data-part="researchers.tavily"><title>Researchers use Tavily</title>
+<path d="M308.22 241.47L302.54 246.4L300.71 241.21Z" fill="#3c3a39"/>
+</g><!--Enterprise AI teams use Tavily--><g data-part="enterprise-ai-teams.tavily"><title>Enterprise AI teams use Tavily</title>
+<path d="M325.04 248.98L324.68 256.5L319.66 254.24Z" fill="#3c3a39"/>
+</g><!--Rox is a named customer of Tavily--><g data-part="rox.tavily"><title>Rox is a named customer of Tavily</title>
+<path d="M332.35 248.98L335.15 255.96L329.65 256.01Z" fill="#3c3a39"/>
+</g><!--Cohere is a named customer of Tavily--><g data-part="cohere.tavily"><title>Cohere is a named customer of Tavily</title>
+<path d="M342.99 248.98L349.18 253.26L344.62 256.33Z" fill="#3c3a39"/>
+</g><!--Groq is a named customer of Tavily--><g data-part="groq.tavily"><title>Groq is a named customer of Tavily</title>
+<path d="M320.86 216.98L314.56 212.87L319.05 209.69Z" fill="#3c3a39"/>
+</g><!--MongoDB is a named customer of Tavily--><g data-part="mongodb.tavily"><title>MongoDB is a named customer of Tavily</title>
+<path d="M356.22 232.92L363.22 230.16L363.23 235.66Z" fill="#3c3a39"/>
+</g><!--Writer is a named customer of Tavily--><g data-part="writer.tavily"><title>Writer is a named customer of Tavily</title>
+<path d="M329.06 216.98L325.01 210.65L330.4 209.58Z" fill="#3c3a39"/>
+</g><!--Developers use Tavily--><g data-part="developers.tavily" data-role="label"><title>Developers use Tavily</title>
+<text x="382.26" y="183.35" font-size="11" fill="#3c3a39" text-anchor="middle" stroke="#fffcf6" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use</text>
+</g><!--Analysts use Tavily--><g data-part="analysts.tavily" data-role="label"><title>Analysts use Tavily</title>
+<text x="259.22" y="224" font-size="11" fill="#3c3a39" text-anchor="middle" stroke="#fffcf6" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use</text>
+</g><!--Researchers use Tavily--><g data-part="researchers.tavily" data-role="label"><title>Researchers use Tavily</title>
+<text x="221.61" y="276.06" font-size="11" fill="#3c3a39" text-anchor="middle" stroke="#fffcf6" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use</text>
+</g><!--Enterprise AI teams use Tavily--><g data-part="enterprise-ai-teams.tavily" data-role="label"><title>Enterprise AI teams use Tavily</title>
+<text x="281.57" y="349.78" font-size="11" fill="#3c3a39" text-anchor="middle" stroke="#fffcf6" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use</text>
+</g><!--Rox is a named customer of Tavily--><g data-part="rox.tavily" data-role="label"><title>Rox is a named customer of Tavily</title>
+<text x="332.93" y="321.7" font-size="11" fill="#3c3a39" text-anchor="middle" stroke="#fffcf6" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">is a named</text>
+<text x="332.93" y="334.7" font-size="11" fill="#3c3a39" text-anchor="middle" stroke="#fffcf6" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">customer of</text>
+</g><!--Cohere is a named customer of Tavily--><g data-part="cohere.tavily" data-role="label"><title>Cohere is a named customer of Tavily</title>
+<text x="401.49" y="333.39" font-size="11" fill="#3c3a39" text-anchor="middle" stroke="#fffcf6" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">is a named</text>
+<text x="401.49" y="346.39" font-size="11" fill="#3c3a39" text-anchor="middle" stroke="#fffcf6" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">customer of</text>
+</g><!--Groq is a named customer of Tavily--><g data-part="groq.tavily" data-role="label"><title>Groq is a named customer of Tavily</title>
+<text x="255.16" y="121.96" font-size="11" fill="#3c3a39" text-anchor="middle" stroke="#fffcf6" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">is a named</text>
+<text x="255.16" y="134.96" font-size="11" fill="#3c3a39" text-anchor="middle" stroke="#fffcf6" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">customer of</text>
+</g><!--MongoDB is a named customer of Tavily--><g data-part="mongodb.tavily" data-role="label"><title>MongoDB is a named customer of Tavily</title>
+<text x="443.11" y="230.17" font-size="11" fill="#3c3a39" text-anchor="middle" stroke="#fffcf6" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">is a named</text>
+<text x="443.11" y="243.17" font-size="11" fill="#3c3a39" text-anchor="middle" stroke="#fffcf6" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">customer of</text>
+</g><!--Writer is a named customer of Tavily--><g data-part="writer.tavily" data-role="label"><title>Writer is a named customer of Tavily</title>
+<text x="354.42" y="152.75" font-size="11" fill="#3c3a39" text-anchor="middle" stroke="#fffcf6" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">is a named</text>
+<text x="354.42" y="165.75" font-size="11" fill="#3c3a39" text-anchor="middle" stroke="#fffcf6" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">customer of</text>
+</g></g>
+</svg>

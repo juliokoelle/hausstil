@@ -1,0 +1,82 @@
+{
+  "mascot": {
+    "name": "Tilo",
+    "concept": "A soft-cornered liquid-glass triangle born directly from The Delta's interlocking delta mark.",
+    "personality": "Focused, direct, and built to turn rough ideas into generational companies without wasting a step.",
+    "why": "It turns The Delta's geometric triangle emblem into a living companion while honoring the brand's signature liquid-glass material and restrained dark palette. Its three converging sides directly mirror how the Berlin-Neukölln campus unites workspace, venture studio, and founder community into a single launchpad.",
+    "chosen": "a",
+    "options": [
+      {
+        "id": "a",
+        "name": "Tilo",
+        "concept": "A soft-cornered liquid-glass triangle born directly from The Delta's interlocking delta mark.",
+        "why": "It turns The Delta's geometric triangle emblem into a living companion while honoring the brand's signature liquid-glass material and restrained dark palette. Its three converging sides directly mirror how the Berlin-Neukölln campus unites workspace, venture studio, and founder community into a single launchpad.",
+        "personality": "Focused, direct, and built to turn rough ideas into generational companies without wasting a step.",
+        "file": "brand/mascot/candidates/r1-1.png"
+      },
+      {
+        "id": "b",
+        "name": "Bram",
+        "concept": "A compact, two-story architectural block representing The Delta's Berlin-Neukölln campus building where founders work under one roof.",
+        "why": "The Delta's entire product revolves around physical proximity—800+ members across 200+ companies sharing coworking floors, glass-walled offices, and event spaces where the next answer is one floor away. Giving the campus architecture itself a quiet, tactile presence grounds the brand in its real Berlin-Neukölln headquarters rather than abstract tech clichés.",
+        "personality": "Pragmatic, steady, and always open—the reliable operator who knows every floor and connects the right people fast.",
+        "file": "brand/mascot/candidates/r1-2.png"
+      },
+      {
+        "id": "c",
+        "name": "Kira",
+        "concept": "A composed, upright Berlin urban fox embodying the sharp, resourceful operator mindset of The Delta's founder community.",
+        "why": "Urban foxes are quiet fixtures around Berlin-Neukölln and Tempelhof—adaptable, alert, and self-reliant builders who navigate the city with calm precision. Kira translates that grounded local spirit into a bold, airy character for ambitious founders, product teams, and investors who value substance over hype.",
+        "personality": "Alert, pragmatic, and quietly ambitious—always two moves ahead and allergic to empty startup theater.",
+        "file": "brand/mascot/candidates/r1-3.png"
+      }
+    ]
+  },
+  "visuals": [
+    {
+      "id": "delta-campus-sheet",
+      "title": "The Delta Campus core offerings",
+      "kind": "sheet",
+      "request": "Product sheet diagram of The Delta Campus: the product name in the center with 4 feature callouts around it: Workspace: Desks and 75+ private offices; The Delta Studio: Originates and incubates new startups; The Delta Talent Network: Curated hiring for mission-driven builders; Events and Community: Founder talks, mentors, and investors.\n\nAccent color #e600cf for emphasis. Design system of The Delta: primary #1a182f, secondary #211e38, accent #a5008d, background #f7f7fa, cards #ffffff, secondary text #6d6891. Fonts: DM Sans for display and headings and body text, JetBrains Mono for numbers and code. Corner radius 20px, pill-shaped tags. Tone: Direct, Ambitious, Pragmatic; bold, airy, soft, restrained.",
+      "basedOn": "Company overview, products (Coworking, Private offices, The Delta Studio, The Delta Talent Network, Events & Founder Education, The Delta Network), and proof point of 75+ private offices on campus.",
+      "checkScore": 100,
+      "file": "visuals/delta-campus-sheet.svg"
+    },
+    {
+      "id": "delta-studio-flow",
+      "title": "How The Delta Studio builds startups",
+      "kind": "flow",
+      "request": "Flowchart of how The Delta Studio works: Originate startup alongside founders -> Early validation and model refinement -> Product, design, and engineering support -> MVP build and first customers -> Growth, fundraising, and talent support.\n\nAccent color #e600cf for emphasis. Design system of The Delta: primary #1a182f, secondary #211e38, accent #a5008d, background #f7f7fa, cards #ffffff, secondary text #6d6891. Fonts: DM Sans for display and headings and body text, JetBrains Mono for numbers and code. Corner radius 20px, pill-shaped tags. Tone: Direct, Ambitious, Pragmatic; bold, airy, soft, restrained.",
+      "basedOn": "The Delta Studio product description and features covering origination, early validation, business model refinement, product/design/engineering support, MVP development, onboarding first paying customers, and ongoing growth, fundraising, and talent strategy.",
+      "checkScore": 100,
+      "file": "visuals/delta-studio-flow.svg"
+    },
+    {
+      "id": "founder-ecosystem-matrix",
+      "title": "The Delta versus accelerators and job boards",
+      "kind": "matrix",
+      "request": "2x2 matrix of founder ecosystems, horizontal axis from Short-term or transactional to Permanent campus home, vertical axis from Transactional hiring tools to Integrated founder ecosystem: The Delta top-right; Traditional startup accelerators top-left; Recruitment platforms and job boards bottom-left.\n\nAccent color #e600cf for emphasis. Design system of The Delta: primary #1a182f, secondary #211e38, accent #a5008d, background #f7f7fa, cards #ffffff, secondary text #6d6891. Fonts: DM Sans for display and headings and body text, JetBrains Mono for numbers and code. Corner radius 20px, pill-shaped tags. Tone: Direct, Ambitious, Pragmatic; bold, airy, soft, restrained.",
+      "basedOn": "Positioning differentiators (permanent home for every stage, integrated all-in-one founder ecosystem) and named competitors (Traditional startup accelerators ending after three months; Recruitment platforms and job boards operating transactionally).",
+      "checkScore": 100,
+      "file": "visuals/founder-ecosystem-matrix.svg"
+    },
+    {
+      "id": "delta-europe-map",
+      "title": "The Delta headquarters in Berlin-Neukölln",
+      "kind": "map",
+      "request": "Map of Europe marking Berlin-Neukölln, Germany as headquarters and first startup campus.\n\nAccent color #e600cf for emphasis. Design system of The Delta: primary #1a182f, secondary #211e38, accent #a5008d, background #f7f7fa, cards #ffffff, secondary text #6d6891. Fonts: DM Sans for display and headings and body text, JetBrains Mono for numbers and code. Corner radius 20px, pill-shaped tags. Tone: Direct, Ambitious, Pragmatic; bold, airy, soft, restrained.",
+      "basedOn": "Company overview headquarters in Berlin, Germany with the first campus in Berlin-Neukölln, and company stage and vision focused on scaling Europe's venture ecosystem.",
+      "checkScore": 100,
+      "file": "visuals/delta-europe-map.svg"
+    },
+    {
+      "id": "delta-ecosystem-users",
+      "title": "Who uses The Delta ecosystem",
+      "kind": "infographic",
+      "request": "Network diagram of who uses The Delta for what, with The Delta in the center: Idea-stage founders -> Validate ideas and build MVPs; Teams of 2–12 -> Work in furnished private offices; Scaling teams of 12+ -> Expand into custom campus offices; Mission-driven operators -> Match via The Delta Talent Network; Mentors and investors -> Build trust-based founder relationships. Named customers: Handly, Attuned, HalloTheo.\n\nAccent color #e600cf for emphasis. Design system of The Delta: primary #1a182f, secondary #211e38, accent #a5008d, background #f7f7fa, cards #ffffff, secondary text #6d6891. Fonts: DM Sans for display and headings and body text, JetBrains Mono for numbers and code. Corner radius 20px, pill-shaped tags. Tone: Direct, Ambitious, Pragmatic; bold, airy, soft, restrained.",
+      "basedOn": "Ideal customer profile across founder stages, operators, mentors, and investors; product offerings for each group; and named customers Handly, Attuned, and HalloTheo.",
+      "checkScore": 100,
+      "file": "visuals/delta-ecosystem-users.svg"
+    }
+  ]
+}

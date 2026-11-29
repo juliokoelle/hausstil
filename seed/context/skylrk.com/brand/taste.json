@@ -1,0 +1,218 @@
+{
+  "pairs": [
+    {
+      "axis": "tone",
+      "ask": "Which voice feels more like you?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Calm",
+          "description": "Calm, understated, and plain copy that presents the label's offerings without hype.",
+          "rule": "Use neutral, factual language with zero exclamation marks, no superlatives, and sentence-case copy.",
+          "preview": {
+            "headline": "SKYLRK by Justin Bieber",
+            "sub": "An independent fashion and lifestyle label releasing apparel, footwear, and audio accessories.",
+            "cta": "View collection",
+            "bullets": [],
+            "bg": "#f7fcff",
+            "text": "#fbfbfb",
+            "accent": "#677f90",
+            "font": "'Suisse Intl', system-ui, sans-serif",
+            "radius": 8,
+            "weight": 500,
+            "size": 28,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        },
+        {
+          "id": "b",
+          "label": "Bold",
+          "description": "Bold, energetic, and confident copy that frames the label around decisive drops.",
+          "rule": "Use active-voice phrasing, assertive headline framing, and an action-oriented CTA under 4 words.",
+          "preview": {
+            "headline": "SKYLRK: Justin Bieber's Next Chapter",
+            "sub": "Independent fashion and lifestyle built for drops across apparel, footwear, and audio accessories.",
+            "cta": "Shop the drop",
+            "bullets": [],
+            "bg": "#f7fcff",
+            "text": "#fbfbfb",
+            "accent": "#677f90",
+            "font": "'Suisse Intl', system-ui, sans-serif",
+            "radius": 8,
+            "weight": 800,
+            "size": 36,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        }
+      ]
+    },
+    {
+      "axis": "density",
+      "ask": "How much should one screen say?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Airy",
+          "description": "Airy layout delivering one focused message with no bullet points.",
+          "rule": "Restrict card content to headline, single-sentence subhead, and CTA with 0 bullets and padding >= 32px.",
+          "preview": {
+            "headline": "Independent apparel and footwear",
+            "sub": "SKYLRK is Justin Bieber's fashion and lifestyle label.",
+            "cta": "Explore SKYLRK",
+            "bullets": [],
+            "bg": "#f7fcff",
+            "text": "#fbfbfb",
+            "accent": "#677f90",
+            "font": "'Suisse Intl', system-ui, sans-serif",
+            "radius": 8,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        },
+        {
+          "id": "b",
+          "label": "Dense",
+          "description": "Dense layout packing three concrete facts into scannable bullet points.",
+          "rule": "Render exactly 3 factual bullet items of 6 words or fewer with compact stack spacing <= 16px.",
+          "preview": {
+            "headline": "SKYLRK label overview",
+            "sub": "Justin Bieber's independent fashion and lifestyle label beyond Drew House.",
+            "cta": "See releases",
+            "bullets": [
+              "Founded by Justin Bieber",
+              "Distinct from Drew House",
+              "Apparel, footwear, and audio accessories"
+            ],
+            "bg": "#f7fcff",
+            "text": "#fbfbfb",
+            "accent": "#677f90",
+            "font": "'Suisse Intl', system-ui, sans-serif",
+            "radius": 8,
+            "weight": 600,
+            "size": 24,
+            "density": "dense",
+            "fill": "restrained"
+          }
+        }
+      ]
+    },
+    {
+      "axis": "shape",
+      "ask": "Which shapes feel like you?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Soft",
+          "description": "Soft card geometry featuring generously rounded corners on the container and button.",
+          "rule": "Set border-radius to >= 20px on the card container and 9999px on the CTA button.",
+          "preview": {
+            "headline": "SKYLRK seasonal drops",
+            "sub": "Independent apparel, footwear, and audio accessories from Justin Bieber.",
+            "cta": "Enter store",
+            "bullets": [],
+            "bg": "#f7fcff",
+            "text": "#fbfbfb",
+            "accent": "#677f90",
+            "font": "'Suisse Intl', system-ui, sans-serif",
+            "radius": 22,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        },
+        {
+          "id": "b",
+          "label": "Crisp",
+          "description": "Crisp, utilitarian geometry with sharp 90-degree corners on every element.",
+          "rule": "Set border-radius to 0px on the card container, inner elements, and CTA button.",
+          "preview": {
+            "headline": "SKYLRK seasonal drops",
+            "sub": "Independent apparel, footwear, and audio accessories from Justin Bieber.",
+            "cta": "Enter store",
+            "bullets": [],
+            "bg": "#f7fcff",
+            "text": "#fbfbfb",
+            "accent": "#677f90",
+            "font": "'Suisse Intl', system-ui, sans-serif",
+            "radius": 2,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        }
+      ]
+    },
+    {
+      "axis": "color",
+      "ask": "How much color do you show?",
+      "options": [
+        {
+          "id": "a",
+          "label": "Restrained",
+          "description": "Restrained neutral surface that reserves the brand color exclusively for the CTA button.",
+          "rule": "Use a neutral card surface (#F5F5F4 or #FFFFFF) with dark neutral text (#111111) and apply the brand accent color only to the CTA button.",
+          "preview": {
+            "headline": "Apparel, footwear, and audio",
+            "sub": "SKYLRK is Justin Bieber's independent fashion and lifestyle label.",
+            "cta": "Explore drops",
+            "bullets": [],
+            "bg": "#f7fcff",
+            "text": "#fbfbfb",
+            "accent": "#677f90",
+            "font": "'Suisse Intl', system-ui, sans-serif",
+            "radius": 8,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "restrained"
+          }
+        },
+        {
+          "id": "b",
+          "label": "Vivid",
+          "description": "Vivid surface treatment where the brand color fills the entire card background.",
+          "rule": "Fill 100% of the card background with the primary brand color and pair it with high-contrast text and inverted CTA styling (>= 4.5:1 contrast ratio).",
+          "preview": {
+            "headline": "Apparel, footwear, and audio",
+            "sub": "SKYLRK is Justin Bieber's independent fashion and lifestyle label.",
+            "cta": "Explore drops",
+            "bullets": [],
+            "bg": "#f7fcff",
+            "text": "#fbfbfb",
+            "accent": "#677f90",
+            "font": "'Suisse Intl', system-ui, sans-serif",
+            "radius": 8,
+            "weight": 600,
+            "size": 30,
+            "density": "airy",
+            "fill": "vivid"
+          }
+        }
+      ]
+    }
+  ],
+  "picks": [
+    {
+      "axis": "tone",
+      "optionId": "a"
+    },
+    {
+      "axis": "density",
+      "optionId": "a"
+    },
+    {
+      "axis": "shape",
+      "optionId": "a"
+    },
+    {
+      "axis": "color",
+      "optionId": "b"
+    }
+  ]
+}

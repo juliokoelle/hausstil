@@ -1,0 +1,465 @@
+{
+  "key": "8d358a8c25571627",
+  "version": "1.2",
+  "generatedAt": "2026-11-28T23:33:32.598Z",
+  "guideline": {
+    "core": {
+      "claim": "Power your app growth with rewards",
+      "claimIsTheirs": true,
+      "idea": "Turn real-world user rewards into a measurable, product-led user acquisition and monetization engine that grows post-install LTV instead of interrupting players with ads.",
+      "values": [
+        {
+          "name": "Measurable",
+          "meaning": "Every campaign is judged by post-install ROAS, retention, and LTV rather than vanity install counts.",
+          "showsAs": "Floating white B2B KPI cards layered over app screens and headlines anchored in verified uplift numbers."
+        },
+        {
+          "name": "Reciprocal",
+          "meaning": "User time and attention are compensated assets, aligning player motivation directly with advertiser revenue.",
+          "showsAs": "Consumer gameplay offer screens paired side-by-side with advertiser performance dashboards in product visuals."
+        },
+        {
+          "name": "Engineered",
+          "meaning": "Owned consumer scale, behavioral matching algorithms, and dynamic MaxROAS bidding replace ad-network guesswork.",
+          "showsAs": "Wide geometric Daimito Expanded headlines, strict 4px spacing discipline, and clean flat-color wave graphics."
+        },
+        {
+          "name": "Direct",
+          "meaning": "Bootstrapped speed moves studios from briefing to live rewarded campaigns in days without agency bloat.",
+          "showsAs": "Short imperative sentences, three-point checkmark hero stacks, and crisp 200–250ms interactive transitions."
+        }
+      ],
+      "metaphors": [
+        "Three slanted Electric Blue lobes rising in rhythm like a forward-leaning conversion wave or signal pulse.",
+        "Oversized flat blue wave cutouts bleeding off the canvas behind angled phones, framing consumer play inside an engineered brand current.",
+        "Clean white analytics cards floating over dark-mode game offers like a transparent bridge between player milestones and studio revenue.",
+        "Full-pill capsules housing navigation and primary actions like frictionless switches built for instant campaign launch."
+      ],
+      "register": {
+        "between": [
+          "Quantitative performance precision",
+          "Playful reward energy"
+        ],
+        "explanation": "It draws strict grid discipline, restrained white surfaces, and hard ROAS proof from quantitative performance work while borrowing bold blue wave geometry and real gameplay screens from consumer rewards."
+      },
+      "verdict": "The flagship homepage establishes a sharp, distinct adtech identity through wide two-tone Daimito Expanded headlines, full-pill framing, and Electric Blue logo-wave backdrops behind layered gameplay-and-KPI collages. However, production implementation drifts across off-token dark navies, untokenized warm whites, ad-hoc heading sizes, and deleted legacy variables, while older routes still publish contradictory user and payout counts. Locking tokens to the seven-color palette and standardizing scale metrics site-wide will close the gap between the hero system and legacy pages."
+    },
+    "color": {
+      "roles": [
+        {
+          "hex": "#0021f3",
+          "name": "Electric Blue",
+          "job": "Carries primary pill CTA fills, the Almedia wave mark, and oversized flat hero wave backdrops.",
+          "onLight": "#0021f3",
+          "onDark": null,
+          "never": [
+            "Never use for body text or long paragraphs.",
+            "Never set directly on Deep Navy (#0c2a4b) without knocking out to Pure White (#ffffff).",
+            "Never pair with glow effects or color gradients."
+          ]
+        },
+        {
+          "hex": "#739ac2",
+          "name": "Steel Blue",
+          "job": "Highlights the closing phrase of split display headlines and fills subdued secondary graphic accents.",
+          "onLight": "#739ac2",
+          "onDark": "#739ac2",
+          "never": [
+            "Never use for body copy, navigation links, or labels smaller than 38px on light grounds.",
+            "Never use as a primary CTA button fill."
+          ]
+        },
+        {
+          "hex": "#0c2a4b",
+          "name": "Deep Navy",
+          "job": "Serves as primary ink for typography, checkmarks, and the wordmark on light surfaces, and as the background canvas for dark contrast sections.",
+          "onLight": "#0c2a4b",
+          "onDark": "#ffffff",
+          "never": [
+            "Never replace with near-duplicate dark navy hexes or pure black.",
+            "Never pair with Slate Gray (#676a71) text when used as a dark background."
+          ]
+        },
+        {
+          "hex": "#ffffff",
+          "name": "Pure White",
+          "job": "Forms the default page canvas, floating pill navigation bar, elevated B2B metric cards, and inverse foreground ink on Electric Blue or Deep Navy.",
+          "onLight": "#ffffff",
+          "onDark": "#ffffff",
+          "never": [
+            "Never tint into translucent glass overlays.",
+            "Never place Pure White cards on Pure White canvas without a Mist Gray (#cccfd6) border or subtle overlay elevation."
+          ]
+        },
+        {
+          "hex": "#f0efe9",
+          "name": "Warm Alabaster",
+          "job": "Provides soft warm neutral section surfaces on light pages and toned-down inverse copy on Deep Navy contrast bands.",
+          "onLight": "#f0efe9",
+          "onDark": "#f0efe9",
+          "never": [
+            "Never substitute untokenized off-white or beige hex variants.",
+            "Never use as a primary button fill."
+          ]
+        },
+        {
+          "hex": "#676a71",
+          "name": "Slate Gray",
+          "job": "Sets secondary metadata, captions, and subdued neutral UI copy on light surfaces.",
+          "onLight": "#676a71",
+          "onDark": "#cccfd6",
+          "never": [
+            "Never use for display headings or primary hero body copy.",
+            "Never render directly on Deep Navy (#0c2a4b) dark bands."
+          ]
+        },
+        {
+          "hex": "#cccfd6",
+          "name": "Mist Gray",
+          "job": "Draws 1px hairline borders on the floating pill navbar, subtle card dividers, and quiet neutral separator lines.",
+          "onLight": "#cccfd6",
+          "onDark": null,
+          "never": [
+            "Never use for interactive text or body copy on light backgrounds.",
+            "Never thicken beyond 1px for structural container borders."
+          ]
+        }
+      ],
+      "ratio": [],
+      "gradients": [],
+      "forbidden": [
+        "Background gradients, color meshes, or glowing neon halos behind product visuals.",
+        "Sub-brand Freecash neon greens inside core Almedia navigation, headlines, or corporate UI chrome.",
+        "Off-token dark navy or off-white hex drift alongside Deep Navy (#0c2a4b) and Warm Alabaster (#f0efe9).",
+        "Electric Blue (#0021f3) logo marks or text placed directly on Deep Navy (#0c2a4b) without switching to Pure White (#ffffff) knockout.",
+        "Glassmorphism transparency or heavy tinted backdrop blurs on cards and navigation pills."
+      ]
+    },
+    "type": {
+      "families": [
+        {
+          "name": "Daimito Expanded",
+          "role": "display",
+          "why": "Wide, assertive geometric proportions project engineering confidence at 38–120px and carry two-tone headline emphasis without adding font weights."
+        },
+        {
+          "name": "DM Sans",
+          "role": "body",
+          "why": "Clean, low-friction geometric clarity keeps performance metrics, pill navigation, checklists, and button labels crisp at 12–16px."
+        }
+      ],
+      "levels": [
+        {
+          "name": "Display",
+          "sizePx": 120,
+          "lineHeight": 1,
+          "weight": 600,
+          "use": "Monumental proof figures and campaign impact statements in Daimito Expanded with -0.03em tracking."
+        },
+        {
+          "name": "H1",
+          "sizePx": 72,
+          "lineHeight": 1.1,
+          "weight": 600,
+          "use": "Primary page hero headlines in Daimito Expanded with -2.16px (-0.03em) tracking and Deep Navy-to-Steel Blue split phrasing."
+        },
+        {
+          "name": "H2",
+          "sizePx": 50,
+          "lineHeight": 1.2,
+          "weight": 600,
+          "use": "Primary section titles in Daimito Expanded with -1.5px (-0.03em) tracking; replaces untokenized 56px overrides."
+        },
+        {
+          "name": "H3",
+          "sizePx": 38,
+          "lineHeight": 1.2,
+          "weight": 600,
+          "use": "Subsection titles and feature block headings in Daimito Expanded at normal tracking."
+        },
+        {
+          "name": "Body",
+          "sizePx": 16,
+          "lineHeight": 1.4,
+          "weight": 400,
+          "use": "Default running copy, hero checkmark lists, navigation links, and primary pill CTA labels in DM Sans."
+        },
+        {
+          "name": "Small",
+          "sizePx": 14,
+          "lineHeight": 1.4,
+          "weight": 400,
+          "use": "Compact UI labels, floating KPI card metadata, and secondary helper lines in DM Sans."
+        },
+        {
+          "name": "Caption",
+          "sizePx": 12,
+          "lineHeight": 1.3,
+          "weight": 400,
+          "use": "Chart axis markers, micro-badges inside analytics cards, and footer legal notes in DM Sans."
+        }
+      ],
+      "treatments": [
+        "Two-tone display split: set the opening clause of hero headlines in Deep Navy (#0c2a4b) and the closing reward phrase in Steel Blue (#739ac2) at the same 600 weight.",
+        "Checkmark triad plus bold closer: pair three 16px DM Sans lines with thin Deep Navy (#0c2a4b) checkmarks, followed by an em-dash and one bold unifying punchline.",
+        "Tight display tracking: apply -0.03em tracking on Display, H1 (-2.16px), and H2 (-1.5px) in Daimito Expanded so wide letterforms hold together as one block.",
+        "Avatar metric lead-in: set a single 16px DM Sans scale proof line (such as '95M+ High Quality Users') beside tight circular-cropped user portraits directly above the H1."
+      ],
+      "limits": [
+        "Never set body paragraphs, navigation links, checklists, or button labels in Daimito Expanded.",
+        "Never introduce off-scale display sizes between H1, H2, and H3.",
+        "Never set Daimito Expanded headlines in all caps with expanded letter-spacing.",
+        "Never style subheads or body text in Steel Blue (#739ac2) on light backgrounds."
+      ]
+    },
+    "form": {
+      "grid": "4px base spacing grid stepping through 4, 8, 12, 16, 20, 28, 32, 40, 64, 80, and 120px tokens, with 16px standard layout gaps, 80–120px vertical section padding, and a max-width 82rem floating navbar.",
+      "radii": [
+        {
+          "part": "Small chips and compact status pills",
+          "px": 8
+        },
+        {
+          "part": "Floating KPI overlays and form inputs",
+          "px": 12
+        },
+        {
+          "part": "Feature and content cards",
+          "px": 24
+        },
+        {
+          "part": "Floating navbar, primary CTA pills, and circular icon badges",
+          "px": 9999
+        }
+      ],
+      "shadow": "Keep page sections and cards flat with 1px Mist Gray (#cccfd6) hairlines; use soft, subtle elevation shadows only on floating Pure White (#ffffff) B2B analytics cards layered over dark mobile device mockups.",
+      "focus": "2px solid Electric Blue (#0021f3) outer ring with a 2px Pure White (#ffffff) offset on light grounds, switching to a 2px Pure White (#ffffff) ring on Deep Navy (#0c2a4b) or Electric Blue (#0021f3) sur",
+      "layout": [
+        "Contain top navigation inside a floating full-pill Pure White (#ffffff) bar (max-width 82rem) with a 1px Mist Gray (#cccfd6) border.",
+        "Keep content cards airy with at least 32px internal padding, a single clear headline, a subhead under 14 words, and one primary CTA.",
+        "Pair left-aligned split display copy and a single Electric Blue (#0021f3) pill CTA (14px 32px padding, optional circular Pure White icon badge) with right-aligned angled mobile mockups, floating white KPI cards, and bleeding flat Electric B",
+        "Place the full-color Almedia logo only on Pure White (#ffffff) or Warm Alabaster (#f0efe9) surfaces; switch to an all-white (#ffffff) knockout on Deep Navy (#0c2a4b) bands."
+      ]
+    },
+    "motion": {
+      "curves": [
+        {
+          "name": "default",
+          "value": "ease",
+          "use": "All hover transitions, dropdown menus, campaign toggles, and interactive button state changes."
+        }
+      ],
+      "durations": [
+        {
+          "name": "fast",
+          "ms": 200,
+          "use": "Small UI controls, navigation links, icon badges, and toggle switches."
+        },
+        {
+          "name": "default",
+          "ms": 250,
+          "use": "Primary pill CTA fills, floating navigation dropdowns, and card hover transitions."
+        }
+      ],
+      "behaviors": [
+        "Keep interactive state changes crisp and utilitarian within 200–250ms with zero elastic bounce or overshoot.",
+        "Keep display typography, floating pill navigation geometry, and Electric Blue wave backdrops stationary during scroll and idle states.",
+        "Never apply continuous floating loops, pulsing buttons, or distracting parallax motion to B2B KPI cards."
+      ]
+    },
+    "voice": {
+      "character": "A Berlin-based growth engineer who speaks in verified ROAS lifts, cuts adtech fluff, and ships profitable campaigns in days.",
+      "address": [
+        {
+          "channel": "Website",
+          "form": "Direct second person ('you / your') speaking to UA managers and studio leads, paired with confident first-person plural ('we') for Almedia."
+        },
+        {
+          "channel": "Product UI & Dashboards",
+          "form": "Crisp imperatives and exact performance labels ('Launch all', 'Max ROAS', 'Active Games') with no filler."
+        },
+        {
+          "channel": "Case Studies & Sales",
+          "form": "Peer-to-peer B2B reporting grounded in client-verified ROAS, ARPU, and D30/D180 retention lifts."
+        },
+        {
+          "channel": "Careers",
+          "form": "Direct, builder-minded second person highlighting engineering ownership and bootstrapped execution."
+        }
+      ],
+      "rules": [
+        "Lead with quantified performance proof (2–3x ROAS lift, +10–20% incremental LTV, 95M+ users, $500M+ paid out) and keep company scale figures identical on every route.",
+        "Open headlines with concrete action verbs and write parallel triads that scan in under three seconds.",
+        "Use exact mobile adtech terms (ROAS, LTV, ARPU, D7/D30 retention, CPA, IAA/IAP, Tier 1 & 2 markets) suited to experienced growth leads.",
+        "Contrast milestone-based rewarded tasks directly against interruptive legacy ad formats to explain post-install user motivation.",
+        "Keep subheads under 14 words and avoid dense explanatory paragraphs when a checkmark list or proof stat communicates faster."
+      ],
+      "banned": [
+        "play-to-earn",
+        "Web3",
+        "blockchain",
+        "AI-powered",
+        "cheap installs",
+        "gamification",
+        "hyper-growth",
+        "disruptive",
+        "synergy"
+      ],
+      "examples": [
+        {
+          "situation": "Hero value triad",
+          "line": "Optimize user behavior. Boost LTV. Multiply revenue."
+        },
+        {
+          "situation": "Product differentiation",
+          "line": "Users don't see an ad. They complete a task—install the app, reach a milestone, make a purchase—and earn a reward."
+        },
+        {
+          "situation": "Speed-to-market claim",
+          "line": "Launch in days, not weeks."
+        },
+        {
+          "situation": "Monetization pitch",
+          "line": "Add +10–20% incremental LTV with real-world rewards without cannibalizing IAA or IAP."
+        },
+        {
+          "situation": "Dashboard empty state",
+          "line": "No live offers yet. Connect your app and set a MaxROAS target to launch in days."
+        },
+        {
+          "situation": "Form validation error",
+          "line": "Enter your work email so our UA team can share Tier 1 ROAS benchmarks for your category."
+        }
+      ]
+    },
+    "not": [
+      "Not a cheap incentivized-install broker chasing low-retention download spikes.",
+      "Not a crypto, Web3, or play-to-earn brand styled with dark neon glows, gradients, or cyberpunk tropes.",
+      "Not a buzzword-heavy adtech deck hiding weak performance behind hedged claims, 3D clipart, or glassmorphism.",
+      "Not an interruptive ad network that breaks gameplay loops or cannibalizes existing IAA and IAP revenue.",
+      "Not a fragmented multi-template site publishing conflicting scale numbers or off-token colors across legacy pages."
+    ]
+  },
+  "concept": {
+    "derivation": "Lio is built directly from the three slanted wave primitives of the Almedia mark—recasting the tall lobe as an upright momentum crest, the center lobe as a forward-leaning runner, and the trailing dot as a detached Steel Blue reward orb. That three-part anatomy makes the character unmistakably Almedia's: every stride visually links user action to a measurable reward without adding a single decorative flourish.",
+    "anatomy": {
+      "silhouette": "A compact, armless, teardrop-bodied sprinter leaning 15 degrees forward into a short two-lobe stride, backed by a tall sweeping dorsal crest that rises above the crown and paired with a detached circular orb hovering behind the trailing heel.",
+      "face": "Two vertical pill-shaped cutouts tilted parallel to the body's forward lean; Lio never gets a mouth, nose, eyebrows, pupils, blush, lashes, outlines, or floating sweat drops.",
+      "proportions": "The dorsal crest extends roughly 45% taller than the rounded torso dome, the two stride lobes span the full width of the base with a crisp diagonal separation, the twin pill eyes sit in the upper-front quadrant at about a 1:2.2 width-to-height ratio, and the detached trailing orb measures roughly 20% of the body width separated by a gap equal to half its own radius.",
+      "colors": "Electric Blue (#0021f3) fills the primary body, crest, and stride lobes; a flat, hard-edged step toward Deep Navy (#0c2a4b) defines only the two structural fold planes behind the crest and inner leg; Pure White (#ffffff) fills the pill eyes; and Steel Blue (#739ac2) fills the detached reward orb. On Deep Navy (#0c2a4b) or Electric Blue (#0021f3) backgrounds, Lio switches to a Pure White (#ffffff) silhouette with Deep Navy (#0c2a4b) eyes and a Steel Blue (#739ac2) orb."
+    },
+    "forms": [
+      {
+        "name": "Signal",
+        "job": "Act as a micro status indicator in favicons, system notifications, and campaign webhook alerts where full anatomy would blur.",
+        "size": "16 to 24 px"
+      },
+      {
+        "name": "Avatar",
+        "job": "Identify automated Almedia platform guidance inside onboarding checklists, SDK setup tooltips, and support threads.",
+        "size": "32 to 48 px"
+      },
+      {
+        "name": "Companion",
+        "job": "Anchor empty dashboard states, MaxROAS launch confirmations, and recovery pages with a single clear state cue.",
+        "size": "72 to 128 px"
+      },
+      {
+        "name": "Spotlight",
+        "job": "Serve as the lone editorial illustration on B2B case-study cover cards, conference signage, and annual benchmark reports.",
+        "size": "160 to 320 px"
+      }
+    ],
+    "states": [
+      {
+        "name": "Ready",
+        "when": "Default resting state on onboarding headers, help drawers, and sign-off panels.",
+        "expression": "Body holds its signature 15-degree forward lean on an even stride, both white pill eyes stay upright and open, and the Steel Blue orb hovers steady at lower-back height."
+      },
+      {
+        "name": "Tracking",
+        "when": "Syncing postback events, calculating D30 ROAS forecasts, or verifying a Link SDK handshake.",
+        "expression": "Body pitches 5 degrees further forward, eyes shift slightly right-to-left along the stride axis in a narrowed pill proportion, and the Steel Blue orb draws closer to the dorsal crest."
+      },
+      {
+        "name": "Converted",
+        "when": "A campaign goes live, a milestone payout threshold clears, or an integration check passes.",
+        "expression": "Dorsal crest lifts slightly upright, the front stride lobe steps forward with crisp ground clearance, both eyes compress vertically by 15% into bright focused pills, and the Steel Blue orb rises above the mid-back line."
+      },
+      {
+        "name": "Focused",
+        "when": "An advertiser view has no active offers yet or waits for a studio to configure a custom reward funnel.",
+        "expression": "Stride settles to a planted stance at a gentler 8-degree lean, both pill eyes tilt subtly downward toward the adjacent CTA area, and the Steel Blue orb sits low and still behind the heel."
+      },
+      {
+        "name": "Alert",
+        "when": "A campaign hits its daily cap, a tracking postback fails, or a compliance check needs attention.",
+        "expression": "Torso pulls back to nearly vertical, eyes shorten into taut rounded-square blocks centered higher on the brow, and the Steel Blue orb snaps up beside the crest tip to signal an interruption."
+      },
+      {
+        "name": "Paused",
+        "when": "A campaign is manually paused, a scheduled maintenance window is active, or an account is offline.",
+        "expression": "Lean relaxes toward neutral, stride lobes tuck close together, eyes narrow to thin horizontal white pills, and the Steel Blue orb rests low beside the base."
+      }
+    ],
+    "rules": [
+      "Limit Lio to one appearance per viewport and never repeat the character across sibling cards, table rows, or checklist items.",
+      "Never render the full-anatomy figure below 32 px; between 16 px and 24 px, use only the simplified Signal silhouette without interior fold shadows.",
+      "Maintain clear space around Lio equal to at least twice the diameter of the Steel Blue orb on all sides, and never overlap typography, KPI figures, or chart lines.",
+      "Because Electric Blue (#0021f3) is strictly reserved for primary pill CTAs and brand marks, never place Lio directly beside a primary CTA button; give them separate structural zones or use the Pure White knockout on Deep Navy (#0c2a4b) band",
+      "Never place Lio inside live ROAS graphs, billing invoices, GDPR/compliance disclosures, or legal footers where pure data authority must remain unchallenged.",
+      "Never use Lio as a substitute for the Almedia wave logo mark in navigation bars, lockups, or co-branded partner headers.",
+      "Keep Lio flat and unstyled: no drop shadows, gradients, glassmorphism, outlines, clothing, props, or speech bubbles."
+    ],
+    "motion": [
+      "Lio remains completely at rest at least 90% of the time on screen; motion occurs only on state transitions or a rare subtle blink.",
+      "All pose shifts, lean adjustments, and orb repositions use Almedia's CSS ease curve over 200 ms for micro states and 250 ms for full state changes.",
+      "When idle in Companion or Spotlight sizes, limit autonomous motion to a single crisp 200 ms eye blink every 6 to 9 seconds while the body stays anchored.",
+      "Never apply cartoon squash-and-stretch, elastic overshoot, rubbery bounce loops, continuous floating bob, or frantic waving."
+    ],
+    "scenes": [
+      {
+        "place": "Almedia Advertiser Dashboard — First Campaign Empty State",
+        "what": "Lio appears at Companion size (96 px) in the Focused state on a Pure White (#ffffff) 24 px-radius card above a single Daimito Expanded headline and one pill CTA, guiding a UA manager to launch their first rewarded funnel."
+      },
+      {
+        "place": "Link SDK Integration & Postback Verification Modal",
+        "what": "Lio transitions from Tracking to Converted in a single 250 ms ease shift the moment test events validate, confirming the studio is ready to monetize without interrupting the confirmation metrics."
+      },
+      {
+        "place": "Developer Documentation 404 & Broken Route Recovery",
+        "what": "Lio holds the Alert state at 88 px on a Warm Alabaster (#f0efe9) surface beside a direct, zero-fluff path back to API endpoints and campaign setup guides."
+      },
+      {
+        "place": "B2B Trade Show Booths & Benchmark Report Colophon",
+        "what": "Lio anchors the closing Deep Navy (#0c2a4b) band in its Pure White knockout Spotlight form with the Steel Blue orb intact, giving mobile game studios a memorable visual sign-off after dense LTV and ROAS tables."
+      }
+    ]
+  },
+  "states": [
+    {
+      "name": "Ready",
+      "file": "brand/mascot/states/1-ready.png"
+    },
+    {
+      "name": "Tracking",
+      "file": "brand/mascot/states/2-tracking.png"
+    },
+    {
+      "name": "Converted",
+      "file": "brand/mascot/states/3-converted.png"
+    },
+    {
+      "name": "Focused",
+      "file": "brand/mascot/states/4-focused.png"
+    },
+    {
+      "name": "Alert",
+      "file": "brand/mascot/states/5-alert.png"
+    },
+    {
+      "name": "Paused",
+      "file": "brand/mascot/states/6-paused.png"
+    }
+  ]
+}

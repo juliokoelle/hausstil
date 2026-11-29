@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 761" width="640" height="761" role="img" aria-labelledby="dv2b2dcd-t dv2b2dcd-d" font-family="Saans, 'Helvetica Neue', Helvetica, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dv2b2dcd-t">Who uses Almedia and for what</title>
+<desc id="dv2b2dcd-d">Network diagram: Who uses Almedia and for what. 19 nodes, 18 links, 5 groups. Almedia serves Mobile game studios; Mobile game studios use Almedia to Scale ROAS-focused rewarded user acquisition; Almedia serves Hybrid-monetized studios; Hybrid-monetized studios use Almedia to Add non-cannibalizing revenue via Link; Almedia serves Mobile app developers; Mobile app developers use Almedia to Drive post-install retention and LTV; Almedia serves Consumer brands and retailers; Consumer brands and retailers use Almedia to Offer cashback and rewarded engagement; Almedia serves Mobile users; Mobile users use Almedia to Earn real cash for milestones; Almedia has named customers Named customers; Named customers → Gryphon Games; Named customers → Candivore; Named customers → TREEPLLA; Named customers → Innplay Labs; Named customers → Mad Brain; Named customers → Potato Play; Named customers → Superbox.</desc>
+<rect width="640" height="761" fill="#ffffff" data-role="background"/>
+<!--Title--><g data-part="title" data-role="title"><title>Title</title>
+<text x="320" y="31.4" font-size="15" font-weight="500" fill="#000000" text-anchor="middle" data-role="title">Who uses Almedia and for what</text>
+</g>
+<!--Legend--><g data-part="legend" data-role="legend"><title>Legend</title>
+<!--Legend: Platform--><g data-part="group-platform" data-role="legend"><title>Legend: Platform</title>
+<rect x="175.86" y="49.5" width="9" height="9" fill="#ebebeb" stroke="#000000" stroke-width="1"/>
+<text x="190.36" y="57.96" font-size="11" fill="#000000" data-role="legend">Platform</text>
+</g>
+<!--Legend: Audience--><g data-part="group-audience" data-role="legend"><title>Legend: Audience</title>
+<rect x="247.04" y="49.5" width="9" height="9" fill="#d9d9d9" stroke="#000000" stroke-width="1"/>
+<text x="261.54" y="57.96" font-size="11" fill="#000000" data-role="legend">Audience</text>
+</g>
+<!--Legend: Use case--><g data-part="group-use-case" data-role="legend"><title>Legend: Use case</title>
+<rect x="322.97" y="49.5" width="9" height="9" fill="#a6a6a6" stroke="#000000" stroke-width="1"/>
+<text x="337.47" y="57.96" font-size="11" fill="#000000" data-role="legend">Use case</text>
+</g>
+<!--Legend: Customers--><g data-part="group-customers" data-role="legend"><title>Legend: Customers</title>
+<rect x="395.91" y="49.5" width="9" height="9" fill="#595959" stroke="#000000" stroke-width="1"/>
+<text x="410.41" y="57.96" font-size="11" fill="#000000" data-role="legend">Customers</text>
+</g>
+</g>
+<g transform="translate(20 73.49)"><g><!--Almedia serves Mobile game studios--><g data-part="almedia.mobile-game-studios"><title>Almedia serves Mobile game studios</title>
+<path d="M337.1 384.87L325.88 392.87M303.48 408.87L295.68 414.44" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Mobile game studios use Almedia to Scale ROAS-focused rewarded user acquisition--><g data-part="mobile-game-studios.scale-roas-focused-rewarded-user-acquisition"><title>Mobile game studios use Almedia to Scale ROAS-focused rewarded user acquisition</title>
+<path d="M252.02 448.88L246.29 454.02M228.45 470.02L220.26 477.36" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Almedia serves Hybrid-monetized studios--><g data-part="almedia.hybrid-monetized-studios"><title>Almedia serves Hybrid-monetized studios</title>
+<path d="M335.65 352.87L285.81 319.43M261.96 303.43L215.6 272.33" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Hybrid-monetized studios use Almedia to Add non-cannibalizing revenue via Link--><g data-part="hybrid-monetized-studios.add-non-cannibalizing-revenue-via-link"><title>Hybrid-monetized studios use Almedia to Add non-cannibalizing revenue via Link</title>
+<path d="M179.75 237.99L132.99 149.99M124.49 133.99L79.69 49.71" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Almedia serves Mobile app developers--><g data-part="almedia.mobile-app-developers"><title>Almedia serves Mobile app developers</title>
+<path d="M359.44 384.87L359.28 425.04M359.21 441.04L359.07 477.01" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Mobile app developers use Almedia to Drive post-install retention and LTV--><g data-part="mobile-app-developers.drive-post-install-retention-and-ltv"><title>Mobile app developers use Almedia to Drive post-install retention and LTV</title>
+<path d="M350.36 513.21L346.22 520.89M337.6 536.89L332.23 546.85" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Almedia serves Consumer brands and retailers--><g data-part="almedia.consumer-brands-and-retailers"><title>Almedia serves Consumer brands and retailers</title>
+<path d="M370.77 384.87L418.06 452.04M429.33 468.04L474.2 531.77" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Consumer brands and retailers use Almedia to Offer cashback and rewarded engagement--><g data-part="consumer-brands-and-retailers.offer-cashback-and-rewarded-engagement"><title>Consumer brands and retailers use Almedia to Offer cashback and rewarded engagement</title>
+<path d="M498.47 581.21L500.62 589.93M504.55 605.93L507.26 616.95" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Almedia serves Mobile users--><g data-part="almedia.mobile-users"><title>Almedia serves Mobile users</title>
+<path d="M329 370L292.92 371.35M254.92 372.77L223.03 373.96" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Mobile users use Almedia to Earn real cash for milestones--><g data-part="mobile-users.earn-real-cash-for-milestones"><title>Mobile users use Almedia to Earn real cash for milestones</title>
+<path d="M151.39 391.67L129.81 404.98M103.87 420.98L85.86 432.09" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Almedia has named customers Named customers--><g data-part="almedia.named-customers"><title>Almedia has named customers Named customers</title>
+<path d="M368.13 352.87L371.69 346.27M387.32 317.27L393.22 306.34" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Named customers → Gryphon Games--><g data-part="named-customers.gryphon-games"><title>Named customers → Gryphon Games</title>
+<path d="M459.34 283.68L494.81 281.79" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Named customers → Candivore--><g data-part="named-customers.candivore"><title>Named customers → Candivore</title>
+<path d="M426.54 270.65L465.36 243.29" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Named customers → TREEPLLA--><g data-part="named-customers.treeplla"><title>Named customers → TREEPLLA</title>
+<path d="M414.5 302.65L441.02 342.45" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Named customers → Innplay Labs--><g data-part="named-customers.innplay-labs"><title>Named customers → Innplay Labs</title>
+<path d="M436.98 302.65L522.07 343.72" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Named customers → Mad Brain--><g data-part="named-customers.mad-brain"><title>Named customers → Mad Brain</title>
+<path d="M411.49 270.65L459.41 170.44" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Named customers → Potato Play--><g data-part="named-customers.potato-play"><title>Named customers → Potato Play</title>
+<path d="M398.87 270.65L373.59 189.3" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Named customers → Superbox--><g data-part="named-customers.superbox"><title>Named customers → Superbox</title>
+<path d="M380.49 270.65L351.07 250.48" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g></g><!--Almedia, Platform--><g data-part="almedia"><title>Almedia, Platform</title><rect x="329" y="352.87" width="61" height="32" fill="#0021f3" stroke="#000000" stroke-width="1.5"/><text x="359.5" y="372.83" font-size="11" fill="#ffffff" text-anchor="middle" data-role="label">Almedia</text></g><!--Mobile game studios, Audience--><g data-part="mobile-game-studios"><title>Mobile game studios, Audience</title><rect x="208.36" y="416.88" width="123" height="32" fill="#d9d9d9" stroke="#000000" stroke-width="1.5"/><text x="269.86" y="436.85" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Mobile game studios</text></g><!--Scale ROAS-focused rewarded user acquisition, Use case--><g data-part="scale-roas-focused-rewarded-user-acquisition"><title>Scale ROAS-focused rewarded user acquisition, Use case</title><rect x="117.99" y="480.16" width="147" height="46" fill="#a6a6a6" stroke="#000000" stroke-width="1.5"/><text x="191.49" y="500.13" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Scale ROAS-focused</text><text x="191.49" y="514.13" font-size="11" fill="#000000" text-anchor="middle" data-role="label">rewarded user acquisition</text></g><!--Hybrid-monetized studios, Audience--><g data-part="hybrid-monetized-studios"><title>Hybrid-monetized studios, Audience</title><rect x="114.26" y="237.99" width="148" height="32" fill="#d9d9d9" stroke="#000000" stroke-width="1.5"/><text x="188.26" y="257.95" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Hybrid-monetized studios</text></g><!--Add non-cannibalizing revenue via Link, Use case--><g data-part="add-non-cannibalizing-revenue-via-link"><title>Add non-cannibalizing revenue via Link, Use case</title><rect x="0" y="0" width="131" height="46" fill="#a6a6a6" stroke="#000000" stroke-width="1.5"/><text x="65.5" y="19.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Add non-cannibalizing</text><text x="65.5" y="33.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">revenue via Link</text></g><!--Mobile app developers, Audience--><g data-part="mobile-app-developers"><title>Mobile app developers, Audience</title><rect x="292.98" y="481.21" width="132" height="32" fill="#d9d9d9" stroke="#000000" stroke-width="1.5"/><text x="358.98" y="501.18" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Mobile app developers</text></g><!--Drive post-install retention and LTV, Use case--><g data-part="drive-post-install-retention-and-ltv"><title>Drive post-install retention and LTV, Use case</title><rect x="263.85" y="550.55" width="108" height="46" fill="#a6a6a6" stroke="#000000" stroke-width="1.5"/><text x="317.85" y="570.52" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Drive post-install</text><text x="317.85" y="584.52" font-size="11" fill="#000000" text-anchor="middle" data-role="label">retention and LTV</text></g><!--Consumer brands and retailers, Audience--><g data-part="consumer-brands-and-retailers"><title>Consumer brands and retailers, Audience</title><rect x="438.32" y="535.21" width="109" height="46" fill="#d9d9d9" stroke="#000000" stroke-width="1.5"/><text x="492.82" y="555.17" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Consumer brands</text><text x="492.82" y="569.17" font-size="11" fill="#000000" text-anchor="middle" data-role="label">and retailers</text></g><!--Offer cashback and rewarded engagement, Use case--><g data-part="offer-cashback-and-rewarded-engagement"><title>Offer cashback and rewarded engagement, Use case</title><rect x="447.42" y="621.02" width="133" height="46" fill="#a6a6a6" stroke="#000000" stroke-width="1.5"/><text x="513.92" y="640.99" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Offer cashback and</text><text x="513.92" y="654.99" font-size="11" fill="#000000" text-anchor="middle" data-role="label">rewarded engagement</text></g><!--Mobile users, Audience--><g data-part="mobile-users"><title>Mobile users, Audience</title><rect x="135.83" y="359.67" width="83" height="32" fill="#d9d9d9" stroke="#000000" stroke-width="1.5"/><text x="177.33" y="379.64" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Mobile users</text></g><!--Earn real cash for milestones, Use case--><g data-part="earn-real-cash-for-milestones"><title>Earn real cash for milestones, Use case</title><rect x="0" y="434.3" width="90" height="46" fill="#a6a6a6" stroke="#000000" stroke-width="1.5"/><text x="45" y="454.26" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Earn real cash</text><text x="45" y="468.26" font-size="11" fill="#000000" text-anchor="middle" data-role="label">for milestones</text></g><!--Named customers, Customers--><g data-part="named-customers"><title>Named customers, Customers</title><rect x="348.34" y="270.65" width="111" height="32" fill="#595959" stroke="#000000" stroke-width="1.5"/><text x="403.84" y="290.61" font-size="11" fill="#ffffff" text-anchor="middle" data-role="label">Named customers</text></g><!--Gryphon Games, Customer--><g data-part="gryphon-games"><title>Gryphon Games, Customer</title><rect x="499" y="262.87" width="101" height="32" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="549.5" y="282.84" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Gryphon Games</text></g><!--Candivore, Customer--><g data-part="candivore"><title>Candivore, Customer</title><rect x="456" y="208.87" width="71" height="32" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="491.5" y="228.84" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Candivore</text></g><!--TREEPLLA, Customer--><g data-part="treeplla"><title>TREEPLLA, Customer</title><rect x="418.01" y="345.94" width="72" height="32" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="454.01" y="365.91" font-size="11" fill="#000000" text-anchor="middle" data-role="label">TREEPLLA</text></g><!--Innplay Labs, Customer--><g data-part="innplay-labs"><title>Innplay Labs, Customer</title><rect x="518" y="345.55" width="82" height="32" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="559" y="365.51" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Innplay Labs</text></g><!--Mad Brain, Customer--><g data-part="mad-brain"><title>Mad Brain, Customer</title><rect x="433.38" y="134.65" width="71" height="32" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="468.88" y="154.62" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Mad Brain</text></g><!--Potato Play, Customer--><g data-part="potato-play"><title>Potato Play, Customer</title><rect x="329.38" y="153.29" width="76" height="32" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="367.38" y="173.26" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Potato Play</text></g><!--Superbox, Customer--><g data-part="superbox"><title>Superbox, Customer</title><rect x="290.26" y="216.1" width="68" height="32" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="324.26" y="236.07" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Superbox</text></g><!--Almedia serves Mobile game studios--><g data-part="almedia.mobile-game-studios"><title>Almedia serves Mobile game studios</title>
+<path d="M292.26 416.88L296.36 410.58L299.56 415.05Z" fill="#000000"/>
+</g><!--Mobile game studios use Almedia to Scale ROAS-focused rewarded user acquisition--><g data-part="mobile-game-studios.scale-roas-focused-rewarded-user-acquisition"><title>Mobile game studios use Almedia to Scale ROAS-focused rewarded user acquisition</title>
+<path d="M217.14 480.16L220.51 473.44L224.19 477.54Z" fill="#000000"/>
+</g><!--Almedia serves Hybrid-monetized studios--><g data-part="almedia.hybrid-monetized-studios"><title>Almedia serves Hybrid-monetized studios</title>
+<path d="M212.11 269.99L219.45 271.6L216.39 276.17Z" fill="#000000"/>
+</g><!--Hybrid-monetized studios use Almedia to Add non-cannibalizing revenue via Link--><g data-part="hybrid-monetized-studios.add-non-cannibalizing-revenue-via-link"><title>Hybrid-monetized studios use Almedia to Add non-cannibalizing revenue via Link</title>
+<path d="M77.72 46L83.44 50.89L78.58 53.47Z" fill="#000000"/>
+</g><!--Almedia serves Mobile app developers--><g data-part="almedia.mobile-app-developers"><title>Almedia serves Mobile app developers</title>
+<path d="M359.05 481.21L356.33 474.2L361.83 474.22Z" fill="#000000"/>
+</g><!--Mobile app developers use Almedia to Drive post-install retention and LTV--><g data-part="mobile-app-developers.drive-post-install-retention-and-ltv"><title>Mobile app developers use Almedia to Drive post-install retention and LTV</title>
+<path d="M330.24 550.55L331.14 543.08L335.98 545.69Z" fill="#000000"/>
+</g><!--Almedia serves Consumer brands and retailers--><g data-part="almedia.consumer-brands-and-retailers"><title>Almedia serves Consumer brands and retailers</title>
+<path d="M476.62 535.21L470.34 531.06L474.84 527.9Z" fill="#000000"/>
+</g><!--Consumer brands and retailers use Almedia to Offer cashback and rewarded engagement--><g data-part="consumer-brands-and-retailers.offer-cashback-and-rewarded-engagement"><title>Consumer brands and retailers use Almedia to Offer cashback and rewarded engagement</title>
+<path d="M508.27 621.02L503.92 614.88L509.27 613.57Z" fill="#000000"/>
+</g><!--Almedia serves Mobile users--><g data-part="almedia.mobile-users"><title>Almedia serves Mobile users</title>
+<path d="M218.83 374.12L225.72 371.11L225.93 376.61Z" fill="#000000"/>
+</g><!--Mobile users use Almedia to Earn real cash for milestones--><g data-part="mobile-users.earn-real-cash-for-milestones"><title>Mobile users use Almedia to Earn real cash for milestones</title>
+<path d="M82.29 434.3L86.8 428.28L89.69 432.96Z" fill="#000000"/>
+</g><!--Almedia has named customers Named customers--><g data-part="almedia.named-customers"><title>Almedia has named customers Named customers</title>
+<path d="M395.21 302.65L394.31 310.11L389.47 307.5Z" fill="#000000"/>
+</g><!--Named customers → Gryphon Games--><g data-part="named-customers.gryphon-games"><title>Named customers → Gryphon Games</title>
+<path d="M499 281.57L492.16 284.69L491.86 279.2Z" fill="#000000"/>
+</g><!--Named customers → Candivore--><g data-part="named-customers.candivore"><title>Named customers → Candivore</title>
+<path d="M468.79 240.87L464.65 247.15L461.49 242.66Z" fill="#000000"/>
+</g><!--Named customers → TREEPLLA--><g data-part="named-customers.treeplla"><title>Named customers → TREEPLLA</title>
+<path d="M443.34 345.94L437.17 341.64L441.75 338.59Z" fill="#000000"/>
+</g><!--Named customers → Innplay Labs--><g data-part="named-customers.innplay-labs"><title>Named customers → Innplay Labs</title>
+<path d="M525.85 345.55L518.35 344.98L520.74 340.03Z" fill="#000000"/>
+</g><!--Named customers → Mad Brain--><g data-part="named-customers.mad-brain"><title>Named customers → Mad Brain</title>
+<path d="M461.22 166.65L460.69 174.15L455.72 171.78Z" fill="#000000"/>
+</g><!--Named customers → Potato Play--><g data-part="named-customers.potato-play"><title>Named customers → Potato Play</title>
+<path d="M372.35 185.29L377.05 191.16L371.8 192.79Z" fill="#000000"/>
+</g><!--Named customers → Superbox--><g data-part="named-customers.superbox"><title>Named customers → Superbox</title>
+<path d="M347.6 248.1L354.93 249.79L351.82 254.33Z" fill="#000000"/>
+</g><!--Almedia serves Mobile game studios--><g data-part="almedia.mobile-game-studios" data-role="label"><title>Almedia serves Mobile game studios</title>
+<text x="314.68" y="404.84" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">serves</text>
+</g><!--Mobile game studios use Almedia to Scale ROAS-focused rewarded user acquisition--><g data-part="mobile-game-studios.scale-roas-focused-rewarded-user-acquisition" data-role="label"><title>Mobile game studios use Almedia to Scale ROAS-focused rewarded user acquisition</title>
+<text x="237.37" y="465.99" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use Almedia to</text>
+</g><!--Almedia serves Hybrid-monetized studios--><g data-part="almedia.hybrid-monetized-studios" data-role="label"><title>Almedia serves Hybrid-monetized studios</title>
+<text x="273.88" y="315.39" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">serves</text>
+</g><!--Hybrid-monetized studios use Almedia to Add non-cannibalizing revenue via Link--><g data-part="hybrid-monetized-studios.add-non-cannibalizing-revenue-via-link" data-role="label"><title>Hybrid-monetized studios use Almedia to Add non-cannibalizing revenue via Link</title>
+<text x="128.74" y="145.96" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use Almedia to</text>
+</g><!--Almedia serves Mobile app developers--><g data-part="almedia.mobile-app-developers" data-role="label"><title>Almedia serves Mobile app developers</title>
+<text x="359.24" y="437" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">serves</text>
+</g><!--Mobile app developers use Almedia to Drive post-install retention and LTV--><g data-part="mobile-app-developers.drive-post-install-retention-and-ltv" data-role="label"><title>Mobile app developers use Almedia to Drive post-install retention and LTV</title>
+<text x="341.91" y="532.86" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use Almedia to</text>
+</g><!--Almedia serves Consumer brands and retailers--><g data-part="almedia.consumer-brands-and-retailers" data-role="label"><title>Almedia serves Consumer brands and retailers</title>
+<text x="423.7" y="464" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">serves</text>
+</g><!--Consumer brands and retailers use Almedia to Offer cashback and rewarded engagement--><g data-part="consumer-brands-and-retailers.offer-cashback-and-rewarded-engagement" data-role="label"><title>Consumer brands and retailers use Almedia to Offer cashback and rewarded engagement</title>
+<text x="502.59" y="601.89" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use Almedia to</text>
+</g><!--Almedia serves Mobile users--><g data-part="almedia.mobile-users" data-role="label"><title>Almedia serves Mobile users</title>
+<text x="273.92" y="376.03" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">serves</text>
+</g><!--Mobile users use Almedia to Earn real cash for milestones--><g data-part="mobile-users.earn-real-cash-for-milestones" data-role="label"><title>Mobile users use Almedia to Earn real cash for milestones</title>
+<text x="116.84" y="416.95" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">use Almedia to</text>
+</g><!--Almedia has named customers Named customers--><g data-part="almedia.named-customers" data-role="label"><title>Almedia has named customers Named customers</title>
+<text x="379.5" y="329.24" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">has named</text>
+<text x="379.5" y="342.24" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">customers</text>
+</g></g>
+</svg>

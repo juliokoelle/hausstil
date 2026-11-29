@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 467" width="640" height="467" role="img" aria-labelledby="dv351d5e-t dv351d5e-d" font-family="Saans, 'Helvetica Neue', Helvetica, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dv351d5e-t">Who uses PayPal and for what</title>
+<desc id="dv351d5e-d">Network diagram: Who uses PayPal and for what. 11 nodes, 10 links, 2 groups. Everyday shoppers shop online and earn rewards PayPal; Friends and families send, request, and pool money PayPal; Direct deposit users get paid early and save money PayPal; Businesses and merchants accept checkout and manage invoicing PayPal; Developers and enterprises integrate APIs, SDKs, and Braintree PayPal; Businesses and merchants includes Adidas; Businesses and merchants includes Sony; Businesses and merchants includes Instacart; Businesses and merchants includes Ticketmaster; Businesses and merchants includes eBay.</desc>
+<rect width="640" height="467" fill="#ffffff" data-role="background"/>
+<!--Title--><g data-part="title" data-role="title"><title>Title</title>
+<text x="320" y="31.4" font-size="15" font-weight="500" fill="#000000" text-anchor="middle" data-role="title">Who uses PayPal and for what</text>
+</g>
+<!--Legend--><g data-part="legend" data-role="legend"><title>Legend</title>
+<!--Legend: People and businesses--><g data-part="group-people-and-businesses" data-role="legend"><title>Legend: People and businesses</title>
+<rect x="197.41" y="49.5" width="9" height="9" fill="#ebebeb" stroke="#000000" stroke-width="1"/>
+<text x="211.91" y="57.96" font-size="11" fill="#000000" data-role="legend">People and businesses</text>
+</g>
+<!--Legend: Named customers--><g data-part="group-named-customers" data-role="legend"><title>Legend: Named customers</title>
+<rect x="337.98" y="49.5" width="9" height="9" fill="#d9d9d9" stroke="#000000" stroke-width="1"/>
+<text x="352.48" y="57.96" font-size="11" fill="#000000" data-role="legend">Named customers</text>
+</g>
+</g>
+<g transform="translate(43.3 73.03)"><g><!--Everyday shoppers shop online and earn rewards PayPal--><g data-part="everyday-shoppers.paypal"><title>Everyday shoppers shop online and earn rewards PayPal</title>
+<path d="M71.6 308.95L124.32 251.19M150.79 222.19L225.8 140" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Friends and families send, request, and pool money PayPal--><g data-part="friends-and-families.paypal"><title>Friends and families send, request, and pool money PayPal</title>
+<path d="M106.86 184.76L113.25 181.77M175.18 152.77L212.93 135.09" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Direct deposit users get paid early and save money PayPal--><g data-part="direct-deposit-users.paypal"><title>Direct deposit users get paid early and save money PayPal</title>
+<path d="M224.65 32L239.03 100.79" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Businesses and merchants accept checkout and manage invoicing PayPal--><g data-part="businesses-and-merchants.paypal"><title>Businesses and merchants accept checkout and manage invoicing PayPal</title>
+<path d="M346.84 190.92L270.39 139.25" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Developers and enterprises integrate APIs, SDKs, and Braintree PayPal--><g data-part="developers-and-enterprises.paypal"><title>Developers and enterprises integrate APIs, SDKs, and Braintree PayPal</title>
+<path d="M120.27 79.28L212.76 110.58" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Businesses and merchants includes Adidas--><g data-part="businesses-and-merchants.adidas"><title>Businesses and merchants includes Adidas</title>
+<path d="M428.37 226.23L434.7 227.87M481.7 240.04L495.34 243.57" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Businesses and merchants includes Sony--><g data-part="businesses-and-merchants.sony"><title>Businesses and merchants includes Sony</title>
+<path d="M378.98 190.92L377.4 171.68M376.09 155.68L374.85 140.62" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Businesses and merchants includes Instacart--><g data-part="businesses-and-merchants.instacart"><title>Businesses and merchants includes Instacart</title>
+<path d="M394.52 190.92L426.25 137.46M435.74 121.46L465.33 71.62" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Businesses and merchants includes Ticketmaster--><g data-part="businesses-and-merchants.ticketmaster"><title>Businesses and merchants includes Ticketmaster</title>
+<path d="M389.43 236.92L392.64 245.56M398.6 261.56L402.71 272.6" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Businesses and merchants includes eBay--><g data-part="businesses-and-merchants.ebay"><title>Businesses and merchants includes eBay</title>
+<path d="M371.93 236.92L344.82 306.64M338.6 322.64L332.61 338.03" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g></g><!--PayPal--><g data-part="paypal"><title>PayPal</title><rect x="216.74" y="104.9" width="53" height="32" fill="#0066ff" stroke="#000000" stroke-width="1.5"/><text x="243.24" y="124.87" font-size="11" fill="#ffffff" text-anchor="middle" data-role="label">PayPal</text></g><!--Everyday shoppers, People and businesses--><g data-part="everyday-shoppers"><title>Everyday shoppers, People and businesses</title><rect x="0" y="308.95" width="114" height="32" fill="#ebebeb" stroke="#000000" stroke-width="1.5"/><text x="57" y="328.91" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Everyday shoppers</text></g><!--Friends and families, People and businesses--><g data-part="friends-and-families"><title>Friends and families, People and businesses</title><rect x="13.69" y="184.76" width="118" height="32" fill="#ebebeb" stroke="#000000" stroke-width="1.5"/><text x="72.69" y="204.73" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Friends and families</text></g><!--Direct deposit users, People and businesses--><g data-part="direct-deposit-users"><title>Direct deposit users, People and businesses</title><rect x="162.31" y="0" width="118" height="32" fill="#ebebeb" stroke="#000000" stroke-width="1.5"/><text x="221.31" y="19.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Direct deposit users</text></g><!--Businesses and merchants, People and businesses--><g data-part="businesses-and-merchants"><title>Businesses and merchants, People and businesses</title><rect x="333.37" y="190.92" width="95" height="46" fill="#ebebeb" stroke="#000000" stroke-width="1.5"/><text x="380.87" y="210.89" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Businesses</text><text x="380.87" y="224.89" font-size="11" fill="#000000" text-anchor="middle" data-role="label">and merchants</text></g><!--Developers and enterprises, People and businesses--><g data-part="developers-and-enterprises"><title>Developers and enterprises, People and businesses</title><rect x="23.27" y="39.86" width="97" height="46" fill="#ebebeb" stroke="#000000" stroke-width="1.5"/><text x="71.77" y="59.82" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Developers and</text><text x="71.77" y="73.82" font-size="11" fill="#000000" text-anchor="middle" data-role="label">enterprises</text></g><!--Adidas, Named customers--><g data-part="adidas"><title>Adidas, Named customers</title><rect x="499.4" y="235.62" width="54" height="32" fill="#d9d9d9" stroke="#000000" stroke-width="1.5"/><text x="526.4" y="255.59" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Adidas</text></g><!--Sony, Named customers--><g data-part="sony"><title>Sony, Named customers</title><rect x="349.2" y="104.44" width="48" height="32" fill="#d9d9d9" stroke="#000000" stroke-width="1.5"/><text x="373.2" y="124.4" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Sony</text></g><!--Instacart, Named customers--><g data-part="instacart"><title>Instacart, Named customers</title><rect x="445.47" y="36.01" width="63" height="32" fill="#d9d9d9" stroke="#000000" stroke-width="1.5"/><text x="476.97" y="55.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Instacart</text></g><!--Ticketmaster, Named customers--><g data-part="ticketmaster"><title>Ticketmaster, Named customers</title><rect x="367.63" y="276.53" width="85" height="32" fill="#d9d9d9" stroke="#000000" stroke-width="1.5"/><text x="410.13" y="296.5" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Ticketmaster</text></g><!--eBay, Named customers--><g data-part="ebay"><title>eBay, Named customers</title><rect x="300.87" y="341.95" width="48" height="32" fill="#d9d9d9" stroke="#000000" stroke-width="1.5"/><text x="324.87" y="361.91" font-size="11" fill="#000000" text-anchor="middle" data-role="label">eBay</text></g><!--Everyday shoppers shop online and earn rewards PayPal--><g data-part="everyday-shoppers.paypal"><title>Everyday shoppers shop online and earn rewards PayPal</title>
+<path d="M228.63 136.9L225.95 143.92L221.88 140.22Z" fill="#000000"/>
+</g><!--Friends and families send, request, and pool money PayPal--><g data-part="friends-and-families.paypal"><title>Friends and families send, request, and pool money PayPal</title>
+<path d="M216.74 133.31L211.57 138.77L209.23 133.79Z" fill="#000000"/>
+</g><!--Direct deposit users get paid early and save money PayPal--><g data-part="direct-deposit-users.paypal"><title>Direct deposit users get paid early and save money PayPal</title>
+<path d="M239.89 104.9L235.77 98.61L241.15 97.49Z" fill="#000000"/>
+</g><!--Businesses and merchants accept checkout and manage invoicing PayPal--><g data-part="businesses-and-merchants.paypal"><title>Businesses and merchants accept checkout and manage invoicing PayPal</title>
+<path d="M266.91 136.9L274.25 138.54L271.17 143.1Z" fill="#000000"/>
+</g><!--Developers and enterprises integrate APIs, SDKs, and Braintree PayPal--><g data-part="developers-and-enterprises.paypal"><title>Developers and enterprises integrate APIs, SDKs, and Braintree PayPal</title>
+<path d="M216.74 111.93L209.23 112.29L210.99 107.08Z" fill="#000000"/>
+</g><!--Businesses and merchants includes Adidas--><g data-part="businesses-and-merchants.adidas"><title>Businesses and merchants includes Adidas</title>
+<path d="M499.4 244.63L491.94 245.53L493.32 240.21Z" fill="#000000"/>
+</g><!--Businesses and merchants includes Sony--><g data-part="businesses-and-merchants.sony"><title>Businesses and merchants includes Sony</title>
+<path d="M374.51 136.44L377.82 143.19L372.34 143.64Z" fill="#000000"/>
+</g><!--Businesses and merchants includes Instacart--><g data-part="businesses-and-merchants.instacart"><title>Businesses and merchants includes Instacart</title>
+<path d="M467.47 68.01L466.26 75.43L461.53 72.62Z" fill="#000000"/>
+</g><!--Businesses and merchants includes Ticketmaster--><g data-part="businesses-and-merchants.ticketmaster"><title>Businesses and merchants includes Ticketmaster</title>
+<path d="M404.17 276.53L399.15 270.93L404.31 269.02Z" fill="#000000"/>
+</g><!--Businesses and merchants includes eBay--><g data-part="businesses-and-merchants.ebay"><title>Businesses and merchants includes eBay</title>
+<path d="M331.09 341.95L331.06 334.43L336.19 336.42Z" fill="#000000"/>
+</g><!--Everyday shoppers shop online and earn rewards PayPal--><g data-part="everyday-shoppers.paypal" data-role="label"><title>Everyday shoppers shop online and earn rewards PayPal</title>
+<text x="137.56" y="234.15" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">shop online and</text>
+<text x="137.56" y="247.15" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">earn rewards</text>
+</g><!--Friends and families send, request, and pool money PayPal--><g data-part="friends-and-families.paypal" data-role="label"><title>Friends and families send, request, and pool money PayPal</title>
+<text x="144.22" y="164.74" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">send, request,</text>
+<text x="144.22" y="177.74" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">and pool money</text>
+</g><!--Direct deposit users get paid early and save money PayPal--><g data-part="direct-deposit-users.paypal" data-role="label"><title>Direct deposit users get paid early and save money PayPal</title>
+<text x="277.98" y="56.36" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">get paid early</text>
+<text x="277.98" y="69.36" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">and save money</text>
+</g><!--Businesses and merchants accept checkout and manage invoicing PayPal--><g data-part="businesses-and-merchants.paypal" data-role="label"><title>Businesses and merchants accept checkout and manage invoicing PayPal</title>
+<text x="282.49" y="190.95" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">accept checkout</text>
+<text x="282.49" y="203.95" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">and manage</text>
+<text x="282.49" y="216.95" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">invoicing</text>
+</g><!--Developers and enterprises integrate APIs, SDKs, and Braintree PayPal--><g data-part="developers-and-enterprises.paypal" data-role="label"><title>Developers and enterprises integrate APIs, SDKs, and Braintree PayPal</title>
+<text x="179.1" y="55.26" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">integrate</text>
+<text x="179.1" y="68.26" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">APIs, SDKs,</text>
+<text x="179.1" y="81.26" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">and Braintree</text>
+</g><!--Businesses and merchants includes Adidas--><g data-part="businesses-and-merchants.adidas" data-role="label"><title>Businesses and merchants includes Adidas</title>
+<text x="458.2" y="237.92" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">includes</text>
+</g><!--Businesses and merchants includes Sony--><g data-part="businesses-and-merchants.sony" data-role="label"><title>Businesses and merchants includes Sony</title>
+<text x="376.75" y="167.64" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">includes</text>
+</g><!--Businesses and merchants includes Instacart--><g data-part="businesses-and-merchants.instacart" data-role="label"><title>Businesses and merchants includes Instacart</title>
+<text x="431" y="133.43" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">includes</text>
+</g><!--Businesses and merchants includes Ticketmaster--><g data-part="businesses-and-merchants.ticketmaster" data-role="label"><title>Businesses and merchants includes Ticketmaster</title>
+<text x="395.62" y="257.52" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">includes</text>
+</g><!--Businesses and merchants includes eBay--><g data-part="businesses-and-merchants.ebay" data-role="label"><title>Businesses and merchants includes eBay</title>
+<text x="341.71" y="318.61" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">includes</text>
+</g></g>
+</svg>

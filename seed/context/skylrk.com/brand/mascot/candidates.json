@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Lark",
+    "concept": "A compact, buoyant skylark songbird sculpted with the smooth, rounded flow of the SKYLRK wordmark.",
+    "why": "The name SKYLRK directly evokes the skylark, a bird known for hovering high in open air just like the label's studio-cutout hoodies and beanies drifting across its sky canvas. Its seamless, rounded contours mirror the melted pill terminals of the SKYLRK logo and the translucent liquid-glass navigation capsules on the storefront.",
+    "personality": "Appears without warning, hovers in quiet composure, and vanishes before the next drop.",
+    "form": "A compact, plump songbird with a smooth egg-shaped torso, an upward-swept short tail tapering to a soft rounded tip, and a seamless head with a tiny rounded beak nub. Its proportions are tight and buoyant so the bird profile reads immediately at small sizes, marked by a single tucked wing crease curving gently along its side.",
+    "rendering": "Translucent 3D blown liquid glass with a smooth glossy finish, vivid icy specular rim highlights, subtle internal refraction, and crisp diffused skylight.",
+    "face": "Two small, wide-set circular bead-dot eyes suspended cleanly just beneath the rounded glass front, with no mouth.",
+    "colors": "Clear Sky Mist #f7fcff glass body edged with vivid Cloud White #fbfbfb rim highlights, Baby Blue #f1f5f7 soft internal light diffusion, Steel Mist #b3bfc7 along the wing crease, and solid Slate Blue #677f90 for the eyes and deep tail refraction.",
+    "id": "r1-1",
+    "round": 1,
+    "createdAt": "2026-11-28T22:11:09.486Z",
+    "file": "brand/mascot/candidates/r1-1.png",
+    "raw": "brand/mascot/candidates/r1-1.raw.jpg"
+  },
+  {
+    "name": "Loft",
+    "concept": "A weightless, plush character shaped from SKYLRK's signature cropped heavyweight hoodie.",
+    "why": "Heavyweight boxy hoodies are the centerpiece floating across SKYLRK's e-commerce canvas, establishing the minimalist, utilitarian streetwear identity distinct from Justin Bieber's earlier Drew House project. Turning the garment silhouette itself into an enigmatic little figure anchors the mascot directly in what collectors line up to buy.",
+    "personality": "Unbothered, heavy-fabric calm, always dressed for the release and saying nothing extra.",
+    "form": "A stout, standing hooded figure whose oversized dome-shaped hood accounts for nearly half its height, resting over a cropped boxy torso with broad, softly sloped shoulders and short rounded sleeves tucked flush against its sides. A single centered front pouch seam across the lower torso serves as its only detail.",
+    "rendering": "Soft-touch matte 3D designer vinyl with a subtle velvety fleece feel, fine tactile analog film grain layered across the tonal shading, and clean overhead atmospheric light.",
+    "face": "Two calm, softly rounded vertical-pill eyes resting quietly inside the shadowed hood opening, with no mouth.",
+    "colors": "Rich Slate Blue #677f90 for the matte hoodie exterior and shadowed hood cavity, Steel Mist #b3bfc7 catching soft highlights across the shoulders and pouch seam, Sky Mist #f7fcff along the crisp crown rim light, and bright Cloud White #fbfbfb for the luminous vertical-pill eyes.",
+    "id": "r1-2",
+    "round": 1,
+    "createdAt": "2026-11-28T22:11:09.489Z",
+    "file": "brand/mascot/candidates/r1-2.png",
+    "raw": "brand/mascot/candidates/r1-2.raw.jpg"
+  },
+  {
+    "name": "Ciro",
+    "concept": "A serene floating cloud creature accompanied by a single hovering droplet that embodies SKYLRK's airy, drop-driven atmosphere.",
+    "why": "SKYLRK replaces traditional retail grids with an atmospheric, film-grained sky backdrop where limited apparel drops appear suspended in mist. Ciro translates that calm altitude and drop-based cadence into an original companion that expands effortlessly alongside future apparel, footwear, and audio releases.",
+    "personality": "Quiet, unhurried, and drifting slightly above the noise until the list opens.",
+    "form": "A plump, low-slung cloud silhouette with a wide, gently flattened buoyant underside and an asymmetrical double-domed top made of one main rounded dome seamlessly joined to a smaller side swell. One small, perfectly round mist droplet hovers just above its smaller dome.",
+    "rendering": "Clean flat-editorial 2D illustration with airy soft-shaded tonal depth, fine tactile analog film grain throughout, and crisp 1px translucent hairline highlight contours.",
+    "face": "Two calm, wide-set, softly curved horizontal arc eyes resting on the lower face, with no mouth.",
+    "colors": "Luminous Sky Mist #f7fcff upper body softening into Baby Blue #f1f5f7 along the lower curve, edged with a delicate Cloud White #fbfbfb hairline highlight, Steel Mist #b3bfc7 along the subtle underside shadow, and Slate Blue #677f90 for the arc eyes and hovering droplet.",
+    "id": "r1-3",
+    "round": 1,
+    "createdAt": "2026-11-28T22:11:09.490Z",
+    "file": "brand/mascot/candidates/r1-3.png",
+    "raw": "brand/mascot/candidates/r1-3.raw.jpg"
+  }
+]
