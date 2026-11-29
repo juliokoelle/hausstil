@@ -9,7 +9,9 @@ export async function proxy(request: NextRequest) {
   headers.delete("x-inherit-authorized");
   if (ok) headers.set("x-inherit-authorized", "1");
   const { pathname } = request.nextUrl;
-  const writes = request.method !== "GET" && request.method !== "HEAD" && pathname !== "/api/access";
+  // Visitors may draw in a public showroom; that route counts drawings itself and keeps private showrooms closed.
+  const openDraw = request.method === "POST" && /^\/api\/brands\/[^/]+\/draw$/.test(pathname);
+  const writes = request.method !== "GET" && request.method !== "HEAD" && pathname !== "/api/access" && !openDraw;
   if (writes && !ok) return NextResponse.json({ error: "Enter the access code first." }, { status: 401 });
   return NextResponse.next({ request: { headers } });
 }

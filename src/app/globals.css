@@ -143,3 +143,19 @@ h1, h2, h3 { text-wrap: balance; letter-spacing: -0.02em; }
 .brand .studio-tile:active { transform: scale(.97); }
 .brand .studio-tile:focus-visible { outline: 2px solid var(--b-text); outline-offset: 2px; }
 .brand .studio-tile[disabled] { cursor: default; opacity: .5; }
+
+/* Draw studio: suggestion chips and the drawings of this visit, in the brand's own lines and shape. */
+.brand .draw-chip { font: inherit; font-size: 13px; text-align: left; min-height: 36px; padding: 6px 12px; color: var(--b-text); background: transparent;
+  border: 1px solid var(--b-line); border-radius: var(--b-radius); cursor: pointer; transition: border-color 160ms var(--b-ease), transform var(--dur-press) var(--b-ease); }
+.brand .draw-chip:active { transform: scale(.97); }
+.brand .draw-chip[disabled] { cursor: default; opacity: .5; }
+.brand .draw-thumb { display: block; padding: 0; overflow: hidden; background: var(--b-bg); border: 1px solid var(--b-line); border-radius: var(--b-radius); cursor: pointer; }
+.brand .draw-thumb[aria-pressed="true"] { border-color: var(--b-text); box-shadow: 0 0 0 1px var(--b-text); }
+.brand .draw-chip:focus-visible, .brand .draw-thumb:focus-visible { outline: 2px solid var(--b-text); outline-offset: 2px; }
+@media (hover: hover) { .brand .draw-chip:not([disabled]):hover, .brand .draw-thumb:hover { border-color: var(--b-text); } }
+/* The wait and the error in the brand's light or dark, not the app's: .skeleton, .spinner and --crit follow the OS theme.
+   The error is a red pulled toward the brand's text, so it reads on the brand's surface in both modes. */
+.brand .draw-wait { background: color-mix(in srgb, var(--b-text) 7%, var(--b-surface)); border-radius: var(--b-radius); animation: shimmer 1.4s ease-in-out infinite; }
+.brand .draw-spinner { width: 14px; height: 14px; border-radius: 50%; border: 2px solid color-mix(in srgb, currentColor 30%, transparent); border-top-color: currentColor; animation: spin .8s linear infinite; }
+.brand .draw-error { color: color-mix(in srgb, var(--b-text) 40%, #e5484d); }
+@media (prefers-reduced-motion: reduce) { .brand .draw-chip { transition: none; } .brand .draw-wait { animation: none; } }

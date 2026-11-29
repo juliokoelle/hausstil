@@ -36,6 +36,11 @@ export function brandTheme(brand: Brand): { style: Record<string, string>; nativ
   const action = pick("primary", "accent") ?? text;
   const accent = pick("accent", "primary") ?? action;
   const own: Palette = { bg, surface: pick("surface", "background") ?? bg, text, muted, action, onAction: readableOn(action), accent };
+  // Cards must read too: aikido.dev's light surface #f5f5f6 sits on its dark #111111, under the guarded text #f5f5f6.
+  // Such a surface is built from the background, the way the other mode builds its own.
+  if (contrast(text, own.surface) < 4.5) own.surface = mix(bg, text, native === "dark" ? 0.07 : 0.035);
+  // Secondary text must read on the page and on cards: step it toward the text until it does (aikido's grey did not).
+  for (let t = 0.1; t <= 1 && Math.min(contrast(own.muted, bg), contrast(own.muted, own.surface)) < 4.5; t += 0.1) own.muted = mix(muted, text, Math.min(t, 1));
 
   const mode: Mode = native === "light" ? "dark" : "light";
   const otherBg = mode === "dark"

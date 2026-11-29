@@ -3,6 +3,10 @@ import { useEffect, useRef, useState } from "react";
 
 type Pic = { id: string; title: string; kind: string; basedOn: string; checkScore: number | null; file: string };
 
+// What each kind of picture is, in the showroom's words; brands not yet redrawn still carry chart and diagram.
+const KIND_LABEL: Record<string, string> = { sheet: "Product sheet", flow: "How it works", matrix: "Positioning", map: "Map", timeline: "Timeline", infographic: "Who uses it", chart: "Chart", diagram: "Diagram" };
+const kindLabel = (kind: string) => KIND_LABEL[kind] ?? kind;
+
 /** Each F13 picture with its original next to it: the brand is a layer you can switch off. A click opens it large. */
 export function Pictures({ host, pictures, version }: { host: string; pictures: Pic[]; version: string }) {
   const [view, setView] = useState<"brand" | "original">("brand");
@@ -32,7 +36,7 @@ export function Pictures({ host, pictures, version }: { host: string; pictures: 
   return (
     <div>
       <p className="text-[15px] max-w-[68ch] mb-4">
-        F13 draws facts from the company context as vector pictures: where they are, what they cost, how the product flows. inherit then paints them in the brand. The vectors stay the same, so every picture follows when the brand changes.
+        F13 draws facts from the company context as vector pictures: what the product does, how it works, where the company stands and who uses it. inherit then paints them in the brand. The vectors stay the same, so every picture follows when the brand changes.
       </p>
       <div className="flex flex-wrap items-center gap-3 mb-4">
         {toggle}
@@ -50,7 +54,7 @@ export function Pictures({ host, pictures, version }: { host: string; pictures: 
                 <span className="font-[600] text-[14px]">{p.title}</span>
                 {p.checkScore !== null ? <span className="ml-auto mono text-[12px] b-muted">{p.checkScore}/100</span> : null}
               </div>
-              <p className="text-[12px] b-muted mt-1 line-clamp-2">{p.kind} · {p.basedOn}</p>
+              <p className="text-[12px] b-muted mt-1 line-clamp-2">{kindLabel(p.kind)} · {p.basedOn}</p>
             </figcaption>
           </figure>
         ))}
@@ -76,7 +80,7 @@ export function Pictures({ host, pictures, version }: { host: string; pictures: 
             <figcaption className="p-4 border-t b-line flex flex-col gap-3">
               <div>
                 <p className="font-[600] text-[16px]">{current.title}</p>
-                <p className="text-[13px] b-muted mt-1">{current.kind} · {current.basedOn}</p>
+                <p className="text-[13px] b-muted mt-1">{kindLabel(current.kind)} · {current.basedOn}</p>
               </div>
               <div className="flex flex-wrap items-center gap-3">
                 {toggle}
