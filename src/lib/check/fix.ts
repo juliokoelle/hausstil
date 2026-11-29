@@ -1,23 +1,32 @@
-// The inspector: check a draft, rewrite it on-brand, check it again. Before and after, with scores.
+// The inspector: check a draft, rewrite it on-brand, check it again. Before and after, with scores, and the
+// decision: on-brand, fixed automatically, or a person decides.
 import { z } from "zod";
 import type { Brand } from "../brand/schema.ts";
 import { generate, parseJson } from "../gemini.ts";
 import { parseColor, deltaE } from "./color.ts";
+import { decide } from "./decide.ts";
+import type { Decision } from "./decide.ts";
 import { checkDeterministic, stylesFromMarkup } from "./deterministic.ts";
 import { checkOutput } from "./judge.ts";
 import type { CheckResult } from "./judge.ts";
 
 export type Draft = { text?: string; markup?: string };
-export type Inspection = { before: CheckResult; after: CheckResult | null; fixed: Draft | null; changes: string[] };
+export type Inspection = { before: CheckResult; after: CheckResult | null; fixed: Draft | null; changes: string[]; decision: Decision };
 
 const FixSchema = z.object({ text: z.string().optional(), markup: z.string().optional(), changes: z.array(z.string()) });
 
 export async function inspect(brand: Brand, draft: Draft, opts: { fix: boolean }): Promise<Inspection> {
   const before = await checkOutput(brand, draft);
-  if (!opts.fix || before.verdict === "on-brand") return { before, after: null, fixed: null, changes: [] };
-  const { fixed, changes } = await fixOutput(brand, draft, before);
-  const after = await checkOutput(brand, fixed);
-  return { before, after, fixed, changes };
+  if (!opts.fix || before.verdict === "on-brand") return { before, after: null, fixed: null, changes: [], decision: decide(before, null) };
+  try {
+    const { fixed, changes } = await fixOutput(brand, draft, before);
+    const after = await checkOutput(brand, fixed);
+    return { before, after, fixed, changes, decision: decide(before, after) };
+  } catch (e) {
+    // A person decides this draft whatever the rewrite does, so a rewrite that fails must not lose that decision.
+    if (before.verdict === "needs a human") return { before, after: null, fixed: null, changes: [], decision: decide(before, null) };
+    throw e;
+  }
 }
 
 export async function fixOutput(brand: Brand, draft: Draft, before: CheckResult, model = "gemini-4-hydrogen"): Promise<{ fixed: Draft; changes: string[] }> {

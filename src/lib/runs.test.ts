@@ -2,7 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import type { Question } from "./pipeline.ts";
-import { ANSWER_TIMEOUT_MS, VISITOR_ANSWER_TIMEOUT_MS, askerFor, cookieOf, runCookie, runOpenTo } from "./runs.ts";
+import { ANSWER_TIMEOUT_MS, VISITOR_ANSWER_TIMEOUT_MS, askerFor, cookieOf, runCookie, runOpenTo, withDeadline } from "./runs.ts";
 import type { Run } from "./runs.ts";
 
 // A run as the registry keeps it, without a pipeline behind it.
@@ -43,6 +43,17 @@ test("an answer in time is taken, and the admin's runs keep waiting ten minutes 
   assert.equal(await first, null);
   assert.equal(admin.unattended, undefined);
   assert.equal(await state(ask(question("taste-2"))), waiting); // the next question still waits for the admin
+});
+
+test("a question says when inherit decides, in run time, and says nothing once nobody is watching", () => {
+  const visitor = { ...runOf("ab".repeat(32)), startedAt: 1_000 };
+  const asked = { type: "question" as const, question: question("taste-1") };
+  assert.deepEqual(withDeadline(visitor, asked, 61_000), { ...asked, closesAt: 60_000 + VISITOR_ANSWER_TIMEOUT_MS, waitMs: VISITOR_ANSWER_TIMEOUT_MS });
+  assert.deepEqual(withDeadline(runOf(), asked, 5_000), { ...asked, closesAt: 5_000 + ANSWER_TIMEOUT_MS, waitMs: ANSWER_TIMEOUT_MS });
+  // Every later question of an unattended run is decided at once, so it has no time to show.
+  assert.deepEqual(withDeadline({ ...visitor, unattended: true }, asked, 61_000), asked);
+  const other = { type: "stage" as const, stage: "look" as const, status: "start" as const };
+  assert.equal(withDeadline(visitor, other), other);
 });
 
 test("only the person who started a run, or the admin, may follow and answer it", () => {

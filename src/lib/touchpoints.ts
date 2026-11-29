@@ -45,13 +45,14 @@ Return JSON only: { "hero": { "eyebrow", "headline", "sub", "cta" }, "social": {
 
   let copy = CopySchema.parse(parseJson((await generate({ model, system, json: true, temperature: 0.5, parts: [{ text: brief }] })).text));
   let check = await checkOutput(brand, { text: flatten(copy) }).catch(() => null);
-  // One round of self-correction: the checker's findings go back to the writer.
-  if (check?.verdict === "fix") {
+  // One round of self-correction: the checker's findings go back to the writer, who owns this copy, so even a claim a person would decide is rewritten.
+  if (check && check.verdict !== "on-brand") {
     const retry = await generate({ model, system, json: true, temperature: 0.3, parts: [{ text: `${brief}\n\nA reviewer checked a first version against the brand:\n${check.summary}\n\nFirst version:\n${JSON.stringify(copy)}\n\nRewrite it so every finding is fixed. Same JSON shape.` }] });
     const second = CopySchema.safeParse(safeJson(retry.text));
     if (second.success) {
       const recheck = await checkOutput(brand, { text: flatten(second.data) }).catch(() => null);
-      if (recheck && (recheck.judgment?.score ?? 0) >= (check.judgment?.score ?? 0)) {
+      // A rewrite that passes is kept even when it scores lower: the first version did not pass.
+      if (recheck && (recheck.verdict === "on-brand" || (recheck.judgment?.score ?? 0) >= (check.judgment?.score ?? 0))) {
         copy = second.data;
         check = recheck;
       }

@@ -33,4 +33,8 @@ if (process.argv.includes("--studio")) {
     await writeFile(index, JSON.stringify(list.map(({ note: _n, from: _f, ...c }) => ({ ...c, round: 1 })), null, 2));
   }
 }
+// The agent files (tokens, skill) follow brand.json: render them again for v1.0, without any model call.
+const { writeAgentFiles } = await import("../src/lib/repo-write.ts");
+await writeAgentFiles(dir, BrandSchema.parse(first));
+
 console.log(`${host}: now v1.0 only${process.argv.includes("--studio") ? ", studio rounds cleared" : ""}. Restart the app to see it.`);

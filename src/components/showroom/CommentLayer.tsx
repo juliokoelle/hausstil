@@ -1,10 +1,13 @@
 "use client";
 import { useRouter } from "next/navigation";
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import type { Comment } from "@/lib/comments.ts";
 
 type Draft = { section: string; x: number; y: number };
+
+/** The list with this comment in it once: replaced where its id already is, added at the end otherwise. */
+const withComment = (list: Comment[], c: Comment) => (list.some((x) => x.id === c.id) ? list.map((x) => (x.id === c.id ? c : x)) : [...list, c]);
 
 /**
  * The owner points at any part of the showroom and says what is off. Each note can become a correction
@@ -21,11 +24,58 @@ export function CommentLayer({ host, initial }: { host: string; initial: Comment
   const [error, setError] = useState<string | null>(null);
   const [sections, setSections] = useState<HTMLElement[]>([]);
   const area = useRef<HTMLTextAreaElement>(null);
+  // Counts changes and reloads: a reload's answer is kept only if nothing changed or reloaded after it started.
+  const changes = useRef(0);
 
   // The sections exist once the page is in the DOM; pins are portaled into them.
   useEffect(() => {
     setSections([...document.querySelectorAll<HTMLElement>("[data-comment-section]")]);
   }, []);
+
+  const change = useCallback((next: (list: Comment[]) => Comment[]) => {
+    changes.current++;
+    setComments(next);
+  }, []);
+
+  // Agents propose over MCP and the inspector hands drafts over while the page is open, so `initial` goes stale.
+  const reload = useCallback(async () => {
+    const mine = ++changes.current;
+    const res = await fetch(`/api/brands/${host}/comments`, { cache: "no-store" }).catch(() => null);
+    const answer = res?.ok ? ((await res.json().catch(() => null)) as { comments?: Comment[] } | null) : null;
+    if (answer?.comments && mine === changes.current) setComments(answer.comments);
+  }, [host]);
+
+  useEffect(() => {
+    if (panel) void reload();
+  }, [panel, reload]);
+
+  // The owner comes back from the agent's window to this tab: the agent's proposal is there without a reload.
+  useEffect(() => {
+    const onFocus = () => void reload();
+    const onVisible = () => {
+      if (document.visibilityState === "visible") void reload();
+    };
+    // The inspector's hand-off: shown at once, with the panel open on Apply.
+    const onHandoff = (e: Event) => {
+      const c = (e as CustomEvent<Comment>).detail;
+      if (c?.id) change((list) => withComment(list, c));
+      setPanel(true);
+      void reload();
+    };
+    // An agent can propose from a background job while the owner keeps watching this tab: no focus or visibility event comes.
+    const poll = window.setInterval(() => {
+      if (document.visibilityState === "visible") void reload();
+    }, 15_000);
+    window.addEventListener("focus", onFocus);
+    document.addEventListener("visibilitychange", onVisible);
+    window.addEventListener("inherit:comment", onHandoff);
+    return () => {
+      window.clearInterval(poll);
+      window.removeEventListener("focus", onFocus);
+      document.removeEventListener("visibilitychange", onVisible);
+      window.removeEventListener("inherit:comment", onHandoff);
+    };
+  }, [change, reload]);
 
   // Pointing mode: the next click on a part of the page opens the note there instead of doing anything else.
   useEffect(() => {
@@ -76,7 +126,7 @@ export function CommentLayer({ host, initial }: { host: string; initial: Comment
     const answer = await send({ action: "add", section: draft.section, text });
     setBusy(null);
     if (!answer?.comment) return;
-    setComments((c) => [...c, answer.comment!]);
+    change((c) => withComment(c, answer.comment!));
     setDraft(null);
     setText("");
   }
@@ -86,12 +136,19 @@ export function CommentLayer({ host, initial }: { host: string; initial: Comment
     const answer = await send({ action, id });
     setBusy(null);
     if (!answer?.comment) return;
-    setComments((c) => c.map((x) => (x.id === id ? answer.comment! : x)));
-    if (action === "apply") router.refresh();
+    change((c) => c.map((x) => (x.id === id ? answer.comment! : x)));
+    if (action === "apply") {
+      router.refresh();
+      // The refreshed page brings a new `initial`, which state ignores; the list comes from the server instead.
+      void reload();
+    }
   }
 
   const open = comments.filter((c) => c.status === "open");
   const done = comments.filter((c) => c.status !== "open");
+  // An agent's proposal waits for the owner like any note; the label says it did not come from a person.
+  const proposed = (c: Comment) =>
+    c.author?.kind === "agent" ? <> · <span className="muted">Proposed by an agent{c.author.name ? ` (${c.author.name})` : ""}</span></> : null;
 
   return (
     <>
@@ -148,7 +205,7 @@ export function CommentLayer({ host, initial }: { host: string; initial: Comment
           <ul className="mt-4 flex flex-col gap-3">
             {open.map((c) => (
               <li key={c.id} className="hair pt-3 first:border-t-0 first:pt-0">
-                <p className="text-[12px] faint">{c.section}</p>
+                <p className="text-[12px] faint">{c.section}{proposed(c)}</p>
                 <p className="text-[14px] mt-1">{c.text}</p>
                 <div className="flex gap-2 mt-2">
                   <button type="button" className="btn btn-primary" onClick={() => void act(c.id, "apply")} disabled={busy !== null}>
@@ -161,7 +218,7 @@ export function CommentLayer({ host, initial }: { host: string; initial: Comment
             {!open.length ? <li className="text-[13px] muted">No open comments. Use Comment and click any part of the page.</li> : null}
             {done.map((c) => (
               <li key={c.id} className="hair pt-3">
-                <p className="text-[12px] faint">{c.section} · {c.status === "applied" ? `applied in v${c.version}` : "resolved"}</p>
+                <p className="text-[12px] faint">{c.section} · {c.status === "applied" ? `applied in v${c.version}` : "resolved"}{proposed(c)}</p>
                 <p className="text-[13px] muted mt-1">{c.text}</p>
               </li>
             ))}

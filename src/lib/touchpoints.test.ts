@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { mkdir, mkdtemp, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import path from "node:path";
-import { copyKey, touchpointsFor } from "./touchpoints.ts";
+import { copyKey, touchpointsFor, writeTouchpoints } from "./touchpoints.ts";
 import type { Touchpoints } from "./touchpoints.ts";
 import { sampleBrand } from "./brand/fixture.ts";
 import type { CompanyContext } from "./context/schema.ts";
@@ -85,6 +85,28 @@ test("joining a rewrite that is already running costs nothing", async () => {
     await Promise.all([assert.rejects(first, /offline/), assert.rejects(second, /offline/)]);
     assert.equal(asked, 1);
   } finally {
+    delete process.env.GEMINI_API_KEY;
+  }
+});
+
+test("copy with a claim only the company could allow is rewritten once, and a rewrite that passes is kept", async () => {
+  const copy = (headline: string) => JSON.stringify({ ...storedCopy("x"), hero: { ...storedCopy("x").hero, headline } });
+  const answers = [
+    copy("The best coffee in Europe"),
+    JSON.stringify({ score: 84, confidence: 0.9, findings: [{ area: "claims", issue: "It calls the coffee the best in Europe.", fix: "Claim only what the company can prove.", settledBy: "person" }] }),
+    copy("Coffee before the city wakes"),
+    JSON.stringify({ score: 80, confidence: 0.9, findings: [] }), // passes, though it scores below the first version
+  ];
+  const offline = globalThis.fetch;
+  globalThis.fetch = (async () => Response.json({ candidates: [{ content: { parts: [{ text: answers.shift() }] } }] })) as typeof fetch;
+  process.env.GEMINI_API_KEY = "test"; // every request is answered above
+  try {
+    const written = await writeTouchpoints(sampleBrand, company);
+    assert.equal(written.hero.headline, "Coffee before the city wakes");
+    assert.deepEqual([written.check.verdict, written.check.fit], ["on-brand", 80]);
+    assert.equal(answers.length, 0);
+  } finally {
+    globalThis.fetch = offline;
     delete process.env.GEMINI_API_KEY;
   }
 });

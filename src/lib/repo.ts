@@ -106,7 +106,8 @@ async function walk(dir: string, base = dir): Promise<string[]> {
   return out;
 }
 
-const TYPES: Record<string, string> = { ".md": "text/markdown; charset=utf-8", ".svg": "image/svg+xml", ".png": "image/png", ".webp": "image/webp", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".json": "application/json; charset=utf-8" };
+// .css for brand/tokens.css and brand/tailwind.css, which the skill names as the files to build from.
+const TYPES: Record<string, string> = { ".md": "text/markdown; charset=utf-8", ".svg": "image/svg+xml", ".png": "image/png", ".webp": "image/webp", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".json": "application/json; charset=utf-8", ".css": "text/css; charset=utf-8" };
 
 // Comments are the owner's notes on the showroom, not part of the brand (src/lib/comments.ts).
 const OWNER_ONLY = new Set(["brand/comments.json", "brand/comments.md"]);

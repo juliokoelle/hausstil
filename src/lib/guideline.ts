@@ -5,6 +5,7 @@ import { createHash } from "node:crypto";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { z } from "zod";
 import type { Brand } from "./brand/schema.ts";
+import { BrandSchema } from "./brand/schema.ts";
 import type { CompanyContext } from "./context/schema.ts";
 import { generate, imagePart, parseJson } from "./gemini.ts";
 import type { Part } from "./gemini.ts";
@@ -287,7 +288,20 @@ export async function guidelineFor(dir: string, brand: Brand, company: CompanyCo
   const running = inFlight.get(dir);
   if (running) return running;
   if (typeof opts.write === "function" && !opts.write()) return keep();
-  const job = writeGuideline(dir, brand, company).finally(() => inFlight.delete(dir));
+  const job = writeGuideline(dir, brand, company)
+    .then(async (written) => {
+      // The skill names the concept's states and says whether brand/mascot-concept.md fits the mascot: it follows the rewrite at once.
+      try {
+        const { writeAgentFiles } = await import("./repo-write.ts"); // here, as repo-write.ts reaches this file through pipeline.ts
+        // From the brand saved now: a correction applied while the guideline was written must not be rolled back in the files.
+        const now = await readFile(within(dir, "brand.json"), "utf8").then((s) => BrandSchema.parse(JSON.parse(s)), () => brand);
+        await writeAgentFiles(dir, now);
+      } catch (e) {
+        console.error("agent files skipped:", e instanceof Error ? e.message : e);
+      }
+      return written;
+    })
+    .finally(() => inFlight.delete(dir));
   inFlight.set(dir, job);
   return job;
 }

@@ -21,6 +21,7 @@ import { svgToPng } from "./svg-png.ts";
 import { readInside } from "./inside.ts";
 import { hostDir, within } from "./paths.ts";
 import { dropPrevious, restorePrevious, setAside } from "./previous.ts";
+import { writeAgentFiles } from "./repo-write.ts";
 import type { Axis, TastePreview } from "./taste.ts";
 
 export type Stage = "look" | "read" | "brand" | "company" | "taste" | "plan" | "choose" | "draw" | "guide";
@@ -37,7 +38,8 @@ export type RunEvent =
   | { type: "brand"; name: string; oneLine: string; colors: { hex: string; name: string; role: string }[]; fonts: string[]; traits: string[]; rules: number; audit: number }
   | { type: "company"; whatTheyDo: string; products: number; competitors: number; customers: number; openQuestions: number }
   | { type: "plan"; mascots: string[]; pictures: string[] }
-  | { type: "question"; question: Question }
+  /** closesAt: run time (ms since the run started) when inherit decides by itself; waitMs: how long the question waits in all. */
+  | { type: "question"; question: Question; closesAt?: number; waitMs?: number }
   | { type: "answered"; questionId: string; optionId: string; comment?: string; auto: boolean }
   | { type: "visual"; id: string; title: string; kind: string; file: string | null; checkScore: number | null; error?: string }
   | { type: "done"; host: string; version: string; ms: number }
@@ -286,6 +288,10 @@ async function buildBrand(rawUrl: string, emit: (e: RunEvent) => void, opts: Pip
   // The full guideline and the mascot concept come last: they read everything above, the chosen mascot included.
   await timed("guide", () => writeGuideline(outDir, brand, companyResult.context)).catch((err: unknown) => {
     console.error("guideline skipped:", err instanceof Error ? err.message : err);
+  });
+  // The skill and the token files were rendered before the mascot and the guideline existed: render them from the final brand.
+  await writeAgentFiles(outDir, brand).catch((err: unknown) => {
+    console.error("agent files skipped:", err instanceof Error ? err.message : err);
   });
   await touchpoints;
   emit({ type: "done", host, version: brand.version, ms: Date.now() - t0 });

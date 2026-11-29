@@ -18,6 +18,9 @@ export async function GET(request: Request, { params }: { params: Promise<{ id: 
     start(controller) {
       const send = (e: RunEvent) => controller.enqueue(encoder.encode(`data: ${JSON.stringify(e)}\n\n`));
       for (const e of run.events) send(e);
+      // The past is replayed: the page shows it at once, and what follows is live. How long the run has been
+      // going comes along, so the page's clock is right after every reconnect, whatever the browser's own clock says.
+      controller.enqueue(encoder.encode(`event: replayed\ndata: ${JSON.stringify({ elapsedMs: Date.now() - run.startedAt })}\n\n`));
       if (run.finished) {
         controller.close();
         return;

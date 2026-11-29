@@ -52,6 +52,20 @@ export function runOpenTo(run: Run, request: Request): boolean {
   return request.headers.get("x-inherit-admin") === "1" || runTokenOk(run, cookieOf(request, runCookie(run.id)));
 }
 
+/** How long a run waits for each answer. */
+export const answerWait = (run: Run) => (run.tokenHash ? VISITOR_ANSWER_TIMEOUT_MS : ANSWER_TIMEOUT_MS);
+
+/**
+ * A question as the run sends it: with the moment inherit decides by itself, so the page can show the
+ * time left. In run time, not clock time: the browser's clock may differ from the server's.
+ * The pipeline asks right after it sends the question, so the asker's timer starts within the same tick.
+ */
+export function withDeadline(run: Run, e: RunEvent, now = Date.now()): RunEvent {
+  if (e.type !== "question" || run.unattended) return e;
+  const waitMs = answerWait(run);
+  return { ...e, closesAt: now - run.startedAt + waitMs, waitMs };
+}
+
 /**
  * How a run asks a person. A visitor gets a short while per question; once they let one pass, nobody is
  * watching, so every later question takes its default at once and the build slot frees soon.
@@ -68,7 +82,7 @@ export function askerFor(run: Run): (question: Question) => Promise<Answer | nul
         run.pending = undefined;
         if (visitor) run.unattended = true;
         resolve(null);
-      }, visitor ? VISITOR_ANSWER_TIMEOUT_MS : ANSWER_TIMEOUT_MS);
+      }, answerWait(run));
       run.pending = { question, resolve, timer };
     });
 }
@@ -78,7 +92,8 @@ export function startRun(url: string, opts: PipelineOptions = {}, tokenHash?: st
   if (busy) throw new Error("A run is already in progress");
   const run: Run = { id: randomUUID(), url, events: [], listeners: new Set(), finished: false, startedAt: Date.now(), tokenHash };
   registry.set(run.id, run);
-  const emit = (e: RunEvent) => {
+  const emit = (event: RunEvent) => {
+    const e = withDeadline(run, event);
     run.events.push(e);
     for (const l of run.listeners) l(e);
   };
