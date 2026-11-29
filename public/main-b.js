@@ -516,6 +516,40 @@
       });
       box.append(b);
     });
+    // The row stays put; arrows at both ends and dragging with the mouse move it (Julio, 29 Nov). Touch scrolls natively.
+    const wrap = h('div', { class: 'crow-wrap' });
+    box.replaceWith(wrap);
+    const arrow = (dir) => {
+      const a = h('button', { type: 'button', class: `crow-arrow crow-arrow--${dir}`, 'aria-label': dir === 'prev' ? 'Earlier companies' : 'More companies', tabindex: '-1' });
+      a.innerHTML = dir === 'prev' ? '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg>' : '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg>';
+      return a;
+    };
+    const prev = arrow('prev'), next = arrow('next');
+    wrap.append(prev, box, next);
+    const edges = () => {
+      const max = box.scrollWidth - box.clientWidth;
+      const atStart = box.scrollLeft <= 2, atEnd = box.scrollLeft >= max - 2;
+      prev.hidden = max <= 2 || atStart;
+      next.hidden = max <= 2 || atEnd;
+      box.dataset.edge = max <= 2 ? 'none' : atStart ? 'start' : atEnd ? 'end' : 'middle';
+    };
+    const page = (dir) => box.scrollBy({ left: dir * Math.max(160, box.clientWidth * 0.8), behavior: reduce ? 'auto' : 'smooth' });
+    prev.addEventListener('click', () => page(-1));
+    next.addEventListener('click', () => page(1));
+    box.addEventListener('scroll', edges, { passive: true });
+    addEventListener('resize', edges);
+    requestAnimationFrame(edges);
+    let drag = null, moved = false;
+    box.addEventListener('pointerdown', (e) => { if (e.pointerType !== 'mouse' || e.button !== 0) return; drag = { x: e.clientX, left: box.scrollLeft }; moved = false; });
+    addEventListener('pointermove', (e) => {
+      if (!drag) return;
+      const dx = e.clientX - drag.x;
+      if (!moved && Math.abs(dx) > 5) { moved = true; box.classList.add('is-drag'); }
+      if (moved) box.scrollLeft = drag.left - dx;
+    });
+    addEventListener('pointerup', () => { if (!drag) return; drag = null; box.classList.remove('is-drag'); });
+    // a drag is not a pick
+    box.addEventListener('click', (e) => { if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; } }, true);
     document.addEventListener('company', (e) => {
       const host = e.detail;
       btns.forEach((x) => { const on = x.dataset.host === host; x.classList.toggle('on', on); x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1; });
