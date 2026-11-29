@@ -62,11 +62,11 @@ The voice in full, with words to use and to avoid: `brand/voice.md`. On the inhe
 Follow every rule in `brand/rules.md`. Where two disagree, the one a person corrected wins, then one a person chose, then the newer one. The most important:
 
 - Reserve #22c55e (Terminal Green) sparingly and exclusively for primary call-to-action elements (paired with #09090b text on solid #22c55e fills, or #22c55e text/borders on #09090b), while keeping all other UI elements monochrome. (corrected by a person in v1.0)
+- Lead with strong action verbs and ambitious pan-European framing while citing real programs. (chosen by a person in v1.0)
+- Display exactly 3 concise bullet points naming real offerings alongside the headline, subheadline, and CTA with compact 16px-20px spacing. (chosen by a person in v1.0)
+- Set card and CTA button border-radius to 0px-2px with sharp 1px solid edges. (chosen by a person in v1.0)
+- Use a neutral card background (#FFFFFF or #F7F7F8) with dark text (#111111), and apply the brand accent color only to the CTA button fill. (chosen by a person in v1.0)
 - Use #09090b as the primary page background and #ffffff for primary copy, headings, underlined links, and ASCII borders.
-- Render the {Tech: Europe} Euro-glyph ASCII wordmark only on #09090b or #111114 dark backgrounds, never on light surfaces.
-- Style the inactive or current navigation link at #ffffffb3 (#b6b6b7 over #09090b) with text-decoration: none, while interactive links use #ffffff with text-decoration: underline.
-- Set all headings, body copy, navigation items, and form controls in Kode Mono at weight 400.
-- Present partner logos exclusively in flat monochrome white (#ffffff) separated by monospace pipe (|) characters.
 
 ## Before you hand anything over
 

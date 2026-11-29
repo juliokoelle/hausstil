@@ -269,6 +269,38 @@
       "source": "corrected",
       "confidence": 1,
       "sinceVersion": "1.0"
+    },
+    {
+      "id": "r13",
+      "area": "voice",
+      "text": "Lead with strong action verbs and ambitious pan-European framing while citing real programs.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r14",
+      "area": "layout",
+      "text": "Display exactly 3 concise bullet points naming real offerings alongside the headline, subheadline, and CTA with compact 16px-20px spacing.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r15",
+      "area": "layout",
+      "text": "Set card and CTA button border-radius to 0px-2px with sharp 1px solid edges.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
+    },
+    {
+      "id": "r16",
+      "area": "color",
+      "text": "Use a neutral card background (#FFFFFF or #F7F7F8) with dark text (#111111), and apply the brand accent color only to the CTA button fill.",
+      "source": "chosen",
+      "confidence": 1,
+      "sinceVersion": "1.0"
     }
   ],
   "examples": [],
@@ -309,7 +341,32 @@
       "suggestion": "Maintain this strict monochrome contrast system across all future landing pages and sub-brand headers."
     }
   ],
-  "taste": [],
+  "taste": [
+    {
+      "axis": "tone",
+      "choice": "b",
+      "label": "Bold",
+      "rule": "Lead with strong action verbs and ambitious pan-European framing while citing real programs."
+    },
+    {
+      "axis": "density",
+      "choice": "b",
+      "label": "Dense",
+      "rule": "Display exactly 3 concise bullet points naming real offerings alongside the headline, subheadline, and CTA with compact 16px-20px spacing."
+    },
+    {
+      "axis": "shape",
+      "choice": "b",
+      "label": "Crisp",
+      "rule": "Set card and CTA button border-radius to 0px-2px with sharp 1px solid edges."
+    },
+    {
+      "axis": "color",
+      "choice": "a",
+      "label": "Restrained",
+      "rule": "Use a neutral card background (#FFFFFF or #F7F7F8) with dark text (#111111), and apply the brand accent color only to the CTA button fill."
+    }
+  ],
   "version": "1.0",
   "parentVersion": null,
   "createdAt": "2026-11-29T10:20:36.423Z"
