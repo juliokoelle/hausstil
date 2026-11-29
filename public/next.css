@@ -39,7 +39,6 @@ html { scroll-padding-top: 80px; }
 @media (hover: hover) { .btn-primary:hover { background: var(--acc-grad); filter: brightness(1.08); } }
 .fact b, .facts--five .fact b { background: var(--acc-grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .step .ico { background: var(--acc-soft); color: var(--acc-ink); box-shadow: inset 0 0 0 1px var(--acc-line); }
-.bswitch button[aria-selected="true"] { background: var(--acc-soft); color: var(--acc-ink); box-shadow: inset 0 0 0 1px var(--acc-line); }
 .tree [role="tab"][aria-selected="true"] { background: var(--acc-soft); color: var(--acc-ink); box-shadow: inset 0 0 0 1px var(--acc-line); }
 .seg button[aria-pressed="true"] { color: var(--acc-ink); }
 .bt i { background: var(--acc-grad); }
@@ -123,29 +122,7 @@ html { scroll-padding-top: 80px; }
 .big-stage { display: block; padding: 0; overflow: hidden; }
 .big-stage img { position: absolute; inset: 8%; width: 84%; height: 84%; object-fit: contain; }
 
-/* ---------- 3. Showroom: brand row and walkthrough ---------- */
-.rail-wrap { position: relative; }
-.brand-rail { display: grid; grid-auto-flow: column; grid-auto-columns: 196px; gap: 12px; overflow-x: auto; padding: 6px 2px 14px; scroll-snap-type: x mandatory; scrollbar-width: none; }
-.brand-rail::-webkit-scrollbar { display: none; }
-.bcard { all: unset; box-sizing: border-box; scroll-snap-align: start; display: flex; flex-direction: column; border-radius: var(--r); overflow: hidden; cursor: pointer;
-  background: var(--surface-1); box-shadow: inset 0 0 0 1px var(--line-1); transition: transform 240ms var(--ease), box-shadow 240ms var(--ease); }
-.bcard:focus-visible { outline: 2px solid var(--ink-1); outline-offset: 3px; }
-.bcard .bc-stage { position: relative; height: 132px; display: grid; place-items: center; background: radial-gradient(70% 70% at 50% 62%, color-mix(in srgb, var(--bacc, #6a3cf5) 40%, transparent), transparent 72%), var(--sbg, var(--surface-2)); }
-.bcard .bc-stage img.fig { height: 88px; width: auto; max-width: 70%; object-fit: contain; filter: drop-shadow(0 10px 14px rgba(0,0,0,.3)); transition: transform 300ms var(--ease); }
-.bcard .logo-chip { left: 8px; top: 8px; min-width: 28px; height: 28px; padding: 4px; border-radius: 8px; }
-.bcard .logo-chip img { height: 18px; max-width: 80px; }
-.bcard .bc-strip { display: flex; height: 6px; }
-.bcard .bc-strip i { flex: 1; }
-.bcard .bc-meta { padding: 10px 12px 12px; }
-.bcard .bc-meta b { display: block; font-size: 14px; font-weight: 500; color: var(--ink-1); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.bcard .bc-meta span { display: block; margin-top: 2px; font-size: 12px; color: var(--ink-3); font-variant-numeric: tabular-nums; }
-.bcard[aria-selected="true"] { box-shadow: inset 0 0 0 2px var(--acc), 0 16px 34px -22px color-mix(in srgb, var(--acc) 70%, transparent); transform: translateY(-3px); }
-.bcard[aria-selected="true"] .bc-stage img.fig { transform: scale(1.08); }
-@media (hover: hover) { .bcard:hover { transform: translateY(-3px); } .bcard:hover .bc-stage img.fig { transform: scale(1.06) rotate(-2deg); } }
-.rail-nav { position: absolute; right: 0; top: -54px; display: flex; gap: 6px; }
-.rail-btn { width: 36px; height: 36px; border: 0; border-radius: 999px; cursor: pointer; font-size: 15px; color: var(--ink-1); background: var(--surface-hi); box-shadow: inset 0 0 0 1px var(--line-1); position: relative; }
-.rail-btn::before { content: ""; position: absolute; inset: -4px; }
-.rail-btn:disabled { opacity: .35; cursor: default; }
+/* ---------- 3. Showroom: walkthrough (the logo row is at the end of this file) ---------- */
 .tour { margin-top: 6px; padding: 0 !important; overflow: hidden; }
 .tour-steps { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); border-bottom: 1px solid var(--line-1); }
 .tour-steps button { all: unset; box-sizing: border-box; display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; height: 48px; cursor: pointer; font-size: 14px; font-weight: 500; color: var(--ink-3); transition: color 200ms var(--ease), background-color 200ms var(--ease); }
@@ -185,18 +162,7 @@ html { scroll-padding-top: 80px; }
 .tour-host { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; color: var(--ink-2); }
 .tour-btns { display: flex; gap: 8px; }
 
-/* ---------- 6. Taste with examples ---------- */
-.taste-pairs { margin-top: 16px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 18px; }
-.tp-row { display: grid; gap: 8px; }
-.tp-axis { font-size: 13px; color: var(--ink-2); }
-.tp-two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
-.tp-card { position: relative; display: flex; flex-direction: column; height: 148px; overflow: hidden; border-radius: 10px; box-shadow: inset 0 0 0 1px var(--line-1); transition: transform 220ms var(--ease), box-shadow 220ms var(--ease); }
-.tp-card .tp-art { flex: 1; min-height: 0; overflow: hidden; display: flex; flex-direction: column; justify-content: center; }
-.tp-card .tp-lbl { display: flex; align-items: center; justify-content: space-between; height: 30px; padding: 0 10px; font-size: 12px; font-weight: 500; color: var(--ink-1); background: var(--surface-1); border-top: 1px solid var(--line-1); }
-.tp-card.on { box-shadow: inset 0 0 0 2px var(--acc); }
-.tp-card.on .tp-lbl::after { content: "chosen"; padding: 0 6px; border-radius: 999px; font-size: 11px; color: #fff; background: var(--acc-grad); }
-.tp-card.dim { opacity: .62; }
-@media (hover: hover) { .tp-card:hover { transform: translateY(-2px); opacity: 1; } }
+/* ---------- 6. Taste with examples (the deck is at the end of this file) ---------- */
 .taste-note { margin-top: 14px; font-size: 13px; color: var(--ink-3); }
 
 /* ---------- 9. F13 ---------- */
@@ -302,23 +268,19 @@ html { scroll-padding-top: 80px; }
   .f13-arrow { transform: rotate(90deg); justify-self: start; margin-left: 18px; }
 }
 @media (max-width: 640px) {
-  .brand-rail { grid-auto-columns: 156px; }
-  .bcard .bc-stage { height: 112px; }
-  .rail-nav { display: none; }
   .tour-steps { grid-template-columns: repeat(6, 52px); overflow-x: auto; }
   .tour-steps button { font-size: 0; }
   .tour-steps button span { font-size: 11px; }
   .tour-body { padding: 18px; min-height: 0; height: 560px; overflow-y: auto; }
   .tb-sw { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .tb-figs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .taste-pairs { grid-template-columns: minmax(0, 1fr); }
   .f13-compare { grid-template-columns: minmax(0, 1fr); }
   .slackish { grid-template-columns: minmax(0, 1fr); height: 560px; }
   .sl-side { display: none; }
   .bd-two { grid-template-columns: minmax(0, 1fr); }
 }
 @media (prefers-reduced-motion: reduce) {
-  .bcard, .bcard .bc-stage img.fig, .tp-card, .zoom, .tour-progress i { transition: none; }
+  .zoom, .tour-progress i { transition: none; }
   .tour-body > .tb, .sl-msg, .sl-steps div, .lightbox[open], .build-dlg[open] { animation: none; }
   .sl-think i { animation: none; opacity: .7; }
 }
@@ -327,12 +289,9 @@ html { scroll-padding-top: 80px; }
 .sl-head b { white-space: nowrap; }
 
 /* taste cards from the app's preview inputs */
-.taste-pairs { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 24px; }
-.tp-axis { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
-.tp-axis b { font-size: 15px; font-weight: 500; color: var(--ink-1); }
-.tp-axis span { font-size: 12px; color: var(--ink-3); }
 .tp-side { display: flex; flex-direction: column; gap: 6px; min-width: 0; transition: opacity 220ms var(--ease), transform 220ms var(--ease); }
-.tp-side.dim { opacity: .58; }
+/* the side not chosen keeps full strength, so both examples and their buttons stay readable; only its label steps back (Julio 29 Nov) */
+.tp-side.dim .tp-cap b { color: var(--ink-3); font-weight: 400; }
 .tp-side .tc { box-shadow: 0 0 0 0 transparent; }
 .tp-side.on .tc { box-shadow: 0 0 0 2px var(--canvas), 0 0 0 4px var(--acc); }
 @media (hover: hover) { .tp-side:hover { opacity: 1; transform: translateY(-2px); } }
@@ -345,31 +304,18 @@ html { scroll-padding-top: 80px; }
 .tp-cap { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 4px; }
 .tp-cap b { font-size: 14px; font-weight: 500; color: var(--ink-1); }
 .tp-chosen { padding: 0 7px; border-radius: 999px; font-size: 11px; font-weight: 500; color: #fff; background: var(--acc-grad); }
-.tp-desc { font-size: 13px; line-height: 1.45; color: var(--ink-2); }
-.tp-rule { margin-top: 2px; padding: 10px 12px; border-radius: var(--r-sm); background: var(--acc-soft); box-shadow: inset 0 0 0 1px var(--acc-line); font-size: 13px; line-height: 1.45; color: var(--ink-body); }
-.tp-rule span { display: block; margin-bottom: 2px; font-size: 11.5px; font-weight: 500; color: var(--acc-ink); }
-.tp-rule--open { background: var(--surface-2); box-shadow: inset 0 0 0 1px var(--line-2); color: var(--ink-3); }
 
-/* company switch with many brands: one line that scrolls */
-.bswitch { flex-wrap: nowrap; max-width: 100%; overflow-x: auto; scrollbar-width: none; }
-.bswitch::-webkit-scrollbar { display: none; }
-.bswitch button { flex: none; white-space: nowrap; }
-.panel-row .bswitch, .gl-bar .bswitch { min-width: 0; }
-@media (max-width: 1080px) { .taste-pairs { grid-template-columns: minmax(0, 1fr); } }
-@media (max-width: 640px) { .tp-two { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px; } .tc { padding: 12px !important; } .tc-sub { display: none; } }
+@media (max-width: 640px) { .tc { padding: 12px !important; } .tc-sub { display: none; } }
 
 /* Julio 29 Nov: nothing may be cut off, and the wide page from his laptop at every window size */
 .page { width: min(1600px, 100% - 64px); }
 @media (max-width: 640px) { .page { width: min(1600px, 100% - 32px); } }
 
 /* taste cards grow with their text; both cards of a pair stay equally tall */
-.tp-two { grid-template-rows: auto auto auto; align-items: stretch; }
-.tp-side { display: grid; grid-row: span 3; grid-template-rows: subgrid; gap: 6px; align-content: start; }
+.tp-side { display: grid; grid-template-rows: minmax(0, 1fr) auto; gap: 8px; align-content: stretch; }
 .tc { aspect-ratio: auto; min-height: 190px; height: 100%; overflow: visible; }
 .tc > * { flex-shrink: 0; }
 .tc-head, .tc-sub { display: block; -webkit-line-clamp: unset; overflow: visible; }
-.tp-card { height: auto; min-height: 148px; }
-.tp-card .tp-art { overflow: visible; }
 @media (max-width: 640px) { .tc-sub { display: block; } .tc { min-height: 150px; } }
 
 /* walkthrough: room to grow instead of cutting */
@@ -386,7 +332,7 @@ html { scroll-padding-top: 80px; }
 /* Julio 29 Nov: figures sit on a stage that follows light and dark, with a soft gradient in the brand's accent */
 :root { --stage-base: #f1f1f5; --stage-top: #fbfbfd; --stage-glow: 30%; }
 :root[data-theme="dark"] { --stage-base: #0e0e13; --stage-top: #17171d; --stage-glow: 44%; }
-.bcard .bc-stage, .big-stage, .state-stage, .ch-stage, .tb-figs img, .sl-figs img, .big-states button {
+.big-stage, .state-stage, .ch-stage, .tb-figs img, .sl-figs img, .big-states button {
   background:
     radial-gradient(72% 68% at 50% 62%, color-mix(in srgb, var(--bacc, #6a3cf5) var(--stage-glow), transparent), transparent 74%),
     linear-gradient(180deg, var(--stage-top), var(--stage-base));
@@ -431,13 +377,13 @@ html { scroll-padding-top: 80px; }
 @media (prefers-reduced-motion: reduce) { .mrow a, .mrow a::after { transition: none; } }
 
 /* every figure keeps a fine edge in both modes */
-:is(.bc-stage, .big-stage, .ch-stage, .state-stage) img, .tb-figs img, .sl-figs img, .big-states img { filter: drop-shadow(0 0 1px rgba(0,0,0,.28)) drop-shadow(0 10px 16px rgba(0,0,0,.16)); }
-:root[data-theme="dark"] :is(.bc-stage, .big-stage, .ch-stage, .state-stage) img, :root[data-theme="dark"] .tb-figs img, :root[data-theme="dark"] .sl-figs img, :root[data-theme="dark"] .big-states img { filter: drop-shadow(0 0 1px rgba(255,255,255,.38)) drop-shadow(0 10px 18px rgba(0,0,0,.45)); }
+:is(.big-stage, .ch-stage, .state-stage) img, .tb-figs img, .sl-figs img, .big-states img { filter: drop-shadow(0 0 1px rgba(0,0,0,.28)) drop-shadow(0 10px 16px rgba(0,0,0,.16)); }
+:root[data-theme="dark"] :is(.big-stage, .ch-stage, .state-stage) img, :root[data-theme="dark"] .tb-figs img, :root[data-theme="dark"] .sl-figs img, :root[data-theme="dark"] .big-states img { filter: drop-shadow(0 0 1px rgba(255,255,255,.38)) drop-shadow(0 10px 18px rgba(0,0,0,.45)); }
 /* measured: a dark figure gets a light halo in dark mode, a light figure a deeper halo in light mode */
-:root[data-theme="dark"] :is(.bc-stage, .big-stage, .ch-stage, .state-stage):has(img[data-fig-dark="lift"]) {
+:root[data-theme="dark"] :is(.big-stage, .ch-stage, .state-stage):has(img[data-fig-dark="lift"]) {
   background: radial-gradient(46% 44% at 50% 56%, rgba(235,235,250,.30), transparent 72%), radial-gradient(72% 68% at 50% 62%, color-mix(in srgb, var(--bacc, #6a3cf5) var(--stage-glow), transparent), transparent 74%), linear-gradient(180deg, var(--stage-top), var(--stage-base));
 }
-:root:not([data-theme="dark"]) :is(.bc-stage, .big-stage, .ch-stage, .state-stage):has(img[data-fig-light="deepen"]) {
+:root:not([data-theme="dark"]) :is(.big-stage, .ch-stage, .state-stage):has(img[data-fig-light="deepen"]) {
   background: radial-gradient(46% 44% at 50% 56%, rgba(22,22,40,.30), transparent 72%), radial-gradient(72% 68% at 50% 62%, color-mix(in srgb, var(--bacc, #6a3cf5) 46%, transparent), transparent 74%), linear-gradient(180deg, #e9e9ef, #dcdce5);
 }
 :root[data-theme="dark"] :is(.tb-figs, .sl-figs, .big-states) img[data-fig-dark="lift"] { background: radial-gradient(46% 44% at 50% 56%, rgba(235,235,250,.30), transparent 72%), linear-gradient(180deg, var(--stage-top), var(--stage-base)); }
@@ -475,3 +421,138 @@ html { scroll-padding-top: 80px; }
   background: color-mix(in srgb, var(--canvas) 84%, transparent); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); box-shadow: 0 0 0 1px var(--line-1); }
 @media (max-width: 860px), (max-height: 560px) { .rail { display: none; } }
 @media (prefers-reduced-motion: reduce) { .rail, .rail-panel, .rail-head, .rail .rl, .rail a i { transition: none; } }
+
+/* =====================================================================
+   Review round 29 Nov (Figma comments by Julien and Julio, Julio's phone video).
+   ===================================================================== */
+
+/* ---------- A company's tile: one component for the showroom row and every company row (Julio 29 Nov). The logo in its own colors
+   on the brand's own background; without a logo, the name set as its wordmark. The picked company gets the accent ring. ---------- */
+.cm { all: unset; box-sizing: border-box; position: relative; flex: none; display: flex; align-items: center; justify-content: center; gap: 10px;
+  border-radius: var(--r); background: var(--tbg, var(--surface-1)); box-shadow: inset 0 0 0 1px rgba(127, 127, 140, .24); cursor: pointer;
+  transition: transform var(--dur-press) var(--ease), box-shadow 160ms var(--ease); }
+.cm img { display: block; flex: none; width: auto; max-width: 100%; object-fit: contain; }
+.cm img.cm-dark { filter: brightness(0); }   /* a white logo made for a dark header, shown dark on the brand's light ground */
+.cm-word { font-weight: 600; letter-spacing: -0.02em; line-height: 1.1; text-align: center; }
+.cm.on { box-shadow: inset 0 0 0 1px rgba(127, 127, 140, .24), 0 0 0 2px var(--canvas), 0 0 0 4px var(--acc); }
+.cm:focus-visible { outline: 2px solid var(--ink-1); outline-offset: 5px; }
+.cm:active { transform: scale(.97); }
+
+/* the showroom row: tiles of the same height drifting sideways, edges faded; drag it with mouse or finger; it is the selector for the steps below */
+.lm { position: relative; overflow: hidden; margin-top: 2px; padding: 8px 0 12px; cursor: grab; touch-action: pan-y; -webkit-user-select: none; user-select: none;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent); mask-image: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent); }
+.lm--drag, .lm--drag .cm { cursor: grabbing; }
+.lm-track { display: flex; width: max-content; will-change: transform; }
+.lm-set { display: flex; }
+.lm .cm { width: 212px; height: 72px; margin-right: 12px; padding: 0 28px; cursor: inherit; }
+.lm .cm img { height: 34px; }
+.lm .cm--word img { height: 30px; }
+.lm .cm-word { font-size: 21px; }
+.lm .cm--word .cm-word { font-size: 19px; }
+.lm .cm-word--long { font-size: 14px; }
+/* keyboard: the drift stops and the row scrolls by hand, so the focused logo is always in view */
+.lm--keys { overflow-x: auto; scrollbar-width: none; }
+.lm--keys .lm-track { transform: none !important; }
+.lm--keys .lm-set[aria-hidden] { display: none; }
+@media (max-width: 640px) {
+  .lm .cm { width: 164px; height: 60px; margin-right: 10px; padding: 0 18px; }
+  .lm .cm img { height: 28px; }
+  .lm .cm--word img { height: 24px; }
+  .lm .cm-word { font-size: 17px; }
+  .lm .cm--word .cm-word { font-size: 15px; }
+  .lm .cm-word--long { font-size: 12px; }
+}
+@media (prefers-reduced-motion: reduce) { .cm { transition: none; } }
+
+/* company rows in the sections: the same tiles, smaller, only the logo (Julio: rectangular logos, no name); one line that scrolls */
+.crow { display: flex; flex: 1 1 100%; gap: 8px; min-width: 0; max-width: 100%; overflow-x: auto; scrollbar-width: none; padding: 6px; margin: -6px;
+  -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 44px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 44px), transparent); }
+.crow::-webkit-scrollbar { display: none; }
+.crow .cm { width: 128px; height: 46px; padding: 0 12px; gap: 6px; border-radius: var(--r-sm); }
+.crow .cm img { height: 24px; }
+.crow .cm--word img { height: 20px; }
+.crow .cm-word { font-size: 14px; }
+.crow .cm--word .cm-word { font-size: 13px; }
+.crow .cm-word--long { font-size: 10.5px; letter-spacing: -0.01em; }
+.gl-bar .crow { flex: 1 1 auto; }
+.panel-row:has(> .crow) { row-gap: 14px; }
+
+/* one honest line where a section has nothing for the picked company */
+.empty-line { padding: 18px 0 4px; font-size: 15px; line-height: 1.5; color: var(--ink-3); }
+.empty-line[hidden], #guideline .gl-grid[hidden], #concept .cc[hidden], .chars-big[hidden], .gl-open[hidden] { display: none !important; }
+
+/* ---------- How it works: one input of any kind, the same brand system out (Julien) ---------- */
+.how-title .swap { display: inline-grid; }
+.how-title .sw { grid-area: 1 / 1; white-space: nowrap; opacity: 0; transform: translateY(.42em); transition: opacity 240ms var(--ease), transform 280ms var(--ease); }
+.how-title .sw.on { opacity: 1; transform: none; }
+.how-title .sw.out { opacity: 0; transform: translateY(-.42em); }
+.how-title .sw em { font-style: normal; background: var(--acc-grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.how-title .quiet { display: block; }
+@media (prefers-reduced-motion: reduce) { .how-title .sw { transition: none; } }
+
+/* ---------- Taste as a deck: one card per pair, the two examples get the room (Julien, Julio's motion reference) ---------- */
+.tk { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; }
+.tk-side .sec-head { margin-bottom: 20px; }
+.tk-who { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.tk-who h3 { font-size: var(--fs-md); font-weight: 500; letter-spacing: -0.012em; color: var(--ink-1); }
+.tk-list { margin-top: 18px; display: grid; gap: 2px; max-width: 560px; }
+.tk-list button { all: unset; box-sizing: border-box; display: flex; align-items: center; gap: 14px; width: 100%; min-height: 44px; padding: 0 12px; border-radius: var(--r-sm); cursor: pointer;
+  font-size: 16px; font-weight: 500; color: var(--ink-3); transition: color 200ms var(--ease), background-color 200ms var(--ease); }
+.tk-list .tk-n { font: 12px/1 var(--font-mono); font-variant-numeric: tabular-nums; }
+.tk-list button.on { color: var(--ink-1); background: var(--acc-soft); }
+.tk-list button.on .tk-n { color: var(--acc-ink); }
+.tk-list button:focus-visible { outline: 2px solid var(--ink-1); outline-offset: 2px; }
+@media (hover: hover) { .tk-list button:hover { color: var(--ink-1); } }
+.tk-side .taste-note { margin-top: 12px; }
+.tk-deck { display: grid; gap: 16px; min-width: 0; }
+.tk-card { position: relative; display: grid; gap: 14px; padding: 14px 22px 22px; border-radius: var(--r); background: var(--surface-1);
+  box-shadow: inset 0 0 0 1px var(--line-1), 0 -14px 34px -22px rgba(0, 0, 0, .45); }
+.tk-top { display: flex; align-items: center; justify-content: space-between; height: 20px; font-size: 12px; color: var(--ink-3); }
+.tk-tag { font-size: 12px; color: var(--acc-ink); }
+.tk-count { font-variant-numeric: tabular-nums; }
+.tk-head h4 { margin: 0; font-size: var(--fs-xl); font-weight: 500; line-height: 1.15; letter-spacing: -0.02em; color: var(--ink-1); }
+.tk-head p { margin-top: 4px; font-size: 15px; line-height: 1.45; color: var(--ink-2); }
+.tk-two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; align-items: stretch; }
+.tp-ex { display: flex; min-height: 0; }
+.tp-ex > .tc { flex: 1; min-height: 230px; }
+.tp-ex > .tp-art { flex: 1; min-height: 230px; border-radius: 10px; box-shadow: inset 0 0 0 1px var(--line-1); overflow: hidden; display: flex; flex-direction: column; justify-content: center; }
+.tk-two .tp-side.on .tp-ex > * { box-shadow: 0 0 0 2px var(--surface-1), 0 0 0 4px var(--acc); }
+.tk-deck > .empty-line { padding: 8px 0; }
+.tk-gap { display: none; }
+/* wide screens: the cards stack while you scroll, the earlier ones stay as strips; the list on the left stays and follows */
+@media (min-width: 1081px) and (min-height: 700px) and (prefers-reduced-motion: no-preference) {
+  .tk { grid-template-columns: minmax(300px, 4fr) minmax(0, 9fr); gap: 56px; align-items: start; --stack-top: 96px; }
+  .tk-side { position: sticky; top: var(--stack-top); }
+  .tk-deck { display: block; }
+  /* every card as tall as the tallest (main-b.js sets --tk-h), so a stacked card shows exactly its strip and is never cut through the middle */
+  .tk-card { position: sticky; top: calc(var(--stack-top) + var(--i, 0) * 40px); min-height: var(--tk-h, 0px); grid-template-rows: auto auto 1fr; }
+  .tk-gap { display: block; height: 36vh; }
+  /* room after the last card: it slides all the way up to its place and holds there before the section lets go (Julio 29 Nov) */
+  .tk-deck:has(> .tk-card)::after { content: ""; display: block; height: max(160px, calc(100vh - var(--tk-h, 440px))); }
+}
+@media (max-width: 640px) {
+  .tk-card { padding: 12px 14px 16px; }
+  .tk-two { gap: 10px; }
+  .tp-ex > .tc, .tp-ex > .tp-art { min-height: 170px; }
+}
+@media (prefers-reduced-motion: reduce) { .tk-list button { transition: none; } }
+
+/* ---------- Scroll motion through the page (Julien, after wisprflow.ai): the page answers the scroll, calmly. Only transform and opacity.
+   Where the browser has scroll-driven animations (main-b.js sets .sd), reveals follow the scroll itself; elsewhere the timed reveal stays. ---------- */
+@keyframes sd-rise { from { opacity: 0; transform: translateY(30px) scale(.97); } to { opacity: 1; transform: none; } }
+@keyframes sd-head { from { opacity: 0; transform: translateY(26px); } to { opacity: 1; transform: none; } }
+@keyframes sd-leave { to { opacity: 0; transform: translateY(56px); } }
+@keyframes sd-aura { to { opacity: .2; transform: translateY(60px) scale(1.06); } }
+@keyframes sd-grow { from { transform: scale(.93); } to { transform: none; } }
+@keyframes sd-drift { from { transform: translateY(14px); } to { transform: translateY(-14px); } }
+@media (prefers-reduced-motion: no-preference) {
+  .sd .rv, .sd .facts-cap { opacity: 1; transform: none; transition: none; animation: sd-rise linear both; animation-timeline: view();
+    animation-range: entry calc(var(--k, 0) * 40px) entry calc(280px + var(--k, 0) * 40px); }
+  .sd .sec-head { animation: sd-head linear both; animation-timeline: view(); animation-range: entry 0% entry 220px; }
+  .sd .hero { view-timeline: --hero block; }
+  .sd .hero-inner { animation: sd-leave linear both; animation-timeline: --hero; animation-range: exit 0% exit 70%; }
+  .sd .hero .aura { animation: sd-aura linear both; animation-timeline: --hero; animation-range: exit 0% exit 100%; }
+  .sd .closing-box { animation: sd-grow linear both; animation-timeline: view(); animation-range: entry 0% entry 90%; }
+  .sd .f13-compare figure { view-timeline: --f13 block; }
+  .sd .f13-compare .zoom img { animation: sd-drift linear both; animation-timeline: --f13; animation-range: cover 0% cover 100%; }
+}

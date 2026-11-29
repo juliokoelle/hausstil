@@ -18,7 +18,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/brand/favicon-32.png">
 <link rel="apple-touch-icon" href="/brand/apple-touch-icon.png">
 <link rel="stylesheet" href="/styles.css">
-<link rel="stylesheet" href="/next.css?v=20261129i">
+<link rel="stylesheet" href="/next.css?v=20261129k">
 </head>
 <body>
 
@@ -88,9 +88,11 @@
       <h2 id="showroom-title">Pick a company. <span class="quiet">See what inherit does with it.</span></h2>
       <p class="live-line"><span class="live-dot" aria-hidden="true"></span><span data-live-status>Loading the brands from the app.</span></p>
     </header>
-    <div class="rail-wrap">
-      <div class="brand-rail" role="tablist" aria-label="Companies" data-slot="rail"></div>
-      <div class="rail-nav"><button type="button" class="rail-btn" data-rail="-1" aria-label="Previous companies">&larr;</button><button type="button" class="rail-btn" data-rail="1" aria-label="Next companies">&rarr;</button></div>
+    <!-- Logos only, moving through every company built so far (Julien and Julio, Figma 29 Nov); the figures live in their own sections -->
+    <div class="lm" data-slot="marquee">
+      <div class="lm-track" data-slot="lm-track">
+        <div class="lm-set" role="tablist" aria-label="Companies" data-slot="rail"></div>
+      </div>
     </div>
     <div class="tour panel" data-slot="tour">
       <ol class="tour-steps" role="tablist" aria-label="Steps">
@@ -128,7 +130,7 @@
   <section class="sec page" id="how" aria-labelledby="how-title">
     <header class="sec-head">
       <div class="kicker"><i></i>How it works</div>
-      <h2 id="how-title">One URL in. <span class="quiet">A brand system out.</span></h2>
+      <h2 id="how-title" class="how-title">One <span class="swap" aria-hidden="true"><span class="sw on"><em>URL</em> in.</span><span class="sw"><em>image</em> in.</span><span class="sw"><em>Notion page</em> in.</span></span><span class="vh">URL, image or Notion page in.</span> <span class="quiet">A brand system out.</span></h2>
       <p>Six steps, about four minutes per company. A person makes four choices and picks a figure. Everything else is measured, read and written down with its source.</p>
     </header>
     <ol class="flow flow--six">
@@ -241,37 +243,36 @@
     </header>
     <div class="two two--wide">
       <div class="panel rv">
-        <div class="panel-row"><h3>Tokens</h3><div class="bswitch" role="tablist" aria-label="Company" data-switch="tokens"></div></div>
+        <div class="panel-row"><h3>Tokens</h3><div class="crow" role="tablist" aria-label="Company" data-switch="tokens"></div></div>
         <div class="tok-list" data-slot="tok-list" role="list"></div>
         <div class="grad-list" data-slot="grad-list"></div>
         <div class="tok-foot"><span data-slot="fonts"></span><span data-slot="voice"></span></div>
       </div>
       <div class="panel rv">
-        <div class="panel-row"><h3>Audit</h3><span class="host">techeurope.io, v1.5</span></div>
+        <div class="panel-row"><h3>Audit</h3><span class="host" data-slot="audit-host"></span></div>
         <p>What looks intentional, what looks like drift, and where the site contradicts itself. Each finding comes with the measured evidence and a fix.</p>
-        <div class="audit audit--panel">
-          <div class="finding"><span class="status ok">Intentional</span><span>Disciplined monochrome palette, 92.5% <span class="hex">#09090b</span> backgrounds</span></div>
-          <div class="finding"><span class="status warn">Drift</span><span>Inter leaks into 4.5% of text outside Kode Mono</span></div>
-          <div class="finding"><span class="status warn">Drift</span><span>Body line-height computes to 48px at 14px type</span></div>
-          <div class="finding"><span class="status crit">Conflict</span><span>10px radius clashes with sharp ASCII geometry</span></div>
-          <div class="finding"><span class="status crit">Conflict</span><span>Subscribe button renders black text on the dark canvas</span></div>
-        </div>
+        <div class="audit audit--panel" data-slot="audit"></div>
       </div>
     </div>
   </section>
 
-  <!-- Taste -->
-  <!-- Taste -->
+  <!-- Taste: one card per pair, stacking while you scroll; the list on the left follows the card on top (Julien and Julio, Figma 29 Nov) -->
   <section class="sec page" id="taste" aria-labelledby="taste-title">
-    <header class="sec-head">
-      <div class="kicker"><i></i>Taste</div>
-      <h2 id="taste-title">Four choices. <span class="quiet">A person only points.</span></h2>
-      <p>A word alone is hard to picture, so every choice comes as a pair of examples in the brand&rsquo;s own colors and words. One tap picks a side, and the choice becomes a rule. That gives companies without a design system a direction too.</p>
-    </header>
-    <div class="panel rv taste-panel taste-b">
-      <div class="panel-row"><h3 data-slot="taste-title">Chosen so far</h3><div class="bswitch" role="tablist" aria-label="Company" data-switch="taste"></div></div>
-      <div class="taste-pairs" data-slot="taste-pairs"></div>
-      <p class="taste-note" data-slot="taste-note">These pairs are drawn from the brand&rsquo;s claim and colors to show what each word means.</p>
+    <div class="tk">
+      <div class="tk-side">
+        <header class="sec-head">
+          <div class="kicker"><i></i>Taste</div>
+          <h2 id="taste-title">Four choices. <span class="quiet">A person only points.</span></h2>
+          <p>Each choice comes as two examples in the brand&rsquo;s own colors. One tap picks a side, and it becomes a rule.</p>
+        </header>
+        <div class="tk-who">
+          <h3 data-slot="taste-title">Chosen so far</h3>
+          <div class="crow" role="tablist" aria-label="Company" data-switch="taste"></div>
+        </div>
+        <ol class="tk-list" data-slot="taste-list" aria-label="The four choices"></ol>
+        <p class="taste-note" data-slot="taste-note">These pairs are drawn from the brand&rsquo;s claim and colors to show what each word means.</p>
+      </div>
+      <div class="tk-deck" data-slot="taste-pairs"></div>
     </div>
   </section>
 
@@ -282,7 +283,8 @@
       <h2 id="guideline-title">A guideline at agency depth. <span class="quiet">Written for people, checkable by agents.</span></h2>
       <p>Gemini 4 Neon reads the brand, the company context, the website and the logo. Every color gets exactly one job, every rule can be checked by an agent, and the guideline lands in the repository as <code>brand/guideline.md</code>.</p>
     </header>
-    <div class="gl-bar"><div class="bswitch" role="tablist" aria-label="Company" data-switch="gl"></div><a class="gl-open" data-gl-link href="#">Open the full guideline <span aria-hidden="true">→</span></a></div>
+    <div class="gl-bar"><div class="crow" role="tablist" aria-label="Company" data-switch="gl"></div><a class="gl-open" data-gl-link href="#">Open the full guideline <span aria-hidden="true">→</span></a></div>
+    <p class="empty-line" data-empty="gl" hidden></p>
     <div class="gl-grid">
       <div class="panel gl-claim rv">
         <div class="gl-claim-main">
@@ -321,7 +323,8 @@
       <h2 id="concept-title">A mascot with a job. <span class="quiet">Six states, one character.</span></h2>
       <p>Next to the guideline, inherit writes the mascot concept: where the character comes from, which forms it takes at which size, the rules for using it, and six states, each drawn by Gemini from the same character.</p>
     </header>
-    <div class="gl-bar"><div class="bswitch" role="tablist" aria-label="Company" data-switch="concept"></div></div>
+    <div class="gl-bar"><div class="crow" role="tablist" aria-label="Company" data-switch="concept"></div></div>
+    <p class="empty-line" data-empty="concept" hidden></p>
     <div class="panel cc rv">
       <div class="cc-top">
         <div class="cc-deriv"><h3 data-c="title">Derivation</h3><p data-c="derivation"></p></div>
@@ -346,7 +349,7 @@
         <div class="big-states" data-slot="big-states" aria-label="States of this figure"></div>
       </div>
       <div class="chars-main">
-        <div class="panel-row"><h3>Figures from the mascot studio</h3><div class="bswitch" role="tablist" aria-label="Company" data-switch="chars"></div></div>
+        <div class="panel-row"><h3>Figures from the mascot studio</h3><div class="crow" role="tablist" aria-label="Company" data-switch="chars"></div></div>
         <div class="char-grid char-grid--fixed" data-slot="chars" role="listbox" aria-label="Figures"></div>
         <ul class="studio">
           <li><b>Plan</b>: Gemini 4 Neon plans three ideas that differ in idea and in rendering: one from the logo or name, one from the product&rsquo;s object, one free character. It looks at the real logo, the website screenshot and the taste choices.</li>
@@ -378,7 +381,7 @@
       <figure><button type="button" class="zoom" data-zoom="/assets/techeurope.io/visuals/ecosystem-flywheel-flowchart.svg" data-zoom-title="Painted in the {Tech: Europe} brand" data-zoom-bg="#09090b"><img src="/assets/techeurope.io/visuals/ecosystem-flywheel-flowchart.svg" alt="The same flowchart in the Tech: Europe brand" loading="lazy"></button><figcaption>Painted in the {Tech: Europe} brand</figcaption></figure>
     </div>
     <div class="panel rv pics-panel">
-      <div class="panel-row"><h3 data-slot="pics-title">Pictures</h3><div class="bswitch" role="tablist" aria-label="Company" data-switch="pics"></div></div>
+      <div class="panel-row"><h3 data-slot="pics-title">Pictures</h3><div class="crow" role="tablist" aria-label="Company" data-switch="pics"></div></div>
       <div class="pic-rail" data-slot="pics"></div>
       <p class="taste-note">Click a picture to see it large.</p>
     </div>
@@ -691,6 +694,6 @@ build_brand      a brand from a URL</pre>
   </div>
 </dialog>
 
-<script src="/main-b.js?v=20261129i" defer></script>
+<script src="/main-b.js?v=20261129k" defer></script>
 </body>
 </html>

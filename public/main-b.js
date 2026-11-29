@@ -2,7 +2,7 @@
   const root = document.documentElement;
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  // The app serves this page at "/" (same origin). In the 8830 preview the data comes from the app on 3010.
+  // The app serves this page at "/" (same origin). In the 8830 preview the data comes from the app on 3010; the 8831 review copy reads it through its own server.
   const APP = location.port === '8830' ? 'http://localhost:3010' : '';
   const HOSTS = ['qontext.ai', 'techeurope.io', 'starnotch.app', 'raycast.com'];
 
@@ -105,8 +105,38 @@
       return Object.assign(d, { _live: false, _base: '' });
     }
   }
-  const logoEl = (d, cls) => (d && d.logo ? h('img', { src: url(d, d.logo), alt: `${d.name} logo`, class: cls, loading: 'lazy' }) : null);
+  // Our own copies where the app's logo is wrong or lives on another server (sources in assets/logos/SOURCES.md, 29 Nov).
+  // word: the mark is only an icon, the name is set next to it. dark: a white logo made for a dark header, shown dark on the brand's light ground.
+  const LOGOS = {
+    'starnotch.app': { src: '/assets/logos/starnotch.app.webp', word: true },
+    'gradium.ai': { src: '/assets/logos/gradium.ai.svg' },
+    'vonage.com': { src: '/assets/logos/vonage.com.svg', dark: true },
+    'trinksate.de': { src: '/assets/logos/trinksate.de.svg', word: true },
+    'thedelta.io': { src: '/assets/logos/thedelta.io.png', dark: true },
+    'tavily.com': { src: '/assets/logos/tavily.com.svg' },
+    'deepmind.google': { src: '/assets/logos/deepmind.google.svg' },
+  };
   const bgOf = (d) => { const c = (d && d.colors || []).find((x) => x.role === 'background'); return c ? c.hex : '#ffffff'; };
+  // WCAG contrast between two #rrggbb colors
+  const lumOf = (hex) => { const n = parseInt(String(hex).slice(1, 7), 16); return [(n >> 16) & 255, (n >> 8) & 255, n & 255].map((v) => { v /= 255; return v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; }).reduce((s, v, i) => s + v * [0.2126, 0.7152, 0.0722][i], 0); };
+  const contrast = (a, b) => { const x = lumOf(a), y = lumOf(b); return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05); };
+  const isHex = (c) => /^#[0-9a-f]{6}$/i.test(String(c || ''));
+  // the brand's own text color where it reads on the brand's background, else black or white
+  const inkFor = (d) => {
+    const bg = bgOf(d), t = ((d.colors || []).find((x) => x.role === 'text') || {}).hex;
+    if (isHex(t) && contrast(t, bg) >= 3) return t;
+    return contrast('#111111', bg) >= contrast('#ffffff', bg) ? '#111111' : '#ffffff';
+  };
+  const logoOf = (d) => {
+    if (!d) return null;
+    if (LOGOS[d.host]) return LOGOS[d.host];
+    if (!d.logo) return null;
+    let src = url(d, d.logo);
+    // an inline SVG drawn in currentColor turns black in an <img>; on the company's site it takes the text color
+    if (/^data:image\/svg/i.test(src) && /currentColor/.test(src)) src = src.replace(/currentColor/g, encodeURIComponent(inkFor(d)));
+    return { src };
+  };
+  const logoEl = (d, cls) => { const lg = logoOf(d); return lg ? h('img', { src: lg.src, alt: `${d.name} logo`, class: cls, loading: 'lazy' }) : null; };
   const toneCache = new Map();
   function logoTone(img) {
     // average brightness of the logo's visible pixels; null when the image cannot be read
@@ -304,7 +334,7 @@
   });
 
   /* ---------- Figures stay visible: measure each figure, give dark ones a light halo in dark mode and light ones a deeper halo in light mode ---------- */
-  const FIG_SEL = '.bc-stage img, .big-stage img, .ch-stage img, .state-stage img, .tb-figs img, .sl-figs img, .big-states img';
+  const FIG_SEL = '.big-stage img, .ch-stage img, .state-stage img, .tb-figs img, .sl-figs img, .big-states img';
   function figTone(img) {
     // brightness and see-through share of the figure; null when it cannot be measured (another origin)
     try {
@@ -334,9 +364,22 @@
     if (t && t.light) img.dataset.figLight = t.light; else delete img.dataset.figLight;
   };
   document.addEventListener('load', (e) => { if (e.target && e.target.tagName === 'IMG') markFig(e.target); }, true);
+  // a state whose picture does not load is left out, never shown broken (Tove's "Idle", 29 Nov)
+  document.addEventListener('error', (e) => {
+    const img = e.target;
+    if (!img || img.tagName !== 'IMG') return;
+    const tile = img.closest('.state, .big-states button');
+    if (tile) tile.remove();
+    else if (img.matches('.tb-figs img, .sl-figs img')) (img.closest('figure') || img).remove();
+  }, true);
 
   /* ---------- Enter on scroll, short stagger ---------- */
-  const io = !reduce && 'IntersectionObserver' in window ? new IntersectionObserver((entries) => {
+  // Julien 29 Nov, after wisprflow.ai: where the browser has scroll-driven animations, the reveals follow the scroll itself (next.css);
+  // neighbours start a little later than each other. Elsewhere the timed reveal below stays.
+  const scrollDriven = !reduce && window.CSS && CSS.supports('animation-timeline: view()');
+  $$('.rv').forEach((el) => { const sib = [...el.parentElement.children].filter((x) => x.classList.contains('rv')); el.style.setProperty('--k', sib.indexOf(el) % 3); });
+  if (scrollDriven) root.classList.add('sd');
+  const io = !reduce && !scrollDriven && 'IntersectionObserver' in window ? new IntersectionObserver((entries) => {
     entries.filter((e) => e.isIntersecting).forEach((e, i) => {
       e.target.style.setProperty('--d', (i * 55) + 'ms');
       e.target.classList.add('in');
@@ -344,6 +387,22 @@
     });
   }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }) : null;
   $$('.rv').forEach((el) => (io ? io.observe(el) : el.classList.add('in')));
+
+  /* ---------- How it works: the input changes, the brand system stays (Julien, Figma 29 Nov): URL, image, Notion page, URL ---------- */
+  const swap = document.querySelector('#how-title .swap');
+  if (swap && !reduce) {
+    const words = [...swap.children];
+    let wi = 0, swapT = 0;
+    const turn = () => {
+      const was = words[wi];
+      wi = (wi + 1) % words.length;
+      was.classList.remove('on'); was.classList.add('out');
+      words[wi].classList.remove('out'); words[wi].classList.add('on');
+    };
+    const run = (on) => { clearInterval(swapT); swapT = on ? setInterval(turn, 2600) : 0; };
+    if ('IntersectionObserver' in window) new IntersectionObserver(([e]) => run(e.isIntersecting), { threshold: 0.6 }).observe(swap);
+    else run(true);
+  }
 
   /* ---------- Picture card: F13 -> on brand once in view ---------- */
   const pic = document.getElementById('pic');
@@ -419,32 +478,59 @@
   const f13z = $$('.f13-compare .zoom');
   f13z.forEach((z, k) => z.addEventListener('click', () => openLightbox(f13z.map((x) => ({ src: x.dataset.zoom, title: x.dataset.zoomTitle, bg: x.dataset.zoomBg })), k)));
 
-  /* ---------- Company switch (tabs with logos) ---------- */
-  function makeSwitch(name, list, initial, onSelect) {
+  /* ---------- One company for the whole page (Julio 29 Nov): pick it in the showroom or in any company row, every row and section follows ---------- */
+  let pageHost = null;
+  const setCompany = (host, anchor) => {
+    if (!BR[host] || host === pageHost) return;
+    pageHost = host;
+    // sections above the row that was used change height with the company (Taste empty or full): keep that row where it was
+    const before = anchor ? anchor.getBoundingClientRect().top : 0;
+    document.dispatchEvent(new CustomEvent('company', { detail: host }));
+    if (anchor) { const moved = anchor.getBoundingClientRect().top - before; if (Math.abs(moved) > 1) scrollBy({ top: moved, behavior: 'instant' }); }
+  };
+
+  // A company's tile, one component for the showroom row and the company rows (Julio 29 Nov): the logo in its own colors
+  // on the brand's own background; without a logo, the name set as its wordmark in the brand's text color and first font
+  function cmark(d, tag, attrs) {
+    const lg = logoOf(d);
+    const font = d.fonts && d.fonts[0] ? `"${d.fonts[0]}", var(--font-sans)` : 'var(--font-sans)';
+    const word = h('span', { class: `cm-word${d.name.length > 14 ? ' cm-word--long' : ''}`, style: `color:${inkFor(d)};font-family:${font}` }, d.name);
+    const img = lg ? h('img', { src: lg.src, alt: '', draggable: 'false', class: lg.dark ? 'cm-dark' : null }) : null;
+    const el = h(tag, Object.assign({ class: `cm${lg && lg.word ? ' cm--word' : ''}`, 'data-host': d.host, title: d.name, 'aria-label': d.name, style: `--tbg:${bgOf(d)}` }, attrs), img, !img || lg.word ? word : null);
+    if (img) img.addEventListener('error', () => { if (lg.word) img.remove(); else img.replaceWith(word); }, { once: true });
+    return el;
+  }
+
+  /* ---------- Company rows in the sections: the same marks, bigger than the old chips, linked to the one selection ---------- */
+  function makeSwitch(name, list, onSelect) {
     const box = document.querySelector(`[data-switch="${name}"]`);
     if (!box) return;
     box.textContent = '';
     if (!list.length) { box.hidden = true; return; }
-    const btns = list.map((host) => {
-      const lm = h('span', { class: 'logo-mini', 'aria-hidden': 'true' }, logoEl(BR[host]));
-      tileFor(lm, BR[host]);
-      return h('button', { type: 'button', role: 'tab', 'data-host': host }, lm, host);
-    });
-    const pick = (b, focus) => {
-      btns.forEach((x) => { const on = x === b; x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1; });
-      if (focus) b.focus();
-      onSelect(b.dataset.host);
-    };
+    const btns = list.map((host) => cmark(BR[host], 'button', { type: 'button', role: 'tab', 'aria-selected': 'false', tabindex: '-1' }));
     btns.forEach((b, i) => {
-      b.addEventListener('click', () => pick(b, false));
+      b.addEventListener('click', () => setCompany(b.dataset.host, box));
       b.addEventListener('keydown', (e) => {
         const n = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key];
-        if (n) { e.preventDefault(); pick(btns[(i + n + btns.length) % btns.length], true); }
+        if (n) { e.preventDefault(); const t = btns[(i + n + btns.length) % btns.length]; t.focus(); setCompany(t.dataset.host, box); }
       });
       box.append(b);
     });
-    pick(btns[Math.max(0, list.indexOf(initial))], false);
+    document.addEventListener('company', (e) => {
+      const host = e.detail;
+      btns.forEach((x) => { const on = x.dataset.host === host; x.classList.toggle('on', on); x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1; });
+      // keep the picked company visible inside its row, without moving the page
+      const b = btns.find((x) => x.dataset.host === host);
+      if (b) {
+        const br = box.getBoundingClientRect(), r = b.getBoundingClientRect();
+        if (r.left < br.left || r.right > br.right) box.scrollTo({ left: box.scrollLeft + r.left - br.left - 24, behavior: reduce ? 'auto' : 'smooth' });
+      }
+      onSelect(host);
+    });
   }
+  // one honest line where a section has nothing for the picked company
+  const emptyLine = (text) => h('p', { class: 'empty-line' }, text);
+  const sayEmpty = (key, text) => { const el = document.querySelector(`[data-empty="${key}"]`); if (el) { el.textContent = text; el.hidden = !text; } };
 
   /* ---------- Renderers ---------- */
   function renderCards() {
@@ -497,6 +583,7 @@
     const grads = document.querySelector('[data-slot="grad-list"]');
     const foot = document.querySelector('.tok-foot');
     list.textContent = ''; grads.textContent = ''; foot.textContent = '';
+    if (!(d.colors || []).length) { list.append(emptyLine(`No colors measured for ${d.name} yet.`)); return; }
     (d.colors || []).forEach((c) => {
       const corrected = /correction/i.test(c.origin || '');
       list.append(h('div', { class: 'tok-row', role: 'listitem' }, h('i', { style: `background:${c.hex}` }), h('b', {}, c.name), h('code', {}, c.hex), h('span', { class: 'role' }, c.role), h('span', { class: `tag${corrected ? ' ok' : ''}` }, c.origin || 'From the site')));
@@ -506,35 +593,84 @@
     (d.voice || []).forEach((t) => foot.append(h('span', { class: 'tag' }, t)));
   }
 
+  // The audit of the picked company: intentional first, then drift, then conflicts, at most five
+  const KINDS = { intentional: ['ok', 'Intentional'], drift: ['warn', 'Drift'], conflict: ['crit', 'Conflict'] };
+  function renderAudit(host) {
+    const d = BR[host];
+    const box = document.querySelector('[data-slot="audit"]');
+    const label = document.querySelector('[data-slot="audit-host"]');
+    if (!box) return;
+    box.textContent = '';
+    if (label) label.textContent = `${d.host}, v${d.version}`;
+    const order = Object.keys(KINDS);
+    const list = (d.audit || []).slice().sort((x, y) => order.indexOf(x.kind) - order.indexOf(y.kind)).slice(0, 5);
+    if (!list.length) { box.append(emptyLine(`No audit for ${d.name} yet.`)); return; }
+    list.forEach((a) => {
+      const [cls, word] = KINDS[a.kind] || ['warn', a.kind];
+      const text = h('span', {});
+      String(a.finding).split(/(`[^`]+`)/).forEach((part) => { if (part) text.append(/^`[^`]+`$/.test(part) ? h('span', { class: 'hex' }, part.slice(1, -1)) : part); });
+      box.append(h('div', { class: 'finding' }, h('span', { class: `status ${cls}` }, word), text));
+    });
+  }
+
   const AXES = [
     { axis: 'tone', a: 'Calm', b: 'Bold' },
     { axis: 'density', a: 'Airy', b: 'Dense' },
     { axis: 'shape', a: 'Soft', b: 'Crisp' },
     { axis: 'color', a: 'Restrained', b: 'Vivid' },
   ];
+  // A call to action has to read as a button (Julio 29 Nov): the button stands at least 3:1 off its card, its label at least 4.5:1 on the button.
+  // Both come from the brand's own colors (the one the example wants first, then accent, text, background); black or white only as the last resort.
+  const ctaPick = (cards, prefer, brand) => {
+    const ks = [].concat(cards).filter(isHex);
+    const off = (c) => (ks.length ? Math.min(...ks.map((k) => contrast(c, k))) : 21);
+    const bw = (on) => (contrast('#111111', on) >= contrast('#ffffff', on) ? '#111111' : '#ffffff');
+    const fill = [prefer, brand.accent, brand.text, brand.bg].filter(isHex).find((c) => off(c) >= 3) || (ks.length ? bw(ks[0]) : '#111111');
+    const ink = [brand.bg, brand.text, brand.accent, '#ffffff', '#111111'].filter((c) => isHex(c) && c !== fill).find((c) => contrast(c, fill) >= 4.5) || bw(fill);
+    return { fill, ink };
+  };
   function tasteArt(d, axis, word) {
     const cs = d.colors || [];
     const role = (r) => (cs.find((c) => c.role === r) || {}).hex;
     const bg = role('background') || '#ffffff';
-    const ink = role('text') || inkOn(bg);
+    const ink = inkFor(d);
     const acc = accentOf(d);
     const muted = role('muted') || role('secondary') || '#8b8b93';
+    const brand = { accent: acc, text: ink, bg };
     const g = d.guideline || {};
     const words = String(g.claim || d.oneLine || d.name).replace(/[.]$/, '').split(' ');
     const line = words.slice(0, 6).join(' ') + (words.length > 6 ? ' …' : '');
     const font = d.fonts && d.fonts[0] ? `"${d.fonts[0]}", var(--font-sans)` : 'var(--font-sans)';
+    const pill = (c) => `display:inline-flex;align-self:flex-start;height:24px;padding:0 10px;align-items:center;font-size:11px;font-weight:600;border-radius:999px;background:${c.fill};color:${c.ink};`;
     let st = `background:${bg};color:${ink};font-family:${font};padding:16px;gap:8px;`;
     let head = 'font-size:15px;font-weight:500;line-height:1.2;';
-    let btn = `display:inline-flex;align-self:flex-start;height:24px;padding:0 10px;align-items:center;font-size:11px;border-radius:999px;background:${acc};color:${inkOn(acc)};`;
+    let btn = pill(ctaPick(bg, acc, brand));
     const kids = [];
-    if (axis === 'tone' && word === 'Bold') { st = `background:${acc};color:${inkOn(acc)};font-family:${font};padding:14px;gap:8px;`; head = 'font-size:19px;font-weight:700;line-height:1.1;letter-spacing:-0.02em;'; btn = `display:inline-flex;align-self:flex-start;height:26px;padding:0 12px;align-items:center;font-size:12px;font-weight:600;border-radius:999px;background:${inkOn(acc)};color:${acc};`; }
-    if (axis === 'tone' && word === 'Calm') { head = 'font-size:14px;font-weight:400;line-height:1.35;'; btn = btn.replace(`background:${acc};color:${inkOn(acc)};`, `background:transparent;color:${ink};box-shadow:inset 0 0 0 1px ${muted};`); }
+    if (axis === 'tone' && word === 'Bold') {
+      // the card is the accent; its text and its button in the brand's ink or background, whichever reads on it
+      const txt = [ink, bg].filter(isHex).find((c) => contrast(c, acc) >= 4.5) || (contrast('#111111', acc) >= contrast('#ffffff', acc) ? '#111111' : '#ffffff');
+      st = `background:${acc};color:${txt};font-family:${font};padding:14px;gap:8px;`;
+      head = 'font-size:19px;font-weight:700;line-height:1.1;letter-spacing:-0.02em;';
+      btn = pill(ctaPick(acc, txt, brand)).replace('height:24px;padding:0 10px', 'height:26px;padding:0 12px').replace('font-size:11px', 'font-size:12px');
+    }
+    if (axis === 'tone' && word === 'Calm') {
+      // an outlined button: its line and label in a brand color that reads on the card
+      const line2 = [ink, acc, role('primary')].filter(isHex).find((c) => contrast(c, bg) >= 4.5) || inkOn(bg);
+      head = 'font-size:14px;font-weight:400;line-height:1.35;';
+      btn = `display:inline-flex;align-self:flex-start;height:24px;padding:0 10px;align-items:center;font-size:11px;font-weight:600;border-radius:999px;background:transparent;color:${line2};box-shadow:inset 0 0 0 1.5px ${line2};`;
+    }
     if (axis === 'density' && word === 'Airy') { st += 'padding:22px;'; }
     if (axis === 'density' && word === 'Dense') { st += 'padding:9px;gap:4px;'; head = 'font-size:13px;font-weight:600;line-height:1.2;'; }
     if (axis === 'shape' && word === 'Crisp') { btn = btn.replace('border-radius:999px', 'border-radius:2px'); }
     if (axis === 'shape' && word === 'Soft') { btn = btn.replace('border-radius:999px', 'border-radius:999px;height:26px'); }
-    if (axis === 'color' && word === 'Vivid') { const gr = d.gradients && d.gradients[0] ? d.gradients[0].css : `linear-gradient(135deg, ${acc}, ${role('secondary') || role('primary') || acc})`; st = `background:${gr};color:#fff;font-family:${font};padding:16px;gap:8px;`; btn = `display:inline-flex;align-self:flex-start;height:24px;padding:0 10px;align-items:center;font-size:11px;border-radius:999px;background:#fff;color:#111;`; }
-    if (axis === 'color' && word === 'Restrained') { btn = btn.replace(`background:${acc};color:${inkOn(acc)};`, `background:${ink};color:${bg};`); }
+    if (axis === 'color' && word === 'Vivid') {
+      const gr = d.gradients && d.gradients[0] ? d.gradients[0].css : `linear-gradient(135deg, ${acc}, ${role('secondary') || role('primary') || acc})`;
+      const stops = (gr.match(/#[0-9a-f]{6}/gi) || [acc]);
+      const txt = ['#ffffff', '#111111'].sort((a, b) => Math.min(...stops.map((s) => contrast(b, s))) - Math.min(...stops.map((s) => contrast(a, s))))[0];
+      st = `background:${gr};color:${txt};font-family:${font};padding:16px;gap:8px;`;
+      btn = pill(ctaPick(stops, bg, brand));
+    }
+    if (axis === 'color' && word === 'Restrained') { btn = pill(ctaPick(bg, ink, brand)); }
     kids.push(h('div', { style: head }, line));
     if (axis === 'density' && word === 'Dense') {
       const v = (d.voice || []).slice(0, 4);
@@ -551,46 +687,107 @@
     const bg = vivid ? p.accent : p.bg;
     const fg = vivid ? inkOn(p.accent) : p.text;
     const size = Math.round((p.size || 28) * 0.62);
+    const cta = isHex(bg) ? ctaPick(bg, vivid ? p.text : p.accent, { accent: p.accent, text: p.text, bg: p.bg }) : { fill: vivid ? fg : p.accent, ink: vivid ? p.accent : inkOn(p.accent) };
     const card = h('div', { class: 'tc', style: `background:${bg};color:${fg};font-family:${p.font || 'var(--font-sans)'};border-radius:${p.radius}px;border:1px solid color-mix(in srgb, ${fg} 14%, transparent);padding:${dense ? 14 : 18}px;gap:${dense ? 6 : 9}px` },
       h('span', { class: 'tc-label' }, label),
       h('span', { class: 'tc-head', style: `font-size:${size}px;font-weight:${p.weight};margin-top:${dense ? 0 : 'auto'}` }, p.headline || ''),
       h('span', { class: 'tc-sub' }, p.sub || ''),
       dense && (p.bullets || []).length ? h('ul', { class: 'tc-list' }, p.bullets.slice(0, 3).map((b) => h('li', {}, b))) : null,
-      h('span', { class: 'tc-cta', style: `margin-top:${dense ? 2 : 4}px;border-radius:${Math.max((p.radius || 0) - 4, 2)}px;background:${vivid ? fg : p.accent};color:${vivid ? p.accent : inkOn(p.accent)}` }, p.cta || ''));
+      h('span', { class: 'tc-cta', style: `margin-top:${dense ? 2 : 4}px;border-radius:${Math.max((p.radius || 0) - 4, 2)}px;background:${cta.fill};color:${cta.ink}` }, p.cta || ''));
     return card;
+  }
+  // Taste as a deck (Julien and Julio, Figma 29 Nov): one card per pair with its two examples and almost no text.
+  // Wide screens stack the cards while you scroll (position: sticky, native scroll); the list on the left follows the card on top.
+  const tkDeck = document.querySelector('[data-slot="taste-pairs"]');
+  const tkList = document.querySelector('[data-slot="taste-list"]');
+  const tkStacked = matchMedia('(min-width: 1081px) and (min-height: 700px) and (prefers-reduced-motion: no-preference)');
+  let tkOn = -1, tkRaf = 0;
+  function tkSync() {
+    tkRaf = 0;
+    const cards = $$('.tk-card', tkDeck);
+    if (!cards.length) return;
+    let k = 0;
+    cards.forEach((c, i) => {
+      const r = c.getBoundingClientRect();
+      // stacked: a card is on top once it has covered half of the one before; in the flow: once it passes the middle of the window
+      const line = tkStacked.matches ? (parseFloat(getComputedStyle(c).top) || 0) + r.height * 0.5 : innerHeight * 0.5;
+      if (r.top <= line) k = i;
+    });
+    if (k === tkOn) return;
+    tkOn = k;
+    $$('button', tkList).forEach((b, i) => { b.classList.toggle('on', i === k); if (i === k) b.setAttribute('aria-current', 'step'); else b.removeAttribute('aria-current'); });
+  }
+  const tkSoon = () => { if (!tkRaf) tkRaf = requestAnimationFrame(tkSync); };
+  addEventListener('scroll', tkSoon, { passive: true });
+  addEventListener('resize', tkSoon);
+  // stacked, every card is as tall as the tallest one: a card on top covers the one below exactly down to its strip
+  function tkFit() {
+    tkDeck.style.removeProperty('--tk-h');
+    if (!tkStacked.matches) return;
+    const hs = $$('.tk-card', tkDeck).map((c) => c.offsetHeight);
+    if (hs.length) tkDeck.style.setProperty('--tk-h', `${Math.max(...hs)}px`);
+  }
+  let tkFitT = 0;
+  addEventListener('resize', () => { clearTimeout(tkFitT); tkFitT = setTimeout(tkFit, 150); });
+  if (tkStacked.addEventListener) tkStacked.addEventListener('change', tkFit);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(tkFit);
+  function tkGo(i) {
+    const cards = $$('.tk-card', tkDeck);
+    const c = cards[i];
+    if (!c) return;
+    if (!tkStacked.matches) { c.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' }); return; }
+    // stacked cards: scroll to where card i reaches its place in the stack (its place in the flow, minus its sticky top)
+    let off = 0;
+    for (let j = 0; j < i; j++) off += cards[j].offsetHeight + (cards[j].nextElementSibling && cards[j].nextElementSibling.classList.contains('tk-gap') ? cards[j].nextElementSibling.offsetHeight : 0);
+    const y = tkDeck.getBoundingClientRect().top + scrollY + off - (parseFloat(getComputedStyle(c).top) || 0) + 1;
+    scrollTo({ top: y, behavior: 'smooth' });
   }
   function renderTaste(host) {
     const d = BR[host];
-    const wrap = document.querySelector('[data-slot="taste-pairs"]');
     const pairs = d.tastePairs || null;
     const picks = Object.fromEntries((d.taste || []).map((t) => [t.axis, t.label]));
-    wrap.textContent = '';
-    if (pairs && pairs.length) {
-      pairs.slice(0, 4).forEach((pr) => {
-        const side = (key) => {
-          const o = pr[key] || {};
-          const chosen = pr.chosen === key;
-          return h('div', { class: `tp-side${chosen ? ' on' : pr.chosen ? ' dim' : ''}` },
-            o.preview ? tasteCard(o.preview, o.label || '') : null,
-            h('div', { class: 'tp-cap' }, h('b', {}, o.label || ''), chosen ? h('span', { class: 'tp-chosen' }, 'chosen') : null),
-            h('p', { class: 'tp-desc' }, rich(o.description)));
-        };
-        const ch = pr.chosen && pr[pr.chosen];
-        wrap.append(h('div', { class: 'tp-row' },
-          h('div', { class: 'tp-axis' }, h('b', {}, pr.ask || pr.axis), h('span', {}, pr.axis)),
-          h('div', { class: 'tp-two' }, side('a'), side('b')),
-          ch && ch.rule ? h('p', { class: 'tp-rule' }, h('span', {}, 'Becomes the rule'), rich(ch.rule)) : h('p', { class: 'tp-rule tp-rule--open' }, 'Not chosen yet: the person points in the showroom.')));
-      });
-    } else {
-      AXES.forEach((ax) => {
-        const side = (word) => h('div', { class: `tp-card${picks[ax.axis] === word ? ' on' : picks[ax.axis] ? ' dim' : ''}` }, tasteArt(d, ax.axis, word), h('div', { class: 'tp-lbl' }, word));
-        wrap.append(h('div', { class: 'tp-row' }, h('div', { class: 'tp-axis' }, ax.axis[0].toUpperCase() + ax.axis.slice(1)), h('div', { class: 'tp-two' }, side(ax.a), side(ax.b))));
-      });
-    }
+    // the app's rendered pairs when the summary has them, else pairs drawn from the brand's claim and colors
+    const items = pairs && pairs.length
+      ? pairs.slice(0, 4).map((pr) => ({ axis: pr.axis, line: pr.ask, chosen: pr.chosen, label: (k) => (pr[k] || {}).label || '', art: (k) => { const o = pr[k] || {}; return o.preview ? tasteCard(o.preview, o.label || '') : null; } }))
+      : AXES.map((ax) => ({ axis: ax.axis, line: null, chosen: picks[ax.axis] === ax.a ? 'a' : picks[ax.axis] === ax.b ? 'b' : null, label: (k) => (k === 'a' ? ax.a : ax.b), art: (k) => tasteArt(d, ax.axis, k === 'a' ? ax.a : ax.b) }));
+    const n = items.length;
+    const two = (x) => String(x).padStart(2, '0');
+    tkDeck.textContent = '';
+    tkList.textContent = '';
     const t = document.querySelector('[data-slot="taste-title"]');
-    const anyChosen = pairs ? pairs.some((p) => p.chosen) : Object.keys(picks).length > 0;
-    if (t) t.textContent = anyChosen ? `What ${d.name} chose` : `The four pairs for ${d.name}`;
     const note = document.querySelector('[data-slot="taste-note"]');
+    if (!(pairs && pairs.length) && !Object.keys(picks).length) {
+      tkDeck.append(emptyLine(`${d.name} has not made the four choices yet.`));
+      if (t) t.textContent = `The four pairs for ${d.name}`;
+      if (note) note.hidden = true;
+      tkFit();
+      tkOn = -1;
+      return;
+    }
+    items.forEach((it, i) => {
+      const b = it.label('b');
+      const name = `${it.label('a')} or ${b.charAt(0).toLowerCase()}${b.slice(1)}`;
+      const side = (k) => {
+        const on = it.chosen === k;
+        return h('div', { class: `tp-side${on ? ' on' : it.chosen ? ' dim' : ''}` },
+          h('div', { class: 'tp-ex' }, it.art(k)),
+          h('div', { class: 'tp-cap' }, h('b', {}, it.label(k)), on ? h('span', { class: 'tp-chosen' }, 'chosen') : null));
+      };
+      tkDeck.append(h('article', { class: 'tk-card', id: `tk-${i}`, style: `--i:${i}`, 'aria-labelledby': `tk-${i}-t` },
+        h('div', { class: 'tk-top' }, h('code', { class: 'tk-tag' }, it.axis), h('span', { class: 'tk-count' }, `${two(i + 1)} / ${two(n)}`)),
+        h('div', { class: 'tk-head' }, h('h4', { id: `tk-${i}-t` }, name), it.line ? h('p', {}, it.line) : null),
+        h('div', { class: 'tk-two' }, side('a'), side('b'))));
+      // the scroll room between two cards is its own element: a margin would make the earlier cards let go before the last one
+      if (i < n - 1) tkDeck.append(h('div', { class: 'tk-gap', 'aria-hidden': 'true' }));
+      const go = h('button', { type: 'button' }, h('span', { class: 'tk-n' }, two(i + 1)), name);
+      go.addEventListener('click', () => tkGo(i));
+      tkList.append(h('li', {}, go));
+    });
+    tkFit();
+    tkOn = -1;
+    tkSync();
+    const anyChosen = pairs && pairs.length ? pairs.some((p) => p.chosen) : Object.keys(picks).length > 0;
+    if (t) t.textContent = anyChosen ? `What ${d.name} chose` : `The four pairs for ${d.name}`;
     if (note) note.hidden = !!(pairs && pairs.length);
   }
 
@@ -639,6 +836,8 @@
       }
     };
     grid.textContent = '';
+    document.querySelector('.chars-big').hidden = !items.length;
+    if (!items.length) { grid.append(emptyLine(`No figures drawn for ${d.name} yet.`)); return; }
     const tiles = items.map((it) => {
       const t = h('button', { type: 'button', class: `ch${it.chosen ? ' chosen' : ''}`, role: 'option', 'aria-selected': 'false' },
         h('div', { class: 'ch-stage' }, h('img', { src: it.image, alt: '', loading: 'lazy' })),
@@ -665,6 +864,7 @@
       z.addEventListener('click', () => openLightbox(list, k));
       rail.append(h('figure', { class: 'pcard' }, z, h('figcaption', { class: 'pmeta' }, p.title, h('small', {}, `${p.kind}, drawn by F13`))));
     });
+    if (!(d.pictures || []).length) rail.append(emptyLine(`No pictures drawn for ${d.name} yet.`));
     const title = document.querySelector('[data-slot="pics-title"]');
     if (title) title.textContent = `${(d.pictures || []).length} pictures for ${d.name}`;
   }
@@ -680,6 +880,11 @@
     const d = BR[host], g = d.guideline || {};
     const link = document.querySelector('[data-gl-link]');
     if (link) link.href = `${APP}${d.url || `/b/${host}`}`;
+    const has = !!g.claim;
+    document.querySelector('#guideline .gl-grid').hidden = !has;
+    if (link) link.hidden = !has;
+    sayEmpty('gl', has ? '' : `No brand guideline written for ${d.name} yet.`);
+    if (!has) return;
     fillG('claimtag', g.claimIsTheirs ? 'Their own line' : 'Written by inherit');
     fillG('claim', rich(g.claim));
     fillG('idea', rich(g.idea));
@@ -722,6 +927,10 @@
   function renderConcept(host) {
     const d = BR[host], c = d.concept || {};
     const who = (d.mascot && d.mascot.name) || d.name;
+    const has = !!(c.derivation || (c.states || []).length);
+    document.querySelector('#concept .cc').hidden = !has;
+    sayEmpty('concept', has ? '' : `No mascot concept written for ${d.name} yet.`);
+    if (!has) return;
     fillC('title', `Where ${who} comes from`);
     fillC('derivation', rich(c.derivation));
     fillC('forms', (c.forms || []).slice(0, 4).map((f) => h('div', { class: 'form' }, h('b', {}, f.name), h('span', { class: 'fsize' }, f.size), h('p', {}, rich(f.job)))));
@@ -798,6 +1007,7 @@
     tourHost = host;
     const d = BR[host];
     cards.forEach((c) => { const on = c.dataset.host === host; c.setAttribute('aria-selected', on); c.tabIndex = on ? 0 : -1; });
+    $$('.lm .cm').forEach((t) => t.classList.toggle('on', t.dataset.host === host));   // the copies in the moving row too
     const th = document.querySelector('[data-slot="tour-host"]');
     th.textContent = '';
     const lm = h('span', { class: 'logo-mini', 'aria-hidden': 'true' }, logoEl(d));
@@ -806,34 +1016,101 @@
     setStep(0);
   }
   function renderRail(list) {
+    // The companies' own logo tiles in one row that drifts by itself and can be dragged both ways (Julio and Julien, 29 Nov).
+    // The row is the selector: a click picks the company for the steps below and for the whole page.
     const rail = document.querySelector('[data-slot="rail"]');
+    const track = document.querySelector('[data-slot="lm-track"]');
+    const box = document.querySelector('[data-slot="marquee"]');
     rail.textContent = '';
-    const cards = list.map((host) => {
-      const d = BR[host];
-      const ch = chosenOf(d);
-      const lc = h('span', { class: 'logo-chip' }, logoEl(d) || h('span', {}, d.name));
-      tileFor(lc, d);
-      const c = h('button', { type: 'button', class: 'bcard', role: 'tab', 'data-host': host, 'aria-selected': 'false', style: `--sbg:${bgOf(d)};--bacc:${accentOf(d)}` },
-        h('span', { class: 'bc-stage' }, lc, ch ? h('img', { class: 'fig', src: ch.image, alt: '', loading: 'lazy' }) : null),
-        h('span', { class: 'bc-strip' }, (d.colors || []).map((x) => h('i', { style: `background:${x.hex}` }))),
-        h('span', { class: 'bc-meta' }, h('b', {}, d.name), h('span', {}, `${host} · v${d.version}`)));
-      return c;
-    });
+    const cards = list.map((host) => cmark(BR[host], 'button', { type: 'button', role: 'tab', 'aria-selected': 'false', tabindex: '-1' }));
     cards.forEach((c, k) => {
-      c.addEventListener('click', () => { touch(); selectBrand(c.dataset.host, cards); c.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'nearest', inline: 'center' }); });
       c.addEventListener('keydown', (e) => {
         const n = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
         if (n) { e.preventDefault(); const t = cards[(k + n + cards.length) % cards.length]; t.focus(); t.click(); }
       });
       rail.append(c);
     });
-    const navBtns = $$('[data-rail]');
-    const syncNav = () => { navBtns[0].disabled = rail.scrollLeft < 4; navBtns[1].disabled = rail.scrollLeft + rail.clientWidth >= rail.scrollWidth - 4; };
-    navBtns.forEach((b2) => b2.addEventListener('click', () => rail.scrollBy({ left: Number(b2.dataset.rail) * rail.clientWidth * 0.8, behavior: reduce ? 'auto' : 'smooth' })));
-    rail.addEventListener('scroll', syncNav, { passive: true });
-    syncNav();
-    const first = list[0];
-    selectBrand(first, cards);
+    // the copies only close the loop: hidden from screen readers and the keyboard, a click on one still picks the company
+    let fromRow = false;
+    track.addEventListener('click', (e) => { const t = e.target.closest('.cm'); if (t) { touch(); fromRow = true; setCompany(t.dataset.host, box); fromRow = false; } });
+    let shift = 0;
+    const fill = () => {
+      $$('.lm-set[aria-hidden]', track).forEach((x) => x.remove());
+      shift = rail.getBoundingClientRect().width;
+      if (shift < 2) return;
+      const copies = Math.max(1, Math.ceil(box.clientWidth / shift));
+      for (let i = 0; i < copies; i++) track.append(h('div', { class: 'lm-set', 'aria-hidden': 'true' }, list.map((host) => cmark(BR[host], 'span', {}))));
+      $$('.cm', track).forEach((t) => t.classList.toggle('on', t.dataset.host === pageHost));
+    };
+    fill();
+    let fillT = 0, lastW = innerWidth;
+    addEventListener('resize', () => { if (innerWidth === lastW) return; lastW = innerWidth; clearTimeout(fillT); fillT = setTimeout(fill, 200); });
+
+    // motion in JS so a drag can take over: drift to the left, drag with mouse or finger, a little momentum on release
+    const SPEED = reduce ? 0 : 56;   // px a second, about 1.75 times the first round; no drift with reduced motion, dragging still works
+    let x = 0, last = 0, vel = 0, raf = 0, holdUntil = 0, hovering = false;
+    let drag = null;   // { id, x0, pos0, moved, lx, lt, captured }
+    const wrap = () => { if (shift > 1) x = ((x % shift) - shift) % shift; };   // always in (-shift, 0]: the copies close the loop
+    const paint = () => { track.style.transform = `translate3d(${x.toFixed(2)}px,0,0)`; };
+    const tick = (t) => {
+      raf = requestAnimationFrame(tick);
+      const dt = last ? Math.min(64, t - last) : 16;
+      last = t;
+      if (drag || box.classList.contains('lm--keys')) return;
+      if (Math.abs(vel) > 0.02) { x += vel * dt; vel *= Math.pow(0.9, dt / 16); wrap(); paint(); return; }   // momentum, px per ms
+      vel = 0;
+      if (hovering || performance.now() < holdUntil || !SPEED) return;
+      x -= (SPEED * dt) / 1000; wrap(); paint();
+    };
+    const run = (on) => { if (on && !raf) { last = 0; raf = requestAnimationFrame(tick); } else if (!on && raf) { cancelAnimationFrame(raf); raf = 0; } };
+    if ('IntersectionObserver' in window) new IntersectionObserver(([e]) => run(e.isIntersecting)).observe(box); else run(true);
+    box.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') hovering = true; });
+    box.addEventListener('pointerleave', () => { hovering = false; });
+    box.addEventListener('pointerdown', (e) => {
+      if (e.button !== 0 || box.classList.contains('lm--keys')) return;
+      drag = { id: e.pointerId, x0: e.clientX, pos0: x, moved: 0, lx: e.clientX, lt: e.timeStamp, captured: false };
+      vel = 0;
+      dragged = false;
+    });
+    box.addEventListener('pointermove', (e) => {
+      if (!drag || e.pointerId !== drag.id) return;
+      const dx = e.clientX - drag.x0;
+      drag.moved = Math.max(drag.moved, Math.abs(dx));
+      if (drag.moved < 5) return;   // below that it is still a click
+      if (!drag.captured) { drag.captured = true; box.setPointerCapture(e.pointerId); box.classList.add('lm--drag'); }
+      x = drag.pos0 + dx; wrap(); paint();
+      const dtm = e.timeStamp - drag.lt;
+      if (dtm > 0) vel = vel * 0.25 + ((e.clientX - drag.lx) / dtm) * 0.75;
+      drag.lx = e.clientX; drag.lt = e.timeStamp;
+    });
+    let dragged = false;
+    const release = (e) => {
+      if (!drag || e.pointerId !== drag.id) return;
+      dragged = drag.moved >= 5;
+      if (!dragged || reduce || e.timeStamp - drag.lt > 90) vel = 0;   // a still pointer at release throws nothing
+      vel = Math.max(-2, Math.min(2, vel));
+      drag = null;
+      box.classList.remove('lm--drag');
+      if (dragged) { hovering = false; holdUntil = performance.now() + 2000; }   // the drift picks up about 2 s after a drag
+    };
+    box.addEventListener('pointerup', release);
+    box.addEventListener('pointercancel', release);
+    box.addEventListener('click', (e) => { if (dragged) { e.stopPropagation(); e.preventDefault(); dragged = false; } }, true);   // a drag is not a pick
+    box.addEventListener('wheel', (e) => {   // a sideways swipe on a trackpad moves the row too
+      if (Math.abs(e.deltaX) <= Math.abs(e.deltaY) || box.classList.contains('lm--keys')) return;
+      e.preventDefault(); x -= e.deltaX; wrap(); paint(); holdUntil = performance.now() + 2000;
+    }, { passive: false });
+    // the keyboard gets a plain row that scrolls, so the focused logo is always in view
+    box.addEventListener('focusin', (e) => { if (e.target.matches(':focus-visible')) box.classList.add('lm--keys'); });
+    box.addEventListener('focusout', (e) => { if (!box.contains(e.relatedTarget)) { box.classList.remove('lm--keys'); box.scrollLeft = 0; paint(); } });
+    // after a pick the row holds for a moment, so the picked tile stays in view
+    // a pick made elsewhere (or the first one) brings its tile into view first; the row stays where it is when the pick was made in it
+    document.addEventListener('company', (e) => {
+      selectBrand(e.detail, cards);
+      holdUntil = Math.max(holdUntil, performance.now() + 4000);
+      const t = cards.find((c) => c.dataset.host === e.detail);
+      if (!fromRow && t && shift) { x = -t.offsetLeft + box.clientWidth * 0.3; wrap(); paint(); }
+    });
     const tour = document.querySelector('[data-slot="tour"]');
     if ('IntersectionObserver' in window) new IntersectionObserver(([e]) => { tourVisible = e.isIntersecting; if (tourVisible) startTour(); else stopTour(); }, { threshold: 0.4 }).observe(tour);
   }
@@ -923,16 +1200,22 @@
     renderCounts();
     renderRail(got);
     armSlack();
-    makeSwitch('tokens', got, 'starnotch.app', renderTokens);
-    makeSwitch('taste', got.filter((x) => (BR[x].tastePairs || []).length || (BR[x].taste || []).length), 'starnotch.app', renderTaste);
-    makeSwitch('chars', got.filter((x) => (BR[x].characters || []).length || ((BR[x].concept || {}).states || []).length), 'qontext.ai', renderChars);
-    makeSwitch('pics', got.filter((x) => (BR[x].pictures || []).length), 'qontext.ai', renderPics);
-    const glHosts = got.filter((x) => BR[x].guideline && BR[x].guideline.claim);
-    const ccHosts = got.filter((x) => BR[x].concept && (BR[x].concept.states || []).length);
-    document.getElementById('guideline').hidden = !glHosts.length;
-    document.getElementById('concept').hidden = !ccHosts.length;
-    makeSwitch('gl', glHosts, 'starnotch.app', renderGuideline);
-    makeSwitch('concept', ccHosts, 'starnotch.app', renderConcept);
+    // every row offers the same companies and follows the one selection; a section without data for it says so in one line
+    makeSwitch('tokens', got, (host) => { renderTokens(host); renderAudit(host); });
+    makeSwitch('taste', got, renderTaste);
+    makeSwitch('chars', got, renderChars);
+    makeSwitch('pics', got, renderPics);
+    document.getElementById('guideline').hidden = !got.some((x) => BR[x].guideline && BR[x].guideline.claim);
+    document.getElementById('concept').hidden = !got.some((x) => BR[x].concept && (BR[x].concept.states || []).length);
+    makeSwitch('gl', got, renderGuideline);
+    makeSwitch('concept', got, renderConcept);
+    // the numbers under How it works follow the company too
+    document.addEventListener('company', (e) => {
+      const f = document.querySelector('[data-facts]');
+      if (f) { f.dataset.facts = e.detail; f.setAttribute('aria-label', `What inherit built for ${e.detail}`); }
+      renderCounts();
+    });
+    setCompany(got.includes('starnotch.app') ? 'starnotch.app' : got[0]);   // Julio's pick: Starnotch has all four taste choices
     if (current !== 'inherit') setLegend(current);
   }));
 })();
