@@ -556,3 +556,11 @@ html { scroll-padding-top: 80px; }
   .sd .f13-compare figure { view-timeline: --f13 block; }
   .sd .f13-compare .zoom img { animation: sd-drift linear both; animation-timeline: --f13; animation-range: cover 0% cover 100%; }
 }
+
+/* The choice itself is the call to action, not the button inside the example: the chosen side filled, the other one outlined (Julio, 29 Nov) */
+.tk-two .tp-cap { justify-content: center; gap: 8px; min-height: 44px; margin-top: 10px; padding: 0 16px; border: 1px solid var(--line-2); border-radius: 12px; background: var(--surface-1); }
+.tk-two .tp-cap b,
+.tk-two .tp-side.dim .tp-cap b { font-size: 15px; font-weight: 600; color: var(--ink-1); }
+.tk-two .tp-side.on .tp-cap { border-color: var(--acc); background: var(--acc); }
+.tk-two .tp-side.on .tp-cap b { color: #fff; }
+.tk-two .tp-side.on .tp-chosen { background: rgba(255, 255, 255, 0.22); color: #fff; }
