@@ -719,14 +719,20 @@
     const vivid = p.fill === 'vivid';
     const dense = p.density === 'dense';
     const bg = vivid ? p.accent : p.bg;
-    const fg = vivid ? inkOn(p.accent) : p.text;
+    // The text has to read on its card (Arbio, Aikido: the brand's text color vanished on its own dark ground): the color the
+    // example wants, else one of the brand's colors, else black or white. Pure black only where #111 is still too light (Skylrk).
+    const bw = (on) => (contrast('#111111', on) >= contrast('#ffffff', on) ? '#111111' : '#ffffff');
+    const fg0 = vivid ? (isHex(p.accent) ? bw(p.accent) : inkOn(p.accent)) : p.text;
+    const fg = !isHex(bg) ? fg0 : [fg0, p.text, p.accent, p.bg, '#111111', '#ffffff', '#000000'].find((c) => isHex(c) && contrast(c, bg) >= 4.5);
+    // label, sub and list are dimmed in next.css (.7, .8, .85); where the dimmed text would fall under 4.5:1 it keeps full strength
+    const dim = (a) => (isHex(bg) && isHex(fg) && contrast('#' + [1, 3, 5].map((i) => Math.round(parseInt(fg.slice(i, i + 2), 16) * a + parseInt(bg.slice(i, i + 2), 16) * (1 - a)).toString(16).padStart(2, '0')).join(''), bg) < 4.5 ? 'opacity:1' : null);
     const size = Math.round((p.size || 28) * 0.62);
     const cta = isHex(bg) ? ctaPick(bg, vivid ? p.text : p.accent, { accent: p.accent, text: p.text, bg: p.bg }) : { fill: vivid ? fg : p.accent, ink: vivid ? p.accent : inkOn(p.accent) };
     const card = h('div', { class: 'tc', style: `background:${bg};color:${fg};font-family:${p.font || 'var(--font-sans)'};border-radius:${p.radius}px;border:1px solid color-mix(in srgb, ${fg} 14%, transparent);padding:${dense ? 14 : 18}px;gap:${dense ? 6 : 9}px` },
-      h('span', { class: 'tc-label' }, label),
+      h('span', { class: 'tc-label', style: dim(0.7) }, label),
       h('span', { class: 'tc-head', style: `font-size:${size}px;font-weight:${p.weight};margin-top:${dense ? 0 : 'auto'}` }, p.headline || ''),
-      h('span', { class: 'tc-sub' }, p.sub || ''),
-      dense && (p.bullets || []).length ? h('ul', { class: 'tc-list' }, p.bullets.slice(0, 3).map((b) => h('li', {}, b))) : null,
+      h('span', { class: 'tc-sub', style: dim(0.8) }, p.sub || ''),
+      dense && (p.bullets || []).length ? h('ul', { class: 'tc-list', style: dim(0.85) }, p.bullets.slice(0, 3).map((b) => h('li', {}, b))) : null,
       h('span', { class: 'tc-cta', style: `margin-top:${dense ? 2 : 4}px;border-radius:${Math.max((p.radius || 0) - 4, 2)}px;background:${cta.fill};color:${cta.ink}` }, p.cta || ''));
     return card;
   }
