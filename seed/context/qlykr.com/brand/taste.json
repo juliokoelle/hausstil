@@ -129,7 +129,7 @@
           "id": "b",
           "label": "Crisp",
           "description": "Sharp, technical corners that match the pixel blocks.",
-          "rule": "Cards use 2px corners, buttons and inputs at most 3px; no pills and no corners above 3px.",
+          "rule": "Corners stay small and sharp: 3px on badges, 6px on inputs and tabs, 8px on buttons, at most 12px on panels; no pills.",
           "preview": {
             "headline": "Watch it free, pay to download",
             "sub": "The preview is 720p with a watermark. The clean 4K file is yours to use.",

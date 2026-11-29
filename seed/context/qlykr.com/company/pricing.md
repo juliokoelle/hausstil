@@ -1,6 +1,6 @@
 # Pricing
 
-_Qlykr · generated from https://qlykr.com/ on 2026-11-29 · brand v1.1_
+_Qlykr · generated from https://qlykr.com/ on 2026-11-29 · brand v1.2_
 
 Model: The preview is free; you pay per video for the clean 4K file, or with credits from a monthly plan or a pack ([qlykr.com](https://www.qlykr.com/))
 

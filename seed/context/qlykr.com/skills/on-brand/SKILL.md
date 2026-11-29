@@ -44,7 +44,7 @@ On the inherit MCP server, `get_assets` returns each of these with its URL.
   - What Qlykr builds from your website: `brand/visuals/qlykr-sheet.svg`
   - From your domain to a finished video: `brand/visuals/qlykr-flow.svg`
   - Who uses Qlykr for what: `brand/visuals/qlykr-who.svg`
-  - Where Qlykr is based and who orders: `brand/visuals/qlykr-map.svg`
+  - Where Qlykr is based: `brand/visuals/qlykr-map.svg`
 
 ## Words
 
@@ -62,7 +62,7 @@ Follow every rule in `brand/rules.md`. Where two disagree, the one a person corr
 
 - Headlines are two beats of at most 4 words each, each ending in a period, set in Chakra Petch 700 at 36px or larger. (chosen by a person in v1.0)
 - Cards list exactly three facts as bullets, each with a number (time, price or format), at 16px padding and 8px between items. (chosen by a person in v1.0)
-- Cards use 2px corners, buttons and inputs at most 3px; no pills and no corners above 3px. (chosen by a person in v1.0)
+- Corners stay small and sharp: 3px on badges, 6px on inputs and tabs, 8px on buttons, at most 12px on panels; no pills. (chosen by a person in v1.0)
 - Key cards are filled #2630e0 edge to edge with #f8f9ff text and a #f8f9ff button with a #2630e0 label. (chosen by a person in v1.0)
 - Use Signal Blue #2630e0 as the only brand hue: headlines, text on Paper White #f8f9ff, buttons, links and borders. Never add a second hue.
 - Primary buttons are #2630e0 with #f8f9ff text and 8px radius; on blue grounds invert them to #f8f9ff with #2630e0 text.

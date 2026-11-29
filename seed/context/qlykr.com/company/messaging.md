@@ -1,6 +1,6 @@
 # Messaging
 
-_Qlykr · generated from https://qlykr.com/ on 2026-11-29 · brand v1.1_
+_Qlykr · generated from https://qlykr.com/ on 2026-11-29 · brand v1.2_
 
 ## Pillars
 
@@ -12,9 +12,9 @@ Type your domain; Qlykr reads your site and builds the video. ([qlykr.com](https
 
 The preview is always free; you only pay for the clean 4K file. ([qlykr.com](https://www.qlykr.com/))
 
-### Prices you can read
+### Prices with what is included
 
-One price per video, paid when you order, with what is included written next to it. ([qlykr.com/agency](https://www.qlykr.com/agency))
+Every price names the format and what is included, and the preview is free. ([qlykr.com](https://www.qlykr.com/))
 
 ### One balance for the team
 

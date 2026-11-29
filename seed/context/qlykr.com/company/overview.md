@@ -1,6 +1,6 @@
 # Overview
 
-_Qlykr · generated from https://qlykr.com/ on 2026-11-29 · brand v1.1_
+_Qlykr · generated from https://qlykr.com/ on 2026-11-29 · brand v1.2_
 
 | | |
 |---|---|
@@ -8,5 +8,5 @@ _Qlykr · generated from https://qlykr.com/ on 2026-11-29 · brand v1.1_
 | Category | Automated video production: launch videos and social ads generated from a company's website ([qlykr.com](https://www.qlykr.com/)) |
 | Mission | _Not stated in public sources._ |
 | Founded | _Not stated in public sources._ |
-| Headquarters | Germany, as a small business under § 19 UStG that charges no German VAT ([qlykr.com/agency](https://www.qlykr.com/agency)) |
+| Headquarters | Erlangen, Germany: the provider is Khuzai Media & Commerce, a small business under § 19 UStG ([qlykr.com/imprint](https://www.qlykr.com/imprint)) |
 | Stage | Small business under § 19 UStG; credits are new and in beta ([qlykr.com/agency](https://www.qlykr.com/agency)) |

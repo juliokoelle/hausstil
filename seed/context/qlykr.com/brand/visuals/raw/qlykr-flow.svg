@@ -1,41 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 531" width="640" height="531" role="img" aria-labelledby="dv608f5e-t dv608f5e-d" font-family="Saans, 'Helvetica Neue', Helvetica, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
-<title id="dv608f5e-t">How Qlykr works</title>
-<desc id="dv608f5e-d">Flowchart: How Qlykr works. 9 steps. Type your domain → Read the site; Read the site → Pick a style; Pick a style → Music and sound; Music and sound → Build the scenes; Build the scenes → Watch the 720p preview; Watch the 720p preview → Download in 4K; Download in 4K → Ad, 9:16 or 4:5, Launch video, 16:9.</desc>
-<rect width="640" height="531" fill="#ffffff" data-role="background"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 599" width="640" height="599" role="img" aria-labelledby="dvc34d5d-t dvc34d5d-d" font-family="Saans, 'Helvetica Neue', Helvetica, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dvc34d5d-t">How Qlykr works</title>
+<desc id="dvc34d5d-d">Flowchart: How Qlykr works. 9 steps, 1 decision. Type your domain → Read the site; Read the site → Pick a style; Pick a style → Music and sound; Music and sound → Build the scenes; Build the scenes → Render a 720p preview, free; Render a 720p preview, free → Pay to download in 4K; Pay to download in 4K → Ad, 9:16 or 4:5: Ad, 9:16 or 4:5, Launch video, 16:9: Launch video, 16:9.</desc>
+<rect width="640" height="599" fill="#ffffff" data-role="background"/>
 <!--Title--><g data-part="title" data-role="title"><title>Title</title>
 <text x="320" y="31.4" font-size="15" font-weight="500" fill="#000000" text-anchor="middle" data-role="title">How Qlykr works</text>
 </g>
-<g transform="translate(183 49)"><g stroke-linejoin="miter"><!--Type your domain → Read the site--><g data-part="type-your-domain.read-the-site"><title>Type your domain → Read the site</title>
-<path d="M73 30L73 55.8" fill="none" stroke="#000000" stroke-width="1.5"/>
+<g transform="translate(165.75 49.05)"><g stroke-linejoin="miter"><!--Type your domain → Read the site--><g data-part="type-your-domain.read-the-site"><title>Type your domain → Read the site</title>
+<path d="M69 30L69 55.8" fill="none" stroke="#000000" stroke-width="1.5"/>
 </g><!--Read the site → Pick a style--><g data-part="read-the-site.pick-a-style"><title>Read the site → Pick a style</title>
-<path d="M73 92L73 117.8" fill="none" stroke="#000000" stroke-width="1.5"/>
+<path d="M69 92L69 117.8" fill="none" stroke="#000000" stroke-width="1.5"/>
 </g><!--Pick a style → Music and sound--><g data-part="pick-a-style.music-and-sound"><title>Pick a style → Music and sound</title>
-<path d="M73 154L73 179.8" fill="none" stroke="#000000" stroke-width="1.5"/>
+<path d="M69 154L69 179.8" fill="none" stroke="#000000" stroke-width="1.5"/>
 </g><!--Music and sound → Build the scenes--><g data-part="music-and-sound.build-the-scenes"><title>Music and sound → Build the scenes</title>
-<path d="M73 216L73 241.8" fill="none" stroke="#000000" stroke-width="1.5"/>
-</g><!--Build the scenes → Watch the 720p preview--><g data-part="build-the-scenes.watch-the-720p-preview"><title>Build the scenes → Watch the 720p preview</title>
-<path d="M73 278L73 303.8" fill="none" stroke="#000000" stroke-width="1.5"/>
-</g><!--Watch the 720p preview → Download in 4K--><g data-part="watch-the-720p-preview.download-in-4k"><title>Watch the 720p preview → Download in 4K</title>
-<path d="M73 340L73 365.8" fill="none" stroke="#000000" stroke-width="1.5"/>
-</g><!--Download in 4K → Ad, 9:16 or 4:5--><g data-part="download-in-4k.ad-9-16-or-4-5"><title>Download in 4K → Ad, 9:16 or 4:5</title>
-<path d="M73 402L73 427.8" fill="none" stroke="#000000" stroke-width="1.5"/>
-</g><!--Download in 4K → Launch video, 16:9--><g data-part="download-in-4k.launch-video-16-9"><title>Download in 4K → Launch video, 16:9</title>
-<path d="M73 414L213 414L213 427.8" fill="none" stroke="#000000" stroke-width="1.5"/>
-</g></g><!--Type your domain--><g data-part="type-your-domain"><title>Type your domain</title><rect x="14.5" y="0" width="117" height="30" rx="15" fill="#2630e0" stroke="#000000" stroke-width="1.5"/><text x="73" y="18.97" font-size="11" fill="#ffffff" text-anchor="middle" data-role="label">Type your domain</text></g><!--Read the site--><g data-part="read-the-site"><title>Read the site</title><rect x="0" y="60" width="146" height="32" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="73" y="79.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Read the site</text></g><!--Pick a style--><g data-part="pick-a-style"><title>Pick a style</title><rect x="0" y="122" width="146" height="32" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="73" y="141.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Pick a style</text></g><!--Music and sound--><g data-part="music-and-sound"><title>Music and sound</title><rect x="0" y="184" width="146" height="32" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="73" y="203.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Music and sound</text></g><!--Build the scenes--><g data-part="build-the-scenes"><title>Build the scenes</title><rect x="0" y="246" width="146" height="32" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="73" y="265.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Build the scenes</text></g><!--Watch the 720p preview--><g data-part="watch-the-720p-preview"><title>Watch the 720p preview</title><rect x="0" y="308" width="146" height="32" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="73" y="327.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Watch the 720p preview</text></g><!--Download in 4K--><g data-part="download-in-4k"><title>Download in 4K</title><rect x="0" y="370" width="146" height="32" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="73" y="389.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Download in 4K</text></g><!--Ad, 9:16 or 4:5--><g data-part="ad-9-16-or-4-5"><title>Ad, 9:16 or 4:5</title><rect x="22" y="432" width="102" height="30" rx="15" fill="#2630e0" stroke="#000000" stroke-width="1.5"/><text x="73" y="450.97" font-size="11" fill="#ffffff" text-anchor="middle" data-role="label">Ad, 9:16 or 4:5</text></g><!--Launch video, 16:9--><g data-part="launch-video-16-9"><title>Launch video, 16:9</title><rect x="152" y="432" width="122" height="30" rx="15" fill="#2630e0" stroke="#000000" stroke-width="1.5"/><text x="213" y="450.97" font-size="11" fill="#ffffff" text-anchor="middle" data-role="label">Launch video, 16:9</text></g><!--Type your domain → Read the site--><g data-part="type-your-domain.read-the-site"><title>Type your domain → Read the site</title>
-<path d="M73 60L70.25 53L75.75 53Z" fill="#000000"/>
+<path d="M69 216L69 241.8" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Build the scenes → Render a 720p preview, free--><g data-part="build-the-scenes.render-a-720p-preview-free"><title>Build the scenes → Render a 720p preview, free</title>
+<path d="M69 278L69 303.8" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Render a 720p preview, free → Pay to download in 4K--><g data-part="render-a-720p-preview-free.pay-to-download-in-4k"><title>Render a 720p preview, free → Pay to download in 4K</title>
+<path d="M69 354L69 379.8" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Pay to download in 4K → Ad, 9:16 or 4:5 (Ad, 9:16 or 4:5)--><g data-part="pay-to-download-in-4k.ad-9-16-or-4-5"><title>Pay to download in 4K → Ad, 9:16 or 4:5 (Ad, 9:16 or 4:5)</title>
+<path d="M69 459.9L69 495.7" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g><!--Pay to download in 4K → Launch video, 16:9 (Launch video, 16:9)--><g data-part="pay-to-download-in-4k.launch-video-16-9"><title>Pay to download in 4K → Launch video, 16:9 (Launch video, 16:9)</title>
+<path d="M138 421.95L247.5 421.95L247.5 495.7" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g></g><!--Type your domain--><g data-part="type-your-domain"><title>Type your domain</title><rect x="10.5" y="0" width="117" height="30" rx="15" fill="#2630e0" stroke="#000000" stroke-width="1.5"/><text x="69" y="18.97" font-size="11" fill="#ffffff" text-anchor="middle" data-role="label">Type your domain</text></g><!--Read the site--><g data-part="read-the-site"><title>Read the site</title><rect x="15" y="60" width="108" height="32" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="69" y="79.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Read the site</text></g><!--Pick a style--><g data-part="pick-a-style"><title>Pick a style</title><rect x="15" y="122" width="108" height="32" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="69" y="141.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Pick a style</text></g><!--Music and sound--><g data-part="music-and-sound"><title>Music and sound</title><rect x="15" y="184" width="108" height="32" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="69" y="203.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Music and sound</text></g><!--Build the scenes--><g data-part="build-the-scenes"><title>Build the scenes</title><rect x="15" y="246" width="108" height="32" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="69" y="265.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Build the scenes</text></g><!--Render a 720p preview, free--><g data-part="render-a-720p-preview-free"><title>Render a 720p preview, free</title><rect x="15" y="308" width="108" height="46" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="69" y="327.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Render a 720p</text><text x="69" y="341.97" font-size="11" fill="#000000" text-anchor="middle" data-role="label">preview, free</text></g><!--Pay to download in 4K--><g data-part="pay-to-download-in-4k"><title>Pay to download in 4K</title><path d="M69 384L138 421.95L69 459.9L0 421.95Z" fill="#ffffff" stroke="#000000" stroke-width="1.5"/><text x="69" y="418.92" font-size="11" fill="#000000" text-anchor="middle" data-role="label">Pay to</text><text x="69" y="432.92" font-size="11" fill="#000000" text-anchor="middle" data-role="label">download in 4K</text></g><!--Ad, 9:16 or 4:5--><g data-part="ad-9-16-or-4-5"><title>Ad, 9:16 or 4:5</title><rect x="18" y="499.9" width="102" height="30" rx="15" fill="#2630e0" stroke="#000000" stroke-width="1.5"/><text x="69" y="518.87" font-size="11" fill="#ffffff" text-anchor="middle" data-role="label">Ad, 9:16 or 4:5</text></g><!--Launch video, 16:9--><g data-part="launch-video-16-9"><title>Launch video, 16:9</title><rect x="186.5" y="499.9" width="122" height="30" rx="15" fill="#2630e0" stroke="#000000" stroke-width="1.5"/><text x="247.5" y="518.87" font-size="11" fill="#ffffff" text-anchor="middle" data-role="label">Launch video, 16:9</text></g><!--Type your domain → Read the site--><g data-part="type-your-domain.read-the-site"><title>Type your domain → Read the site</title>
+<path d="M69 60L66.25 53L71.75 53Z" fill="#000000"/>
 </g><!--Read the site → Pick a style--><g data-part="read-the-site.pick-a-style"><title>Read the site → Pick a style</title>
-<path d="M73 122L70.25 115L75.75 115Z" fill="#000000"/>
+<path d="M69 122L66.25 115L71.75 115Z" fill="#000000"/>
 </g><!--Pick a style → Music and sound--><g data-part="pick-a-style.music-and-sound"><title>Pick a style → Music and sound</title>
-<path d="M73 184L70.25 177L75.75 177Z" fill="#000000"/>
+<path d="M69 184L66.25 177L71.75 177Z" fill="#000000"/>
 </g><!--Music and sound → Build the scenes--><g data-part="music-and-sound.build-the-scenes"><title>Music and sound → Build the scenes</title>
-<path d="M73 246L70.25 239L75.75 239Z" fill="#000000"/>
-</g><!--Build the scenes → Watch the 720p preview--><g data-part="build-the-scenes.watch-the-720p-preview"><title>Build the scenes → Watch the 720p preview</title>
-<path d="M73 308L70.25 301L75.75 301Z" fill="#000000"/>
-</g><!--Watch the 720p preview → Download in 4K--><g data-part="watch-the-720p-preview.download-in-4k"><title>Watch the 720p preview → Download in 4K</title>
-<path d="M73 370L70.25 363L75.75 363Z" fill="#000000"/>
-</g><!--Download in 4K → Ad, 9:16 or 4:5--><g data-part="download-in-4k.ad-9-16-or-4-5"><title>Download in 4K → Ad, 9:16 or 4:5</title>
-<path d="M73 432L70.25 425L75.75 425Z" fill="#000000"/>
-</g><!--Download in 4K → Launch video, 16:9--><g data-part="download-in-4k.launch-video-16-9"><title>Download in 4K → Launch video, 16:9</title>
-<path d="M213 432L210.25 425L215.75 425Z" fill="#000000"/>
+<path d="M69 246L66.25 239L71.75 239Z" fill="#000000"/>
+</g><!--Build the scenes → Render a 720p preview, free--><g data-part="build-the-scenes.render-a-720p-preview-free"><title>Build the scenes → Render a 720p preview, free</title>
+<path d="M69 308L66.25 301L71.75 301Z" fill="#000000"/>
+</g><!--Render a 720p preview, free → Pay to download in 4K--><g data-part="render-a-720p-preview-free.pay-to-download-in-4k"><title>Render a 720p preview, free → Pay to download in 4K</title>
+<path d="M69 384L66.25 377L71.75 377Z" fill="#000000"/>
+</g><!--Pay to download in 4K → Ad, 9:16 or 4:5 (Ad, 9:16 or 4:5)--><g data-part="pay-to-download-in-4k.ad-9-16-or-4-5"><title>Pay to download in 4K → Ad, 9:16 or 4:5 (Ad, 9:16 or 4:5)</title>
+<path d="M69 499.9L66.25 492.9L71.75 492.9Z" fill="#000000"/>
+</g><!--Pay to download in 4K → Launch video, 16:9 (Launch video, 16:9)--><g data-part="pay-to-download-in-4k.launch-video-16-9"><title>Pay to download in 4K → Launch video, 16:9 (Launch video, 16:9)</title>
+<path d="M247.5 499.9L244.75 492.9L250.25 492.9Z" fill="#000000"/>
+</g><!--Pay to download in 4K → Ad, 9:16 or 4:5 (Ad, 9:16 or 4:5)--><g data-part="pay-to-download-in-4k.ad-9-16-or-4-5" data-role="label"><title>Pay to download in 4K → Ad, 9:16 or 4:5 (Ad, 9:16 or 4:5)</title>
+<text x="75" y="473.87" font-size="11" fill="#000000" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">Ad, 9:16 or 4:5</text>
+</g><!--Pay to download in 4K → Launch video, 16:9 (Launch video, 16:9)--><g data-part="pay-to-download-in-4k.launch-video-16-9" data-role="label"><title>Pay to download in 4K → Launch video, 16:9 (Launch video, 16:9)</title>
+<text x="145" y="415.92" font-size="11" fill="#000000" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">Launch video, 16:9</text>
 </g></g>
 </svg>

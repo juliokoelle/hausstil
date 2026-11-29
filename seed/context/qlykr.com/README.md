@@ -1,6 +1,6 @@
 # Qlykr context repository
 
-_Qlykr · generated from https://qlykr.com/ on 2026-11-29 · brand v1.1_
+_Qlykr · generated from https://qlykr.com/ on 2026-11-29 · brand v1.2_
 
 Launch videos and ads for startups, built from your website in under an hour.
 

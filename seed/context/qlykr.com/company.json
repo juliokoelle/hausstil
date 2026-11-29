@@ -13,9 +13,9 @@
     "mission": null,
     "founded": null,
     "headquarters": {
-      "text": "Germany, as a small business under § 19 UStG that charges no German VAT",
-      "source": "https://www.qlykr.com/agency",
-      "confidence": 0.6
+      "text": "Erlangen, Germany: the provider is Khuzai Media & Commerce, a small business under § 19 UStG",
+      "source": "https://www.qlykr.com/imprint",
+      "confidence": 0.95
     },
     "stage": {
       "text": "Small business under § 19 UStG; credits are new and in beta",
@@ -140,7 +140,13 @@
       "source": "https://qlykr.com/",
       "confidence": 0.85
     },
-    "named": [],
+    "named": [
+      {
+        "name": "Starnotch",
+        "detail": "Demo video by Qlykr, shown on the site, 2nd place at {Tech: Europe} Berlin; the other examples are spec work",
+        "source": "https://www.qlykr.com/"
+      }
+    ],
     "proofPoints": [
       {
         "text": "The free preview is usually ready in under an hour",
@@ -194,9 +200,9 @@
         "source": "https://www.qlykr.com/"
       },
       {
-        "title": "Prices you can read",
-        "message": "One price per video, paid when you order, with what is included written next to it.",
-        "source": "https://www.qlykr.com/agency"
+        "title": "Prices with what is included",
+        "message": "Every price names the format and what is included, and the preview is free.",
+        "source": "https://www.qlykr.com/"
       },
       {
         "title": "One balance for the team",
@@ -241,9 +247,8 @@
     ]
   },
   "openQuestions": [
-    "Who founded Qlykr and when?",
-    "Where exactly is the company based?",
-    "Which companies have paid for videos so far? The examples on the site are spec work.",
+    "When was Qlykr founded?",
+    "Which companies besides Starnotch have ordered videos? The other examples on the site are spec work.",
     "Which languages can a video be made in?",
     "How is the style library of analysed launch videos built?"
   ]

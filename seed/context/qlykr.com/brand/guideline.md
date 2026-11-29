@@ -8,9 +8,9 @@ Version 1.2. Follow it for anything Qlykr shows to the outside world.
 - Idea: Your website already holds your brand; Qlykr turns it into a launch video or ad, usually within an hour.
 - Register: between engineering precision and launch-day energy. From precision it takes exact numbers, mono labels and one disciplined blue; from launch energy it takes bold two-beat headlines and full blue bands.
 
-- **Speed**: A free preview, usually within an hour, from nothing but a domain. The hourglass beside every time promise; motion that settles in 150 to 250 ms.
+- **Speed**: A free preview, usually within an hour, from your domain and an email address. The hourglass beside every time promise; motion that settles in 150 to 250 ms.
 - **Clarity**: Every price says what it includes, before anyone pays. Prices written with format and inclusions; numbers set in mono.
-- **Fairness**: You see the result before you pay for it. 'Watch it free, pay only to download' next to every offer.
+- **Fairness**: For a single video you watch the free preview before you pay. 'Watch it free, pay only to download' next to single-video offers; bundles and agency orders are paid upfront and say so.
 - **Craft**: 4K, composed music and scenes built around the product. Crisp pixel details and one blue used with discipline.
 
 - The hourglass: the video is ready while the sand runs.
@@ -18,7 +18,7 @@ Version 1.2. Follow it for anything Qlykr shows to the outside world.
 - Domain in, video out: a machine with one slot and one output.
 - Pixel blocks: the video is built scene by scene, block by block.
 
-Verdict: Strong: one disciplined blue, an hourglass mark that doubles as the time promise, and a headline that says the whole offer in four words. Weak spots: two near-identical blues with CSS names that contradict their values, one unstyled browser link, and corners that waver between 6 and 8px although the chosen taste is crisp.
+Verdict: Strong: one disciplined blue on the home page, an hourglass mark that doubles as the time promise, and a headline that says the whole offer in four words. Weak spots: the subpages switch to navy text with grey, another blue and another red; two near-identical blues carry CSS names that contradict their values; one link still shows the browser's default blue.
 
 ## Color
 
@@ -29,12 +29,11 @@ Verdict: Strong: one disciplined blue, an hourglass mark that doubles as the tim
 | Paper White `#f8f9ff` | The ground of light sections and every word and button on blue. | #f8f9ff | #f8f9ff | Never replaced by pure #ffffff; Never under grey text |
 | Ice `#e9ebff` | Panels and tabs one step above the light ground. | #e9ebff |  | Never as a text color; Never on blue grounds |
 | Midnight `#0b0f5c` | The stage behind videos and previews. |  | #0b0f5c | Never a text color; Never for buttons |
-| Blush `#ffd6db` | Marks errors and failed states, nothing else. | #ffd6db | #ffd6db | Never decorative; Never near prices or offers |
+| Blush `#ffd6db` | Marks errors and failed states on the home page; the subpages use red #c3263b instead. | #ffd6db | #ffd6db | Never decorative; Never near prices or offers |
 
 Ratio on a typical screen: Paper White 42%, Deep Blue 29%, Signal Blue 15%, Ice 9%, Midnight 5%.
 - Never: Gradients of any kind
 - Never: A second hue beside Signal Blue: no green, orange or purple accents
-- Never: Black or grey body text
 - Never: Drop shadows on text
 - Never: Pill-shaped buttons
 - Never: Stock photos or illustrations as decoration
@@ -57,7 +56,7 @@ Ratio on a typical screen: Paper White 42%, Deep Blue 29%, Signal Blue 15%, Ice 
 - Two-beat headline: two short sentences, each ending in a period, like 'Domain in. Video out.'
 - Format tag: a mono label such as '16:9' set beside the format name
 - Numbered steps: mono indexes 01 to 05 before each step name
-- NEW badge: mono 'NEW' in #f8f9ff on #2630e0 with 2px corners
+- NEW badge: mono 'NEW' in #f8f9ff on #2630e0 with 3px corners
 - Never: Never set running text in Chakra Petch
 - Never: Never track out body text
 - Never: No italics
@@ -67,7 +66,7 @@ Ratio on a typical screen: Paper White 42%, Deep Blue 29%, Signal Blue 15%, Ice 
 ## Form
 
 - Grid: An 8px base unit inside a 72rem frame, with text columns at most 46rem wide.
-- Radii: Cards and panels 2px, Buttons and inputs 3px, Badges and tags 2px
+- Radii: Panels 12px, Buttons 8px, Inputs and tabs 6px, Badges and tags 3px
 - Shadow: Only on the primary button and floating panels: a 1px inner white highlight and a soft blue shadow below; never on text or cards.
 - Focus: A 2px #2630e0 outline with a 2px offset; #f8f9ff on blue grounds.
 - Open every section with a two-beat headline, then the facts
@@ -101,7 +100,7 @@ A precise producer who tells you what you get, what it costs and when it is read
 - Say what is free and when the reader pays
 - Explain a term when it first appears
 - No exclamation marks
-- Never say: revolutionary, magic, seamless, cutting-edge, game-changing, AI-powered, unlock, supercharge
+- Never say: revolutionary, magic, seamless, cutting-edge, game-changing, AI-powered, supercharge
 
 - Hero: "Domain in. Video out."
 - Pricing: "Ad, 15 seconds, 9:16: €19, voiceover and music included."

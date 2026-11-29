@@ -1,5 +1,5 @@
 {
-  "key": "aa25acba8afd6b3b",
+  "key": "0707f28438154666",
   "version": "1.2",
   "generatedAt": "2026-11-29T19:15:56.900Z",
   "guideline": {
@@ -10,7 +10,7 @@
       "values": [
         {
           "name": "Speed",
-          "meaning": "A free preview, usually within an hour, from nothing but a domain.",
+          "meaning": "A free preview, usually within an hour, from your domain and an email address.",
           "showsAs": "The hourglass beside every time promise; motion that settles in 150 to 250 ms."
         },
         {
@@ -20,8 +20,8 @@
         },
         {
           "name": "Fairness",
-          "meaning": "You see the result before you pay for it.",
-          "showsAs": "'Watch it free, pay only to download' next to every offer."
+          "meaning": "For a single video you watch the free preview before you pay.",
+          "showsAs": "'Watch it free, pay only to download' next to single-video offers; bundles and agency orders are paid upfront and say so."
         },
         {
           "name": "Craft",
@@ -42,7 +42,7 @@
         ],
         "explanation": "From precision it takes exact numbers, mono labels and one disciplined blue; from launch energy it takes bold two-beat headlines and full blue bands."
       },
-      "verdict": "Strong: one disciplined blue, an hourglass mark that doubles as the time promise, and a headline that says the whole offer in four words. Weak spots: two near-identical blues with CSS names that contradict their values, one unstyled browser link, and corners that waver between 6 and 8px although the chosen taste is crisp."
+      "verdict": "Strong: one disciplined blue on the home page, an hourglass mark that doubles as the time promise, and a headline that says the whole offer in four words. Weak spots: the subpages switch to navy text with grey, another blue and another red; two near-identical blues carry CSS names that contradict their values; one link still shows the browser's default blue."
     },
     "color": {
       "roles": [
@@ -105,7 +105,7 @@
         {
           "hex": "#ffd6db",
           "name": "Blush",
-          "job": "Marks errors and failed states, nothing else.",
+          "job": "Marks errors and failed states on the home page; the subpages use red #c3263b instead.",
           "onLight": "#ffd6db",
           "onDark": "#ffd6db",
           "never": [
@@ -140,7 +140,6 @@
       "forbidden": [
         "Gradients of any kind",
         "A second hue beside Signal Blue: no green, orange or purple accents",
-        "Black or grey body text",
         "Drop shadows on text",
         "Pill-shaped buttons",
         "Stock photos or illustrations as decoration"
@@ -212,7 +211,7 @@
         "Two-beat headline: two short sentences, each ending in a period, like 'Domain in. Video out.'",
         "Format tag: a mono label such as '16:9' set beside the format name",
         "Numbered steps: mono indexes 01 to 05 before each step name",
-        "NEW badge: mono 'NEW' in #f8f9ff on #2630e0 with 2px corners"
+        "NEW badge: mono 'NEW' in #f8f9ff on #2630e0 with 3px corners"
       ],
       "limits": [
         "Never set running text in Chakra Petch",
@@ -226,16 +225,20 @@
       "grid": "An 8px base unit inside a 72rem frame, with text columns at most 46rem wide.",
       "radii": [
         {
-          "part": "Cards and panels",
-          "px": 2
+          "part": "Panels",
+          "px": 12
         },
         {
-          "part": "Buttons and inputs",
-          "px": 3
+          "part": "Buttons",
+          "px": 8
+        },
+        {
+          "part": "Inputs and tabs",
+          "px": 6
         },
         {
           "part": "Badges and tags",
-          "px": 2
+          "px": 3
         }
       ],
       "shadow": "Only on the primary button and floating panels: a 1px inner white highlight and a soft blue shadow below; never on text or cards.",
@@ -320,7 +323,6 @@
         "cutting-edge",
         "game-changing",
         "AI-powered",
-        "unlock",
         "supercharge"
       ],
       "examples": [

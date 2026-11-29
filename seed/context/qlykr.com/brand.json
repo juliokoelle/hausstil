@@ -227,13 +227,13 @@
       "No hype or AI buzzwords such as revolutionary, magic or cutting-edge",
       "Never give a price without what it includes",
       "No exclamation marks or emoji",
-      "Do not promise more speed than 'usually under an hour'",
+      "Never promise more speed than a free preview in under an hour",
       "No long paragraphs; one idea per sentence"
     ],
     "examples": [
       "Domain in. Video out.",
       "The preview is always free. You only pay for the clean 4K file.",
-      "One price per video, paid when you order. No bundles, no credits, no surprises.",
+      "Watch it free, pay only to download.",
       "Your domain is all it takes."
     ]
   },
@@ -265,7 +265,7 @@
     {
       "id": "r4",
       "area": "color",
-      "text": "Secondary text on blue is #f8f9ff at 64% opacity; secondary text on Paper White is #2630e0 at 78% opacity, never grey.",
+      "text": "Secondary text on blue is #f8f9ff at 64% opacity; on the home page's Paper White it is #2630e0 at 78% opacity.",
       "source": "extracted",
       "confidence": 0.7,
       "sinceVersion": "1.0"
@@ -369,7 +369,7 @@
     {
       "id": "r17",
       "area": "layout",
-      "text": "Cards use 2px corners, buttons and inputs at most 3px; no pills and no corners above 3px.",
+      "text": "Corners stay small and sharp: 3px on badges, 6px on inputs and tabs, 8px on buttons, at most 12px on panels; no pills.",
       "source": "chosen",
       "confidence": 1,
       "sinceVersion": "1.0"
@@ -419,6 +419,13 @@
       "finding": "Three families with clear jobs.",
       "evidence": "Geist 0.904 of text, ui-monospace 0.062, Chakra Petch 0.034 on h1 to h3 only.",
       "suggestion": "Keep Chakra Petch for headlines and never stretch it into body text."
+    },
+    {
+      "kind": "conflict",
+      "area": "color",
+      "finding": "The home page and the subpages use two color systems.",
+      "evidence": "/agency and /credits load hell.css: text #10122e with 64% grey for secondary text, deep blue #1c24bd and error red #c3263b. The home page sets #2630e0 on #f8f9ff with error #ffd6db.",
+      "suggestion": "Choose one system: Signal Blue text everywhere, or an ink #10122e for long text on every page, and one error color."
     }
   ],
   "taste": [
@@ -438,7 +445,7 @@
       "axis": "shape",
       "choice": "b",
       "label": "Crisp",
-      "rule": "Cards use 2px corners, buttons and inputs at most 3px; no pills and no corners above 3px."
+      "rule": "Corners stay small and sharp: 3px on badges, 6px on inputs and tabs, 8px on buttons, at most 12px on panels; no pills."
     },
     {
       "axis": "color",

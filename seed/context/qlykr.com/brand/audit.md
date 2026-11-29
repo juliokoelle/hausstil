@@ -1,6 +1,6 @@
 # Brand audit
 
-_Qlykr · generated from https://qlykr.com/ on 2026-11-29 · brand v1.1_
+_Qlykr · generated from https://qlykr.com/ on 2026-11-29 · brand v1.2_
 
 What looks intentional, what looks like drift, and where the site contradicts itself.
 
@@ -28,3 +28,8 @@ What looks intentional, what looks like drift, and where the site contradicts it
 
 - Evidence: Geist 0.904 of text, ui-monospace 0.062, Chakra Petch 0.034 on h1 to h3 only.
 - Suggestion: Keep Chakra Petch for headlines and never stretch it into body text.
+
+## Conflict: The home page and the subpages use two color systems.
+
+- Evidence: /agency and /credits load hell.css: text #10122e with 64% grey for secondary text, deep blue #1c24bd and error red #c3263b. The home page sets #2630e0 on #f8f9ff with error #ffd6db.
+- Suggestion: Choose one system: Signal Blue text everywhere, or an ink #10122e for long text on every page, and one error color.

@@ -1,6 +1,6 @@
 # Voice
 
-_Qlykr · generated from https://qlykr.com/ on 2026-11-29 · brand v1.1_
+_Qlykr · generated from https://qlykr.com/ on 2026-11-29 · brand v1.2_
 
 Traits: direct, concrete, transparent, plain-spoken
 
@@ -17,7 +17,7 @@ Traits: direct, concrete, transparent, plain-spoken
 - No hype or AI buzzwords such as revolutionary, magic or cutting-edge
 - Never give a price without what it includes
 - No exclamation marks or emoji
-- Do not promise more speed than 'usually under an hour'
+- Never promise more speed than a free preview in under an hour
 - No long paragraphs; one idea per sentence
 
 ## Words they use
@@ -51,6 +51,6 @@ Traits: direct, concrete, transparent, plain-spoken
 
 > The preview is always free. You only pay for the clean 4K file.
 
-> One price per video, paid when you order. No bundles, no credits, no surprises.
+> Watch it free, pay only to download.
 
 > Your domain is all it takes.

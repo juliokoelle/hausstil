@@ -1,6 +1,6 @@
 # Customers
 
-_Qlykr · generated from https://qlykr.com/ on 2026-11-29 · brand v1.1_
+_Qlykr · generated from https://qlykr.com/ on 2026-11-29 · brand v1.2_
 
 ## Ideal customer
 
@@ -8,7 +8,7 @@ Startups and B2B companies with their own live website that need a launch video 
 
 ## Named customers
 
-_None named publicly._
+- **Starnotch**: Demo video by Qlykr, shown on the site, 2nd place at {Tech: Europe} Berlin; the other examples are spec work ([qlykr.com](https://www.qlykr.com/))
 
 ## Proof points
 

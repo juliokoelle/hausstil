@@ -9,3 +9,4 @@ Our own copies, so the page never depends on another server. They replace the ap
 - `thedelta.io.png`: https://thedelta.io/logo.png, the logo in the header of https://thedelta.io/. The file is white (made for a dark header); the page shows it dark on The Delta's light background.
 - `tavily.com.svg`: https://www.tavily.com/logos/tavily-full.svg, the logo in the header of https://www.tavily.com/.
 - `deepmind.google.svg`: https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/images/0xBk-c8kzB5UTrWs/nav__gdm-lockup__light.height-25.svg, the Google DeepMind lockup in the header of https://deepmind.google/ (served from Google's own storage).
+- `qlykr.com.png`: https://www.qlykr.com/brand/qlykr-crt-blau.png, the hourglass mark in the header of https://www.qlykr.com/. Its name inside the mark is too small to read on a tile, so the page sets the name "Qlykr" next to it.

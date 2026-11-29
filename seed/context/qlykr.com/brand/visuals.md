@@ -23,8 +23,8 @@ Chosen by a person from three options:
 | Picture | Kind | Based on | Brand check |
 |---|---|---|---|
 | [What Qlykr builds from your website](visuals/qlykr-sheet.svg) | sheet | The build steps on qlykr.com: read the site, pick a style, music and sound, render; the 4K download. | 100/100 |
-| [From your domain to a finished video](visuals/qlykr-flow.svg) | flow | The five build steps on qlykr.com, the 720p preview with watermark and the 4K download as an ad or a launch video. | 100/100 |
-| [Who uses Qlykr for what](visuals/qlykr-who.svg) | infographic | The ideal customer, the ad formats, Qlykr for agencies and the shared company balance. | 100/100 |
-| [Where Qlykr is based and who orders](visuals/qlykr-map.svg) | map | Agency page: a small business under § 19 UStG without German VAT; reverse charge for agencies in another EU country. | 100/100 |
+| [From your domain to a finished video](visuals/qlykr-flow.svg) | flow | The five build steps on qlykr.com, the free 720p preview and the paid 4K download as an ad or a launch video. | 100/100 |
+| [Who uses Qlykr for what](visuals/qlykr-who.svg) | infographic | Startups as the audience, Qlykr for agencies, the shared company balance and the Starnotch demo on qlykr.com. | 100/100 |
+| [Where Qlykr is based](visuals/qlykr-map.svg) | map | The imprint: the provider sits in Erlangen, Germany. | 100/100 |
 
 Every picture keeps its original next to it in `raw/`, so you can see what the brand changed.

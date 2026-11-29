@@ -115,6 +115,7 @@
     'thedelta.io': { src: '/assets/logos/thedelta.io.png', dark: true },
     'tavily.com': { src: '/assets/logos/tavily.com.svg' },
     'deepmind.google': { src: '/assets/logos/deepmind.google.svg' },
+    'qlykr.com': { src: '/assets/logos/qlykr.com.png', word: true },
   };
   const bgOf = (d) => { const c = (d && d.colors || []).find((x) => x.role === 'background'); return c ? c.hex : '#ffffff'; };
   // WCAG contrast between two #rrggbb colors
