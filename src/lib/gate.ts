@@ -34,7 +34,8 @@ export function brandHostOf(path: string): string | null {
 
 /** Writes anyone may send; the routes behind them check limits or a run's own token. */
 // The draw studio is open on public brands; its route counts drawings per address and in flight.
-const OPEN_WRITES = [/^\/api\/access$/, /^\/api\/runs$/, /^\/api\/runs\/[0-9a-f-]{36}\/answer$/, /^\/api\/brands\/[^/]+\/draw$/];
+// A run's own sources (adding and removing files) are its owner's, like its answers: the route checks the run's token.
+const OPEN_WRITES = [/^\/api\/access$/, /^\/api\/runs$/, /^\/api\/runs\/[0-9a-f-]{36}\/answer$/, /^\/api\/runs\/[0-9a-f-]{36}\/sources$/, /^\/api\/brands\/[^/]+\/draw$/];
 
 export function gate(input: GateInput): GateResult {
   const { path, method, admin, brand } = input;

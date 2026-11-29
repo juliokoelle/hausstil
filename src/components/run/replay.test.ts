@@ -2,7 +2,7 @@ import test, { mock } from "node:test";
 import assert from "node:assert/strict";
 import type { Question, RunEvent } from "../../lib/pipeline.ts";
 import type { ReplayScript } from "../../lib/run-fixture.ts";
-import { VISITOR_WAIT_MS, replayFeed } from "./replay.ts";
+import { VISITOR_SOURCES_WAIT_MS, VISITOR_WAIT_MS, replayFeed } from "./replay.ts";
 
 const taste = (axis: string): Question => ({
   id: `taste-${axis}`,
@@ -94,4 +94,55 @@ test("a failure ends the replay with an error, and stopping silences it", async 
   await advance(1_000);
   assert.equal(seen.at(-1)?.type, "error");
   assert.equal(seen.filter((e) => e.type === "question").length, 0);
+});
+
+const ownSources: Question = {
+  id: "sources",
+  kind: "sources",
+  title: "Your own sources",
+  options: ["use", "skip"].map((id) => ({ id, name: id, concept: "", why: "", personality: "", file: null })),
+};
+const brandAgain: RunEvent = { type: "brand", name: "Acme", oneLine: "", colors: [], fonts: [], traits: [], rules: 9, audit: 3 };
+const companyAgain: RunEvent = { type: "company", whatTheyDo: "Roasts coffee", products: 2, competitors: 0, customers: 0, openQuestions: 1 };
+const withSources: ReplayScript = {
+  host: "example.com",
+  beats: [{ kind: "ask", wait: 0, question: ownSources }, { kind: "sources", wait: 0, brand: brandAgain, company: companyAgain }, { kind: "ask", wait: 0, question }],
+};
+
+test("own sources left alone are skipped after their own wait, and the next question still waits for the person", async (t) => {
+  mock.timers.enable({ apis: ["setTimeout", "Date"], now: 0 });
+  t.after(() => mock.timers.reset());
+  const seen: RunEvent[] = [];
+  const stop = replayFeed(withSources, { speed: 10 }).connect({ ...quiet, event: (e) => seen.push(e) });
+  await advance(250);
+  assert.equal((seen[0] as Extract<RunEvent, { type: "question" }>).waitMs, VISITOR_SOURCES_WAIT_MS);
+  await advance(VISITOR_SOURCES_WAIT_MS / 10 + 200);
+  assert.deepEqual(seen[1], { type: "answered", questionId: "sources", optionId: "skip", comment: undefined, auto: true });
+  // Nothing was read, and the taste pair after it still has its time: the person may well be watching.
+  assert.equal(seen.filter((e) => e.type === "sources" || e.type === "brand").length, 0);
+  assert.equal((seen[2] as Extract<RunEvent, { type: "question" }>).waitMs, VISITOR_WAIT_MS);
+  stop();
+});
+
+test("own sources the person adds are read, and the brand and the company come again", async (t) => {
+  mock.timers.enable({ apis: ["setTimeout", "Date"], now: 0 });
+  t.after(() => mock.timers.reset());
+  const seen: RunEvent[] = [];
+  const feed = replayFeed(withSources, { speed: 10 });
+  const stop = feed.connect({ ...quiet, event: (e) => seen.push(e) });
+  await advance(250);
+  const uploading = feed.upload(new File(["# Brand book"], "brand-book.md"));
+  await advance(600);
+  const stored = await uploading;
+  assert.ok("id" in stored && stored.name === "brand-book.md");
+  const answering = feed.answer("sources", "use", undefined, [{ url: "https://linear.app/", as: "style" }]);
+  await advance(200);
+  assert.equal(await answering, null);
+  await advance(4_200);
+  assert.deepEqual(seen.slice(2, 5), [
+    brandAgain,
+    companyAgain,
+    { type: "sources", read: [{ name: "brand-book.md", as: "file" }, { name: "linear.app", as: "style", url: "https://linear.app/" }], failed: [], again: true },
+  ]);
+  stop();
 });

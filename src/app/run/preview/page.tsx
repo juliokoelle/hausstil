@@ -11,7 +11,7 @@ import "../run.css";
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "Build preview · inherit.", icons: { icon: [{ url: "/brand/favicon-32.png", sizes: "32x32" }, { url: "/brand/favicon-64.png", sizes: "64x64" }] } };
 
-const STAGES: Stage[] = ["look", "read", "brand", "company", "taste", "plan", "choose", "draw", "guide"];
+const STAGES: Stage[] = ["look", "read", "brand", "company", "sources", "taste", "plan", "choose", "draw", "guide"];
 
 /**
  * Development only. A brand from data/context, replayed through the build page as if it were built now:

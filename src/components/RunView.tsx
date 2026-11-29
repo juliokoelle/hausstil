@@ -9,11 +9,13 @@ import { linkKeyFor } from "@/lib/private-link.ts";
 import { recallLink } from "@/lib/public-build.ts";
 import { LiquidGlass } from "./run/LiquidGlass.tsx";
 import type { Poster } from "./run/LiquidGlass.tsx";
-import { BrandFound, CompanyFound, DrawFound, Figure, GuideFound, LookFound, PlanFound, ReadFound, Skeleton, Working, pictureItems } from "./run/Found.tsx";
+import { BrandFound, CompanyFound, DrawFound, Figure, GuideFound, LookFound, PlanFound, ReadFound, Skeleton, SourcesFound, Working, pictureItems } from "./run/Found.tsx";
 import type { Open } from "./run/Found.tsx";
 import { Lightbox } from "./run/Lightbox.tsx";
 import type { Shown } from "./run/Lightbox.tsx";
 import { SEND_FAILED, liveFeed } from "./run/live-feed.ts";
+import { SourcesChoice } from "./run/Sources.tsx";
+import { TimeBar, TimeLine } from "./run/TimeLeft.tsx";
 import { STAGES, clock, initialState, leftLabel, nameFromTitle, pendingQuestion, progressShare, reduce, runningLate, secondsLeft, slots, stageInfo, stoppedTitle, timeLeft, took, vivid } from "./run/model.ts";
 import type { Answered, Deadline, RunFeed, RunState, StageState } from "./run/model.ts";
 
@@ -62,19 +64,6 @@ function useKeys(on: boolean, handle: (key: string) => boolean) {
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
   }, [on]);
-}
-
-/** How long is left to choose: a thin line along the top of the question that empties. */
-function TimeBar({ left, wait }: { left: number; wait: number }) {
-  return <span className="rv-ask-timer" aria-hidden><i style={{ transform: `scaleX(${wait > 0 ? Math.min(1, left / wait) : 0})` }} /></span>;
-}
-/** The time left in words. A pair that was just chosen keeps the line's room, so nothing under it moves. */
-function TimeLine({ left, then, hidden = false }: { left: number; then: string; hidden?: boolean }) {
-  return (
-    <p className="rv-ask-time num" data-soon={left <= 30_000 ? "" : undefined} style={hidden ? { visibility: "hidden" } : undefined}>
-      {left > 0 ? `${clock(left)} to choose, then ${then}` : "inherit decides now"}
-    </p>
-  );
 }
 
 /** One A/B pair. Just in, it shows no hover until the pointer moves and takes no click for a moment. */
@@ -362,7 +351,8 @@ function MascotChoice({ answer, question, answered, final, fileUrl, pick, setPic
   );
 }
 
-function StepIcon({ st, asking, ended, stopped }: { st: StageState; asking: boolean; ended: boolean; stopped: boolean }) {
+function StepIcon({ st, asking, ended, stopped, skipped }: { st: StageState; asking: boolean; ended: boolean; stopped: boolean; skipped: boolean }) {
+  if (skipped) return <span className="rv-icon rv-icon-skip" aria-hidden />;
   if (st.state === "done") {
     return <span className="rv-icon rv-icon-done" aria-hidden><svg viewBox="0 0 16 16"><path d="M3.5 8.4 6.6 11.4 12.5 4.8" /></svg></span>;
   }
@@ -581,7 +571,9 @@ export function RunView({ id, elapsedMs, hasLink = false, feed: given, autoOpen 
     : done
       ? counting ? "The showroom opens in a few seconds." : ""
       : asking
-        ? `Your turn: ${asking.title}${wait ? ` ${Math.round(wait / 60_000)} minutes to choose, then inherit decides.` : ""}`
+        ? asking.kind === "sources"
+          ? `Your turn: ${asking.title}.${wait ? ` ${Math.round(wait / 60_000)} minutes to add files or pages, then the build goes on without them.` : ""}`
+          : `Your turn: ${asking.title}${wait ? ` ${Math.round(wait / 60_000)} minutes to choose, then inherit decides.` : ""}`
         : (() => {
             const last = [...state.order].reverse().find((s) => state.status[s].state === "done");
             return last ? stageInfo(last).done : "";
@@ -616,6 +608,11 @@ export function RunView({ id, elapsedMs, hasLink = false, feed: given, autoOpen 
         return state.brand ? <BrandFound brand={state.brand} /> : over ? null : <Skeleton kind="swatches" />;
       case "company":
         return state.company ? <CompanyFound company={state.company} /> : over ? null : <Skeleton kind="lines" />;
+      case "sources":
+        if (state.sourcesAsked && !state.sourcesAnswer && !over) {
+          return <SourcesChoice feed={feed} question={state.sourcesAsked} deadline={state.deadlines[state.sourcesAsked.id]} runMs={runMs} questionRef={setQuestionEl} />;
+        }
+        return <SourcesFound answered={state.sourcesAnswer} result={state.sources} reading={!over} />;
       case "taste":
         if (state.tasteAsked.length) return <TasteChoice answer={feed.answer} asked={state.tasteAsked} answers={state.tasteAnswers} done={over} deadlines={state.deadlines} runMs={runMs} questionRef={setQuestionEl} />;
         return isDone ? <p className="rv-meta rv-found">No taste pairs this time; the build went on without them.</p> : null;
@@ -700,21 +697,25 @@ export function RunView({ id, elapsedMs, hasLink = false, feed: given, autoOpen 
             {state.order.map((stage) => {
               const st = state.status[stage];
               const info = stageInfo(stage);
-              const waitsHere = asking !== null && ((asking.kind === "taste" && stage === "taste") || (asking.kind === "mascot" && stage === "choose"));
+              const waitsHere = asking !== null && ((asking.kind === "taste" && stage === "taste") || (asking.kind === "mascot" && stage === "choose") || (asking.kind === "sources" && stage === "sources"));
               // A step still running when the build ended did not finish: it says so, with nothing moving any more.
               const cut = st.state === "running" && (stopped || Boolean(done));
               const live = st.state === "running" && !cut;
-              const title = st.state === "done" ? info.done : cut ? (stopped ? stoppedTitle(info, Boolean(state.lost)) : info.skipped) : waitsHere ? info.label : info.doing;
+              // Own sources the person did not add: the step is over, and says it went on without them.
+              const skipped = stage === "sources" && st.state === "done" && state.sourcesAnswer?.optionId !== "use";
+              const title = skipped ? info.skipped : st.state === "done" ? info.done : cut ? (stopped ? stoppedTitle(info, Boolean(state.lost)) : info.skipped) : waitsHere ? info.label : info.doing;
+              // Once own sources are being read, the step's content says what takes the time.
+              const detail = live && !waitsHere && !(stage === "sources" && state.sourcesAnswer);
               return (
                 <li key={stage} className="rv-step rv-in" data-state={cut ? "cut" : st.state} data-ask={waitsHere ? "" : undefined}>
-                  <StepIcon st={st} asking={waitsHere} ended={cut} stopped={stopped} />
+                  <StepIcon st={st} asking={waitsHere} ended={cut} stopped={stopped} skipped={skipped} />
                   <div className="rv-step-body">
                     <div className="rv-step-head">
                       <h2 className="rv-step-title">{title}</h2>
                       {live && !waitsHere ? <Working /> : null}
                       <span className="rv-step-time num">{st.state === "done" ? took(st.ms ?? 0) : live ? clock(runMs - (st.startAt ?? runMs)) : ""}</span>
                     </div>
-                    {live && !waitsHere ? <p className="rv-step-detail">{info.detail}</p> : null}
+                    {detail ? <p className="rv-step-detail">{info.detail}</p> : null}
                     {content(stage, st)}
                   </div>
                 </li>
@@ -802,7 +803,7 @@ export function RunView({ id, elapsedMs, hasLink = false, feed: given, autoOpen 
       {asking && !questionInView ? (
         <button type="button" className="rv-turn rv-in" onClick={toQuestion}>
           <span className="rv-turn-dot" aria-hidden />
-          <span className="rv-turn-text">Your turn: {asking.kind === "taste" ? "choose the taste" : "choose the mascot"}</span>
+          <span className="rv-turn-text">Your turn: {asking.kind === "taste" ? "choose the taste" : asking.kind === "sources" ? "add your own sources" : "choose the mascot"}</span>
           {waitLeft !== null ? <span className="rv-turn-time num">{clock(waitLeft)}</span> : null}
         </button>
       ) : null}

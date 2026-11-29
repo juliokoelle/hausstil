@@ -2,8 +2,13 @@
 import { createHash, randomUUID, timingSafeEqual } from "node:crypto";
 import { runPipeline } from "./pipeline.ts";
 import type { Answer, PipelineOptions, Question, RunEvent } from "./pipeline.ts";
+import { removeRunSources, sweepRunSources } from "./sources/store.ts";
+import type { OwnFile } from "./sources/store.ts";
 
-/** Answer the run's open question, from the web page or from Slack. Returns false if nothing is waiting. */
+/**
+ * Answer the run's open question, from the web page or from Slack. Returns false if nothing is waiting.
+ * Own sources to use come with the files this run holds, never with names or paths the person sent.
+ */
 export function answerRun(id: string, questionId: string, answer: Answer): boolean {
   const run = registry.get(id);
   const pending = run?.pending;
@@ -11,16 +16,20 @@ export function answerRun(id: string, questionId: string, answer: Answer): boole
   if (!pending.question.options.some((o) => o.id === answer.optionId)) return false;
   clearTimeout(pending.timer);
   run.pending = undefined;
-  pending.resolve({ optionId: answer.optionId, comment: answer.comment?.slice(0, 500) });
+  const sources = pending.question.kind === "sources" && answer.optionId === "use" ? { urls: answer.urls ?? [], files: (run.files ?? []).filter((f) => f.ready) } : {};
+  pending.resolve({ optionId: answer.optionId, comment: answer.comment?.slice(0, 500), ...sources });
   return true;
 }
 
 type Pending = { question: Question; resolve: (a: Answer | null) => void; timer: ReturnType<typeof setTimeout> };
-export type Run = { id: string; url: string; events: RunEvent[]; listeners: Set<(e: RunEvent) => void>; finished: boolean; startedAt: number; pending?: Pending; tokenHash?: string; unattended?: boolean };
+/** `files` are the person's own sources for this run while it lasts (src/lib/sources/store.ts). */
+export type Run = { id: string; url: string; events: RunEvent[]; listeners: Set<(e: RunEvent) => void>; finished: boolean; startedAt: number; pending?: Pending; tokenHash?: string; unattended?: boolean; files?: OwnFile[] };
 
 export const ANSWER_TIMEOUT_MS = 10 * 60_000;
 // A visitor's run holds the only build slot, so it waits for them only briefly.
 export const VISITOR_ANSWER_TIMEOUT_MS = 2 * 60_000;
+// Finding and adding files takes longer than pointing at a card.
+export const VISITOR_SOURCES_TIMEOUT_MS = 5 * 60_000;
 
 const registry = ((globalThis as unknown as { __hausstilRuns?: Map<string, Run> }).__hausstilRuns ??= new Map<string, Run>());
 
@@ -52,8 +61,12 @@ export function runOpenTo(run: Run, request: Request): boolean {
   return request.headers.get("x-inherit-admin") === "1" || runTokenOk(run, cookieOf(request, runCookie(run.id)));
 }
 
-/** How long a run waits for each answer. */
-export const answerWait = (run: Run) => (run.tokenHash ? VISITOR_ANSWER_TIMEOUT_MS : ANSWER_TIMEOUT_MS);
+/** How long a run waits for an answer to this question. */
+export const answerWait = (run: Run, question?: Question) =>
+  run.tokenHash ? (question?.kind === "sources" ? VISITOR_SOURCES_TIMEOUT_MS : VISITOR_ANSWER_TIMEOUT_MS) : ANSWER_TIMEOUT_MS;
+
+/** The run asks for the person's own sources right now: only then may files be added or removed. */
+export const sourcesOpen = (run: Run) => !run.finished && run.pending?.question.kind === "sources";
 
 /**
  * A question as the run sends it: with the moment inherit decides by itself, so the page can show the
@@ -62,13 +75,14 @@ export const answerWait = (run: Run) => (run.tokenHash ? VISITOR_ANSWER_TIMEOUT_
  */
 export function withDeadline(run: Run, e: RunEvent, now = Date.now()): RunEvent {
   if (e.type !== "question" || run.unattended) return e;
-  const waitMs = answerWait(run);
+  const waitMs = answerWait(run, e.question);
   return { ...e, closesAt: now - run.startedAt + waitMs, waitMs };
 }
 
 /**
  * How a run asks a person. A visitor gets a short while per question; once they let one pass, nobody is
- * watching, so every later question takes its default at once and the build slot frees soon.
+ * watching, so every later question takes its default at once and the build slot frees soon. The question for
+ * their own sources is the exception: it is optional, and letting it pass says nothing about the ones after it.
  */
 export function askerFor(run: Run): (question: Question) => Promise<Answer | null> {
   const visitor = Boolean(run.tokenHash);
@@ -80,11 +94,18 @@ export function askerFor(run: Run): (question: Question) => Promise<Answer | nul
       }
       const timer = setTimeout(() => {
         run.pending = undefined;
-        if (visitor) run.unattended = true;
+        if (visitor && question.kind !== "sources") run.unattended = true;
         resolve(null);
-      }, answerWait(run));
+      }, answerWait(run, question));
       run.pending = { question, resolve, timer };
     });
+}
+
+/** The end of a run, finished or failed: the person's own files go with it. */
+export async function endRun(run: Run): Promise<void> {
+  run.finished = true;
+  run.files = undefined;
+  await removeRunSources(run.id).catch((e: unknown) => console.error("own sources not removed:", e instanceof Error ? e.message : e));
 }
 
 export function startRun(url: string, opts: PipelineOptions = {}, tokenHash?: string): Run {
@@ -92,6 +113,8 @@ export function startRun(url: string, opts: PipelineOptions = {}, tokenHash?: st
   if (busy) throw new Error("A run is already in progress");
   const run: Run = { id: randomUUID(), url, events: [], listeners: new Set(), finished: false, startedAt: Date.now(), tokenHash };
   registry.set(run.id, run);
+  // Files a run stopped mid-way by a restart left behind belong to no one any more.
+  sweepRunSources(run.id).catch((e: unknown) => console.error("old own sources not removed:", e instanceof Error ? e.message : e));
   const emit = (event: RunEvent) => {
     const e = withDeadline(run, event);
     run.events.push(e);
@@ -99,8 +122,6 @@ export function startRun(url: string, opts: PipelineOptions = {}, tokenHash?: st
   };
   runPipeline(url, emit, { ...opts, ask: askerFor(run) })
     .catch((err: Error) => emit({ type: "error", message: err.message }))
-    .finally(() => {
-      run.finished = true;
-    });
+    .finally(() => endRun(run));
   return run;
 }

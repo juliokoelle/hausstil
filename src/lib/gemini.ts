@@ -18,6 +18,8 @@ export async function generate(opts: {
   json?: boolean;
   temperature?: number;
   timeoutMs?: number;
+  /** A cap on the answer, for calls whose input a stranger sends (a long PDF would otherwise be written out in full). */
+  maxOutputTokens?: number;
 }): Promise<GeminiResult> {
   const key = process.env.GEMINI_API_KEY;
   if (!key) throw new Error("GEMINI_API_KEY is not set");
@@ -31,6 +33,7 @@ export async function generate(opts: {
       generationConfig: {
         temperature: opts.temperature ?? 0.4,
         ...(opts.json ? { responseMimeType: "application/json" } : {}),
+        ...(opts.maxOutputTokens ? { maxOutputTokens: opts.maxOutputTokens } : {}),
       },
     }),
     signal: AbortSignal.timeout(opts.timeoutMs ?? 180_000),

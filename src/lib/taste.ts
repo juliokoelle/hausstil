@@ -3,7 +3,9 @@
 import { z } from "zod";
 import type { Brand } from "./brand/schema.ts";
 import type { CompanyContext } from "./context/schema.ts";
-import { generate, parseJson } from "./gemini.ts";
+import { generate, imagePart, parseJson } from "./gemini.ts";
+import type { Part } from "./gemini.ts";
+import type { StyleRef } from "./sources/read.ts";
 
 export const AXES = [
   { axis: "tone", a: "Calm", b: "Bold", ask: "Which voice feels more like you?" },
@@ -69,7 +71,21 @@ const CopySchema = z.object({
   })).length(4),
 });
 
-export async function planTaste(brand: Brand, company: CompanyContext, model = "gemini-4-hydrogen"): Promise<TastePair[]> {
+/**
+ * Sites whose look the person likes, as the taste model sees them. They may tip one option of an axis their way, in
+ * the brand's own colors and type; nothing of theirs is copied.
+ */
+function likedSites(styles: StyleRef[]): { text: string; images: Part[] } {
+  if (!styles.length) return { text: "", images: [] };
+  const sites = styles.map((s) => `- ${s.host}: colors ${s.colors.join(", ") || "not measured"}; fonts ${s.fonts.join(", ") || "not measured"}`).join("\n");
+  return {
+    text: `\nThe person likes the look of these sites (their screenshots follow):\n${sites}\nWhere an axis has a side they lean to, let one option follow that direction in this brand's own colors and type. Never copy their colors, logo, layout or words.`,
+    images: styles.flatMap((s) => [{ text: `Screenshot of ${s.host}, a site the person likes:` }, imagePart(s.screenshot)]),
+  };
+}
+
+export async function planTaste(brand: Brand, company: CompanyContext, styles: StyleRef[] = [], model = "gemini-4-hydrogen"): Promise<TastePair[]> {
+  const liked = likedSites(styles);
   const call = await generate({
     model,
     json: true,
@@ -85,8 +101,8 @@ For each axis write version a and version b of the same card (headline max 7 wor
 - color: a = restrained, mostly neutral with the brand color only on the button; b = vivid, the brand color fills the whole card. Same copy for a and b.
 Version a is always the first named quality of its axis (calm, airy, soft, restrained), version b the second (bold, dense, crisp, vivid); the description and rule must describe exactly that quality.
 For each version also give "description" (what this choice means, one short sentence) and "rule" (the precise, checkable instruction an agent follows if this version is chosen, with concrete values where possible).
-Return JSON only: { "pairs": [ { "axis": "tone"|"density"|"shape"|"color", "a": { "headline", "sub", "cta", "bullets": [], "description", "rule" }, "b": { ... } } ] } in the order tone, density, shape, color.`,
-    }],
+Return JSON only: { "pairs": [ { "axis": "tone"|"density"|"shape"|"color", "a": { "headline", "sub", "cta", "bullets": [], "description", "rule" }, "b": { ... } } ] } in the order tone, density, shape, color.${liked.text}`,
+    }, ...liked.images],
   });
   const copy = CopySchema.parse(parseJson(call.text));
 

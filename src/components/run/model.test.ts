@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import type { Question, RunEvent } from "../../lib/pipeline.ts";
-import { drawTiles, fontNames, initialState, leftLabel, nameFromTitle, pendingQuestion, progressShare, reduce, runningLate, secondsLeft, slots, stageInfo, stoppedTitle, timeLeft, vivid } from "./model.ts";
+import { READ_SOURCES_S, STAGES, drawTiles, fontNames, initialState, leftLabel, nameFromTitle, pendingQuestion, progressShare, reduce, runningLate, secondsLeft, slots, stageInfo, stageLeft, stoppedTitle, timeLeft, vivid } from "./model.ts";
 
 const play = (events: RunEvent[], at: (number | null)[] = []) => events.reduce((s, e, i) => reduce(s, e, at[i] ?? null), initialState());
 
@@ -37,16 +37,16 @@ test("an event that arrives live keeps its own time when it is later than the re
 
 test("the estimate counts the slowest step of each slot and never reaches zero while a step runs", () => {
   const fresh = initialState();
-  assert.equal(secondsLeft(fresh.status, 0), 405);
+  assert.equal(secondsLeft(fresh.status, 0), 407);
   assert.equal(leftLabel(secondsLeft(fresh.status, 0)), "About 7 min left");
   const reading = play([
     { type: "stage", stage: "look", status: "start" },
     { type: "stage", stage: "look", status: "done", ms: 20_000 },
     { type: "stage", stage: "read", status: "start" },
   ]);
-  assert.equal(secondsLeft(reading.status, 30_000), 405 - 20 - 10);
+  assert.equal(secondsLeft(reading.status, 30_000), 407 - 20 - 10);
   // Far past its usual time, a step still claims a little time and the page says it is late.
-  assert.equal(secondsLeft(reading.status, 600_000), 6 + 355);
+  assert.equal(secondsLeft(reading.status, 600_000), 6 + 357);
   assert.equal(runningLate(reading.status, 600_000), true);
   assert.equal(runningLate(reading.status, 30_000), false);
   assert.equal(leftLabel(30), "Less than a minute left");
@@ -71,6 +71,30 @@ test("the question that waits is the first unanswered taste pair, then the masco
   assert.equal(pendingQuestion(s)?.id, "mascot");
   s = reduce(s, { type: "error", message: "gone" });
   assert.equal(pendingQuestion(s), null);
+});
+
+test("own sources are asked first, kept apart from the mascot, and once used the step takes the time reading them needs", () => {
+  const sources: Question = { id: "sources", kind: "sources", title: "Your own sources", options: [{ id: "use", name: "Use these", concept: "", why: "", personality: "", file: null }, { id: "skip", name: "Skip", concept: "", why: "", personality: "", file: null }] };
+  let s = play(
+    [{ type: "stage", stage: "sources", status: "start" }, { type: "question", question: sources, closesAt: 400_000, waitMs: 300_000 }, { type: "question", question: taste("tone") }],
+    [100_000, 100_000, 100_000],
+  );
+  assert.equal(pendingQuestion(s)?.id, "sources");
+  assert.equal(s.question, undefined); // the mascot's place stays free
+  assert.equal(timeLeft(s, "sources", 160_000), 240_000);
+  // Answered after a minute: the step now needs about two more minutes from here, not its usual moment.
+  s = reduce(s, { type: "answered", questionId: "sources", optionId: "use", auto: false }, 160_000);
+  assert.equal(s.sourcesAnswer?.optionId, "use");
+  assert.equal(s.answered, undefined);
+  assert.equal(pendingQuestion(s)?.id, "taste-tone");
+  assert.equal(s.status.sources.typical, 60 + READ_SOURCES_S);
+  assert.equal(stageLeft("sources", s.status.sources, 190_000), READ_SOURCES_S - 30);
+  assert.equal(runningLate(s.status, 190_000), false);
+  // Skipped, nothing more is expected of it.
+  const skipped = reduce(play([{ type: "stage", stage: "sources", status: "start" }, { type: "question", question: sources }]), { type: "answered", questionId: "sources", optionId: "skip", auto: false }, 5_000);
+  assert.equal(skipped.status.sources.typical, undefined);
+  assert.equal(pendingQuestion(skipped), null);
+  assert.deepEqual(STAGES.map((x) => x.id).slice(3, 6), ["company", "sources", "taste"]);
 });
 
 test("a stopped build keeps the time it stopped at: when the error came, or the last moment a replay knows", () => {

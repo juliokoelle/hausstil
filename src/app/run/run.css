@@ -453,6 +453,80 @@
 .rv-other-fig { flex: none; width: 40px; height: 40px; border-radius: 9px; }
 .rv-error-line { font-size: 13px; color: var(--crit); }
 
+/* ---------- Your own sources: files, reference pages, integrations to come ---------- */
+.rv-src-label { padding: 0; font-size: 13px; font-weight: 600; color: var(--ink-1); }
+/* the drop zone is the file picker's label; the picker itself is out of sight and keeps the focus */
+.rv-drop { position: relative; display: grid; justify-items: center; gap: 6px; margin-top: 14px; padding: 18px 16px; border-radius: 14px; text-align: center; cursor: pointer;
+  background: var(--surface-2); border: 1.5px dashed var(--rv-line-hover); transition: background-color var(--dur-ui) var(--ease), border-color var(--dur-ui) var(--ease); }
+.rv-drop-input { position: absolute; top: 0; left: 0; width: 1px; height: 1px; margin: 0; opacity: 0; pointer-events: none; }
+.rv-drop:has(.rv-drop-input:focus-visible) { outline: 2px solid var(--ink-1); outline-offset: 2px; }
+.rv-drop[data-over] { background: var(--rv-acc-soft); border-color: var(--rv-acc); }
+.rv-drop[data-off] { cursor: default; opacity: 0.6; }
+@media (hover: hover) { .rv-drop:not([data-off]):hover { background: var(--rv-acc-soft); border-color: var(--rv-acc-line); } }
+.rv-drop-icon { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; color: var(--rv-acc-ink); background: var(--surface-1); box-shadow: inset 0 0 0 1px var(--line-1); }
+.rv-drop-icon svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.rv-drop-title { font-size: 15px; font-weight: 600; color: var(--ink-1); }
+.rv-drop-title u { color: var(--rv-acc-ink); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.rv-drop-hint { max-width: 52ch; font-size: 12.5px; line-height: 1.45; color: var(--ink-2); text-wrap: pretty; }
+
+.rv-files { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 8px; margin-top: 10px; padding: 0; list-style: none; }
+.rv-file { display: flex; align-items: center; gap: 10px; min-width: 0; min-height: 52px; padding: 4px 4px 4px 8px; border-radius: 12px; background: var(--surface-2); box-shadow: inset 0 0 0 1px var(--line-1); animation: rv-rise 260ms var(--ease) both; }
+.rv-file-type { display: grid; flex: none; place-items: center; width: 36px; height: 36px; border-radius: 9px; font-size: 10px; font-weight: 600; letter-spacing: 0.02em; color: var(--rv-acc-ink); background: var(--rv-acc-soft); }
+.rv-file-text { display: grid; flex: 1; min-width: 0; }
+.rv-file-name { overflow: hidden; font-size: 13.5px; font-weight: 500; color: var(--ink-1); text-overflow: ellipsis; white-space: nowrap; }
+.rv-file-meta { font-size: 12px; line-height: 1.35; color: var(--ink-2); }
+.rv-file[data-state="failed"] { box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--crit) 40%, transparent); }
+.rv-file[data-state="failed"] .rv-file-type { color: var(--crit); background: color-mix(in srgb, var(--crit) 12%, transparent); }
+.rv-file[data-state="failed"] .rv-file-meta { color: var(--crit); }
+.rv-file .rv-spinner { color: var(--rv-acc-ink); }
+.rv-file-remove { display: grid; flex: none; place-items: center; width: var(--hit); height: var(--hit); padding: 0; border: 0; border-radius: 10px; color: var(--ink-2); background: transparent; cursor: pointer;
+  transition: background-color var(--dur-ui) var(--ease), color var(--dur-ui) var(--ease); }
+.rv-file-remove svg, .rv-url-row .rv-btn-icon svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
+.rv-file-remove:focus-visible { outline: 2px solid var(--ink-1); outline-offset: -2px; }
+.rv-file-remove[aria-disabled="true"] { opacity: 0.4; cursor: not-allowed; }
+@media (hover: hover) { .rv-file-remove:not([aria-disabled="true"]):hover { color: var(--ink-1); background: var(--surface-hi); } }
+
+/* .rv fieldset has no margin; this one keeps its distance to the files above */
+.rv-urls { min-width: 0; padding: 0; border: 0; }
+.rv-src .rv-urls { margin-top: 18px; }
+.rv-urls-hint { margin-top: 2px; font-size: 12.5px; line-height: 1.45; color: var(--ink-2); }
+.rv-urls-hint b { font-weight: 600; color: var(--ink-1); }
+.rv-url { margin-top: 10px; }
+.rv-url .rv-error-line { margin-top: 6px; }
+.rv-url-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.rv-url-field { flex: 1 1 220px; min-width: 0; }
+.rv-url-input { width: 100%; box-sizing: border-box; }
+.rv-url-input[aria-invalid="true"] { box-shadow: inset 0 0 0 1.5px var(--crit); }
+/* style or content: a quiet pill for the chosen one, as in the theme switch; 44 px tall to hit */
+.rv-seg { display: inline-flex; flex: none; gap: 0; min-width: 0; margin: 0; padding: 3px; border: 0; border-radius: 999px; background: var(--surface-2); box-shadow: inset 0 0 0 1px var(--line-1); }
+.rv-seg-opt { position: relative; display: inline-flex; align-items: center; min-height: 38px; padding: 0 14px; border-radius: 999px; font-size: 13.5px; font-weight: 500; color: var(--ink-2); cursor: pointer;
+  transition: background-color var(--dur-ui) var(--ease), color var(--dur-ui) var(--ease); }
+.rv-seg-opt::after { content: ""; position: absolute; inset: -3px 0; }
+.rv-seg-opt[data-on] { color: var(--ink-1); background: var(--surface-hi); box-shadow: 0 0 0 1px var(--line-1), 0 1px 2px rgb(0 0 0 / 0.08); }
+.rv-seg-input { position: absolute; top: 0; left: 0; width: 1px; height: 1px; margin: 0; opacity: 0; pointer-events: none; }
+.rv-seg-opt:has(.rv-seg-input:focus-visible) { outline: 2px solid var(--ink-1); outline-offset: 2px; }
+@media (hover: hover) { .rv-seg-opt:not([data-on]):hover { color: var(--ink-1); } }
+.rv-urls:disabled .rv-seg-opt { cursor: default; }
+.rv-url-add { margin-top: 10px; }
+
+.rv-int { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-top: 18px; }
+.rv-int-list { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.rv-int-item { display: inline-flex; align-items: center; gap: 8px; min-height: var(--hit); padding: 0 8px 0 14px; border: 0; border-radius: 999px; font: inherit; font-size: 14px; font-weight: 500;
+  color: var(--ink-2); background: var(--surface-2); box-shadow: inset 0 0 0 1px var(--line-2); cursor: not-allowed; }
+.rv-int-soon { height: 22px; border-radius: 999px; font-size: 11.5px; color: var(--rv-ink-quiet); background: var(--surface-1); }
+
+.rv-src-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line-1); }
+.rv-src-actions .rv-spinner { margin-right: -2px; }
+@media (max-width: 560px) {
+  .rv-drop { padding: 16px 12px; }
+  .rv-src-actions .rv-btn { flex: 1 1 auto; }
+}
+/* what the sources gave, under the step: what was left out, with the reason */
+.rv-src-left { display: grid; gap: 4px; padding: 0; list-style: none; font-size: 13px; line-height: 1.45; color: var(--ink-2); }
+.rv-src-left li { position: relative; padding-left: 14px; }
+.rv-src-left li::before { content: ""; position: absolute; left: 2px; top: 0.6em; width: 6px; height: 6px; border-radius: 50%; background: var(--warn); }
+.rv-src-left b { font-weight: 600; color: var(--ink-1); }
+
 /* ---------- Buttons ---------- */
 .rv-btn { position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: var(--hit); padding: 0 18px;
   border: 0; border-radius: 999px; font: inherit; font-size: 15px; font-weight: 600; text-decoration: none; white-space: nowrap; cursor: pointer;
@@ -553,7 +627,8 @@
 
 @media (prefers-reduced-motion: reduce) {
   .rv-in, .rv-swatch-item, .rv-pick, .rv-end-strip i, .rv-end-strip::after, .rv-end-mascot, .rv-skel, .rv-slot[data-state="running"] i, .rv-chip-live i,
-  .rv-icon-ask::before, .rv-working i, .rv-turn-dot, .rv-glass-fig, .rv-lightbox[open], .rv-tags[data-pending] .rv-tag { animation: none; }
+  .rv-icon-ask::before, .rv-working i, .rv-turn-dot, .rv-glass-fig, .rv-lightbox[open], .rv-tags[data-pending] .rv-tag, .rv-file { animation: none; }
+  .rv-drop, .rv-file-remove, .rv-seg-opt { transition: none; }
   .rv-end-strip::after { content: none; }
   .rv-icon-run::before, .rv-spinner { animation: none; }
   .rv-countdown { display: none; }

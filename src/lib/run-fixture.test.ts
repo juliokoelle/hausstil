@@ -34,14 +34,15 @@ test("a fixture follows the pipeline: every step starts and ends, four taste pai
   const beats = flat(script.beats);
   const stages = (status: "start" | "done") =>
     beats.flatMap((b) => (b.kind === "event" && b.event.type === "stage" && b.event.status === status ? [b.event.stage] : [])) as Stage[];
-  assert.deepEqual(stages("start"), ["look", "read", "brand", "company", "taste", "plan", "draw", "choose", "guide"]);
+  assert.deepEqual(stages("start"), ["look", "read", "brand", "company", "sources", "taste", "plan", "draw", "choose", "guide"]);
   assert.deepEqual([...stages("done")].sort(), [...stages("start")].sort());
 
   const asks = beats.flatMap((b) => (b.kind === "ask" ? [b.question] : []));
-  assert.deepEqual(asks.map((q) => q.id), ["taste-tone", "taste-density", "taste-shape", "taste-color", "mascot"]);
+  assert.deepEqual(asks.map((q) => q.id), ["sources", "taste-tone", "taste-density", "taste-shape", "taste-color", "mascot"]);
+  assert.deepEqual(asks[0].options.map((o) => o.id), ["use", "skip"]);
   // Taste options are rendered in the brand, so the page can show them as cards.
-  assert.ok(asks[0].options.every((o) => o.preview?.accent === "#c8553d"));
-  assert.equal(asks[4].options[0].file, "brand/mascot/options/option-a.svg");
+  assert.ok(asks[1].options.every((o) => o.preview?.accent === "#c8553d"));
+  assert.equal(asks[5].options[0].file, "brand/mascot/options/option-a.svg");
 
   const visual = beats.find((b) => b.kind === "event" && b.event.type === "visual");
   assert.deepEqual(visual?.kind === "event" ? visual.event : null, { type: "visual", id: "map", title: "Map", kind: "map", file: "brand/visuals/map.svg", checkScore: 100, error: undefined });

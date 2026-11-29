@@ -2,18 +2,43 @@
 // No React here, so how a connect replays the past and goes on live has a test (live-feed.test.ts).
 import { postJson } from "../../lib/client-api.ts";
 import type { RunEvent } from "../../lib/pipeline.ts";
-import type { RunFeed } from "./model.ts";
+import type { SourceUrl } from "../../lib/sources/rules.ts";
+import type { RunFeed, UploadedFile } from "./model.ts";
 
 export const SEND_FAILED = "Could not send the choice. Check the connection and try again.";
+const UPLOAD_FAILED = "Could not upload. Check the connection and try again.";
 
-async function sendAnswer(runId: string, questionId: string, optionId: string, comment?: string): Promise<string | null> {
+async function sendAnswer(runId: string, questionId: string, optionId: string, comment?: string, urls?: SourceUrl[]): Promise<string | null> {
   try {
-    const res = await postJson(`/api/runs/${runId}/answer`, { questionId, optionId, comment });
+    const res = await postJson(`/api/runs/${runId}/answer`, { questionId, optionId, comment, urls });
     if (res.ok) return null;
     return ((await res.json().catch(() => ({}))) as { error?: string }).error ?? "Could not send the choice.";
   } catch {
     // Offline for a moment, or a phone switching networks: the person can simply choose again.
     return SEND_FAILED;
+  }
+}
+
+/** One file to the run's own sources. The run's cookie goes along; the answer says what the server made of it. */
+async function sendFile(runId: string, file: File): Promise<UploadedFile | { error: string }> {
+  const form = new FormData();
+  form.append("file", file);
+  try {
+    const res = await fetch(`/api/runs/${runId}/sources`, { method: "POST", body: form });
+    const body = (await res.json().catch(() => ({}))) as { file?: UploadedFile; error?: string };
+    return res.ok && body.file ? body.file : { error: body.error ?? "Could not add this file." };
+  } catch {
+    return { error: UPLOAD_FAILED };
+  }
+}
+
+async function removeFile(runId: string, fileId: string): Promise<string | null> {
+  try {
+    const res = await fetch(`/api/runs/${runId}/sources?file=${encodeURIComponent(fileId)}`, { method: "DELETE" });
+    if (res.ok) return null;
+    return ((await res.json().catch(() => ({}))) as { error?: string }).error ?? "Could not remove this file.";
+  } catch {
+    return "Could not remove this file. Check the connection and try again.";
   }
 }
 
@@ -78,6 +103,8 @@ export function liveFeed(id: string, elapsedMs: number | undefined): RunFeed {
         source.close();
       };
     },
-    answer: (questionId, optionId, comment) => sendAnswer(id, questionId, optionId, comment),
+    answer: (questionId, optionId, comment, urls) => sendAnswer(id, questionId, optionId, comment, urls),
+    upload: (file) => sendFile(id, file),
+    remove: (fileId) => removeFile(id, fileId),
   };
 }

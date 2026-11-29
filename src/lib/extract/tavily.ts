@@ -42,6 +42,12 @@ export async function crawlSite(url: string, limit = 15): Promise<Page[]> {
   return focused.length >= 3 ? focused : crawl(false);
 }
 
+/** The text of one page a person named as a source, or null when Tavily could not read it. */
+export async function extractPage(url: string): Promise<string | null> {
+  const data = await call<{ results: { url: string; raw_content: string | null }[] }>("extract", { urls: [url], extract_depth: "basic" });
+  return data.results[0]?.raw_content?.trim() || null;
+}
+
 function sameSite(url: string, host: string): boolean {
   try {
     const h = new URL(url).hostname.replace(/^www\./, "");
